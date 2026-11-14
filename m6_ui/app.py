@@ -186,7 +186,7 @@ def _row(record_id: str, path: str) -> review.Row | None:
 
 def _go_review() -> None:
     if ss.gate.live:
-        ss.record_id = (ss.get("live_record_id") or "").strip()
+        ss.record_id = (ss.get("live_record_id") or ss.get("visible_record") or "").strip()
     else:
         ss.record_id = ss.get("fixture_pick", ss.record_id)
     ss.load_failure = None
@@ -425,6 +425,17 @@ def _live_record_picker() -> None:
             list(names),
             format_func=lambda pid: names[pid],
             key="upload_patient",
+        )
+    available = ss.gate.records()
+    if available.ok and available.data:
+        labels = {
+            r["id"]: f"{r['status']} · {r.get('record_id') or r['id']}" for r in available.data
+        }
+        st.selectbox(
+            "Open a record you can access",
+            ["", *list(labels)],
+            format_func=lambda rid: labels.get(rid, "Choose a record"),
+            key="visible_record",
         )
     st.text_input(t("record.live_id_label"), key="live_record_id")
 

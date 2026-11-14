@@ -1,0 +1,74 @@
+{
+ "schema_version": "record.v2",
+ "record_id": "rules-m1-b1-006",
+ "patient_ref": "pt-m1-b1-006",
+ "encounter_type": "asha_household_visit",
+ "source_transcript_id": "m1-b1-006",
+ "extractor": {
+  "name": "m3-rules",
+  "version": "0.2.0+negtable-v2+drugs.csv"
+ },
+ "status": "draft",
+ "symptoms": [],
+ "medications": [
+  {
+   "drug": "cetirizine",
+   "dose_value": null,
+   "dose_unit": null,
+   "frequency_per_day": null,
+   "duration_days": null,
+   "negated": true,
+   "evidence": {
+    "span_text": "ಸೆಟ್ರಿಜಿನ್",
+    "char_start": 11,
+    "char_end": 21,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": "oral",
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": "syrup",
+   "as_needed": null,
+   "food_timing": null,
+   "status": "not_taken",
+   "speaker": "unknown",
+   "field_evidence": {
+    "route": {
+     "span_text": "ಸಿರಪ್",
+     "char_start": 22,
+     "char_end": 27,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "formulation": {
+     "span_text": "ಸಿರಪ್",
+     "char_start": 22,
+     "char_end": 27,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "status": {
+     "span_text": "ಇಲ್ಲ",
+     "char_start": 38,
+     "char_end": 42,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  }
+ ],
+ "advice": [],
+ "follow_up": null,
+ "patient_age_band": {
+  "band": "child",
+  "evidence": {
+   "span_text": "ಮಗು",
+   "char_start": 0,
+   "char_end": 3,
+   "audio_start": null,
+   "audio_end": null
+  }
+ },
+ "weight_kg": null
+}

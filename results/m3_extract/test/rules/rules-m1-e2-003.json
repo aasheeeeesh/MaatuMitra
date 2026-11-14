@@ -1,0 +1,124 @@
+{
+ "schema_version": "record.v2",
+ "record_id": "rules-m1-e2-003",
+ "patient_ref": "pt-m1-e2-003",
+ "encounter_type": "pharmacist_dispensing",
+ "source_transcript_id": "m1-e2-003",
+ "extractor": {
+  "name": "m3-rules",
+  "version": "0.2.0+negtable-v2+drugs.csv"
+ },
+ "status": "draft",
+ "symptoms": [],
+ "medications": [
+  {
+   "drug": "azithromycin",
+   "dose_value": 500,
+   "dose_unit": "mg",
+   "frequency_per_day": 1,
+   "duration_days": 3,
+   "negated": false,
+   "evidence": {
+    "span_text": "ಅಜಿತ್ರೋಮೈಸಿನ್ ೫೦೦ mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಮೂರು ದಿನ",
+    "char_start": 0,
+    "char_end": 54,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": "oral",
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": "tablet",
+   "as_needed": null,
+   "food_timing": null,
+   "status": "prescribed",
+   "speaker": "unknown",
+   "field_evidence": {
+    "route": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 21,
+     "char_end": 27,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "formulation": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 21,
+     "char_end": 27,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "status": {
+     "span_text": "ತೆಗೆದುಕೊಳ್ಳಿ",
+     "char_start": 55,
+     "char_end": 67,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  },
+  {
+   "drug": "cefadroxil",
+   "dose_value": 1,
+   "dose_unit": "tablet",
+   "frequency_per_day": 2,
+   "duration_days": 5,
+   "negated": false,
+   "evidence": {
+    "span_text": "ಸೆಫಾಡ್ರಾಕ್ಸಿಲ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿನ",
+    "char_start": 69,
+    "char_end": 121,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": "oral",
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": "tablet",
+   "as_needed": null,
+   "food_timing": null,
+   "status": "prescribed",
+   "speaker": "unknown",
+   "field_evidence": {
+    "route": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 89,
+     "char_end": 95,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "formulation": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 89,
+     "char_end": 95,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "status": {
+     "span_text": "ತೆಗೆದುಕೊಳ್ಳಿ",
+     "char_start": 122,
+     "char_end": 134,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  }
+ ],
+ "advice": [
+  {
+   "text": "take after food",
+   "negated": false,
+   "evidence": {
+    "span_text": "ಊಟದ ನಂತರ",
+    "char_start": 170,
+    "char_end": 178,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "speaker": "unknown"
+  }
+ ],
+ "follow_up": null,
+ "patient_age_band": null,
+ "weight_kg": null
+}

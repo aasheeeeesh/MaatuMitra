@@ -1,0 +1,97 @@
+{
+ "schema_version": "record.v2",
+ "record_id": "rules-m1-e1-002",
+ "patient_ref": "pt-m1-e1-002",
+ "encounter_type": "pharmacist_dispensing",
+ "source_transcript_id": "m1-e1-002",
+ "extractor": {
+  "name": "m3-rules",
+  "version": "0.2.0+negtable-v2+drugs.csv"
+ },
+ "status": "draft",
+ "symptoms": [],
+ "medications": [
+  {
+   "drug": "cotrimoxazole",
+   "dose_value": 1,
+   "dose_unit": "tablet",
+   "frequency_per_day": 2,
+   "duration_days": 5,
+   "negated": false,
+   "evidence": {
+    "span_text": "ಕೊಟ್ರೈಮಾಕ್ಸಜೋಲ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿನ",
+    "char_start": 0,
+    "char_end": 53,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": "oral",
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": "tablet",
+   "as_needed": null,
+   "food_timing": "after_food",
+   "status": "prescribed",
+   "speaker": "unknown",
+   "field_evidence": {
+    "route": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 21,
+     "char_end": 27,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "formulation": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 21,
+     "char_end": 27,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "food_timing": {
+     "span_text": "ಊಟದ ನಂತರ",
+     "char_start": 73,
+     "char_end": 81,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "status": {
+     "span_text": "ತೆಗೆದುಕೊಳ್ಳಿ",
+     "char_start": 54,
+     "char_end": 66,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  }
+ ],
+ "advice": [
+  {
+   "text": "take after food",
+   "negated": false,
+   "evidence": {
+    "span_text": "ಊಟದ ನಂತರ",
+    "char_start": 105,
+    "char_end": 113,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "speaker": "unknown"
+  },
+  {
+   "text": "finish all tablets",
+   "negated": false,
+   "evidence": {
+    "span_text": "ಎಲ್ಲ ಮಾತ್ರೆ ಮುಗಿಸಿ",
+    "char_start": 115,
+    "char_end": 133,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "speaker": "unknown"
+  }
+ ],
+ "follow_up": null,
+ "patient_age_band": null,
+ "weight_kg": null
+}

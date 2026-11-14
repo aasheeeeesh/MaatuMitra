@@ -1,0 +1,18 @@
+{
+ "seed": 20261114,
+ "conversation_ids": [
+  "m1-a6-004",
+  "m1-b5-000",
+  "m1-d4-002",
+  "m1-e3-011",
+  "m1-h2-000",
+  "m1-i6-007",
+  "m1-i7-006",
+  "m1-i8-002"
+ ],
+ "variant": "clean",
+ "voice": "mms_kan_pitch084",
+ "cpu_threads": 2,
+ "excluded": "noise/speed variants not run in this small held-out ASR subset",
+ "label": "synthetic pitch-shifted voice; no independent human speaker"
+}

@@ -1,0 +1,97 @@
+{
+ "schema_version": "record.v2",
+ "record_id": "rules-m1-i7-003",
+ "patient_ref": "pt-m1-i7-003",
+ "encounter_type": "pharmacist_dispensing",
+ "source_transcript_id": "m1-i7-003",
+ "extractor": {
+  "name": "m3-rules",
+  "version": "0.2.0+negtable-v2+drugs.csv"
+ },
+ "status": "draft",
+ "symptoms": [],
+ "medications": [
+  {
+   "drug": "amoxicillin",
+   "dose_value": 500,
+   "dose_unit": "mg",
+   "frequency_per_day": 2,
+   "duration_days": 7,
+   "negated": false,
+   "evidence": {
+    "span_text": "amox 500 mg ಕ್ಯಾಪ್ಸೂಲ್ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಒಂದು ವಾರ",
+    "char_start": 24,
+    "char_end": 73,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": "oral",
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": "capsule",
+   "as_needed": null,
+   "food_timing": null,
+   "status": "prescribed",
+   "speaker": "unknown",
+   "field_evidence": {
+    "route": {
+     "span_text": "ಕ್ಯಾಪ್ಸೂಲ್",
+     "char_start": 36,
+     "char_end": 46,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "formulation": {
+     "span_text": "ಕ್ಯಾಪ್ಸೂಲ್",
+     "char_start": 36,
+     "char_end": 46,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "status": {
+     "span_text": "ತೆಗೆದುಕೊಳ್ಳಿ",
+     "char_start": 74,
+     "char_end": 86,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  },
+  {
+   "drug": "iron-folic acid",
+   "dose_value": null,
+   "dose_unit": null,
+   "frequency_per_day": null,
+   "duration_days": null,
+   "negated": true,
+   "evidence": {
+    "span_text": "ifa ತೆಗೆದುಕೊಳ್ಳಬೇಡಿ",
+    "char_start": 88,
+    "char_end": 107,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": null,
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": null,
+   "as_needed": null,
+   "food_timing": null,
+   "status": "advised_against",
+   "speaker": "unknown",
+   "field_evidence": {
+    "status": {
+     "span_text": "ತೆಗೆದುಕೊಳ್ಳಬೇಡಿ",
+     "char_start": 92,
+     "char_end": 107,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  }
+ ],
+ "advice": [],
+ "follow_up": null,
+ "patient_age_band": null,
+ "weight_kg": null
+}

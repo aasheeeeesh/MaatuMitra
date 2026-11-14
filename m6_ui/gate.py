@@ -277,6 +277,14 @@ class HttpGate:
             return Loaded(False, result=self._refusal(r))
         return Loaded(True, data=r.json())
 
+    def records(self) -> Loaded:
+        r, err = self._call("GET", "/records")
+        if err:
+            return Loaded(False, result=err)
+        if r.status_code != 200:
+            return Loaded(False, result=self._refusal(r))
+        return Loaded(True, data=r.json().get("items", []))
+
     def transcribe_audio(self, raw: bytes, patient_id: str) -> Loaded:
         if not _uuid_ok(patient_id):
             return Loaded(False, result=GateResult(False, 422, "refused_bad_request"))

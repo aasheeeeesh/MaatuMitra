@@ -1,45 +1,52 @@
 # MaatuMitra
 
-**Current status (2026-11-14):** See [class project status](docs/CLASS_PROJECT_STATUS.md) for verified development results, remaining integration work, and the synthetic-only evaluation scope. Native Kannada and clinical review are future work. The mock UI does not transcribe audio; this project is not ready for clinical use.
+A local Kannada speech-scribing **class prototype** for studying evidence-linked documentation, human review, access control and antibiotic-awareness cards. Use synthetic conversations only. Kannada and clinical validation are future work. This is not a clinical deployment.
 
-A Kannada voice scribe built as a **class sandbox experiment** for an antimicrobial
-resistance (AMR) course. Not a clinical tool. All data is synthetic, TTS-generated or
-public-licensed; no patient data, ever. Kannada content is not native-validated unless
-stated otherwise.
+The live flow is implemented: authenticated synthetic WAV upload → pinned local Kannada ASR → record.v2 draft with quoted evidence → deterministic checks → explicit physician review → PostgreSQL save and audit. A separate fixture-based mock mode is available. The software can work while its scientific hypotheses fail; read the final report for measured limitations.
 
-Pipeline: audio -> transcript -> structured record (every field quotes the words actually
-spoken) -> deterministic fail-closed safety checks -> mandatory human approval -> saved.
+## Run the existing local setup
 
-**Start here:** docs/DECISIONS_EXPLAINED.md (plain-language log of every decision).
-
-## Quick start (STUB: the full reproduction steps are written in Phase C/D)
-
-Requirements: [uv](https://docs.astral.sh/uv/) and GNU make. On Windows use **Git Bash**
-and type `mingw32-make` instead of `make`.
+Start the project PostgreSQL service first, then from this repository:
 
 ```bash
-make setup               # uv sync --locked: base dependencies only (small)
-make test                # all tests (repo + every module)
-make lint                # ruff
-make validate-fixtures   # every valid fixture passes, every invalid one fails
-make split-lock          # frozen test split unchanged
-make audit               # pip-audit on the locked dependencies
-make m4                  # one module alone: tests + mock run (m1 .. m8)
+.venv/bin/python -m integration.launch
 ```
 
-Heavy, optional dependencies: `uv sync --locked --extra asr` (also `tts`, `llm`, `helper`).
+Open http://127.0.0.1:8501. Log in with a synthetic user UUID from `m5_backend/seed/synthetic_users.json` and your local `MOCK_LOGIN_PASSWORD` from the ignored `.env`. Use the physician `P1` account to demonstrate review/save. On the recording screen choose a visible synthetic patient, upload a PCM WAV (8–48 kHz, <=2 minutes, <=20 MB), confirm that it is synthetic, and click **Transcribe audio and create draft**. A sample is `data/audio/tts/dev/mms_kan_base/clean/m1-i4-003.wav`. Review the actual transcript and audio, address every flag, then save. Only the physician role can approve.
 
-Direct `uv run` commands also work, for example:
+The ASHA and nurse roles create drafts; the physician approves; pharmacists retrieve only active-patient medication orders; researchers use the consented pseudonymous export. PostgreSQL forces role and row access restrictions. Research exports minimise identifiers, but formal re-identification risk has not been independently assessed.
+
+The live counselling screen queries the helper. Normal mode serves reviewed cards only, and currently abstains because no cards have clinician review. An explicit class-demo checkbox permits clearly labelled draft cards. Dose/diagnosis questions are refused. No Kannada or clinical validation is implied by a demo answer.
+
+## Fresh setup
+
+Requirements: Python 3.11, uv, GNU make, ffmpeg and PostgreSQL 16. All models run locally; no paid API is used.
 
 ```bash
-uv run pytest m1_data/tests
-uv run python -m contracts.validate record fixtures/record/valid
-uv run python -m contracts.validate --check-fixtures fixtures
+uv sync --locked --extra asr --extra tts --extra data
+cp .env.example .env
+# Fill .env with local random secrets and database/audio/model paths.
+# Keep .env out of version control.
+uv run --no-sync python -m integration.prepare_model --out /absolute/local/model-directory
 ```
 
-On Windows with a long repo path, first run
-`export UV_PROJECT_ENVIRONMENT="$USERPROFILE/.venvs/maatumitra"` (the Makefile does this
-automatically; see DECISIONS D-3).
+Set `MAATUMITRA_ASR_MODEL_DIR` to that output, `M5_AUDIO_DIR` and `M5_TRANSCRIPT_DIR` to local storage, and `MAATUMITRA_VERIFIER=integration.verifier_adapter:verify_record`. Configure PostgreSQL bootstrap, owner and API credentials separately. Use PostgreSQL 16 via Docker Compose or a native installation; see `m5_backend/README.md`. The local macOS setup uses official PostgreSQL 16.16 source, compiled with checksum verification. Codex's sandbox cannot initialise PostgreSQL shared memory, so the provided database launcher must run in Terminal.
 
-The test split is frozen: `make eval-test` refuses unless `ALLOW_TEST=1 PURPOSE="..."` is
-given and docs/hypothesis.md is committed; every run is logged in results/test_access_log.md.
+On a fresh empty project database, run `uv run --no-sync python -m m5_backend.scripts.dbtool all` to create roles, migrate and seed. **That command recreates the configured database**; use it only for a new disposable sandbox. It is not part of ordinary app startup.
+
+Audio and model weights are not tracked in Git. Retain the original snapshot's synthetic audio, or rebuild it from the pinned recipes. On this Mac 2,112 held-out clean/noise files reproduced their frozen hashes; speed variants have a platform/FFmpeg mismatch and are excluded from the final small held-out ASR subset. Never change test.lock to make a mismatching file pass. The README files in each module document its standalone/mock commands.
+
+## Reproduce checks and metrics
+
+```bash
+uv run --no-sync pytest -q
+uv run --no-sync ruff check .
+uv run --no-sync ruff format --check .
+uv run --no-sync python -m contracts.validate --check-fixtures fixtures
+uv run --no-sync python -m m5_backend.matrix.run
+uv run --no-sync python -m m7_eval run
+```
+
+`make eval` recomputes development tables from saved raw results. See `results/m7_eval/dev/` and `results/m7_eval/test/` for development and frozen-test reports. Their populations and contracts differ; do not pool their denominators. `docs/HELDOUT_PROTOCOL.md` fixes the small test speech sample and discloses the helper test contamination. `make eval-test` is a guarded, logged experiment and refuses to overwrite existing held-out ASR outputs; inspect the published results rather than repeatedly testing or tuning on the frozen split.
+
+Native Kannada review, clinical review, an independent security review, real-speaker validation and a consented usability study are future work. AI-assisted reviews are labelled `ai_simulated_review`. See `docs/ai_usage.md`, `docs/licences.md`, `HUMAN_TODO.md` and `docs/DECISIONS_EXPLAINED.md`. A repository-wide publication licence has not been chosen by the owners.

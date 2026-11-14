@@ -1,0 +1,59 @@
+{
+ "schema_version": "record.v2",
+ "record_id": "rules-m1-a6-003",
+ "patient_ref": "pt-m1-a6-003",
+ "encounter_type": "asha_household_visit",
+ "source_transcript_id": "m1-a6-003",
+ "extractor": {
+  "name": "m3-rules",
+  "version": "0.2.0+negtable-v2+drugs.csv"
+ },
+ "status": "draft",
+ "symptoms": [
+  {
+   "name": "diarrhoea",
+   "present": true,
+   "evidence": {
+    "span_text": "ಅತಿಸಾರ",
+    "char_start": 8,
+    "char_end": 14,
+    "audio_start": null,
+    "audio_end": null
+   }
+  },
+  {
+   "name": "fever",
+   "present": true,
+   "evidence": {
+    "span_text": "ಜ್ವರ",
+    "char_start": 28,
+    "char_end": 32,
+    "audio_start": null,
+    "audio_end": null
+   }
+  }
+ ],
+ "medications": [],
+ "advice": [],
+ "follow_up": {
+  "text": "[untranslated] ಆರೋಗ್ಯ ಕೇಂದ್ರ ಅಲ್ಲಿ ಇದೆ, ನಾಳೆ ಅಲ್ಲಿ ಬನ್ನಿ",
+  "evidence": {
+   "span_text": "ಆರೋಗ್ಯ ಕೇಂದ್ರ ಅಲ್ಲಿ ಇದೆ, ನಾಳೆ ಅಲ್ಲಿ ಬನ್ನಿ",
+   "char_start": 49,
+   "char_end": 90,
+   "audio_start": null,
+   "audio_end": null
+  }
+ },
+ "patient_age_band": {
+  "band": "child",
+  "evidence": {
+   "span_text": "ಮಗುವಿಗೆ",
+   "char_start": 0,
+   "char_end": 7,
+   "audio_start": null,
+   "audio_end": null
+  }
+ },
+ "weight_kg": null
+}

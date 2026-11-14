@@ -29,33 +29,42 @@ def main():
     require_test_access(ROOT, os.environ, git_hash(ROOT))
     guard = SplitGuard(ROOT, "test")
     ids = sorted(guard.ids)
-    # Materialise a test-only, provenance-preserving input folder for m4's guarded loader.
-    inputs = ROOT / "results/m4_verify/test/gold_input"
-    rules = ROOT / "results/m3_extract/test/rules"
-    from m3_extract.rules import extract
+    if os.environ.get("HELDOUT_RESUME_ASR") == "1":
+        if not (ROOT / "results/m4_verify/test/e4/summary.json").is_file():
+            raise RuntimeError("Cannot resume ASR without completed held-out verifier results")
+        count = len(list((ROOT / "results/m3_extract/test/rules").glob("rules-*.json")))
+        if count != len(ids):
+            raise RuntimeError("Held-out text outputs incomplete")
+        print("Infrastructure continuation: preserving completed text/verifier outputs", flush=True)
+    else:
+        # Materialise a test-only, provenance-preserving input folder for m4's guarded loader.
+        inputs = ROOT / "results/m4_verify/test/gold_input"
+        rules = ROOT / "results/m3_extract/test/rules"
+        from m3_extract.rules import extract
 
-    for cid in ids:
-        g1 = guard.read_json(f"data/gold/{cid}.json")
-        g2 = guard.read_json(f"data/gold_v2/{cid}.json")
-        transcript = guard.read_json(f"data/transcripts/gold/{cid}__gold.json")
-        rec, _ = extract(
-            transcript, {key: g2["gold_record"][key] for key in ("patient_ref", "encounter_type")}
-        )
-        errors = validate_doc("record.v2", rec, transcript_text=transcript["text"])
-        if errors:
-            raise ValueError(f"invalid held-out output {cid}: {errors[:2]}")
-        write_json(rec, rules / f"rules-{cid}.json")
-        write_json(g1, inputs / f"{cid}.json")
-    print(f"Held-out extraction: {len(ids)} records validated", flush=True)
+        for cid in ids:
+            g1 = guard.read_json(f"data/gold/{cid}.json")
+            g2 = guard.read_json(f"data/gold_v2/{cid}.json")
+            transcript = guard.read_json(f"data/transcripts/gold/{cid}__gold.json")
+            rec, _ = extract(
+                transcript,
+                {key: g2["gold_record"][key] for key in ("patient_ref", "encounter_type")},
+            )
+            errors = validate_doc("record.v2", rec, transcript_text=transcript["text"])
+            if errors:
+                raise ValueError(f"invalid held-out output {cid}: {errors[:2]}")
+            write_json(rec, rules / f"rules-{cid}.json")
+            write_json(g1, inputs / f"{cid}.json")
+        print(f"Held-out extraction: {len(ids)} records validated", flush=True)
 
-    from m4_verify.config import default_config
-    from m4_verify.evaluate import run_e4
-    from m4_verify.lexicon import load_lexicon
+        from m4_verify.config import default_config
+        from m4_verify.evaluate import run_e4
+        from m4_verify.lexicon import load_lexicon
 
-    cfg = default_config()
-    lexicon = load_lexicon(ROOT / "data/lexicon/drugs.csv")
-    run_e4(inputs, lexicon, cfg, ROOT / "results/m4_verify/test", n_per_type=200, seed=SEED)
-    print("Held-out verifier experiment completed (200 attempted mutations/type)", flush=True)
+        cfg = default_config()
+        lexicon = load_lexicon(ROOT / "data/lexicon/drugs.csv")
+        run_e4(inputs, lexicon, cfg, ROOT / "results/m4_verify/test", n_per_type=200, seed=SEED)
+        print("Held-out verifier experiment completed (200 attempted mutations/type)", flush=True)
 
     from m2_asr.asr.models import MODELS, fetch
     from m2_asr.asr.whisper_ct2 import FasterWhisperAdapter

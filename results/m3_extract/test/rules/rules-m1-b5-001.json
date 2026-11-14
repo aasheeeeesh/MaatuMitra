@@ -1,0 +1,76 @@
+{
+ "schema_version": "record.v2",
+ "record_id": "rules-m1-b5-001",
+ "patient_ref": "pt-m1-b5-001",
+ "encounter_type": "asha_household_visit",
+ "source_transcript_id": "m1-b5-001",
+ "extractor": {
+  "name": "m3-rules",
+  "version": "0.2.0+negtable-v2+drugs.csv"
+ },
+ "status": "draft",
+ "symptoms": [],
+ "medications": [
+  {
+   "drug": "paracetamol",
+   "dose_value": null,
+   "dose_unit": null,
+   "frequency_per_day": null,
+   "duration_days": null,
+   "negated": true,
+   "evidence": {
+    "span_text": "ಪ್ಯಾರಸಿಟಮಾಲ್",
+    "char_start": 8,
+    "char_end": 20,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": null,
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": null,
+   "as_needed": null,
+   "food_timing": null,
+   "status": "unknown",
+   "speaker": "unknown",
+   "field_evidence": {}
+  },
+  {
+   "drug": "zinc",
+   "dose_value": null,
+   "dose_unit": null,
+   "frequency_per_day": null,
+   "duration_days": null,
+   "negated": true,
+   "evidence": {
+    "span_text": "ಜಿಂಕ್",
+    "char_start": 42,
+    "char_end": 47,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": null,
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": null,
+   "as_needed": null,
+   "food_timing": null,
+   "status": "unknown",
+   "speaker": "unknown",
+   "field_evidence": {}
+  }
+ ],
+ "advice": [],
+ "follow_up": null,
+ "patient_age_band": {
+  "band": "child",
+  "evidence": {
+   "span_text": "ಮಗುವಿಗೆ",
+   "char_start": 0,
+   "char_end": 7,
+   "audio_start": null,
+   "audio_end": null
+  }
+ },
+ "weight_kg": null
+}
