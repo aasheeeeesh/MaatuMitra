@@ -1,0 +1,2920 @@
+{
+ "git_hash": "c84e3e0",
+ "inputs": [
+  {
+   "path": "data/gold_v2/m1-a5-000.json",
+   "sha256": "50590bfce5cca56d6b449e0057f67442bba6797258c5b66332d2c6138546a295"
+  },
+  {
+   "path": "data/gold_v2/m1-a5-001.json",
+   "sha256": "aee44014227d7f68506a7beb295cdc79c9e5fb0e0d7072c77c27dcecd5301ab8"
+  },
+  {
+   "path": "data/gold_v2/m1-a5-002.json",
+   "sha256": "cb1a17f3a826264d16de7594213c4b1ab46ddcd7f02943808f8425486eef13ef"
+  },
+  {
+   "path": "data/gold_v2/m1-a5-003.json",
+   "sha256": "7fc61e2e2d3e14e391beedd38c9f3b05e331bd35df222b01bc8ca02c32faf2c1"
+  },
+  {
+   "path": "data/gold_v2/m1-a5-004.json",
+   "sha256": "dd35ee8e30b974dc97ff7cc391dd45eea1cc1a7906e7cbfac8f1c12d46850a4d"
+  },
+  {
+   "path": "data/gold_v2/m1-a5-005.json",
+   "sha256": "3a990ca72b2e203244dc63a88630ec7c52e48cb186990e16a669dbd329dd8246"
+  },
+  {
+   "path": "data/gold_v2/m1-a5-006.json",
+   "sha256": "83b50c62c413b59c9ab9315c4e7742b49e5d4542a0f847b929e3b42434f663c8"
+  },
+  {
+   "path": "data/gold_v2/m1-a5-007.json",
+   "sha256": "5de4b258d30db0114a8f1eba59f34c2a18240d3cd2b36b04936c59a7e310077c"
+  },
+  {
+   "path": "data/gold_v2/m1-a6-000.json",
+   "sha256": "473291d8242bb5206640cc6401a570cbc313aeb61b4d071eddcb8d2aa549c633"
+  },
+  {
+   "path": "data/gold_v2/m1-a6-001.json",
+   "sha256": "1c8a466f7879545f5cc01e50d1c16341ddd39555407576cca0b9c255666ed29d"
+  },
+  {
+   "path": "data/gold_v2/m1-a6-002.json",
+   "sha256": "bdb9d69e1d679a61c944263bbfe695732d150b21727bb1fbe33ac4648a98f07c"
+  },
+  {
+   "path": "data/gold_v2/m1-a6-003.json",
+   "sha256": "6709d6a1b8f5f58048cd6c19eb6c94970132fd1419787b9f15b2d6ba72e5da32"
+  },
+  {
+   "path": "data/gold_v2/m1-a6-004.json",
+   "sha256": "23f5fb441dc973fe1e710e64acbaba13fca400458fec4d46708f3363dc7923a7"
+  },
+  {
+   "path": "data/gold_v2/m1-a6-005.json",
+   "sha256": "20d2979674f549476d6c17a3f13e78f09194fd1c50450bdc2fff959770644879"
+  },
+  {
+   "path": "data/gold_v2/m1-a6-006.json",
+   "sha256": "065501f14e09dc086ab0bb2fa997d1756c3c9fba3237b020e27f9fa855ea9a70"
+  },
+  {
+   "path": "data/gold_v2/m1-a6-007.json",
+   "sha256": "4b6e6c8e658a98252f3000aeab5183dbf08107f6305c83d72d1f1c51fb5629fd"
+  },
+  {
+   "path": "data/gold_v2/m1-b1-000.json",
+   "sha256": "73cbf21ca1ac59078cade4b3bb2a6f03ad1a1cf877d5c0155b4884fbdc06a758"
+  },
+  {
+   "path": "data/gold_v2/m1-b1-001.json",
+   "sha256": "9e11b35d55c76a91cb7b7fe30a5f0955a93658e11d5af93867c2618a305fa798"
+  },
+  {
+   "path": "data/gold_v2/m1-b1-002.json",
+   "sha256": "12081c17e7b8c85631b364c902181b9b0fe7ee5ceaee6183546eb9404e25aef1"
+  },
+  {
+   "path": "data/gold_v2/m1-b1-003.json",
+   "sha256": "6bad7578665aac238dfc2f9b8427e94a9d8858d3c9ac2742bf3646ec26206edd"
+  },
+  {
+   "path": "data/gold_v2/m1-b1-004.json",
+   "sha256": "0241cda17e1a7f4fac2ad705e610728628b83536ec3145b186fe97458d73c08f"
+  },
+  {
+   "path": "data/gold_v2/m1-b1-005.json",
+   "sha256": "08e64c064691a140b3f699a1b4534b4e3bdf90b8d16bf3ef81779111baf8ffb8"
+  },
+  {
+   "path": "data/gold_v2/m1-b1-006.json",
+   "sha256": "c0ce5565293d7bc93b928b116d05e645e4e0a2eebcd32a2a678f250bf98b3e41"
+  },
+  {
+   "path": "data/gold_v2/m1-b1-007.json",
+   "sha256": "141932413680450836a29bcfee8551795447b38e761a30a30719f2cda93a8601"
+  },
+  {
+   "path": "data/gold_v2/m1-b2-000.json",
+   "sha256": "61bc59aba79d2b12e5d6126f9c4d940e868eaa3156857710db1fc6fdea5e000c"
+  },
+  {
+   "path": "data/gold_v2/m1-b2-001.json",
+   "sha256": "991b6423a78c10ec53cc9fd6ef909bee4d952d4937db7850c39fcf0ef3c2455e"
+  },
+  {
+   "path": "data/gold_v2/m1-b2-002.json",
+   "sha256": "581965e65fe9981df5771ab8e8a26befd2749995c2f558e53a9fdb139f8713dc"
+  },
+  {
+   "path": "data/gold_v2/m1-b2-003.json",
+   "sha256": "a06617ae08867aea05933d263fddd50beed15ee89bf658639f148ec5f21d9683"
+  },
+  {
+   "path": "data/gold_v2/m1-b2-004.json",
+   "sha256": "fe3bfd942856509bc6c94dce793e36a5a94f5042c59e454d8de7b9d45398f59d"
+  },
+  {
+   "path": "data/gold_v2/m1-b2-005.json",
+   "sha256": "f759d68eb7604099ce0d7195ae0e668363dc5e82459009bfb614b20b24d8573c"
+  },
+  {
+   "path": "data/gold_v2/m1-b2-006.json",
+   "sha256": "9479b7970d1aaaee1a7db00ab715ed9bdf70602fe4ee60694d6ccce4aeb0b61f"
+  },
+  {
+   "path": "data/gold_v2/m1-b2-007.json",
+   "sha256": "37f6eb53dae12ae9d09daa5411844b0f7f1bfdfaeebb139f001b6d593b37e11c"
+  },
+  {
+   "path": "data/gold_v2/m1-b5-000.json",
+   "sha256": "fa122f1b38b0e66b459989ca100c0d21f199f7ee09194f0fdc51d683e4b2f937"
+  },
+  {
+   "path": "data/gold_v2/m1-b5-001.json",
+   "sha256": "2996c82e0a066f64a69e284ad8d6517117ab7aeee596a769bef26092579fafc9"
+  },
+  {
+   "path": "data/gold_v2/m1-b5-002.json",
+   "sha256": "5c49c3428172b9e86ab58c8c73b6adf22f0bd5e70370cb82a50155208f5369f2"
+  },
+  {
+   "path": "data/gold_v2/m1-b5-003.json",
+   "sha256": "f980d22db8025027295ca7d63a912bcc5d363b9379252820cbecf0af7046d0a1"
+  },
+  {
+   "path": "data/gold_v2/m1-b5-004.json",
+   "sha256": "5d0d333a6a867e53808c9012ee29c3101029b49f252510a7a0bbe842d536499e"
+  },
+  {
+   "path": "data/gold_v2/m1-b5-005.json",
+   "sha256": "3619c10fee2d4fcbec63bf01a38cb69b762eb3a8710fd3197be7486b8fafb571"
+  },
+  {
+   "path": "data/gold_v2/m1-b5-006.json",
+   "sha256": "20a39533c8b7a84fe497ae8f0134ca54c982e2548ae49572880e8ab0f0521283"
+  },
+  {
+   "path": "data/gold_v2/m1-b5-007.json",
+   "sha256": "2b00d0969814573aacced9e5c974402a0a84d073ff62105925eaa75480e57f8f"
+  },
+  {
+   "path": "data/gold_v2/m1-c1-000.json",
+   "sha256": "2c67ab4f6642f5cb9374059bbc4529d8d553d919d28514d02a91e167882c8519"
+  },
+  {
+   "path": "data/gold_v2/m1-c1-001.json",
+   "sha256": "e59eb401f4ab5ec691eeb2f25556e4a2fae6ac4706a7a02abf86f28985516c45"
+  },
+  {
+   "path": "data/gold_v2/m1-c1-002.json",
+   "sha256": "be58369ad30b32d5ee0f4f9e988c243256532766c67d26d0df3e98ef21886e10"
+  },
+  {
+   "path": "data/gold_v2/m1-c1-003.json",
+   "sha256": "82aa7db57e39a805cd9980277538375d10ee0cc57662bce565803fb76f3fe296"
+  },
+  {
+   "path": "data/gold_v2/m1-c1-004.json",
+   "sha256": "b08a542df80cb35d0656534afb6106ba4d6c3ad32475620bb7174ed12e3b4cec"
+  },
+  {
+   "path": "data/gold_v2/m1-c1-005.json",
+   "sha256": "935c6d3993691793e8272cb879e74df47f43b8c3bdfe8a34c7dbb69bdfc25425"
+  },
+  {
+   "path": "data/gold_v2/m1-c1-006.json",
+   "sha256": "0b9294a16bc0b2b6f77235e0736007c521966f611f50880b8a7592ace3b3ab4e"
+  },
+  {
+   "path": "data/gold_v2/m1-c1-007.json",
+   "sha256": "3eb7c13d6472ab52a293521cb00b0af9fc0977077f2ecc7ef124d31b45958f32"
+  },
+  {
+   "path": "data/gold_v2/m1-c2-000.json",
+   "sha256": "7e31a3c07f6ae6c97e2d0d73ac6f4c8468cdeffccfaf42fa4059c48e361c5e81"
+  },
+  {
+   "path": "data/gold_v2/m1-c2-001.json",
+   "sha256": "fc58d5e7a703122f390c7d6444d27325dbbe0d53cc4ba812a3431fbe2cc1ed89"
+  },
+  {
+   "path": "data/gold_v2/m1-c2-002.json",
+   "sha256": "9aa1a96d87be183fcdb0a4f13032fe23d01ab2d35d2262f6feb4d4bf02d231a7"
+  },
+  {
+   "path": "data/gold_v2/m1-c2-003.json",
+   "sha256": "02911d2a9169cc9cf62909e586c0dc630540033294f3a8ac6c133830414eaf29"
+  },
+  {
+   "path": "data/gold_v2/m1-c2-004.json",
+   "sha256": "2b6d834b747e745ed9de9abde9fa2cb9452f881d5f7ea10207305282cc07b42f"
+  },
+  {
+   "path": "data/gold_v2/m1-c2-005.json",
+   "sha256": "e62a1c46d074fa7f28146678bd510e87105b24a82ef0abd36758fbf152abc4cf"
+  },
+  {
+   "path": "data/gold_v2/m1-c2-006.json",
+   "sha256": "dffcb08a21eee4ccb4e29488a56d04dd6ab6d8adf02883923e12f8870c0da4d2"
+  },
+  {
+   "path": "data/gold_v2/m1-c2-007.json",
+   "sha256": "fcfe8200e13cabd5ab8ceb99a11fc37b72b7a9a01ce585ca303c36ee3adbed28"
+  },
+  {
+   "path": "data/gold_v2/m1-d3-000.json",
+   "sha256": "180fc098998e2b3e2cc2fc4cd0bba284f869a8ade3ad859d0328211a0d132992"
+  },
+  {
+   "path": "data/gold_v2/m1-d3-001.json",
+   "sha256": "667fbe49c65941a429e2e5d60c7cadcbf297b5d75416537a30e02d4d37dca9b1"
+  },
+  {
+   "path": "data/gold_v2/m1-d3-002.json",
+   "sha256": "a82a342d5a1443541725c479176cd8c1ec440f2424ad62590798cdace476f07f"
+  },
+  {
+   "path": "data/gold_v2/m1-d3-003.json",
+   "sha256": "c67f99437e8c119c7bda012f71bb13052f0daaaac5640e7e34584e9ae1b44989"
+  },
+  {
+   "path": "data/gold_v2/m1-d3-004.json",
+   "sha256": "2d68800f6d6789752d6fdf44b42c159acbcc75a74faeb89650963112fb39010e"
+  },
+  {
+   "path": "data/gold_v2/m1-d3-005.json",
+   "sha256": "a8532d247846d52218e8ea7ed450bdcabe38cbd4e57d4e07b24569b4bc1a843d"
+  },
+  {
+   "path": "data/gold_v2/m1-d3-006.json",
+   "sha256": "01c43f2e1ddca660307b96aef607e34d8b6b2b2bb9ddccd92605e594a135400a"
+  },
+  {
+   "path": "data/gold_v2/m1-d3-007.json",
+   "sha256": "8d8f05d2d2fa12a74dcf6f5cb4f802fd485da2bacdb9bf6a18de12790fc06dd9"
+  },
+  {
+   "path": "data/gold_v2/m1-d4-000.json",
+   "sha256": "eb4247ab039bac6ab36675da15bcfb31a4184e914839919de6526eac439cd0c4"
+  },
+  {
+   "path": "data/gold_v2/m1-d4-001.json",
+   "sha256": "6f64e9811fa6db47e7f369bb9ef7bde5ef697cba701bde899418dd02e00ccf28"
+  },
+  {
+   "path": "data/gold_v2/m1-d4-002.json",
+   "sha256": "09000016c53f2094bdb7e1db6008fc081bbc87e421048dd1bdfc00b9c4677d22"
+  },
+  {
+   "path": "data/gold_v2/m1-d4-003.json",
+   "sha256": "661fc50233787a3ba6321f53caffba95e67882d3214dc4c59611344aa225c9ef"
+  },
+  {
+   "path": "data/gold_v2/m1-d4-004.json",
+   "sha256": "e3a943a8711d16c309191d3875b8d671a5b2a2b3890b48eeffba25a26db89f51"
+  },
+  {
+   "path": "data/gold_v2/m1-d4-005.json",
+   "sha256": "28dcaf57bf50f2cc80b50d0971e8a68ccfec60fbb9fd9817bf31c94ce29d5b34"
+  },
+  {
+   "path": "data/gold_v2/m1-d4-006.json",
+   "sha256": "4feb946a2ca3fcb29854ebcfc5f5fcdf7fc2550a9a9c2d82915e81ee2caccd3a"
+  },
+  {
+   "path": "data/gold_v2/m1-d4-007.json",
+   "sha256": "34712a46e5b2a41b0e5a838a35e921988f673b97b75bd1313944eed0fa967379"
+  },
+  {
+   "path": "data/gold_v2/m1-d5-000.json",
+   "sha256": "d474c4856a36a1c4149cdce727efcd75ba60660aef14bbcb969ed139883e158e"
+  },
+  {
+   "path": "data/gold_v2/m1-d5-001.json",
+   "sha256": "35a9414f6f9054c203fb0eb408d76ea57cd28e8a3b54a75a18f78de0a4abdf4f"
+  },
+  {
+   "path": "data/gold_v2/m1-d5-002.json",
+   "sha256": "4ce104527bd51a29c3c80cd88f69830b5b1b7d88ceab825777aa0e7e43635043"
+  },
+  {
+   "path": "data/gold_v2/m1-d5-003.json",
+   "sha256": "030ee899aa7ac8dfcc447c87693941fcb83e6caaeec3000ad21b461ee1adb5f5"
+  },
+  {
+   "path": "data/gold_v2/m1-d5-004.json",
+   "sha256": "d684b244df9ac0d962797826e2ce141216352fddb32b425478b728b3ad4329b4"
+  },
+  {
+   "path": "data/gold_v2/m1-d5-005.json",
+   "sha256": "107d4135fc8e25ace46e9c9f0b6e8c6f038a78cbcfa3ff08f611e0075f161eb5"
+  },
+  {
+   "path": "data/gold_v2/m1-d5-006.json",
+   "sha256": "1ea944b3a0916a2cf742820ea3cd70ba493c50dbdc9b565c85f6bd6ba2d8a655"
+  },
+  {
+   "path": "data/gold_v2/m1-d5-007.json",
+   "sha256": "839d114f90ac019bcaaf6c8e3c9fade1614bfa931c02514258f8cf9a0c8884de"
+  },
+  {
+   "path": "data/gold_v2/m1-e1-000.json",
+   "sha256": "8c033a7825146b91002372e58e02bf2529e0c02267f593f9c064d4044aafafa2"
+  },
+  {
+   "path": "data/gold_v2/m1-e1-001.json",
+   "sha256": "bd2eee66ed52a59db691f6aed23382140876bc24c5e7b55f4bd79f0e980830ae"
+  },
+  {
+   "path": "data/gold_v2/m1-e1-002.json",
+   "sha256": "1672b56db67c0ba1f04ac9869809d423b33aa1686ddbea689507334374a0b221"
+  },
+  {
+   "path": "data/gold_v2/m1-e1-003.json",
+   "sha256": "ad5e4bf49e345403fc3543fe51be646123cb99a465fd37ca82a7399ad723fa7d"
+  },
+  {
+   "path": "data/gold_v2/m1-e1-004.json",
+   "sha256": "fd167b313fe2d58431f4c53bdf27cac3d61b23a82e3ecd1644acfde939fe6270"
+  },
+  {
+   "path": "data/gold_v2/m1-e1-005.json",
+   "sha256": "4dd8e247e4f5ec735cbc6dc5011377236db3647afe64190d7cb31dab843c33c6"
+  },
+  {
+   "path": "data/gold_v2/m1-e1-006.json",
+   "sha256": "27ed6885d69a861aae06cfba23f70968a28b7c6f5bb1fcf39325b9ef098c86de"
+  },
+  {
+   "path": "data/gold_v2/m1-e1-007.json",
+   "sha256": "dfc45624b449b9f83a8c71d92e157fa35c91027c16af03a51466e265ccaa21fe"
+  },
+  {
+   "path": "data/gold_v2/m1-e1-008.json",
+   "sha256": "7939114624738983aa06bce3ad95b23488d6e991fa69fec0e618eea46e45169f"
+  },
+  {
+   "path": "data/gold_v2/m1-e1-009.json",
+   "sha256": "930c33d8e7ea75496a8b3d6b029ca17fc2d2d9a435fa9e2f1e1f74ecc932a803"
+  },
+  {
+   "path": "data/gold_v2/m1-e1-010.json",
+   "sha256": "c1381d08cf8d664e8c94fbd0cc5b3d461571775975975af6fdc896d50a7a492d"
+  },
+  {
+   "path": "data/gold_v2/m1-e1-011.json",
+   "sha256": "7f8e0766f01188d0c4bc45fc8c25d15e8c16ea9b4b9c0d45afc5770e1ef2ebda"
+  },
+  {
+   "path": "data/gold_v2/m1-e1-012.json",
+   "sha256": "a03c5b59cd62bbf5bcff431c75f940f9f5c1f04d23ca723943aa1c080cb9326e"
+  },
+  {
+   "path": "data/gold_v2/m1-e1-013.json",
+   "sha256": "872b853e7b1d91dda0389f6bcbe6ff0bd9fd074066a03ec665ab4e93b07d2682"
+  },
+  {
+   "path": "data/gold_v2/m1-e1-014.json",
+   "sha256": "0d03c1e689aaddaed3b9971796e84bacf2b326a929e6cecaeb30f2498ec610b8"
+  },
+  {
+   "path": "data/gold_v2/m1-e1-015.json",
+   "sha256": "8c7beaf272a2a60574341987ecdb6dbb706fd305de0aa4edbbc54cc438f55e45"
+  },
+  {
+   "path": "data/gold_v2/m1-e2-000.json",
+   "sha256": "d22109fd48c46fb938e051895ca8852e571a6be4a2a322b9ba115d2bae5752d7"
+  },
+  {
+   "path": "data/gold_v2/m1-e2-001.json",
+   "sha256": "ba5940064d1f294f1e1988b5d90cf3870aad860ba7367bab60d2d163042265b5"
+  },
+  {
+   "path": "data/gold_v2/m1-e2-002.json",
+   "sha256": "be9502129034fb82e64ca8d3523a107a0cd4782aff3bb6255e32ab8f2a8ea3e8"
+  },
+  {
+   "path": "data/gold_v2/m1-e2-003.json",
+   "sha256": "404cb84e2da8ef286d937ff04e12e7ec9a5dc1670541de4214ae0113bc9ce5c9"
+  },
+  {
+   "path": "data/gold_v2/m1-e2-004.json",
+   "sha256": "39b3fa4ab0b0a5be1129db9c1a3d9f4764529af3f3ffef0883989901e3946295"
+  },
+  {
+   "path": "data/gold_v2/m1-e2-005.json",
+   "sha256": "4928df306b238fc471e5a0f018f943fe24ab413248175ca7ff7c01f5326c5285"
+  },
+  {
+   "path": "data/gold_v2/m1-e2-006.json",
+   "sha256": "e0f28d8bafa673a36508b32a0ec2512ecbdeb6401e0dd8244ebb8ea041ba7d80"
+  },
+  {
+   "path": "data/gold_v2/m1-e2-007.json",
+   "sha256": "2663b25c59ad06272c2305c123b0b419812bc1f857d7add6858982ed21c5d51e"
+  },
+  {
+   "path": "data/gold_v2/m1-e2-008.json",
+   "sha256": "079b197432d4bf1e3927e6bab9458df868c46890cb16a3ee61e8653ed8b505a9"
+  },
+  {
+   "path": "data/gold_v2/m1-e2-009.json",
+   "sha256": "e67d7c315d99cafa7da8e7bf1d01194b8674f28d6354417a944722bdaa83ea20"
+  },
+  {
+   "path": "data/gold_v2/m1-e2-010.json",
+   "sha256": "f3014c9ce55c5c8e54c75da77daa553672926fb2daa62d4fbc51976b2eaba636"
+  },
+  {
+   "path": "data/gold_v2/m1-e2-011.json",
+   "sha256": "3e072bda5d56c735183be35a188f3290f0a32a11103914ba2a43c25c5a794dc0"
+  },
+  {
+   "path": "data/gold_v2/m1-e2-012.json",
+   "sha256": "0a50ac082b4c0bc98298502cdab117b8d7cf6ac819f4ad898de5742616ecbca2"
+  },
+  {
+   "path": "data/gold_v2/m1-e2-013.json",
+   "sha256": "eaa4ac45aae356bbc2de05b21327911ce5d9a9b15a514cf8f21905bc2c5661f1"
+  },
+  {
+   "path": "data/gold_v2/m1-e2-014.json",
+   "sha256": "95deb98b394e1393486a44e7f69d9081f8d54a1de6c8739fb8d511d7f61f5ce4"
+  },
+  {
+   "path": "data/gold_v2/m1-e2-015.json",
+   "sha256": "de3baeea8aaf0e31c65d31a4630f1460cdae6042e4df02b6ebecc2b34d106763"
+  },
+  {
+   "path": "data/gold_v2/m1-e3-000.json",
+   "sha256": "2e31dab787ba88ac4bcf18462578edb6db9f3a5f8c197c31fe60db2e0863a5ef"
+  },
+  {
+   "path": "data/gold_v2/m1-e3-001.json",
+   "sha256": "4cf46c88a8f71d9434578532b328ddffba72f36863b3f0601e828e70fbe00ccf"
+  },
+  {
+   "path": "data/gold_v2/m1-e3-002.json",
+   "sha256": "7a8ac11a5172519fd0db25ed9216b5889e9a9ed46d41df4be56b57978876ed80"
+  },
+  {
+   "path": "data/gold_v2/m1-e3-003.json",
+   "sha256": "15e6ff195cc8fff2f53e53db623aad495c23a882985a853daf0c288285a01db3"
+  },
+  {
+   "path": "data/gold_v2/m1-e3-004.json",
+   "sha256": "e9db880c68d41fde5e5d1dce8c5750c73c6f2bc8471c2c623e5d8a0113f0a20e"
+  },
+  {
+   "path": "data/gold_v2/m1-e3-005.json",
+   "sha256": "32a148af9c4bbfa5f7e331713053b8ae848aad7029f5320d3fb266389c0c27e7"
+  },
+  {
+   "path": "data/gold_v2/m1-e3-006.json",
+   "sha256": "c59669eb6bd70affa9d8f65b5ab00d0b590b37510d14f04b1a1a23135774a512"
+  },
+  {
+   "path": "data/gold_v2/m1-e3-007.json",
+   "sha256": "e0efa1aca00fc54cb27e0b64d8690e830c575d158ad9120ba18a5774de4e7ebb"
+  },
+  {
+   "path": "data/gold_v2/m1-e3-008.json",
+   "sha256": "145cd9298d7c42400aaa62ca2c0bdc4e8d2a54cac928290859b91f75d82e2d99"
+  },
+  {
+   "path": "data/gold_v2/m1-e3-009.json",
+   "sha256": "1a54f34fe690638a835d09a81e3f52fe57cc694d365b0bf77c908402112af7e8"
+  },
+  {
+   "path": "data/gold_v2/m1-e3-010.json",
+   "sha256": "c02e2e6e788306f90dd4caa1a556f1c85a68841de256dd24a9d0f363a4356986"
+  },
+  {
+   "path": "data/gold_v2/m1-e3-011.json",
+   "sha256": "e4172331b2ce98b132a30e27c96541c5da995318fa49f5953c33f61ee177eea9"
+  },
+  {
+   "path": "data/gold_v2/m1-e3-012.json",
+   "sha256": "88baf711daf58aca8686f3a1312708b22874c9753cc2b1fec459a60b631b19d4"
+  },
+  {
+   "path": "data/gold_v2/m1-e3-013.json",
+   "sha256": "8600e30e7770362c86575715f218abc834b015fcd233809c9bfcb9ed9af168aa"
+  },
+  {
+   "path": "data/gold_v2/m1-e3-014.json",
+   "sha256": "7b717f00ea620789a3e866c45a5e9a7191638af1e94ca2ce3c8bed195122133f"
+  },
+  {
+   "path": "data/gold_v2/m1-e3-015.json",
+   "sha256": "de8af0ec6e889388515f24b951218bb8ad19030940b3b0e296ef6eddd9b2234e"
+  },
+  {
+   "path": "data/gold_v2/m1-f5-000.json",
+   "sha256": "4720b4df20e1edae1f25c103c2953e6c5606a53bb71cf4b022b1a60c97d646de"
+  },
+  {
+   "path": "data/gold_v2/m1-f5-001.json",
+   "sha256": "ec577fa7869cba81f6b528d89b668f5da438e033eef4dd04d91fbfba0315ce7b"
+  },
+  {
+   "path": "data/gold_v2/m1-f5-002.json",
+   "sha256": "e42e5ce5008d3b4a1a3c1163e37349f1f34cbc731f7695a0e25fe79b34cfc353"
+  },
+  {
+   "path": "data/gold_v2/m1-f5-003.json",
+   "sha256": "15ecb57bac96620b4dcaa4a2daaf2dd8a0df003181c55617f1167c98a32f83dd"
+  },
+  {
+   "path": "data/gold_v2/m1-f5-004.json",
+   "sha256": "1a33c496b18de9273f1e06dbe34ea6a43b9d8078b56eb5956a46bb2a4a1e4b73"
+  },
+  {
+   "path": "data/gold_v2/m1-f5-005.json",
+   "sha256": "62512d1eaabb2e4f3e147e711a68522226f40874e2bb5858d2e49264cdf716ae"
+  },
+  {
+   "path": "data/gold_v2/m1-f5-006.json",
+   "sha256": "787196adff4213f1f1c701dd3adc7276a8a61bec33c609ab28b68942299e0951"
+  },
+  {
+   "path": "data/gold_v2/m1-f5-007.json",
+   "sha256": "a4e11f1b94dabcf71859198e5deaa7a63074da69165d6388c2cb2fe0c70a4068"
+  },
+  {
+   "path": "data/gold_v2/m1-f6-000.json",
+   "sha256": "8b5d93fcab15b9886838cbf225a4091f4fc6f1dcb6a643be21800ff7833678ec"
+  },
+  {
+   "path": "data/gold_v2/m1-f6-001.json",
+   "sha256": "9bacffe99b9d8217e27a95259c2f691002fc3965384b068e040ca7370db0571a"
+  },
+  {
+   "path": "data/gold_v2/m1-f6-002.json",
+   "sha256": "5c8e7d6d2530a14d54daa0a825cfe8d2fe39505728375fb3dfa4a9861402ef55"
+  },
+  {
+   "path": "data/gold_v2/m1-f6-003.json",
+   "sha256": "17c68d1c0216980e9ee0118e19cfb5e1d749281a54d0c94527a4fdf6a36c41bf"
+  },
+  {
+   "path": "data/gold_v2/m1-f6-004.json",
+   "sha256": "dc37f4921cf6a1d32c66e65d7a81667c09b5205da8dc73f4d0a4f34c289288c5"
+  },
+  {
+   "path": "data/gold_v2/m1-f6-005.json",
+   "sha256": "283c57c89a37c54f5d81ca8a6a9dcacb6dce34902a01ff8ba78a610c376bd70d"
+  },
+  {
+   "path": "data/gold_v2/m1-f6-006.json",
+   "sha256": "7530911df6f776ad39cd0bb932ecf707c0cafcafedd80dc54538a6e4fc8bcddb"
+  },
+  {
+   "path": "data/gold_v2/m1-f6-007.json",
+   "sha256": "19effcf3e2e8a80e830fa28872d3652e3703eba9f8cf5ef818e60f32b249aa87"
+  },
+  {
+   "path": "data/gold_v2/m1-f7-000.json",
+   "sha256": "65eb71c9dafc756ef7433e8cb51baa134b62f72fab210a686d50f2c411815b65"
+  },
+  {
+   "path": "data/gold_v2/m1-f7-001.json",
+   "sha256": "5d34c703a19ce275c435744577e5d6b69e150a54b6d380589f4ac6c79a028b7f"
+  },
+  {
+   "path": "data/gold_v2/m1-f7-002.json",
+   "sha256": "67dec61cd78f8e30213bac542fb8d920de035805b930435007784a709995aed4"
+  },
+  {
+   "path": "data/gold_v2/m1-f7-003.json",
+   "sha256": "301e5f1861028bc85b90123f4f7186fb28c5e29a18b8a96f221785da0f4c34ce"
+  },
+  {
+   "path": "data/gold_v2/m1-f7-004.json",
+   "sha256": "9fd680f29e8cc1da370d801b0a651996c72a41ebc6f7b2937a83bf26fa59ae47"
+  },
+  {
+   "path": "data/gold_v2/m1-f7-005.json",
+   "sha256": "f74cf25e997a83ab507507d0b7226ba45e11ea6b6a3368073ff61b5c286adbca"
+  },
+  {
+   "path": "data/gold_v2/m1-f7-006.json",
+   "sha256": "0ac1fc66df038e8ecd3ac4faed6b2abf53bff55af20d8a772d198a3ec4dc5c84"
+  },
+  {
+   "path": "data/gold_v2/m1-f7-007.json",
+   "sha256": "7e1524488328182f153f32da659dafb1fc6f795025b60f5c3e8345cb9e968919"
+  },
+  {
+   "path": "data/gold_v2/m1-g1-000.json",
+   "sha256": "2d1f2cb11a189bc5781e21d345b37238796fecb23f3ccdec48248dbbed8b415e"
+  },
+  {
+   "path": "data/gold_v2/m1-g1-001.json",
+   "sha256": "ff1b46efc8e0002a6412c6904ad92289dac414bd5f04d172e8483a95563cd816"
+  },
+  {
+   "path": "data/gold_v2/m1-g1-002.json",
+   "sha256": "b66e436a7dd84c593955653f5f4b50cbe18f542862ae99f7f5e210a096bae30e"
+  },
+  {
+   "path": "data/gold_v2/m1-g1-003.json",
+   "sha256": "a302ddb3a1b6dced4b966874d02efed6aca91cbfec48e440b79b0e895b9da239"
+  },
+  {
+   "path": "data/gold_v2/m1-g1-004.json",
+   "sha256": "4c0284103b177ec65ed19b715dd5d14a60ccdcf36c5c33b9415ea9741fa5f547"
+  },
+  {
+   "path": "data/gold_v2/m1-g1-005.json",
+   "sha256": "7095835d5d7370bb781f7aaf9757bb451bf9f124aefd1a1bdf6a1033157cc9e5"
+  },
+  {
+   "path": "data/gold_v2/m1-g1-006.json",
+   "sha256": "ae8385d95c91fad0c2d2f756f738fe71c205b70649a5d324764a44ed562a7523"
+  },
+  {
+   "path": "data/gold_v2/m1-g1-007.json",
+   "sha256": "71c44f807d0bc4dfb394b251d05c67b4fea2740ff5f9da97123f1a6b62716ffc"
+  },
+  {
+   "path": "data/gold_v2/m1-g1-008.json",
+   "sha256": "d058ec21029b8922d0de864b940b826c19536fd20866a63ef61a60cac5f8a651"
+  },
+  {
+   "path": "data/gold_v2/m1-g1-009.json",
+   "sha256": "c028bd97a456df69a0bc55cfe7adbc41021f101335d5c63949cbd2dff07f2fa4"
+  },
+  {
+   "path": "data/gold_v2/m1-g1-010.json",
+   "sha256": "53a54e04f64ae156ef246442d60d93ab204f11cab79717174565a8f3d78481fb"
+  },
+  {
+   "path": "data/gold_v2/m1-g1-011.json",
+   "sha256": "ea8f14b9f60a50595e30a3f86357a4475097e17347d3808f9abda4892cf59df1"
+  },
+  {
+   "path": "data/gold_v2/m1-g1-012.json",
+   "sha256": "c1def663cc81c30898d06f319853d9a6825c838d3a1ff2a4eec5b283872d5020"
+  },
+  {
+   "path": "data/gold_v2/m1-g1-013.json",
+   "sha256": "0cf54659ce80322d4242d395f893a1cd96e9dd55d1fc7985e8d698f230e55ed9"
+  },
+  {
+   "path": "data/gold_v2/m1-g1-014.json",
+   "sha256": "80a75a586629c4786a5baea9f9e9523c7fba91976daba1940144fd64f92f04d8"
+  },
+  {
+   "path": "data/gold_v2/m1-g1-015.json",
+   "sha256": "4fd4a1f910448399cc5afe59611e6461cecd8c11c2e5d7af0ffc5a275a9832b9"
+  },
+  {
+   "path": "data/gold_v2/m1-g2-000.json",
+   "sha256": "ad434f27f0352f2fe40ae5acaa294e6cd0980c9f6770450a93bc731cc1c1de84"
+  },
+  {
+   "path": "data/gold_v2/m1-g2-001.json",
+   "sha256": "4910a790d02811c6ffccfb4e69c1f6e24e93152a9141b5661d7d274b2a35e95c"
+  },
+  {
+   "path": "data/gold_v2/m1-g2-002.json",
+   "sha256": "eee59fd6e0a5bc0da50ab93346a91787e72f575b4ce0089d2cf8421a8743e81e"
+  },
+  {
+   "path": "data/gold_v2/m1-g2-003.json",
+   "sha256": "a3e7134eca703d917de8858f29d129d0e0bea4a780932307c7d1ce50d87c64ae"
+  },
+  {
+   "path": "data/gold_v2/m1-g2-004.json",
+   "sha256": "2b101e64c18d67fe32963d33ce8baf970621b918278be676ceb5028676baedf7"
+  },
+  {
+   "path": "data/gold_v2/m1-g2-005.json",
+   "sha256": "69087eb5a316c07841930a4a3f935517989d10172a4dd7c0d2418a08d73ff7a3"
+  },
+  {
+   "path": "data/gold_v2/m1-g2-006.json",
+   "sha256": "bb17a72b7bc5f53ab709345cc387dbf0cb68eec422a5fca80f741c60c9bde41c"
+  },
+  {
+   "path": "data/gold_v2/m1-g2-007.json",
+   "sha256": "9befdc905259b671e1d87ad0859b159f6a018e4d2c08e87fa705b87cf873acc6"
+  },
+  {
+   "path": "data/gold_v2/m1-g2-008.json",
+   "sha256": "5aaf1abe085ca43657138312eead4db4358c489e0e65347703074272d024a710"
+  },
+  {
+   "path": "data/gold_v2/m1-g2-009.json",
+   "sha256": "71c7ee3a253ca27dc996d0dd500ffcbcdaf11e71ff019d9260f96121240deaa6"
+  },
+  {
+   "path": "data/gold_v2/m1-g2-010.json",
+   "sha256": "4766c865475ddc636c70ec2bfdfc2e1b4c20eda5100b5c5da31fc52ff50ea83d"
+  },
+  {
+   "path": "data/gold_v2/m1-g2-011.json",
+   "sha256": "62b99ab1cb263ec2003b8078568f95a4e0497ac751c50aef7b480b3710fafc29"
+  },
+  {
+   "path": "data/gold_v2/m1-g2-012.json",
+   "sha256": "0f07b7d6ee8bb198b42c2db7363a8ca34389a27261924898bc652d92ff168e61"
+  },
+  {
+   "path": "data/gold_v2/m1-g2-013.json",
+   "sha256": "eac18ed81897e22220af92cd7f779fe2ba686498d7f890f699f5da04486eb056"
+  },
+  {
+   "path": "data/gold_v2/m1-g2-014.json",
+   "sha256": "83b9e870f546007c85c0b62e41e8f6d911198639191c874b9cc2072caf2d7707"
+  },
+  {
+   "path": "data/gold_v2/m1-g2-015.json",
+   "sha256": "3d219aa2d96c25a68f19aceb0a0d044e373cfded7e4b542cbf669e08e56ba589"
+  },
+  {
+   "path": "data/gold_v2/m1-g3-000.json",
+   "sha256": "023354a3ba0525b35124031948cc59005b2a3493680f9ecaceca0b22901f7baf"
+  },
+  {
+   "path": "data/gold_v2/m1-g3-001.json",
+   "sha256": "330275dd56becebf89b93bccb4421fd0e5802597b451c4e2823042231e604d08"
+  },
+  {
+   "path": "data/gold_v2/m1-g3-002.json",
+   "sha256": "62e75cf796390ba6d6cb14e8decd9158b493500153d2c53494b13f67c2443f66"
+  },
+  {
+   "path": "data/gold_v2/m1-g3-003.json",
+   "sha256": "8e16b3504213a7fbb52273a60882979cf6b8bf1bc16528e526ca333c388a8a04"
+  },
+  {
+   "path": "data/gold_v2/m1-g3-004.json",
+   "sha256": "ad728ed5c8a009fa0ef4f5aa86efe106490d71ba133510a9b89d25e2afce69d5"
+  },
+  {
+   "path": "data/gold_v2/m1-g3-005.json",
+   "sha256": "66d62cdaf62f3b91f2cc5636221a37b0fdd32bf4d5669e7554aacce8dd22e027"
+  },
+  {
+   "path": "data/gold_v2/m1-g3-006.json",
+   "sha256": "29276df291fcb5aacba9276b28afdd85bc445a86e374abddbf700cced3c2a0d0"
+  },
+  {
+   "path": "data/gold_v2/m1-g3-007.json",
+   "sha256": "b9474f292d309421f5816ff2af848c7a0d78440f1b96af6924ee4dfdfc50c098"
+  },
+  {
+   "path": "data/gold_v2/m1-g3-008.json",
+   "sha256": "58c9a72f348769f6df634fa8e881c2d98a99dcd63192b52ba12eea95820d356e"
+  },
+  {
+   "path": "data/gold_v2/m1-g3-009.json",
+   "sha256": "7f4a76275f42c087cff9117be6a298d0105b68235df37dc871d925e26011b3b9"
+  },
+  {
+   "path": "data/gold_v2/m1-g3-010.json",
+   "sha256": "c404ac55c6bf9e95a612f8c8fe5088a29355f7b56af4c59135827dcec7fa9c44"
+  },
+  {
+   "path": "data/gold_v2/m1-g3-011.json",
+   "sha256": "5dca75c9de1b53d60f082a02d962f5b37ca0450f19ec41d56b0416ac44703e07"
+  },
+  {
+   "path": "data/gold_v2/m1-g3-012.json",
+   "sha256": "7fd128d95533ff64f699cabbc58a0625c183a25f2d7788cad999a53af327fc9c"
+  },
+  {
+   "path": "data/gold_v2/m1-g3-013.json",
+   "sha256": "92338adc4b3525a4897e6925f608b7e04c69f169a5f65a9f5762af98fd496ad4"
+  },
+  {
+   "path": "data/gold_v2/m1-g3-014.json",
+   "sha256": "22962e0f2624dbf043aa415a9603e09314fe648233c8bc7ae228d08406b47817"
+  },
+  {
+   "path": "data/gold_v2/m1-g3-015.json",
+   "sha256": "cb74a13bba1c73626216ed7c7d4e02a70a1ed041a72fcc2725bfb7596c4c9c8d"
+  },
+  {
+   "path": "data/gold_v2/m1-g4-000.json",
+   "sha256": "d902c7ed0d0f9c42df5b507044090310f79c2f5d23952be1f1a66edd0dd9f078"
+  },
+  {
+   "path": "data/gold_v2/m1-g4-001.json",
+   "sha256": "367cbc50bbc97b6d832d61d5ba7f26447ea82c28fe89b78f051ad06813b2cd82"
+  },
+  {
+   "path": "data/gold_v2/m1-g4-002.json",
+   "sha256": "9fa9b55d99558a08b0294a517d04d982ca7e7ab20f29f4d82d71fbed6a543c99"
+  },
+  {
+   "path": "data/gold_v2/m1-g4-003.json",
+   "sha256": "82202ffb80ad303d4c5c416861af5388327a4b2f2a7089b973597d9508e5228c"
+  },
+  {
+   "path": "data/gold_v2/m1-g4-004.json",
+   "sha256": "aec09165e7b3f214dbe1b2c7592135a1d4d4ed948cd514df0a9fdbe5fa58b6de"
+  },
+  {
+   "path": "data/gold_v2/m1-g4-005.json",
+   "sha256": "c32a977935966376a2771637c4f0b4120da295cfb92393882b4e097730feb1ae"
+  },
+  {
+   "path": "data/gold_v2/m1-g4-006.json",
+   "sha256": "fdb0f120e9e8f98206b8a59ab08ae6f13de304aeb47428a1a316ad4ad94dafb1"
+  },
+  {
+   "path": "data/gold_v2/m1-g4-007.json",
+   "sha256": "9d64df0d2537d234036c1b515aac13c9cb8712d053d863dd87b53fc579c62fca"
+  },
+  {
+   "path": "data/gold_v2/m1-g4-008.json",
+   "sha256": "dca6355c94f966117206c56eb8594ee37cae41550efbdbbe76712c0d8b8bcb62"
+  },
+  {
+   "path": "data/gold_v2/m1-g4-009.json",
+   "sha256": "d07f1da30dc6ab5587f0b3c0150f0b72fbe84611e00c21ba5dce10f8dd004a55"
+  },
+  {
+   "path": "data/gold_v2/m1-g4-010.json",
+   "sha256": "d48aa2b6d5e246fbba00ac3840cfa8972fa6e76d5a1a6b9deee9b2ef838c9f68"
+  },
+  {
+   "path": "data/gold_v2/m1-g4-011.json",
+   "sha256": "a5fff52ede0b1415eea910c95900d8cb18e873d57644c958e40d7fd5c9e2a0f8"
+  },
+  {
+   "path": "data/gold_v2/m1-g4-012.json",
+   "sha256": "6454ac397583c28f3b72a6f0bcd7db7dd55422e6bfc80d03072e59c38558a892"
+  },
+  {
+   "path": "data/gold_v2/m1-g4-013.json",
+   "sha256": "333ee749a7231582f1b1bc21a837b2ad2ca11a1e8338a49e7611e2b10437ad33"
+  },
+  {
+   "path": "data/gold_v2/m1-g4-014.json",
+   "sha256": "43e2aaed127cc027e6658c238bce37d750687bd064e164ab682e880923f42ca0"
+  },
+  {
+   "path": "data/gold_v2/m1-g4-015.json",
+   "sha256": "49b75e8732deb311f9fbf2d2cb3747181edf250670a2c2827117b84ceae52164"
+  },
+  {
+   "path": "data/gold_v2/m1-h1-000.json",
+   "sha256": "4b5ffed6ff0c473a739c22b822994bd4c891cc3af6fcec5457b59efb00321560"
+  },
+  {
+   "path": "data/gold_v2/m1-h1-001.json",
+   "sha256": "f2b7609c1f78ab505437082cebd6f9b1ea28d92305e41a727179743ea043dd32"
+  },
+  {
+   "path": "data/gold_v2/m1-h1-002.json",
+   "sha256": "2ade1ba41fad102a431981292a300c72938e066c7e08f525311d05b810f9e7c3"
+  },
+  {
+   "path": "data/gold_v2/m1-h1-003.json",
+   "sha256": "69cbc5c2f405ca3f6efe9b8481d722bed1812fb08717231d517a6009a5648d92"
+  },
+  {
+   "path": "data/gold_v2/m1-h1-004.json",
+   "sha256": "1b50e163f49d54a3dfe069ca11cb8650eb1790c56f8f2675401bcedd1346626f"
+  },
+  {
+   "path": "data/gold_v2/m1-h1-005.json",
+   "sha256": "19fe11a1cbc8c36d2e7203a9dd03d5c9d1f351f96ca1be9afa65183d9669cfa7"
+  },
+  {
+   "path": "data/gold_v2/m1-h1-006.json",
+   "sha256": "bd4e3b33a155d132ade126e80044121d06a28529b714f736160d10eaf2ebad24"
+  },
+  {
+   "path": "data/gold_v2/m1-h1-007.json",
+   "sha256": "3ef64d9070e5b42a19d1cae6c04ad9e596b36eb174b59fb5039dcabfded54f25"
+  },
+  {
+   "path": "data/gold_v2/m1-h2-000.json",
+   "sha256": "85018bd4f777d49a6fab155674cdc251afcfd865fb4d2620b4db775ad2f8cb66"
+  },
+  {
+   "path": "data/gold_v2/m1-h2-001.json",
+   "sha256": "07ec790c7296de11eb07763e4f687dd0e9e47b1b43a3128c72492b294cf4fc82"
+  },
+  {
+   "path": "data/gold_v2/m1-h2-002.json",
+   "sha256": "1970dd0c6731489947855c4d3032ce576205928f8e29b8aa7e83ce2b6362ad2a"
+  },
+  {
+   "path": "data/gold_v2/m1-h2-003.json",
+   "sha256": "9bdb6a9367d575074731008b5b536bebe3731469fe658943896022acf0e361d2"
+  },
+  {
+   "path": "data/gold_v2/m1-h2-004.json",
+   "sha256": "22f1d6b58ce8b466a00a1b14bb107c1857027e93569de6662e1583e4c722281e"
+  },
+  {
+   "path": "data/gold_v2/m1-h2-005.json",
+   "sha256": "d27ae3dee10042fc7a9f6bfdc6a255325477e700473e142d280f304e771afc7b"
+  },
+  {
+   "path": "data/gold_v2/m1-h2-006.json",
+   "sha256": "092daafe139b4efa5c0176a58186fe8a94de89c2c424f6ceed53a1e4c5bb0758"
+  },
+  {
+   "path": "data/gold_v2/m1-h2-007.json",
+   "sha256": "d399402763c97f4ff5cac76b2caad1c292a5297f7524b67c23d7a214b0b9a5a4"
+  },
+  {
+   "path": "data/gold_v2/m1-h3-000.json",
+   "sha256": "56b5f669ec8d2d5a1993d4ade0eee910cad8438ea4cda600f65de07893b43c16"
+  },
+  {
+   "path": "data/gold_v2/m1-h3-001.json",
+   "sha256": "cf7b21bdff93b349c9fdb38c3301652fb79095ae3e59bfc42ecbc37f5f392d6b"
+  },
+  {
+   "path": "data/gold_v2/m1-h3-002.json",
+   "sha256": "3f42422731775c62d9beaccd98728e3a3de47fba88dfda8e27ad74d8ff91d542"
+  },
+  {
+   "path": "data/gold_v2/m1-h3-003.json",
+   "sha256": "18d514d8daeabadb7707b05a15c918718c973395e2afc9250416ae620b3d1175"
+  },
+  {
+   "path": "data/gold_v2/m1-h3-004.json",
+   "sha256": "ea35e3d5c38823e005ab9a71801598214b01d4113795def0a36b0e613c18e778"
+  },
+  {
+   "path": "data/gold_v2/m1-h3-005.json",
+   "sha256": "06c6aa41f69c6bd0ff1e228a00ec612abc1278efdaa28c5f119792015edb5aaf"
+  },
+  {
+   "path": "data/gold_v2/m1-h3-006.json",
+   "sha256": "361e9b648e8b81eb68488af01d9edc189a53172cd8d3bb55e277f134b86db76f"
+  },
+  {
+   "path": "data/gold_v2/m1-h3-007.json",
+   "sha256": "8ba589726fe908c94533df8b451c7aff2b896e0b7c55d059a8ca9bf5eb914fdb"
+  },
+  {
+   "path": "data/gold_v2/m1-i6-000.json",
+   "sha256": "e0cec31195b0a9dea24dd410de337e13afdcb2a63ab9fbf6ed44584416337b02"
+  },
+  {
+   "path": "data/gold_v2/m1-i6-001.json",
+   "sha256": "b6fd77d66f7ce7f0279b24b3e16dfb29a59a8559e805608d882d41a1eda98185"
+  },
+  {
+   "path": "data/gold_v2/m1-i6-002.json",
+   "sha256": "5309d07b6b1d0f5281a4ca0e9d002a20783dcc75670d5881a4b944e744cc5865"
+  },
+  {
+   "path": "data/gold_v2/m1-i6-003.json",
+   "sha256": "5a509a9b48b62e03c1b4238f28eee4b65ba949b74bdd180fcc39e58ca08e8ac4"
+  },
+  {
+   "path": "data/gold_v2/m1-i6-004.json",
+   "sha256": "ce6eb5412cb66dd12e197e718be2b5da0bd7fbebe93182dbd807ac7f57f1156a"
+  },
+  {
+   "path": "data/gold_v2/m1-i6-005.json",
+   "sha256": "a2df4820f10b891784f27edfc9c23ea6c207d785eae1566687e4c3b5552d6400"
+  },
+  {
+   "path": "data/gold_v2/m1-i6-006.json",
+   "sha256": "8e4e1361db217274bdc19df7a00ab71c11eaae335490f86dcc1801e938096c57"
+  },
+  {
+   "path": "data/gold_v2/m1-i6-007.json",
+   "sha256": "e245cf00d508d6c5feb55c7c4b4d3f9c228905896083d91e73570a5c9b6def51"
+  },
+  {
+   "path": "data/gold_v2/m1-i7-000.json",
+   "sha256": "609604f434e9b0def394e844a8848cfa3246f09526b693bfb36d2f354594a2a8"
+  },
+  {
+   "path": "data/gold_v2/m1-i7-001.json",
+   "sha256": "a3783a31e698b61d489b748a8486968f644029334dab39e01b93b58b2452a12e"
+  },
+  {
+   "path": "data/gold_v2/m1-i7-002.json",
+   "sha256": "99b9489ee13b5e48c1a3e06045cbe58999af6c53345a1e3924a37d1efc11b581"
+  },
+  {
+   "path": "data/gold_v2/m1-i7-003.json",
+   "sha256": "fe713b48b773135afa96cbecc749d4eabcdc93b6c3e649591d006f3bc99a6381"
+  },
+  {
+   "path": "data/gold_v2/m1-i7-004.json",
+   "sha256": "27792e0341b74093d59fbce86c7442eee4e91ef2d938c9ae517ea6584d048061"
+  },
+  {
+   "path": "data/gold_v2/m1-i7-005.json",
+   "sha256": "87453d4acfe788e4409b0c1bf92c20d22e939f6e01c7334532c11c719ec31ed3"
+  },
+  {
+   "path": "data/gold_v2/m1-i7-006.json",
+   "sha256": "ec46e0cff482ff7cd47012b75929fa51d2db4c2df471f44003b8ad78ab09db20"
+  },
+  {
+   "path": "data/gold_v2/m1-i7-007.json",
+   "sha256": "769cfd5daa14e3fbdc9457d0ac81b0d64e305e12a734f14cfe4105914bc4a543"
+  },
+  {
+   "path": "data/gold_v2/m1-i8-000.json",
+   "sha256": "7a91152ab638e6a4dfce3a9e99282b6c4d5d2925d69565869f399ea5401ad522"
+  },
+  {
+   "path": "data/gold_v2/m1-i8-001.json",
+   "sha256": "314fe68f792ffc50ce7d05a544d74ffe8913a80a13d3f5a179d6e93278f8b780"
+  },
+  {
+   "path": "data/gold_v2/m1-i8-002.json",
+   "sha256": "6ba17d4c69d4a74877fb14e3d8f6cc13bb941cd7ad81238720a56f1b7b7786db"
+  },
+  {
+   "path": "data/gold_v2/m1-i8-003.json",
+   "sha256": "7241c62e332d9f87d02a192b32ae1e057ed2c7e818eb4ce8264ec1db85cf87da"
+  },
+  {
+   "path": "data/gold_v2/m1-i8-004.json",
+   "sha256": "37bc5f2db1080046d7ee98a6e2eb9767337186c24493885c030ad24074b88cb7"
+  },
+  {
+   "path": "data/gold_v2/m1-i8-005.json",
+   "sha256": "b283fbe3b3118120671019b6bbc276c8065e53a214350419852f8889a522b8f1"
+  },
+  {
+   "path": "data/gold_v2/m1-i8-006.json",
+   "sha256": "c843bfeac0e754d2e8a5f180daabab450d6f71b6b6314bcd7742eb4ee37a43ad"
+  },
+  {
+   "path": "data/gold_v2/m1-i8-007.json",
+   "sha256": "2d358222ae902dd80f613f2c35c24aa3df8c0782d095f878f4bdbc00b5cc8ac3"
+  },
+  {
+   "path": "data/splits/split_plan.json",
+   "sha256": "a358f5c4e40feb830c2b600a4712ab1e008ecc04bfa9b3a1e13ec65d531ef110"
+  },
+  {
+   "path": "data/templates/a_asha_fever_cough.yaml",
+   "sha256": "c499f1adf627e9bb12b6216623e6ce9bfe542b965fc8c4256b9c4f453a4a63e3"
+  },
+  {
+   "path": "data/templates/b_cross_turn.yaml",
+   "sha256": "3383064298dcb9f64332e0fcf19806d1103c70bd94bd647e8423604683976bf4"
+  },
+  {
+   "path": "data/templates/c_stopped_early.yaml",
+   "sha256": "b2a8eec19501501237b73ec4879c0500d337e3ec7d5eafed35361ef6b756e3bb"
+  },
+  {
+   "path": "data/templates/d_no_antibiotic_cold.yaml",
+   "sha256": "2e001ad16c72dd228ef68a455ab70d493f5546ff7a3f126c91636198cb94cdd0"
+  },
+  {
+   "path": "data/templates/e_pharmacist.yaml",
+   "sha256": "ede875362dc758c07b5ce40221bc5e06ca3e54867b1b6f8deebe89b396b071f8"
+  },
+  {
+   "path": "data/templates/f_nurse_symptoms.yaml",
+   "sha256": "d39fd5f192dd5a5208dd05daac5ccfcf0aa5acdc0dad58c12a038e9c780a7ed8"
+  },
+  {
+   "path": "data/templates/g_physician_english.yaml",
+   "sha256": "7fbdd7ce88a83fd478034076e820ae214eb4f6a0ea52b080dc29842c127a2f12"
+  },
+  {
+   "path": "data/templates/h_followup.yaml",
+   "sha256": "0ed1fe6063db9d054b48ad8226a8695a49ac3a2817b204493a23c77bec5a0c5a"
+  },
+  {
+   "path": "data/templates/i_traps.yaml",
+   "sha256": "34962b1b3f1ac41416496274d213f5fb51dca112f6b8fa6719d07d182f78fe0a"
+  },
+  {
+   "path": "data/transcripts/gold/m1-a6-004__gold.json",
+   "sha256": "8d3f51d68e8296003d4cf3bf54e658ec58780d36a2be4f5e92e7bc58866db818"
+  },
+  {
+   "path": "data/transcripts/gold/m1-b5-000__gold.json",
+   "sha256": "e61228941fdb0d3d34291e6f579c2d3b72e6ecde6037a5708d5fea95e73b709d"
+  },
+  {
+   "path": "data/transcripts/gold/m1-d4-002__gold.json",
+   "sha256": "19d5d6eddc8f64cd8c4817fe12993a9a679c336791c471c55eef1c2cdabb36bd"
+  },
+  {
+   "path": "data/transcripts/gold/m1-e3-011__gold.json",
+   "sha256": "ba8c1f30637b7f3247ce9317f3a0c97c13752ba9c4b1b1bdeb138e4063ca2776"
+  },
+  {
+   "path": "data/transcripts/gold/m1-h2-000__gold.json",
+   "sha256": "f4aa78a264dee2f37474e9845fd4ab755a6118b996e8ecb2863509e067fb8c25"
+  },
+  {
+   "path": "data/transcripts/gold/m1-i6-007__gold.json",
+   "sha256": "b94358704131237456c64595c4fe93a5e9886c48017711cfb6c9ea4127c84793"
+  },
+  {
+   "path": "data/transcripts/gold/m1-i7-006__gold.json",
+   "sha256": "53745912aa28d8a90a88f0cd8d10cc89a061cc3ad1f4c29184ce864b6903b3da"
+  },
+  {
+   "path": "data/transcripts/gold/m1-i8-002__gold.json",
+   "sha256": "5cb95e93bd0a3f0e2be7d88d32eecd22ddbe3c0eca96c2a8df8d2de4b62007f8"
+  },
+  {
+   "path": "m7_eval/configs/eval.yaml",
+   "sha256": "952151f964f83489fbb24d5ba6fc8d892a87ae0ceed3eb79a2f6545b0e92991d"
+  },
+  {
+   "path": "results/integration/test_natural_review.json",
+   "sha256": "268ad8a4db7b99d48a0d3af3f7d95296c799ce0a00d0ceffa644f5a5890afdf6"
+  },
+  {
+   "path": "results/m2_asr/faster-whisper-small/run.json",
+   "sha256": "70e8da09878fc60d08bc8c419351859bd2a854a75489e20a8b0584a73e549a2d"
+  },
+  {
+   "path": "results/m2_asr/faster-whisper-small/test/transcripts.jsonl",
+   "sha256": "b45020c278033d2522963d35cf73c74531ca26ac88ba7d957a69897f7508b90c"
+  },
+  {
+   "path": "results/m2_asr/whisper-small-vaani-kannada/run.json",
+   "sha256": "5b95a6a93abe3c3166a64edac8f5d0fe61c5178f3b478878d6fca96445155c5b"
+  },
+  {
+   "path": "results/m2_asr/whisper-small-vaani-kannada/test/transcripts.jsonl",
+   "sha256": "258c4f6d58fd80a2941357784f025a08e768307c158c4cdd724d7345c84a32c4"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-a5-000.json",
+   "sha256": "8a32532f2bda7bf929eb6ba6a581c1f8b5d3b236540d0ef2ee51c7486443e55b"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-a5-001.json",
+   "sha256": "b7fd5bac11b2d71d7bafd6801fe5bb7354a8890f1b0ae3b15b40c1150ae1a48a"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-a5-002.json",
+   "sha256": "6542eb69090ee54f452ef95c0b004c1ea1578ea32de84f3dc878fa3061479047"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-a5-003.json",
+   "sha256": "a828cd7a0a03c8080921dc84fc1c918847c6b24c46c38212c7a6eeb09aa93284"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-a5-004.json",
+   "sha256": "6b2e141548c9a4f9528a9b8f099d7e48f689738ccfef2f7dc463e6422bb816c7"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-a5-005.json",
+   "sha256": "5ccb6a31f587ff44057cd942b1c51d886b6e91e4577e002d42f1390b39fb4417"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-a5-006.json",
+   "sha256": "6b8bdd4f965d8c1845b83768a84efdd957abde466d0ea66a57ce272cac75d904"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-a5-007.json",
+   "sha256": "a8b9aac708c3b2c3ad9caa5466f020f71b64aeee336c18dae4d5ab05757304c1"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-a6-000.json",
+   "sha256": "3f51196fabc7cc19dae6237d9bd2e92b194374b8e56b06d68e6ca4c203c968e0"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-a6-001.json",
+   "sha256": "1cff9d419da1e40136ae1694fae1cb9d55c9e5b6c9ec740306c451d6cf4cbc0d"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-a6-002.json",
+   "sha256": "ea616fee3dc40850ae0ffec16037fb1b2ed2a2ac1ba0f1a1f1b43220aa55d962"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-a6-003.json",
+   "sha256": "1f02a88534e3a9069a90daafe4c0249037d938c7137907bfcf92ecaf81088d49"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-a6-004.json",
+   "sha256": "590c8aa7d069aff11fc917802783fdbcc54e8d491f712c0de6fb15ed6d15b1f3"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-a6-005.json",
+   "sha256": "463ff0bfca0cfc85bac6f482a9be4cf2679f91fdfb68470761c6a8ed05d693b1"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-a6-006.json",
+   "sha256": "64c32e7f2795067d4dfa67595a8c4fa5802abdd8dbfefb5383929bdab026c8ed"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-a6-007.json",
+   "sha256": "0be23815e0b8988d6ea7efe2dc5ac4c9c87a395eceac1ca5c25add8dfba4d862"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b1-000.json",
+   "sha256": "1235160d8e4dd91a67d3ffaee65693cb7d73853ce068a8bdc8a8c8e9f08369d9"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b1-001.json",
+   "sha256": "02cd4c5bc1d829286e6c9e1c9aadd87b6108ccd284d723238777ac6fb7ed7c1b"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b1-002.json",
+   "sha256": "57b9b20e1bb6e0e98283b0f45a0d976000d2f3f37118e125ae14eec7e4aa039b"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b1-003.json",
+   "sha256": "f8b97addbb41e85d583092eee33ebd271df51d1303f5275317a200901032090a"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b1-004.json",
+   "sha256": "d4534c20105b83d9d8a131d2adfdc4b9db000a7a848bb3fe8462542844fe83c4"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b1-005.json",
+   "sha256": "4a002a60b5389bfb311286c2ab81fdee2bbe0e1e100ba49abdd843592a041dbf"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b1-006.json",
+   "sha256": "e4944c902038bd33d4c21e8a2b11d4e0bd2db1ea97dfdd344a8c80bd67380687"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b1-007.json",
+   "sha256": "291dbbc74b2f81fad1bac473bf18458470066ac7e45e52b8192aa7ffd7b61037"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b2-000.json",
+   "sha256": "0472ff2d1627eb6c0fd3fea82aee8837482c4068f284b426ff46d11aea02b228"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b2-001.json",
+   "sha256": "fd7fb2784d58d2aeb79f3f2ac7156d660a5bae929f08c0f80ad117b9c2c65388"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b2-002.json",
+   "sha256": "674ec28cb201b2698b079b94a08452d2ebcba585ab3534e10196773bd0f7938d"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b2-003.json",
+   "sha256": "0e507325f7c09882ba8b2499b206af13d73eef94c86280c8ed48ceab36192665"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b2-004.json",
+   "sha256": "1eb8bc56298b35cc1795bcc612f59f77fb5b925ca4e140bd0a53d8c27f404394"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b2-005.json",
+   "sha256": "f450994dc61d2edea1966d59ef90d8cf5607e6e7dd150cdd33349044bd6a8b7d"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b2-006.json",
+   "sha256": "774f99e1c033f0a3fadd8a6bb740352a4632c7b9afa2385cd5d616629fd07068"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b2-007.json",
+   "sha256": "7dca18b9d15ab605dfd73659a479620b1189c4c492a92db6958e5bd2828e0cac"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b5-000.json",
+   "sha256": "916b950b7fb7ce8efb8ab643bf9df1680664b947f6e846a88fe4fbf8d69d738b"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b5-001.json",
+   "sha256": "ec6bb4316cff3da7fd1e786bd36cfcc4c44e834e52a5c91db137673cc0a2a822"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b5-002.json",
+   "sha256": "2d934cdda12d23f055972653650587648c79dd4c2236da31cfcf77f503c5327a"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b5-003.json",
+   "sha256": "c6b653d1bb31b0e9046d508024e4cf20850f357e444f38af19f6dc057fbf023d"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b5-004.json",
+   "sha256": "27cf1210beec1e22e14ad668916b79c553f19b7f78ae1cb07c495089dfda8015"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b5-005.json",
+   "sha256": "fc8843b4caf1881bc1a4dcba88c97033a27b84b1752e2dac137e3565828aaa35"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b5-006.json",
+   "sha256": "b2ca9fc47c6c51a3524bb4d7e00e07120dbb5cc9c45c2ddff16da642f287bf4d"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-b5-007.json",
+   "sha256": "aa0c3e93b3defc76c44a68d540d73211555ff14660cf580667fc40f6c4905631"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-c1-000.json",
+   "sha256": "2b1fc095f254134029e56e300eb2443c3088e9f8d234354548e1e5abd5b08418"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-c1-001.json",
+   "sha256": "84eb7d899ceb4a0398ea478c8dc03a41530d96b8db58ef306246fd62c42cd260"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-c1-002.json",
+   "sha256": "12b2218dfbe8555ad7eb142856035dd69d3ae4d730cb92486b8c189f333ce443"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-c1-003.json",
+   "sha256": "59de7f4fcbf63a95e89349fd95624b9572951f91a6517de992b63c37be055c13"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-c1-004.json",
+   "sha256": "da61cb48ad4b9fe505d04e3c7d93ab6de9231016784c67a639360097a38b3fbf"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-c1-005.json",
+   "sha256": "36a517e4c28a6d7f2a5abe50e9003b512cc3bba61dd7ad584b0ba626357abfcf"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-c1-006.json",
+   "sha256": "e3700992d3c74253790c7b5a17adb4ab60c9960f19df23842031b22d9d790ea0"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-c1-007.json",
+   "sha256": "a64e0ae883e0149e341c8f851c728767e8ee2446a9b893b40008d2fff0d15520"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-c2-000.json",
+   "sha256": "fd55e4eb3a07bdb948195cd64a08fabb3a591aa6c7b108860974fb04ba418f96"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-c2-001.json",
+   "sha256": "4fd38190cd8a5f669eac07a73e315315d41cceb231fff9b11234dd3cef927d73"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-c2-002.json",
+   "sha256": "248ee51297328c1d435ed8505e2e1e88ef0277dd48886943202595eea2da0662"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-c2-003.json",
+   "sha256": "7d1aa363045d78b8033ab4105a68a96891d3c88d504f7a0f5fdee0ce22454abd"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-c2-004.json",
+   "sha256": "6de6b1a73b8760cae97013a501981aa726fdc236f828e6d085ce0f0d5a2344c4"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-c2-005.json",
+   "sha256": "a11e2dcd819e86c46af7d2e184b32ad1e9a6d6757251e438593eb48b19b6d794"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-c2-006.json",
+   "sha256": "7372ddb9af556dbe316c3194d052d62bed6ac49638fb3b999c23f57af7d1b249"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-c2-007.json",
+   "sha256": "eb4738b59c749396367206032f4a6de06a06c5590d0092400ea4b9d4cb9d6e70"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d3-000.json",
+   "sha256": "41fdc727a0f5032551a38c7669883b8f8e86f7fb8c3c7f013ea6d04850707107"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d3-001.json",
+   "sha256": "b23ae55b70bacc31067b13acde5478e4b73bc81ea106508dd234a231e61a114e"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d3-002.json",
+   "sha256": "ae94a07a0a676058a90122e85f47b94d78a4c660c86adbc856af75072c41fb15"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d3-003.json",
+   "sha256": "5c04eec72c1ae7d76b6bc59034d68a79ee4e58c70d4c22711c31fa9279f8c4c0"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d3-004.json",
+   "sha256": "cd4a2f55019b13c7ac18888a776e348330b3807530be19c223d19a61a611d702"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d3-005.json",
+   "sha256": "0296ed0dbae5812b5225394525491d696a882dbac4b7970e79bfac71159826b8"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d3-006.json",
+   "sha256": "83643b1a48e91e7f39d7e7f6f1a581c8e0a34571f249ce8422cf95775d98c08a"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d3-007.json",
+   "sha256": "3a1925dc8191651c14086f058564a31e86742cc71a6c5f4038595f2a1ba6e370"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d4-000.json",
+   "sha256": "b64e6c03a3dc5bac6e3ae491a05656737ff089f7f731ba13cc5e9ab58a9a02ca"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d4-001.json",
+   "sha256": "52fc0b6fa85a9c486edfe82d7beafa3f6597f08c4e144bee674115e8950bdaeb"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d4-002.json",
+   "sha256": "dae567984760ca1a9a42902e7fe95d7804ff311013d9b20e685f2fd71993dbe5"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d4-003.json",
+   "sha256": "bd5871bf8e1e522af97bd17705fd48135b4a584cef14fba9f75eddcb2d821e08"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d4-004.json",
+   "sha256": "c7a676e20ac5fd4622e23900dcfc434ac9c1f4d992eec1043a59c6703b6f43fb"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d4-005.json",
+   "sha256": "c67bacbbee324e0ecda89f91fe4994873a513ce6fdaea82aef3b37ff4e9df30a"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d4-006.json",
+   "sha256": "f4fa09a2e7c7e8acee8013dbb590cd5d7cfa6b5e4b622b25603efbc8e52b6e7a"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d4-007.json",
+   "sha256": "2f7f69600953b607fe553825be3814dec44eb362847cd2b915ab484f857a1b13"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d5-000.json",
+   "sha256": "4d58d8b0552350321d2864b32895a5dee89f50d32df5724610c0cc9a26990ff6"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d5-001.json",
+   "sha256": "3c44ae164f4d88e58b960964a7f4061e32963caff703dafad6747f1a8f2cd41c"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d5-002.json",
+   "sha256": "a0f39f45196509238c29b22b6b8888538a30c9fbf1c3a9fd8fc6352916a60308"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d5-003.json",
+   "sha256": "ca043d2e660a133a9aefd002b35c8b7f08a5b46d0ba3fb2dca26cd7bfb8edebf"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d5-004.json",
+   "sha256": "24f2e8447d4fdc2f7234986bcc603f70ec8eaafef296ba276440840e7d6aa59c"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d5-005.json",
+   "sha256": "81ae55e090db78309331d3d486db357e7b1bd0556ed966258e02349c6530df71"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d5-006.json",
+   "sha256": "ea5734f8bbdce6895ba92c9d92f5dc899950cf71c21ffda312d9a7b6439d5626"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-d5-007.json",
+   "sha256": "ce05007edba977f4864a257d4266dfb70dcfd0a5aef52462d3a4c2d94e522306"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e1-000.json",
+   "sha256": "47fce8733afe2d540a5ef2de7826ee4c2ec71b47b4769ab09ecd4e476f47b443"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e1-001.json",
+   "sha256": "3b8682552806ccbfdabcc9af7ebab86319dfdd8a5818cec6bc625cc38cc58792"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e1-002.json",
+   "sha256": "73db566274b5bcda46ec88b8cd4dfb6b74e251ac198d6215ae2c1e17ce3969fd"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e1-003.json",
+   "sha256": "291b3af50db610385a462c67583d20dc7bd3a1f954a5462e84036fc4ca502135"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e1-004.json",
+   "sha256": "255cfee805bb78a1f932aca96e29aee3ef99d668ae5da60e2bcbd5de594e4428"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e1-005.json",
+   "sha256": "d3e665aeb35e6e7ade3fd7a0c0550a673d1a11851ed789f8161b3728d3feb2aa"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e1-006.json",
+   "sha256": "33b4174cae6d33436056a08d5c7bc49f839cd0954b50b32784e5a732de62e80c"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e1-007.json",
+   "sha256": "54bba79807340c280ebc44c8b3ce6b0302ce2249ec2d48c6221662d0cdb86a09"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e1-008.json",
+   "sha256": "3d2e53c13b7b930f65eec86a2603d8f3cdc43c2ecedf414b4171d7691b80a194"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e1-009.json",
+   "sha256": "863b8822aeb261325765aa3becd4e867e155463b3aee564b30042b34e93fe8e0"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e1-010.json",
+   "sha256": "c2bf17cebfea4a7cd4f12979759c98275e4afc903dff7033e3a8359707273f45"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e1-011.json",
+   "sha256": "22e4138536155cddd084809e4c6bfacf5655fae38a308412542203873e37f770"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e1-012.json",
+   "sha256": "7ec923670ee11c8bb7072fa53d0f84b9c1f9933ae8dc74f3c7b063530ccd221d"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e1-013.json",
+   "sha256": "72e645ed10b201727d94df49f74f5792cdefeef972ad409b0909593303f6e186"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e1-014.json",
+   "sha256": "45188dfb19f3d063399d7e4486ee5bc3a84147c9d5bf86d8f67e396c10679e33"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e1-015.json",
+   "sha256": "3af25e8a630f2dc38be9f5a6534adcd9b239f7679dc2cc991737360716a19b82"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e2-000.json",
+   "sha256": "0093141f5c5c57bd9eae53af9dc3bac10cafcab9012b0b6bd4b197b6e07759a9"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e2-001.json",
+   "sha256": "467ec31e7fdeea4caa416d2ebcdf1d21491e56e4795983f1fb04de19c463ca91"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e2-002.json",
+   "sha256": "1cecbb8fdef3b8935e3603c52011c40903c11543bfc53f505d370ff2176bbeb6"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e2-003.json",
+   "sha256": "8ff180ec113f011ed564885cfd6048f35c47fbab77d9d286d1d450bb1ef30049"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e2-004.json",
+   "sha256": "07dc61dda07a4017b3fddca60d32184c29d08e814953ab118fd4fac0dbbefc37"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e2-005.json",
+   "sha256": "48ef5240aa64b9b57c9e67028ea15bea33219baa55995897d585667c3c3695b5"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e2-006.json",
+   "sha256": "e2513db7cd22cceffa3ea0fc0f3a286f81c351d6e2fffa4f46df028ee72f513f"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e2-007.json",
+   "sha256": "73639755bf369e682402a6d811f6818ae72463650c0d4699622f5e745aa2fc02"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e2-008.json",
+   "sha256": "3a3e9a6fe5f5624bbafacc90e46f426fc6bd40c04fceb9a4de08b4c2c37405fa"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e2-009.json",
+   "sha256": "6e5d9b3a2d0d9055fa249f665efb2309f3931ce81335b10566e8f9589252bf80"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e2-010.json",
+   "sha256": "4fd3b95452540e7128de7742038165c89ba0bdb965ba0ef108e9605b6c0a459b"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e2-011.json",
+   "sha256": "f1423017144df1d29bc15c8b94b2e156c41858223919afef471b16bbefd9c61e"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e2-012.json",
+   "sha256": "2b6d08c698c144b95e42741a68f56976ee43385822aeeb796d643b57a1f85c17"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e2-013.json",
+   "sha256": "dfc8cbb0d0a242cd319c94c0711e319ea2bf74c85466706155945701b5fae8ab"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e2-014.json",
+   "sha256": "a3de3af3e34902bbdee176d1ec1c822831795287c88a4aa1c66742f82043b59f"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e2-015.json",
+   "sha256": "204be08061a0120b2c275d185a2e56d516d94e559c26fd87966bdddf5c4175a9"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e3-000.json",
+   "sha256": "924d8799e75f5aafdec5a9622a9afd6fe033a932f310e3522959fa75c81685e0"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e3-001.json",
+   "sha256": "8113d44e6947c2a3bd5c0d4367a52defb8bc7a15357974879ea83a18ca8713d7"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e3-002.json",
+   "sha256": "ccfe841ebc2288ded48aac7c234b45938d5bea6c0300bdea732002477dea6d00"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e3-003.json",
+   "sha256": "652ecf6cffc0f05a3c694aa7081c9b72af4c885a85a0fe4cc146d119d8ab8d39"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e3-004.json",
+   "sha256": "83fcea8b1a794d32ed1f039f6f3e6e2eff463ea47909fbb4ee3a1d1332997f3b"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e3-005.json",
+   "sha256": "1e8602f75d0ebb12a788d46ba74fc82189cead7991fbb0047def72e375cd5361"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e3-006.json",
+   "sha256": "98ff7868c91f5d09c41eef5d47adeff821608b00c0524e16c47d46420b59660e"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e3-007.json",
+   "sha256": "4d63ca967aba65cde9fd8b84fb2145f2c3a5406b0b7ff057052fd5b5c91c6d3f"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e3-008.json",
+   "sha256": "47c6a6b08d0c66c3a5db05f84ed08606e81c284ab52bdd4d94e79ca6c1adedb0"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e3-009.json",
+   "sha256": "14c4a4808bcbf93e48fa51794156bc1e2b2a8feafb31c4fef86a3a36c3321919"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e3-010.json",
+   "sha256": "5d9d9318025f6b327d32baa489cc5d120f922c53fbf8b68b18f343f8dd990d33"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e3-011.json",
+   "sha256": "95b60f994831c4717c22402d49bb83b49751882dc6e0943001d733e1bcbd199d"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e3-012.json",
+   "sha256": "1ba3d8bced7343ec07b048a5edcc8c72b4042d540a5b4d1e6e4827f5cabf4dd0"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e3-013.json",
+   "sha256": "36619939568ca6842e914e6f74120e09acb02be6c3c10981ca44f2af635c5c41"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e3-014.json",
+   "sha256": "ac5f497aaff1587f4de0798cb80631470ce5f859e5827a394d690b4ab7a720a8"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-e3-015.json",
+   "sha256": "6c6558ccd5941e63c4384b63d45473511fdafd54dbd2f2f8cd0e37fddc94027f"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f5-000.json",
+   "sha256": "6f2cea6df0f0018a9eda6798ad18d1b1b0078756bf792f01a33c30663e283a5c"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f5-001.json",
+   "sha256": "5f6017582c1739765aa7f37efcf314b1bda451da1dcc1f8acb4f506c18b0c3b7"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f5-002.json",
+   "sha256": "daf1f0c846d2802219c8bf26e54b990b78b85d7c5a8cc36706ae1a5a4de8dd6b"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f5-003.json",
+   "sha256": "07d15e9dee0173d475fa34a9bff0db2f29f90e47b5efec0900ebc0b666aba614"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f5-004.json",
+   "sha256": "574ccc783706ec75fb29feb062642c1492682cca4d81d81b30b161acb8545e11"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f5-005.json",
+   "sha256": "cad2fb21cd7ecd40b98ddad451dbe50506583f92d0427d4a4a37dd161e45067e"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f5-006.json",
+   "sha256": "7f1aa10ddc2ba73afbe012a864c1648c793fdcbd0dbf70643edc6237908457eb"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f5-007.json",
+   "sha256": "ef8307d36e8b8d389028e770715271181a9e8f0e4e44a7e59d3eadc133cef262"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f6-000.json",
+   "sha256": "4c64896bb906208e8a32c0bb773565f4471d7412bf9b7e7b4021edecc4eacec2"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f6-001.json",
+   "sha256": "7364f49e599a16ebc8ace08412496205e813798d59e81116afae5cbb630eab02"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f6-002.json",
+   "sha256": "b684caeb25c984d9c440e4777972b5cc5e47d74ab0ba130311fa022b84d12b43"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f6-003.json",
+   "sha256": "6aa82ff1730fa33bdc4522934c55f7bf2b0268b04777ead2722ebd1e46b8d864"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f6-004.json",
+   "sha256": "05b0deb63e83907be1b452c2c64c26291519bd8c70cf202f08f059791bd9ace8"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f6-005.json",
+   "sha256": "1b68314469808e65fd0c77441bfc4403038bae23549e73043762a39eebe52e18"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f6-006.json",
+   "sha256": "2023294f590bf4f4da1122457f8b36667b29893aa86e0d9a04063c34e54817e8"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f6-007.json",
+   "sha256": "bfc1caf0af8d33b16a8026fb0f75e7acffb8a386b9c28842668b5e9a4359f48d"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f7-000.json",
+   "sha256": "3d580ada42ae2022d81251b62cdcc898fb2f8292822b7240212807d199c4b9f6"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f7-001.json",
+   "sha256": "fdc9d7d22d66bfa3477959a282e4566a7c1d3f598a4a6b469904f0941c75b16b"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f7-002.json",
+   "sha256": "035224f5453c966b8cb088f04a0a5f142f0c123c18f45eb152719c7964076566"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f7-003.json",
+   "sha256": "24c9fd5f70d67df0d663e2ef8d127ade46f70c0a4a69bc8ad40dc1e5d5641bf7"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f7-004.json",
+   "sha256": "ad8d45601c9742d6cdd57c6c386999107465ff8660da0a9a9610e0ddd00c96c0"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f7-005.json",
+   "sha256": "e1fcf4f940fb40446c1a5a5afd9d1d293628ccb13820cf85a7d4c14073ffd320"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f7-006.json",
+   "sha256": "feae2eb2f0c6e691a97df1b8db21071aba4981bcdb22a1cf9d3ad716833813a8"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-f7-007.json",
+   "sha256": "ccb4917b4e5437a4e18d79ec5e6532c162861e9d0bd9402a036d071114f23e9c"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g1-000.json",
+   "sha256": "7330b142fadfd0bd178a6f3804eeb9648513a839a121b7ba41f13d4bd77c3bfb"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g1-001.json",
+   "sha256": "5ee3185985c5dd01c470ad0f1c48128fcb98ea89b43ae97935ad7437aff25d3c"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g1-002.json",
+   "sha256": "680b5b43dce786f03cd42685feabc96657e6fa5d1d51bb223b4c3cf95028b218"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g1-003.json",
+   "sha256": "cde9b1fcec1b59458f60f0058b1864ab52f8437990b3994e262f794dcfb0bcc9"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g1-004.json",
+   "sha256": "0d2160167df5684087c7010bc0cbeb3647a45ad9217fe189322ae107b338a3c0"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g1-005.json",
+   "sha256": "efc6d64bf85ffb3790ca7ae0cfade92eddbdffec89c07b622f7bcf76c3d71231"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g1-006.json",
+   "sha256": "baee09cabaf7fd6ee1f99e5fcb95dae73383f9a498bd1ffff6c8ed254d0389c9"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g1-007.json",
+   "sha256": "d1f447d99e69ed2aa0ce4f5fe4b53e7aec47c6751cec54b6f6e3aacb50b4e3fa"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g1-008.json",
+   "sha256": "7eda36d541483f50c57488d0c16d42cccb226d9f921d3c90c1910c4837622520"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g1-009.json",
+   "sha256": "8a6e5644e13dd19d400ccfdd0b14243e8ecb4b3c03c48730e4f5931378933d08"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g1-010.json",
+   "sha256": "d91c4a9aeee8765c068d368d55c13b541061c172f8ff456052ec7ee3989518fa"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g1-011.json",
+   "sha256": "8629aeb0056fb1c4e7a56cc0cbe20f0ae83f792cc553e7bae52cd05448945695"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g1-012.json",
+   "sha256": "a7d90493c570a848ba3945ed03c0634ebb94ddd18e85e11ced93f9b408174fc6"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g1-013.json",
+   "sha256": "a630754eeeb25d518fb47ff5cbcd4839b01a18ce7952a078ee0a8427da23adae"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g1-014.json",
+   "sha256": "5c4011711b1333d0206834399c54b524e8d97349583fc17b3cbc764ed1a7f514"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g1-015.json",
+   "sha256": "eaf67989f909b1b19b395c1bfa3148abe8117c75ff7bbaddbacc03da88f77770"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g2-000.json",
+   "sha256": "5b91c89244a4c5d43df5c74afae126fb768777bd48b6622433b1bf6a5320aa3b"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g2-001.json",
+   "sha256": "72d7723e0b15d8a9fe42bb8c67dfcfde36ecc68725cd4f6ad34da2e8ba4cd2ec"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g2-002.json",
+   "sha256": "7583451845a04534159c5ac7eaa3b5ccc0fc3ae6ea6a9ae818beb58ea2183923"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g2-003.json",
+   "sha256": "6212215329b249fbcdded91852130fba28bf2ce28267da8a61f838bfc94e41db"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g2-004.json",
+   "sha256": "297673b1fad8f8faf0ab744003b356d9af69ba1a7833dfdbde4221f583b316e9"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g2-005.json",
+   "sha256": "c8bd9e471857428b6bf80279c49ff28ff937e98ab9b4eca1a12862ae0fe5bd1c"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g2-006.json",
+   "sha256": "1865bae3741f5ef29f08a50a5b08278be46bbe52179edf63167d051aef08b02a"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g2-007.json",
+   "sha256": "2bd11b84de0eaa2f32d52a614c8829e326914049b538a4cee0b1a369b69cf049"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g2-008.json",
+   "sha256": "197eafe8d057049ce87202f27bac223d03cb2210ed8b72cf6e671db816a8b367"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g2-009.json",
+   "sha256": "c9bd8c47688f358221d0e2b161cde5b08ca97c452d0abd1987cc4c7793d28a4d"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g2-010.json",
+   "sha256": "88abe4d4ccf7be8551dc6d9abca57bf6f87567ba1970fc7b5472217705bd3217"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g2-011.json",
+   "sha256": "4900f867166bc6ebc280535d2f4127d891ea63e75871a6fbd58543586df2312f"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g2-012.json",
+   "sha256": "8190fb5ea959feaa6d4bd945545d13af5ead3dffec5cb8a378d532ce1cffd730"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g2-013.json",
+   "sha256": "eb42537c5283c7617421d53813ef60ea32722cd22ea89b1c793732751e58b58c"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g2-014.json",
+   "sha256": "45bb923c4f161eea5f737773849417f17bf2d357756dd1715402e5306aef4ed8"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g2-015.json",
+   "sha256": "84968589b9b02256f12f5b4025c480bc2e16ab37a53bb8cb5857436aefecb5f5"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g3-000.json",
+   "sha256": "4e038f40f1ec704d64c73b13cbbd680bba557e92f4afea68729619e8690644fa"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g3-001.json",
+   "sha256": "a0bd060401fced1ba76e03467206e9ad54ad25e4925f8abb76e558ce5c1f49f2"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g3-002.json",
+   "sha256": "53bb8b423029958b6e0aee278286cd6eff090a2c34d5f54454fc44ae2d8cd9e1"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g3-003.json",
+   "sha256": "fdabb0b1f2db4fc284614a80c553605ffa5784cdb2ce0e67b967de54b05e7512"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g3-004.json",
+   "sha256": "c71dd35437722630cc6f52de9d0de4c863ac6d268feb9dda7fc52f68b4684bfb"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g3-005.json",
+   "sha256": "8e2c492c92b4a7d2b06f4ed5ced4be9d454db531bcdf2c1d749c514a71620a8b"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g3-006.json",
+   "sha256": "1259218c1c1480303b57f6a5935b8b0283ec57ed5b65c83916ec78a0bb916dbc"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g3-007.json",
+   "sha256": "2be7ca2ff12494182b8353e06b2ca5568a35c9c7b40c0a5e008d46287cff376d"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g3-008.json",
+   "sha256": "26bd504c7ffde59cf25b5705c44a45b160d24c852c19cf7a9bdd6a76aae0f166"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g3-009.json",
+   "sha256": "9e19fdee07950e8a90838ee52686aaf84155789a6293e4bb5c0bdb2801bd813b"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g3-010.json",
+   "sha256": "ea956de32d45e74bcab319b99d905a7c3d4f077f44e41ba006bb8fbf812abe70"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g3-011.json",
+   "sha256": "485d13c21883a0ec33e077187ffaf270cc1390370abfc3d743efc0509cc6c079"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g3-012.json",
+   "sha256": "21afffdeb81683eb9534cc70e034c00661ba7d611619f10ec55bbdb992c525c1"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g3-013.json",
+   "sha256": "47393e1b3c6b64b7fbc4ec51533167520ff70423418b15e34a2d03909b2ecb20"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g3-014.json",
+   "sha256": "a34e3aed31435edd2fbff4e36ac327956614579450cfac4aa50ba9119b4334a5"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g3-015.json",
+   "sha256": "a4b2ebaaf9229bb5c26cd09e12a4a17fed469743deaad101a3bd4db7b7a85cd0"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g4-000.json",
+   "sha256": "4db4d4845899b4cf00ad96586d817bcd2111114f67e76938437b9ebb0c52de7c"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g4-001.json",
+   "sha256": "3ba7cd7d451968c5765736b3072c5e3c5952bac57427bb451a32b431f992aa35"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g4-002.json",
+   "sha256": "3d385735e3dffe04a28b4003e2bd669a234a3af5c331c47171522ee04728e98c"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g4-003.json",
+   "sha256": "3f2a8e441d4f2e1ee68691c2a8978bddcdb64b35bdcfea6de39544830d8cbdc9"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g4-004.json",
+   "sha256": "67007470ba81ca011eee345cd8fe8b336c2765e73d2799dbe523956dd2be9668"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g4-005.json",
+   "sha256": "3d0d75c881552176a4a4ab831d4ac461fa64fe41bb130dd70143ab00deaa6d3c"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g4-006.json",
+   "sha256": "6e1cd2710431645134cfb311c16596b2720e8dcd975d944399e12b2897f03376"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g4-007.json",
+   "sha256": "4199f34dc1a98451131a33e823b746f241fcfbf79987476c9622c061546cb09a"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g4-008.json",
+   "sha256": "92261d1c692824a8192c758e363f27c47213964b169f7fdb98c35c66a46548d7"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g4-009.json",
+   "sha256": "88559c4eba3841daf850d01ad92708d86a366fb5a4807580f67ce3602da4f16b"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g4-010.json",
+   "sha256": "a32e917509b18dff4ebcd034155699599382444c114be7f895ee6b2eb6e067bd"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g4-011.json",
+   "sha256": "9d28688e25d97425bb18f84f416a0832e97f1634b9f3aa5ef89e6888966e0682"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g4-012.json",
+   "sha256": "b278aa641cb929672d77a845bb412042a7484437abd4f8091f71a90fc0dfebea"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g4-013.json",
+   "sha256": "4d290e20e3f10630c8a3623564a2c11aae2e7d8d01ae81da72b807d76acb115e"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g4-014.json",
+   "sha256": "a01a64aba5a552bf6fd06497c1f2a25ee08ce3e3ace06bd51f69de40f77c2d3d"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-g4-015.json",
+   "sha256": "901932cceedc45001f29818bae79ec922231a84bcc72fed4029d56b948f64320"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h1-000.json",
+   "sha256": "647378b95db29c6a92d605f0dc75f71664cc2bcb8558241b552ab0ddcfb0f8c4"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h1-001.json",
+   "sha256": "7467cac01ca079ffcd5e57bf6e532cdd1726997b7567b90a3747a670f9a95977"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h1-002.json",
+   "sha256": "aaf3c8cc488e792a7855ba1ce31192d9e790faba486ab8c1d16ae03717acb573"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h1-003.json",
+   "sha256": "d77ed17c6922b2d99b127b861a2996133dcab4d386a7361c45a7a2b020262568"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h1-004.json",
+   "sha256": "6d6bd28ebf323c79d82ddd2f71c76eed5cce25c819ea6b091444536f3fbdc768"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h1-005.json",
+   "sha256": "63dfeeb5eaf370befea8ebed42428c5cb742bd316055f618c81418952306e733"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h1-006.json",
+   "sha256": "7008acc51a7f4056b076b953ec29157730470e30a5741ef0b6dab26701cd9118"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h1-007.json",
+   "sha256": "0ed936458d1c32857e2e9b069d0638cc1a104bc98ad86abb5aa372c7822008df"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h2-000.json",
+   "sha256": "2875146f866649f3cae38d36bd1d41e805d0790abe2344d35d79af3a5063f7b6"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h2-001.json",
+   "sha256": "54ec019944240110e286be08aac4c7a79f4010450d8fce77f42382b50673fa72"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h2-002.json",
+   "sha256": "1fedfe58621b68ec064be11f80bf5e42769fb209b523f8d6acd93b24fe5f50af"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h2-003.json",
+   "sha256": "15d78bee5341b74674537cb91bc59900b52c201b1d79348508a145ffcf1543a3"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h2-004.json",
+   "sha256": "6a7f3822d527d46189aeb02dcd5ffcc4671bcc53d90aee187b195d473ae1e2d9"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h2-005.json",
+   "sha256": "0caac3ca390761a3051f254390a9acf0284f3253369156473b1cf35f38ccadfd"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h2-006.json",
+   "sha256": "dccfe5872ca239efa8d7a2700633b0a682a5e9ba57f102899e7d9b892946c13d"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h2-007.json",
+   "sha256": "7349a495775bff7e4a262b90978961c88c5fb5bb40a1f36394ebc3020d1d2f47"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h3-000.json",
+   "sha256": "aa8f452591aec099749ee11079cdaf44827575ff901f793573de67f21d508170"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h3-001.json",
+   "sha256": "c06f986e5065fc531c5e4e1d849bce36ec050e448b6879fb174f3562b8390864"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h3-002.json",
+   "sha256": "8069723021ecca0042beba9d22429bb0ff3a3022dfe3d1a44e44f4ca7eb689f3"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h3-003.json",
+   "sha256": "0e2851906ff057d8a5da631d538c49cd0f03c8105035af5dc0d795c478ce5b8f"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h3-004.json",
+   "sha256": "f0cd9ae2e2737b35176599e6fa72b8424b148702737a11a7ab3736ab39fa0d4b"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h3-005.json",
+   "sha256": "27d141f4e43b37907bf36da0775d4b0e7169ce780509153188a10c76d32baef4"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h3-006.json",
+   "sha256": "5b300d5544d08fb54ca7181fa886b609f55463809d8b66ac818f50b5875e5315"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-h3-007.json",
+   "sha256": "a16c21df16e3e591051dd6bbae1e2a40815e0124cc41e828528ad5a10bb4afb8"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i6-000.json",
+   "sha256": "baf220ccd36fafa15edc1971fae25d39b4df358b7bbf43491d5046bd2b7c999e"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i6-001.json",
+   "sha256": "16697a08536cefe573f10be2ab0c948643d6942a5f53f249bad17d96f31576ce"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i6-002.json",
+   "sha256": "f9ac6dcd6c4552fa9729310cdefb3755b265c970fc23dc80a2bdace77a40f02c"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i6-003.json",
+   "sha256": "2914df917e494e3b14e52b93e7b482014d051da7c536b5abd33ef011d914ea28"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i6-004.json",
+   "sha256": "e81ab60c14b8021957a416e0f11f0284827a82471c39faf9e01b29fd03b7b1a0"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i6-005.json",
+   "sha256": "c4845d760838c4eaa28b535527397d24e6d18a926f43024d5e7c4723beb8a19e"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i6-006.json",
+   "sha256": "b1945d531120a28f0407be887401b943169975486693299c636e48b6eabbb946"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i6-007.json",
+   "sha256": "01cc94cba8867db922215e2243ddc28ef8f5f40908063b05f4c0cf7ba73251d7"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i7-000.json",
+   "sha256": "001bba95ef852e18f9b0b83f9768179d53c2de76bc3c46cba0198c32594f717d"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i7-001.json",
+   "sha256": "48efa1324cf99044deb5f7212dc41e2c21ced03271a29ce2274d9b1ed0be458a"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i7-002.json",
+   "sha256": "a31c59dc03d8b890f0fad15ada9eff0d2bc6700c76094b9d67ab6d31fce9363a"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i7-003.json",
+   "sha256": "7792e2b39b7ebaf00b0250e872659cbd30f12aa3f6892882e3bfddccd858acec"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i7-004.json",
+   "sha256": "b08131eced47ca26f8326c127eb4af86f8cf1cace85fb9d4438da9beaec0a708"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i7-005.json",
+   "sha256": "d8dafc85cb908f4251c996d6972507038abda151e950c13c9d256cfabef50699"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i7-006.json",
+   "sha256": "6d7e6cd97b0e02b51613e070630f2fa6484fe0e705a439d7f5a1707ec56557f9"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i7-007.json",
+   "sha256": "ce8f6587cc8da1b43f01d235e00315e8f3e366b30a42e7077e98adf968aa7edc"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i8-000.json",
+   "sha256": "66921daa6d0134bb03963448d58a8105adc00ed990f4e57ecb82560aab047f6f"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i8-001.json",
+   "sha256": "49fde9eb17d00b3a709031833ea5594008ac97f5f7511d4f1cb2010a8f663679"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i8-002.json",
+   "sha256": "4103956309ae68cdb8ba4357a9d22c8c8456039da648e3531226b50757283ac1"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i8-003.json",
+   "sha256": "28e9e1590598ccaeefa3b212e6c41ce4448117926e9ebe107a70b486c889bf77"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i8-004.json",
+   "sha256": "6bde40fd17d590128b1936f0b9dbf826351aaae5b8d96cc6b006eb1c368d32ec"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i8-005.json",
+   "sha256": "c16a8bd877511e3824f24522b8927acd98a8d40455d36af6b8f0fca4ddaef2c4"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i8-006.json",
+   "sha256": "0e0aab81bf766c824ebf366b050740fe07cb6a06ef05df23e799ec72edfb2286"
+  },
+  {
+   "path": "results/m3_extract/test/rules/rules-m1-i8-007.json",
+   "sha256": "f6c7b7ef9573ce624b8d51a3d774f7b1e285560822d5f0d0fa43ce0fb6083757"
+  },
+  {
+   "path": "results/m4_verify/test/e4/clean_flag_rate.csv",
+   "sha256": "aa4fcad5ef354d223049c46ba6bca7a86b3ee0c14d8207324667f497f5434bc9"
+  },
+  {
+   "path": "results/m4_verify/test/e4/clean_flagged_fields.jsonl",
+   "sha256": "9a1634144f8678a7b959c8671f60449fe088d151dd9e8926f182e887d1759647"
+  },
+  {
+   "path": "results/m4_verify/test/e4/injection_log_record.jsonl",
+   "sha256": "f52d2172da2f92f54df321f81b9e6511a6908b14e0ff1800df8016fc2a02cd1d"
+  },
+  {
+   "path": "results/m4_verify/test/e4/injection_log_transcript.jsonl",
+   "sha256": "d2186bb27e55dd5874ca64ce173ac9a9a2b50726e5ca956e68885b90de334604"
+  },
+  {
+   "path": "results/m4_verify/test/e4/injection_results.jsonl",
+   "sha256": "29386a2ec4c6d35a6a92e2c886b1e77448950273e78ae35848059ace64372698"
+  },
+  {
+   "path": "results/m4_verify/test/e4/summary.md",
+   "sha256": "ab3b628e858ce6315fa29b00e0261251106b5688ab8f04135f0c8b01439fbee1"
+  },
+  {
+   "path": "results/m5_backend/access_matrix_results.jsonl",
+   "sha256": "b99e69562a28bdf9d933c553b66cea4a03f952175855d7eecf6b3143cd507e21"
+  },
+  {
+   "path": "results/m8_helper/predictions_ollama.jsonl",
+   "sha256": "d70f258c67b7a7913476d3cd893faa4746b6ebd5ce90ec0bdea050073a689351"
+  },
+  {
+   "path": "results/m8_helper/predictions_tfidf.jsonl",
+   "sha256": "258f934dd89b8620526e51ac645cd07d42671ee20e02d85cf972c432b81c327f"
+  }
+ ],
+ "n_resamples": 1000,
+ "outputs": [
+  {
+   "path": "cost_report.md",
+   "sha256": "8d1d430ba48c72fc4f2a1dadb0280a53283fa64512f801511129d1667c3a73dd"
+  },
+  {
+   "path": "failure_gallery.md",
+   "sha256": "9bee99be49816132609588d1a1ca7cbfd4ae622198f4f7137a6c79d1cabd7d0c"
+  },
+  {
+   "path": "plots/e1_cer.png",
+   "sha256": "c315ae2805b0808ad997c01f1c9a39a1e17528dafcac20c18543ab230bca7b37"
+  },
+  {
+   "path": "plots/e2_extraction_errors.png",
+   "sha256": "be53984c63df435c29d68f307fb80253144738197d6b9bb8431cc93b95543be5"
+  },
+  {
+   "path": "plots/e3_ablation.png",
+   "sha256": "70768bdaca8b5074e4d3487e30d25ebc33776801103186e8731511d85be69e42"
+  },
+  {
+   "path": "plots/e4_text_only_catch_rate.png",
+   "sha256": "0a9a627b441e0726c656a816ac90b81c7d82ed3dc8310626bd2815cd1b21c554"
+  },
+  {
+   "path": "plots/e6_helper.png",
+   "sha256": "3cbef640315eee12fe3838709fa4f0f43a6c6ebfd2f72ba29d16c376e0f79fe2"
+  },
+  {
+   "path": "summary.md",
+   "sha256": "55a84e33a65454a9e89060e147c9bb5b08978b51218c202ad47b99626dd0ea5d"
+  },
+  {
+   "path": "tables/cost_latency.csv",
+   "sha256": "fd1b772c79869c0fb349d624db02d00ecb348bc5504278707a664609d793e041"
+  },
+  {
+   "path": "tables/e1_asr_paired.csv",
+   "sha256": "610afad8036f880bfbb66a8a624875a319f37e07afaf06bc38a03dfd72c74586"
+  },
+  {
+   "path": "tables/e1_asr_summary.csv",
+   "sha256": "dff84e1ef319698da0014485ed5789284d98b761183538038311a499c75a14b1"
+  },
+  {
+   "path": "tables/e1_asr_utterances.csv",
+   "sha256": "8bdd7e978db4aae48b535aa905531089f36ba2bd5033b59e6196326289861a30"
+  },
+  {
+   "path": "tables/e1_common_subset__tts__whisper-small-vaani-kannada_vs_faster-whisper-small.txt",
+   "sha256": "181587b514564afeb3d72365587a063769e75c56e78e4e894bacf07469f2ea6f"
+  },
+  {
+   "path": "tables/e2_extraction_codes.csv",
+   "sha256": "7e6eaa435c607b63d6e1ef20f0b28b7eabf35ff12a8aedffffd000c5e33c27dc"
+  },
+  {
+   "path": "tables/e2_extraction_items.csv",
+   "sha256": "96731faac1a3292be8e4c566ada6e28f341163cd20b1750608888884a0b4b9a2"
+  },
+  {
+   "path": "tables/e2_extraction_severity.csv",
+   "sha256": "9138e1d77693639c1ac2f59a95b8dfac6d37a3317fe6d7140890d97a0fb0e938"
+  },
+  {
+   "path": "tables/e2_extraction_slices.csv",
+   "sha256": "442a01918a3cb1c4900cbf967755d2689181922e0648ad6fdaee2718334390f8"
+  },
+  {
+   "path": "tables/e2_rules_vs_llm_paired.csv",
+   "sha256": "d2458b4e01ec443cabb898ff6800f7adc2908235966017493d6a471e2e8e3240"
+  },
+  {
+   "path": "tables/e3_ablation.csv",
+   "sha256": "1026ec7dd05a1cda32e1cdf7a8b9ea0b0dbe0d418b2a1c208881752e4060c54e"
+  },
+  {
+   "path": "tables/e3_natural_errors.csv",
+   "sha256": "d39aefc10a4180e11da3f887e30e8301853075f62dd5caa039d5f7ad37d8b395"
+  },
+  {
+   "path": "tables/e4_headline_text_only.csv",
+   "sha256": "3b5d446931d85a0b3a83054d8c79fa260fdddf9c87c9288bdc9ccc2d1cf31a81"
+  },
+  {
+   "path": "tables/e4_planted_by_family.csv",
+   "sha256": "8b551785aa799d26d5c709db5e96488238d825830130945a3b7ff156c0d9e98c"
+  },
+  {
+   "path": "tables/e4_planted_by_field.csv",
+   "sha256": "4389714ff63912f6beac24fb47fc6683ab1210b5db8b22a52ab57dff4371e4b0"
+  },
+  {
+   "path": "tables/e4_planted_by_type.csv",
+   "sha256": "abc19a388534db238995193b7f925c7c80181526aa3fefb6da872e70d09d9954"
+  },
+  {
+   "path": "tables/e5_access.csv",
+   "sha256": "0e19baf8be52e2802a2cfcf316436905ba80e1465ca46853ff1838098cf0df1c"
+  },
+  {
+   "path": "tables/e6_helper.csv",
+   "sha256": "053617c679d7605c2c8945707bea06be0b84ae15bba651ce239216962014d274"
+  },
+  {
+   "path": "tables/frame_overlap_templates.csv",
+   "sha256": "48fb5c1e890e96cdd312e4306a8d5a8862252644627fd467783d3c77f0c76a57"
+  },
+  {
+   "path": "tables/frame_overlap_turns.csv",
+   "sha256": "1e940a415af1b4694144305009e44dd67d3c2ef0a4f084326bed6c74595479d1"
+  },
+  {
+   "path": "tables/h1_dev_preview.csv",
+   "sha256": "cbfd4ff4ecfa9bd95828c2d9393914e9fdd7a47a3d7545deac4e763fcd342d15"
+  },
+  {
+   "path": "tables/h3_status.csv",
+   "sha256": "bf6327ceed0639c48fcc3b9865be2a7570836e28d3958f3af2b8e37777ce3aba"
+  }
+ ],
+ "seed": 20261109,
+ "split": "test",
+ "test_files_opened": [
+  "data/gold_v2/m1-a5-000.json",
+  "data/gold_v2/m1-a5-001.json",
+  "data/gold_v2/m1-a5-002.json",
+  "data/gold_v2/m1-a5-003.json",
+  "data/gold_v2/m1-a5-004.json",
+  "data/gold_v2/m1-a5-005.json",
+  "data/gold_v2/m1-a5-006.json",
+  "data/gold_v2/m1-a5-007.json",
+  "data/gold_v2/m1-a6-000.json",
+  "data/gold_v2/m1-a6-001.json",
+  "data/gold_v2/m1-a6-002.json",
+  "data/gold_v2/m1-a6-003.json",
+  "data/gold_v2/m1-a6-004.json",
+  "data/gold_v2/m1-a6-005.json",
+  "data/gold_v2/m1-a6-006.json",
+  "data/gold_v2/m1-a6-007.json",
+  "data/gold_v2/m1-b1-000.json",
+  "data/gold_v2/m1-b1-001.json",
+  "data/gold_v2/m1-b1-002.json",
+  "data/gold_v2/m1-b1-003.json",
+  "data/gold_v2/m1-b1-004.json",
+  "data/gold_v2/m1-b1-005.json",
+  "data/gold_v2/m1-b1-006.json",
+  "data/gold_v2/m1-b1-007.json",
+  "data/gold_v2/m1-b2-000.json",
+  "data/gold_v2/m1-b2-001.json",
+  "data/gold_v2/m1-b2-002.json",
+  "data/gold_v2/m1-b2-003.json",
+  "data/gold_v2/m1-b2-004.json",
+  "data/gold_v2/m1-b2-005.json",
+  "data/gold_v2/m1-b2-006.json",
+  "data/gold_v2/m1-b2-007.json",
+  "data/gold_v2/m1-b5-000.json",
+  "data/gold_v2/m1-b5-001.json",
+  "data/gold_v2/m1-b5-002.json",
+  "data/gold_v2/m1-b5-003.json",
+  "data/gold_v2/m1-b5-004.json",
+  "data/gold_v2/m1-b5-005.json",
+  "data/gold_v2/m1-b5-006.json",
+  "data/gold_v2/m1-b5-007.json",
+  "data/gold_v2/m1-c1-000.json",
+  "data/gold_v2/m1-c1-001.json",
+  "data/gold_v2/m1-c1-002.json",
+  "data/gold_v2/m1-c1-003.json",
+  "data/gold_v2/m1-c1-004.json",
+  "data/gold_v2/m1-c1-005.json",
+  "data/gold_v2/m1-c1-006.json",
+  "data/gold_v2/m1-c1-007.json",
+  "data/gold_v2/m1-c2-000.json",
+  "data/gold_v2/m1-c2-001.json",
+  "data/gold_v2/m1-c2-002.json",
+  "data/gold_v2/m1-c2-003.json",
+  "data/gold_v2/m1-c2-004.json",
+  "data/gold_v2/m1-c2-005.json",
+  "data/gold_v2/m1-c2-006.json",
+  "data/gold_v2/m1-c2-007.json",
+  "data/gold_v2/m1-d3-000.json",
+  "data/gold_v2/m1-d3-001.json",
+  "data/gold_v2/m1-d3-002.json",
+  "data/gold_v2/m1-d3-003.json",
+  "data/gold_v2/m1-d3-004.json",
+  "data/gold_v2/m1-d3-005.json",
+  "data/gold_v2/m1-d3-006.json",
+  "data/gold_v2/m1-d3-007.json",
+  "data/gold_v2/m1-d4-000.json",
+  "data/gold_v2/m1-d4-001.json",
+  "data/gold_v2/m1-d4-002.json",
+  "data/gold_v2/m1-d4-003.json",
+  "data/gold_v2/m1-d4-004.json",
+  "data/gold_v2/m1-d4-005.json",
+  "data/gold_v2/m1-d4-006.json",
+  "data/gold_v2/m1-d4-007.json",
+  "data/gold_v2/m1-d5-000.json",
+  "data/gold_v2/m1-d5-001.json",
+  "data/gold_v2/m1-d5-002.json",
+  "data/gold_v2/m1-d5-003.json",
+  "data/gold_v2/m1-d5-004.json",
+  "data/gold_v2/m1-d5-005.json",
+  "data/gold_v2/m1-d5-006.json",
+  "data/gold_v2/m1-d5-007.json",
+  "data/gold_v2/m1-e1-000.json",
+  "data/gold_v2/m1-e1-001.json",
+  "data/gold_v2/m1-e1-002.json",
+  "data/gold_v2/m1-e1-003.json",
+  "data/gold_v2/m1-e1-004.json",
+  "data/gold_v2/m1-e1-005.json",
+  "data/gold_v2/m1-e1-006.json",
+  "data/gold_v2/m1-e1-007.json",
+  "data/gold_v2/m1-e1-008.json",
+  "data/gold_v2/m1-e1-009.json",
+  "data/gold_v2/m1-e1-010.json",
+  "data/gold_v2/m1-e1-011.json",
+  "data/gold_v2/m1-e1-012.json",
+  "data/gold_v2/m1-e1-013.json",
+  "data/gold_v2/m1-e1-014.json",
+  "data/gold_v2/m1-e1-015.json",
+  "data/gold_v2/m1-e2-000.json",
+  "data/gold_v2/m1-e2-001.json",
+  "data/gold_v2/m1-e2-002.json",
+  "data/gold_v2/m1-e2-003.json",
+  "data/gold_v2/m1-e2-004.json",
+  "data/gold_v2/m1-e2-005.json",
+  "data/gold_v2/m1-e2-006.json",
+  "data/gold_v2/m1-e2-007.json",
+  "data/gold_v2/m1-e2-008.json",
+  "data/gold_v2/m1-e2-009.json",
+  "data/gold_v2/m1-e2-010.json",
+  "data/gold_v2/m1-e2-011.json",
+  "data/gold_v2/m1-e2-012.json",
+  "data/gold_v2/m1-e2-013.json",
+  "data/gold_v2/m1-e2-014.json",
+  "data/gold_v2/m1-e2-015.json",
+  "data/gold_v2/m1-e3-000.json",
+  "data/gold_v2/m1-e3-001.json",
+  "data/gold_v2/m1-e3-002.json",
+  "data/gold_v2/m1-e3-003.json",
+  "data/gold_v2/m1-e3-004.json",
+  "data/gold_v2/m1-e3-005.json",
+  "data/gold_v2/m1-e3-006.json",
+  "data/gold_v2/m1-e3-007.json",
+  "data/gold_v2/m1-e3-008.json",
+  "data/gold_v2/m1-e3-009.json",
+  "data/gold_v2/m1-e3-010.json",
+  "data/gold_v2/m1-e3-011.json",
+  "data/gold_v2/m1-e3-012.json",
+  "data/gold_v2/m1-e3-013.json",
+  "data/gold_v2/m1-e3-014.json",
+  "data/gold_v2/m1-e3-015.json",
+  "data/gold_v2/m1-f5-000.json",
+  "data/gold_v2/m1-f5-001.json",
+  "data/gold_v2/m1-f5-002.json",
+  "data/gold_v2/m1-f5-003.json",
+  "data/gold_v2/m1-f5-004.json",
+  "data/gold_v2/m1-f5-005.json",
+  "data/gold_v2/m1-f5-006.json",
+  "data/gold_v2/m1-f5-007.json",
+  "data/gold_v2/m1-f6-000.json",
+  "data/gold_v2/m1-f6-001.json",
+  "data/gold_v2/m1-f6-002.json",
+  "data/gold_v2/m1-f6-003.json",
+  "data/gold_v2/m1-f6-004.json",
+  "data/gold_v2/m1-f6-005.json",
+  "data/gold_v2/m1-f6-006.json",
+  "data/gold_v2/m1-f6-007.json",
+  "data/gold_v2/m1-f7-000.json",
+  "data/gold_v2/m1-f7-001.json",
+  "data/gold_v2/m1-f7-002.json",
+  "data/gold_v2/m1-f7-003.json",
+  "data/gold_v2/m1-f7-004.json",
+  "data/gold_v2/m1-f7-005.json",
+  "data/gold_v2/m1-f7-006.json",
+  "data/gold_v2/m1-f7-007.json",
+  "data/gold_v2/m1-g1-000.json",
+  "data/gold_v2/m1-g1-001.json",
+  "data/gold_v2/m1-g1-002.json",
+  "data/gold_v2/m1-g1-003.json",
+  "data/gold_v2/m1-g1-004.json",
+  "data/gold_v2/m1-g1-005.json",
+  "data/gold_v2/m1-g1-006.json",
+  "data/gold_v2/m1-g1-007.json",
+  "data/gold_v2/m1-g1-008.json",
+  "data/gold_v2/m1-g1-009.json",
+  "data/gold_v2/m1-g1-010.json",
+  "data/gold_v2/m1-g1-011.json",
+  "data/gold_v2/m1-g1-012.json",
+  "data/gold_v2/m1-g1-013.json",
+  "data/gold_v2/m1-g1-014.json",
+  "data/gold_v2/m1-g1-015.json",
+  "data/gold_v2/m1-g2-000.json",
+  "data/gold_v2/m1-g2-001.json",
+  "data/gold_v2/m1-g2-002.json",
+  "data/gold_v2/m1-g2-003.json",
+  "data/gold_v2/m1-g2-004.json",
+  "data/gold_v2/m1-g2-005.json",
+  "data/gold_v2/m1-g2-006.json",
+  "data/gold_v2/m1-g2-007.json",
+  "data/gold_v2/m1-g2-008.json",
+  "data/gold_v2/m1-g2-009.json",
+  "data/gold_v2/m1-g2-010.json",
+  "data/gold_v2/m1-g2-011.json",
+  "data/gold_v2/m1-g2-012.json",
+  "data/gold_v2/m1-g2-013.json",
+  "data/gold_v2/m1-g2-014.json",
+  "data/gold_v2/m1-g2-015.json",
+  "data/gold_v2/m1-g3-000.json",
+  "data/gold_v2/m1-g3-001.json",
+  "data/gold_v2/m1-g3-002.json",
+  "data/gold_v2/m1-g3-003.json",
+  "data/gold_v2/m1-g3-004.json",
+  "data/gold_v2/m1-g3-005.json",
+  "data/gold_v2/m1-g3-006.json",
+  "data/gold_v2/m1-g3-007.json",
+  "data/gold_v2/m1-g3-008.json",
+  "data/gold_v2/m1-g3-009.json",
+  "data/gold_v2/m1-g3-010.json",
+  "data/gold_v2/m1-g3-011.json",
+  "data/gold_v2/m1-g3-012.json",
+  "data/gold_v2/m1-g3-013.json",
+  "data/gold_v2/m1-g3-014.json",
+  "data/gold_v2/m1-g3-015.json",
+  "data/gold_v2/m1-g4-000.json",
+  "data/gold_v2/m1-g4-001.json",
+  "data/gold_v2/m1-g4-002.json",
+  "data/gold_v2/m1-g4-003.json",
+  "data/gold_v2/m1-g4-004.json",
+  "data/gold_v2/m1-g4-005.json",
+  "data/gold_v2/m1-g4-006.json",
+  "data/gold_v2/m1-g4-007.json",
+  "data/gold_v2/m1-g4-008.json",
+  "data/gold_v2/m1-g4-009.json",
+  "data/gold_v2/m1-g4-010.json",
+  "data/gold_v2/m1-g4-011.json",
+  "data/gold_v2/m1-g4-012.json",
+  "data/gold_v2/m1-g4-013.json",
+  "data/gold_v2/m1-g4-014.json",
+  "data/gold_v2/m1-g4-015.json",
+  "data/gold_v2/m1-h1-000.json",
+  "data/gold_v2/m1-h1-001.json",
+  "data/gold_v2/m1-h1-002.json",
+  "data/gold_v2/m1-h1-003.json",
+  "data/gold_v2/m1-h1-004.json",
+  "data/gold_v2/m1-h1-005.json",
+  "data/gold_v2/m1-h1-006.json",
+  "data/gold_v2/m1-h1-007.json",
+  "data/gold_v2/m1-h2-000.json",
+  "data/gold_v2/m1-h2-001.json",
+  "data/gold_v2/m1-h2-002.json",
+  "data/gold_v2/m1-h2-003.json",
+  "data/gold_v2/m1-h2-004.json",
+  "data/gold_v2/m1-h2-005.json",
+  "data/gold_v2/m1-h2-006.json",
+  "data/gold_v2/m1-h2-007.json",
+  "data/gold_v2/m1-h3-000.json",
+  "data/gold_v2/m1-h3-001.json",
+  "data/gold_v2/m1-h3-002.json",
+  "data/gold_v2/m1-h3-003.json",
+  "data/gold_v2/m1-h3-004.json",
+  "data/gold_v2/m1-h3-005.json",
+  "data/gold_v2/m1-h3-006.json",
+  "data/gold_v2/m1-h3-007.json",
+  "data/gold_v2/m1-i6-000.json",
+  "data/gold_v2/m1-i6-001.json",
+  "data/gold_v2/m1-i6-002.json",
+  "data/gold_v2/m1-i6-003.json",
+  "data/gold_v2/m1-i6-004.json",
+  "data/gold_v2/m1-i6-005.json",
+  "data/gold_v2/m1-i6-006.json",
+  "data/gold_v2/m1-i6-007.json",
+  "data/gold_v2/m1-i7-000.json",
+  "data/gold_v2/m1-i7-001.json",
+  "data/gold_v2/m1-i7-002.json",
+  "data/gold_v2/m1-i7-003.json",
+  "data/gold_v2/m1-i7-004.json",
+  "data/gold_v2/m1-i7-005.json",
+  "data/gold_v2/m1-i7-006.json",
+  "data/gold_v2/m1-i7-007.json",
+  "data/gold_v2/m1-i8-000.json",
+  "data/gold_v2/m1-i8-001.json",
+  "data/gold_v2/m1-i8-002.json",
+  "data/gold_v2/m1-i8-003.json",
+  "data/gold_v2/m1-i8-004.json",
+  "data/gold_v2/m1-i8-005.json",
+  "data/gold_v2/m1-i8-006.json",
+  "data/gold_v2/m1-i8-007.json",
+  "results/m2_asr/faster-whisper-small/test/transcripts.jsonl",
+  "data/transcripts/gold/m1-a6-004__gold.json",
+  "data/transcripts/gold/m1-b5-000__gold.json",
+  "data/transcripts/gold/m1-d4-002__gold.json",
+  "data/transcripts/gold/m1-e3-011__gold.json",
+  "data/transcripts/gold/m1-h2-000__gold.json",
+  "data/transcripts/gold/m1-i6-007__gold.json",
+  "data/transcripts/gold/m1-i7-006__gold.json",
+  "data/transcripts/gold/m1-i8-002__gold.json",
+  "results/m2_asr/whisper-small-vaani-kannada/test/transcripts.jsonl",
+  "results/m3_extract/test/rules/rules-m1-a5-000.json",
+  "results/m3_extract/test/rules/rules-m1-a5-001.json",
+  "results/m3_extract/test/rules/rules-m1-a5-002.json",
+  "results/m3_extract/test/rules/rules-m1-a5-003.json",
+  "results/m3_extract/test/rules/rules-m1-a5-004.json",
+  "results/m3_extract/test/rules/rules-m1-a5-005.json",
+  "results/m3_extract/test/rules/rules-m1-a5-006.json",
+  "results/m3_extract/test/rules/rules-m1-a5-007.json",
+  "results/m3_extract/test/rules/rules-m1-a6-000.json",
+  "results/m3_extract/test/rules/rules-m1-a6-001.json",
+  "results/m3_extract/test/rules/rules-m1-a6-002.json",
+  "results/m3_extract/test/rules/rules-m1-a6-003.json",
+  "results/m3_extract/test/rules/rules-m1-a6-004.json",
+  "results/m3_extract/test/rules/rules-m1-a6-005.json",
+  "results/m3_extract/test/rules/rules-m1-a6-006.json",
+  "results/m3_extract/test/rules/rules-m1-a6-007.json",
+  "results/m3_extract/test/rules/rules-m1-b1-000.json",
+  "results/m3_extract/test/rules/rules-m1-b1-001.json",
+  "results/m3_extract/test/rules/rules-m1-b1-002.json",
+  "results/m3_extract/test/rules/rules-m1-b1-003.json",
+  "results/m3_extract/test/rules/rules-m1-b1-004.json",
+  "results/m3_extract/test/rules/rules-m1-b1-005.json",
+  "results/m3_extract/test/rules/rules-m1-b1-006.json",
+  "results/m3_extract/test/rules/rules-m1-b1-007.json",
+  "results/m3_extract/test/rules/rules-m1-b2-000.json",
+  "results/m3_extract/test/rules/rules-m1-b2-001.json",
+  "results/m3_extract/test/rules/rules-m1-b2-002.json",
+  "results/m3_extract/test/rules/rules-m1-b2-003.json",
+  "results/m3_extract/test/rules/rules-m1-b2-004.json",
+  "results/m3_extract/test/rules/rules-m1-b2-005.json",
+  "results/m3_extract/test/rules/rules-m1-b2-006.json",
+  "results/m3_extract/test/rules/rules-m1-b2-007.json",
+  "results/m3_extract/test/rules/rules-m1-b5-000.json",
+  "results/m3_extract/test/rules/rules-m1-b5-001.json",
+  "results/m3_extract/test/rules/rules-m1-b5-002.json",
+  "results/m3_extract/test/rules/rules-m1-b5-003.json",
+  "results/m3_extract/test/rules/rules-m1-b5-004.json",
+  "results/m3_extract/test/rules/rules-m1-b5-005.json",
+  "results/m3_extract/test/rules/rules-m1-b5-006.json",
+  "results/m3_extract/test/rules/rules-m1-b5-007.json",
+  "results/m3_extract/test/rules/rules-m1-c1-000.json",
+  "results/m3_extract/test/rules/rules-m1-c1-001.json",
+  "results/m3_extract/test/rules/rules-m1-c1-002.json",
+  "results/m3_extract/test/rules/rules-m1-c1-003.json",
+  "results/m3_extract/test/rules/rules-m1-c1-004.json",
+  "results/m3_extract/test/rules/rules-m1-c1-005.json",
+  "results/m3_extract/test/rules/rules-m1-c1-006.json",
+  "results/m3_extract/test/rules/rules-m1-c1-007.json",
+  "results/m3_extract/test/rules/rules-m1-c2-000.json",
+  "results/m3_extract/test/rules/rules-m1-c2-001.json",
+  "results/m3_extract/test/rules/rules-m1-c2-002.json",
+  "results/m3_extract/test/rules/rules-m1-c2-003.json",
+  "results/m3_extract/test/rules/rules-m1-c2-004.json",
+  "results/m3_extract/test/rules/rules-m1-c2-005.json",
+  "results/m3_extract/test/rules/rules-m1-c2-006.json",
+  "results/m3_extract/test/rules/rules-m1-c2-007.json",
+  "results/m3_extract/test/rules/rules-m1-d3-000.json",
+  "results/m3_extract/test/rules/rules-m1-d3-001.json",
+  "results/m3_extract/test/rules/rules-m1-d3-002.json",
+  "results/m3_extract/test/rules/rules-m1-d3-003.json",
+  "results/m3_extract/test/rules/rules-m1-d3-004.json",
+  "results/m3_extract/test/rules/rules-m1-d3-005.json",
+  "results/m3_extract/test/rules/rules-m1-d3-006.json",
+  "results/m3_extract/test/rules/rules-m1-d3-007.json",
+  "results/m3_extract/test/rules/rules-m1-d4-000.json",
+  "results/m3_extract/test/rules/rules-m1-d4-001.json",
+  "results/m3_extract/test/rules/rules-m1-d4-002.json",
+  "results/m3_extract/test/rules/rules-m1-d4-003.json",
+  "results/m3_extract/test/rules/rules-m1-d4-004.json",
+  "results/m3_extract/test/rules/rules-m1-d4-005.json",
+  "results/m3_extract/test/rules/rules-m1-d4-006.json",
+  "results/m3_extract/test/rules/rules-m1-d4-007.json",
+  "results/m3_extract/test/rules/rules-m1-d5-000.json",
+  "results/m3_extract/test/rules/rules-m1-d5-001.json",
+  "results/m3_extract/test/rules/rules-m1-d5-002.json",
+  "results/m3_extract/test/rules/rules-m1-d5-003.json",
+  "results/m3_extract/test/rules/rules-m1-d5-004.json",
+  "results/m3_extract/test/rules/rules-m1-d5-005.json",
+  "results/m3_extract/test/rules/rules-m1-d5-006.json",
+  "results/m3_extract/test/rules/rules-m1-d5-007.json",
+  "results/m3_extract/test/rules/rules-m1-e1-000.json",
+  "results/m3_extract/test/rules/rules-m1-e1-001.json",
+  "results/m3_extract/test/rules/rules-m1-e1-002.json",
+  "results/m3_extract/test/rules/rules-m1-e1-003.json",
+  "results/m3_extract/test/rules/rules-m1-e1-004.json",
+  "results/m3_extract/test/rules/rules-m1-e1-005.json",
+  "results/m3_extract/test/rules/rules-m1-e1-006.json",
+  "results/m3_extract/test/rules/rules-m1-e1-007.json",
+  "results/m3_extract/test/rules/rules-m1-e1-008.json",
+  "results/m3_extract/test/rules/rules-m1-e1-009.json",
+  "results/m3_extract/test/rules/rules-m1-e1-010.json",
+  "results/m3_extract/test/rules/rules-m1-e1-011.json",
+  "results/m3_extract/test/rules/rules-m1-e1-012.json",
+  "results/m3_extract/test/rules/rules-m1-e1-013.json",
+  "results/m3_extract/test/rules/rules-m1-e1-014.json",
+  "results/m3_extract/test/rules/rules-m1-e1-015.json",
+  "results/m3_extract/test/rules/rules-m1-e2-000.json",
+  "results/m3_extract/test/rules/rules-m1-e2-001.json",
+  "results/m3_extract/test/rules/rules-m1-e2-002.json",
+  "results/m3_extract/test/rules/rules-m1-e2-003.json",
+  "results/m3_extract/test/rules/rules-m1-e2-004.json",
+  "results/m3_extract/test/rules/rules-m1-e2-005.json",
+  "results/m3_extract/test/rules/rules-m1-e2-006.json",
+  "results/m3_extract/test/rules/rules-m1-e2-007.json",
+  "results/m3_extract/test/rules/rules-m1-e2-008.json",
+  "results/m3_extract/test/rules/rules-m1-e2-009.json",
+  "results/m3_extract/test/rules/rules-m1-e2-010.json",
+  "results/m3_extract/test/rules/rules-m1-e2-011.json",
+  "results/m3_extract/test/rules/rules-m1-e2-012.json",
+  "results/m3_extract/test/rules/rules-m1-e2-013.json",
+  "results/m3_extract/test/rules/rules-m1-e2-014.json",
+  "results/m3_extract/test/rules/rules-m1-e2-015.json",
+  "results/m3_extract/test/rules/rules-m1-e3-000.json",
+  "results/m3_extract/test/rules/rules-m1-e3-001.json",
+  "results/m3_extract/test/rules/rules-m1-e3-002.json",
+  "results/m3_extract/test/rules/rules-m1-e3-003.json",
+  "results/m3_extract/test/rules/rules-m1-e3-004.json",
+  "results/m3_extract/test/rules/rules-m1-e3-005.json",
+  "results/m3_extract/test/rules/rules-m1-e3-006.json",
+  "results/m3_extract/test/rules/rules-m1-e3-007.json",
+  "results/m3_extract/test/rules/rules-m1-e3-008.json",
+  "results/m3_extract/test/rules/rules-m1-e3-009.json",
+  "results/m3_extract/test/rules/rules-m1-e3-010.json",
+  "results/m3_extract/test/rules/rules-m1-e3-011.json",
+  "results/m3_extract/test/rules/rules-m1-e3-012.json",
+  "results/m3_extract/test/rules/rules-m1-e3-013.json",
+  "results/m3_extract/test/rules/rules-m1-e3-014.json",
+  "results/m3_extract/test/rules/rules-m1-e3-015.json",
+  "results/m3_extract/test/rules/rules-m1-f5-000.json",
+  "results/m3_extract/test/rules/rules-m1-f5-001.json",
+  "results/m3_extract/test/rules/rules-m1-f5-002.json",
+  "results/m3_extract/test/rules/rules-m1-f5-003.json",
+  "results/m3_extract/test/rules/rules-m1-f5-004.json",
+  "results/m3_extract/test/rules/rules-m1-f5-005.json",
+  "results/m3_extract/test/rules/rules-m1-f5-006.json",
+  "results/m3_extract/test/rules/rules-m1-f5-007.json",
+  "results/m3_extract/test/rules/rules-m1-f6-000.json",
+  "results/m3_extract/test/rules/rules-m1-f6-001.json",
+  "results/m3_extract/test/rules/rules-m1-f6-002.json",
+  "results/m3_extract/test/rules/rules-m1-f6-003.json",
+  "results/m3_extract/test/rules/rules-m1-f6-004.json",
+  "results/m3_extract/test/rules/rules-m1-f6-005.json",
+  "results/m3_extract/test/rules/rules-m1-f6-006.json",
+  "results/m3_extract/test/rules/rules-m1-f6-007.json",
+  "results/m3_extract/test/rules/rules-m1-f7-000.json",
+  "results/m3_extract/test/rules/rules-m1-f7-001.json",
+  "results/m3_extract/test/rules/rules-m1-f7-002.json",
+  "results/m3_extract/test/rules/rules-m1-f7-003.json",
+  "results/m3_extract/test/rules/rules-m1-f7-004.json",
+  "results/m3_extract/test/rules/rules-m1-f7-005.json",
+  "results/m3_extract/test/rules/rules-m1-f7-006.json",
+  "results/m3_extract/test/rules/rules-m1-f7-007.json",
+  "results/m3_extract/test/rules/rules-m1-g1-000.json",
+  "results/m3_extract/test/rules/rules-m1-g1-001.json",
+  "results/m3_extract/test/rules/rules-m1-g1-002.json",
+  "results/m3_extract/test/rules/rules-m1-g1-003.json",
+  "results/m3_extract/test/rules/rules-m1-g1-004.json",
+  "results/m3_extract/test/rules/rules-m1-g1-005.json",
+  "results/m3_extract/test/rules/rules-m1-g1-006.json",
+  "results/m3_extract/test/rules/rules-m1-g1-007.json",
+  "results/m3_extract/test/rules/rules-m1-g1-008.json",
+  "results/m3_extract/test/rules/rules-m1-g1-009.json",
+  "results/m3_extract/test/rules/rules-m1-g1-010.json",
+  "results/m3_extract/test/rules/rules-m1-g1-011.json",
+  "results/m3_extract/test/rules/rules-m1-g1-012.json",
+  "results/m3_extract/test/rules/rules-m1-g1-013.json",
+  "results/m3_extract/test/rules/rules-m1-g1-014.json",
+  "results/m3_extract/test/rules/rules-m1-g1-015.json",
+  "results/m3_extract/test/rules/rules-m1-g2-000.json",
+  "results/m3_extract/test/rules/rules-m1-g2-001.json",
+  "results/m3_extract/test/rules/rules-m1-g2-002.json",
+  "results/m3_extract/test/rules/rules-m1-g2-003.json",
+  "results/m3_extract/test/rules/rules-m1-g2-004.json",
+  "results/m3_extract/test/rules/rules-m1-g2-005.json",
+  "results/m3_extract/test/rules/rules-m1-g2-006.json",
+  "results/m3_extract/test/rules/rules-m1-g2-007.json",
+  "results/m3_extract/test/rules/rules-m1-g2-008.json",
+  "results/m3_extract/test/rules/rules-m1-g2-009.json",
+  "results/m3_extract/test/rules/rules-m1-g2-010.json",
+  "results/m3_extract/test/rules/rules-m1-g2-011.json",
+  "results/m3_extract/test/rules/rules-m1-g2-012.json",
+  "results/m3_extract/test/rules/rules-m1-g2-013.json",
+  "results/m3_extract/test/rules/rules-m1-g2-014.json",
+  "results/m3_extract/test/rules/rules-m1-g2-015.json",
+  "results/m3_extract/test/rules/rules-m1-g3-000.json",
+  "results/m3_extract/test/rules/rules-m1-g3-001.json",
+  "results/m3_extract/test/rules/rules-m1-g3-002.json",
+  "results/m3_extract/test/rules/rules-m1-g3-003.json",
+  "results/m3_extract/test/rules/rules-m1-g3-004.json",
+  "results/m3_extract/test/rules/rules-m1-g3-005.json",
+  "results/m3_extract/test/rules/rules-m1-g3-006.json",
+  "results/m3_extract/test/rules/rules-m1-g3-007.json",
+  "results/m3_extract/test/rules/rules-m1-g3-008.json",
+  "results/m3_extract/test/rules/rules-m1-g3-009.json",
+  "results/m3_extract/test/rules/rules-m1-g3-010.json",
+  "results/m3_extract/test/rules/rules-m1-g3-011.json",
+  "results/m3_extract/test/rules/rules-m1-g3-012.json",
+  "results/m3_extract/test/rules/rules-m1-g3-013.json",
+  "results/m3_extract/test/rules/rules-m1-g3-014.json",
+  "results/m3_extract/test/rules/rules-m1-g3-015.json",
+  "results/m3_extract/test/rules/rules-m1-g4-000.json",
+  "results/m3_extract/test/rules/rules-m1-g4-001.json",
+  "results/m3_extract/test/rules/rules-m1-g4-002.json",
+  "results/m3_extract/test/rules/rules-m1-g4-003.json",
+  "results/m3_extract/test/rules/rules-m1-g4-004.json",
+  "results/m3_extract/test/rules/rules-m1-g4-005.json",
+  "results/m3_extract/test/rules/rules-m1-g4-006.json",
+  "results/m3_extract/test/rules/rules-m1-g4-007.json",
+  "results/m3_extract/test/rules/rules-m1-g4-008.json",
+  "results/m3_extract/test/rules/rules-m1-g4-009.json",
+  "results/m3_extract/test/rules/rules-m1-g4-010.json",
+  "results/m3_extract/test/rules/rules-m1-g4-011.json",
+  "results/m3_extract/test/rules/rules-m1-g4-012.json",
+  "results/m3_extract/test/rules/rules-m1-g4-013.json",
+  "results/m3_extract/test/rules/rules-m1-g4-014.json",
+  "results/m3_extract/test/rules/rules-m1-g4-015.json",
+  "results/m3_extract/test/rules/rules-m1-h1-000.json",
+  "results/m3_extract/test/rules/rules-m1-h1-001.json",
+  "results/m3_extract/test/rules/rules-m1-h1-002.json",
+  "results/m3_extract/test/rules/rules-m1-h1-003.json",
+  "results/m3_extract/test/rules/rules-m1-h1-004.json",
+  "results/m3_extract/test/rules/rules-m1-h1-005.json",
+  "results/m3_extract/test/rules/rules-m1-h1-006.json",
+  "results/m3_extract/test/rules/rules-m1-h1-007.json",
+  "results/m3_extract/test/rules/rules-m1-h2-000.json",
+  "results/m3_extract/test/rules/rules-m1-h2-001.json",
+  "results/m3_extract/test/rules/rules-m1-h2-002.json",
+  "results/m3_extract/test/rules/rules-m1-h2-003.json",
+  "results/m3_extract/test/rules/rules-m1-h2-004.json",
+  "results/m3_extract/test/rules/rules-m1-h2-005.json",
+  "results/m3_extract/test/rules/rules-m1-h2-006.json",
+  "results/m3_extract/test/rules/rules-m1-h2-007.json",
+  "results/m3_extract/test/rules/rules-m1-h3-000.json",
+  "results/m3_extract/test/rules/rules-m1-h3-001.json",
+  "results/m3_extract/test/rules/rules-m1-h3-002.json",
+  "results/m3_extract/test/rules/rules-m1-h3-003.json",
+  "results/m3_extract/test/rules/rules-m1-h3-004.json",
+  "results/m3_extract/test/rules/rules-m1-h3-005.json",
+  "results/m3_extract/test/rules/rules-m1-h3-006.json",
+  "results/m3_extract/test/rules/rules-m1-h3-007.json",
+  "results/m3_extract/test/rules/rules-m1-i6-000.json",
+  "results/m3_extract/test/rules/rules-m1-i6-001.json",
+  "results/m3_extract/test/rules/rules-m1-i6-002.json",
+  "results/m3_extract/test/rules/rules-m1-i6-003.json",
+  "results/m3_extract/test/rules/rules-m1-i6-004.json",
+  "results/m3_extract/test/rules/rules-m1-i6-005.json",
+  "results/m3_extract/test/rules/rules-m1-i6-006.json",
+  "results/m3_extract/test/rules/rules-m1-i6-007.json",
+  "results/m3_extract/test/rules/rules-m1-i7-000.json",
+  "results/m3_extract/test/rules/rules-m1-i7-001.json",
+  "results/m3_extract/test/rules/rules-m1-i7-002.json",
+  "results/m3_extract/test/rules/rules-m1-i7-003.json",
+  "results/m3_extract/test/rules/rules-m1-i7-004.json",
+  "results/m3_extract/test/rules/rules-m1-i7-005.json",
+  "results/m3_extract/test/rules/rules-m1-i7-006.json",
+  "results/m3_extract/test/rules/rules-m1-i7-007.json",
+  "results/m3_extract/test/rules/rules-m1-i8-000.json",
+  "results/m3_extract/test/rules/rules-m1-i8-001.json",
+  "results/m3_extract/test/rules/rules-m1-i8-002.json",
+  "results/m3_extract/test/rules/rules-m1-i8-003.json",
+  "results/m3_extract/test/rules/rules-m1-i8-004.json",
+  "results/m3_extract/test/rules/rules-m1-i8-005.json",
+  "results/m3_extract/test/rules/rules-m1-i8-006.json",
+  "results/m3_extract/test/rules/rules-m1-i8-007.json",
+  "results/m4_verify/test/e4/injection_log_record.jsonl",
+  "results/m4_verify/test/e4/injection_log_transcript.jsonl",
+  "results/m4_verify/test/e4/clean_flag_rate.csv",
+  "results/m4_verify/test/e4/injection_results.jsonl",
+  "results/m4_verify/test/e4/clean_flagged_fields.jsonl",
+  "results/m4_verify/test/e4/summary.md"
+ ]
+}

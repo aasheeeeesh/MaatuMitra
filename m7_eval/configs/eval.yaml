@@ -47,6 +47,7 @@ inputs:
     m3_llm_subset: results/m3_extract/llm_subset.txt
     m4_e4_dir: results/m4_verify/dev/e4
   test:   # read ONLY by the guarded eval-test path; modules must write their test runs here
+    natural_verifier_summary: results/integration/test_natural_review.json
     gold_dir: data/gold_v2
     gold_transcripts_dir: data/transcripts/gold
     m2_dir: results/m2_asr

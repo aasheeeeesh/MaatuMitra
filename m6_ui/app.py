@@ -363,6 +363,33 @@ def _login_page() -> None:
     html(
         f'<p class="mm-h2">{esc(t("login.title"))}</p><p class="mm-sub">{esc(t("login.hint"))}</p>'
     )
+    directory_path = ROOT / "m5_backend/seed/synthetic_users.json"
+    if directory_path.is_file():
+        import json
+
+        users = json.loads(directory_path.read_text(encoding="utf-8"))["users"]
+        accounts = {u["key"]: u for u in users}
+
+        def select_account():
+            chosen = accounts.get(ss.get("demo_account"))
+            if chosen:
+                ss.login_user = chosen["id"]
+                ss.login_result = None
+
+        st.selectbox(
+            "Class-demo account",
+            ["", *accounts],
+            key="demo_account",
+            format_func=lambda key: (
+                f"{key} — {accounts[key]['role']} ({accounts[key]['facility']})"
+                if key
+                else "Choose an account"
+            ),
+            on_change=select_account,
+        )
+        st.caption(
+            "Choose P1 (physician) to review and save. Enter your supplied local demo password below."
+        )
     with st.form("login_form", border=True):
         st.text_input(t("login.user"), key="login_user")
         st.text_input(t("login.password"), type="password", key="login_password")

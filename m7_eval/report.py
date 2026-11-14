@@ -265,7 +265,11 @@ def _summary_md(split: str, gh: str, tables: dict, notes: list[str], cfg: dict) 
             ["type", "caught at field", "flag rate on error-free fields"],
         )
         s += "\nRecord-level and oracle (upper bound) rows: tables/e4_planted_by_type.csv, labelled.\n\n"
-    s += "## H1 dev preview (pre-registered thresholds; NOT the test result)\n\n"
+    s += (
+        "## H1 development preview (not the test result)\n\n"
+        if split == "dev"
+        else "## H1 frozen test result (pre-registered thresholds)\n\n"
+    )
     s += _md_table(
         [
             {

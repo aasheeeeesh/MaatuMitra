@@ -1,13 +1,13 @@
 import pytest
 
 from integration import heldout
-from m7_eval.guard import TestSplitRefusedError
+from m7_eval.guard import TestSplitRefusedError as FrozenAccessError
 
 
 def test_heldout_runner_requires_explicit_logged_access(monkeypatch):
     monkeypatch.delenv("ALLOW_TEST", raising=False)
     monkeypatch.delenv("PURPOSE", raising=False)
-    with pytest.raises(TestSplitRefusedError):
+    with pytest.raises(FrozenAccessError):
         heldout.main()
 
 
