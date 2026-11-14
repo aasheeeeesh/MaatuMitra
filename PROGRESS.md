@@ -1,5 +1,9 @@
 # PROGRESS
 
+CURRENT NEXT STEP (2026-11-14): user runs outputs/start-maatumitra-db.command in Terminal (sandbox denies PostgreSQL shmget). Then run PostgreSQL security tests and upload-to-database/save integration. Live upload route/UI/model preparation now implemented; one real synthetic DEV inference succeeded. 2,112 held-out clean/noise files rebuilt with original hashes; FFmpeg speed variants still have a platform hash mismatch. Do not change test.lock or claim held-out results.
+
+NEXT STEP (2026-11-14, Codex): finish live audio -> ASR -> extraction -> review -> database integration; reproduce PostgreSQL access tests; regenerate missing locked synthetic test audio; finish audit before guarded held-out evaluation. Native Kannada and clinical reviews are future work. See docs/CLASS_PROJECT_STATUS.md. Current changes are uncommitted.
+
 NEXT STEP (2026-11-12, STOPPED by user): m4 v2 committed d8f22cb. UNCOMMITTED in working tree: m3 record.v2 migration (m3_extract/*, results/m3_extract/*), agent stopped while waiting for its full-suite run - verify (pytest m3_extract, validate record.v2 on dev outputs, no-test-words test, ruff) before committing or discard with git checkout/clean. m2 test-run command (m2-eval-test, dry run only) NOT done (agent stalled, stopped). Then: m7 fix ('file' vs 'file_name') + scorer v2 + E1/E2 refresh + LLM comparison rerun; integration boundary check for v2; C2 final audits; fresh-clone make eval; C3 make eval-test ONCE; C4 report; Phase D. Auto-resume cron deleted.
 
 NOTE: on Windows set `export UV_PROJECT_ENVIRONMENT=$USERPROFILE/.venvs/maatumitra` before `uv run` (path-length limit, D-3). Use `mingw32-make` for make.

@@ -133,6 +133,12 @@ def e1_asr(ctx: Ctx) -> dict:
         meta = g.read_json(run / "run.json") if g.exists(run / "run.json") else {}
         for t in g.iter_jsonl(tp):
             aid, src = t["audio_id"], t["source"]
+            # The current project scope permits synthetic conversations only.
+            # Historic public speech remains in the snapshot for provenance,
+            # but must not enter newly generated evaluation results.
+            if src not in ctx.cfg.get("asr_allowed_sources", ["tts"]):
+                skipped["source_outside_scope"] += 1
+                continue
             if src == "public_real":
                 if fleurs is None:
                     fleurs = {}
@@ -141,7 +147,7 @@ def e1_asr(ctx: Ctx) -> dict:
                         if g.exists(fp):
                             for r in g.iter_jsonl(fp):
                                 if r.get("split") == ctx.split:  # other-split rows dropped
-                                    fleurs[Path(r["file_name"]).stem] = r["transcription"]
+                                    fleurs[r["audio_id"]] = r["transcription"]
                     except TestSplitRefusedError as e:
                         notes.append(f"public_real reference not readable in a DEV run: {e}")
                 ref = fleurs.get(aid)

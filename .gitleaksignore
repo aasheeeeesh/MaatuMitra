@@ -1,0 +1,3 @@
+# False positives: Streamlit widget keys in tests, not credentials.
+e7d9f96af9ce54e073e3ce29df36e7b0dba667f9:m6_ui/tests/test_security.py:generic-api-key:256
+e7d9f96af9ce54e073e3ce29df36e7b0dba667f9:m6_ui/tests/test_security.py:generic-api-key:266

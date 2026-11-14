@@ -1,5 +1,7 @@
 # MaatuMitra
 
+**Current status (2026-11-14):** See [class project status](docs/CLASS_PROJECT_STATUS.md) for verified development results, remaining integration work, and the synthetic-only evaluation scope. Native Kannada and clinical review are future work. The mock UI does not transcribe audio; this project is not ready for clinical use.
+
 A Kannada voice scribe built as a **class sandbox experiment** for an antimicrobial
 resistance (AMR) course. Not a clinical tool. All data is synthetic, TTS-generated or
 public-licensed; no patient data, ever. Kannada content is not native-validated unless

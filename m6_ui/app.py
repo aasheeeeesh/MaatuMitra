@@ -142,10 +142,20 @@ def _work(record_id: str) -> dict | None:
             return None
         d = got.data
         case = _catalogue().case_for(d["record"], d["verdict"])
+        transcript = ss.gate.transcript(record_id)
+        if transcript.ok:
+            case.transcript = transcript.data
+            case.errors = [e for e in case.errors if e != "no_transcript"]
+            if any(
+                transcript.data["text"][e["char_start"] : e["char_end"]] != e["span_text"]
+                for e in data.evidence_items(d["record"])
+            ):
+                case.errors.append("span_mismatch")
         if d.get("read_only"):
             w = _saved_work(d, case)
         else:
             w = _new_work(d["record"], d["verdict"], d["verdict_id"], case)
+        w["audio_bytes"] = ss.gate.record_audio(record_id)
     else:
         case = _catalogue().case(record_id)
         if _is_saved(record_id):  # saved is final: show what the "server" stored, never verify
@@ -409,6 +419,13 @@ def _live_record_picker() -> None:
     else:
         for p in got.data:
             html(f'<p class="mm-card">{esc(p.get("name_synthetic", ""))}</p>')
+        names = {p["id"]: p.get("name_synthetic", p["id"]) for p in got.data}
+        st.selectbox(
+            "Synthetic patient for this recording",
+            list(names),
+            format_func=lambda pid: names[pid],
+            key="upload_patient",
+        )
     st.text_input(t("record.live_id_label"), key="live_record_id")
 
 
@@ -434,6 +451,27 @@ def _page_record() -> None:
         st.audio(raw)
     if ss.gate.live:
         _live_record_picker()
+        synthetic = st.checkbox(
+            "I confirm this is synthetic audio with no real patient information.",
+            key="confirm_synthetic_audio",
+        )
+        if st.button(
+            "Transcribe audio and create draft",
+            key="transcribe_audio",
+            disabled=got is None
+            or not synthetic
+            or not ss.get("upload_patient")
+            or _role() not in ("asha", "nurse", "physician"),
+        ):
+            with st.spinner("Transcribing Kannada and checking the draft…"):
+                uploaded = ss.gate.transcribe_audio(got.getvalue(), ss.upload_patient)
+            if uploaded.ok:
+                ss.record_id = uploaded.data["record_id"]
+                ss.page = "review"
+                st.rerun()
+            else:
+                _refusal_box(uploaded.result)
+        st.caption("Live transcription accepts PCM WAV, 8–48 kHz, at most two minutes.")
     else:
         _banner("mock", t("record.mock_note"))
         ids = _catalogue().record_ids(_role())
@@ -645,7 +683,8 @@ def _edit_form(rec: dict, row: review.Row) -> None:
 
 def _player(row: review.Row) -> None:
     ev = row.evidence or {}
-    src = audio.fixture_bytes() if MODE != "live" else ss.get("audio_bytes")
+    w = _work(ss.record_id) or {}
+    src = audio.fixture_bytes() if MODE != "live" else w.get("audio_bytes")
     clip = audio.cut_wav(src, ev.get("audio_start"), ev.get("audio_end")) if src else None
     if clip is None:
         _banner("mock", t("play.no_timing"))
@@ -771,6 +810,8 @@ def _page_review() -> None:
     html(
         f'<p class="mm-h2">{esc(t("review.transcript"))}</p><p class="mm-sub">{esc(t("review.legend"))}</p>'
     )
+    if MODE == "live" and w.get("audio_bytes"):
+        st.audio(w["audio_bytes"], format="audio/wav")
     if case.transcript is not None:
         spans = highlight.spans_for_record(rec, w["verdict"])
         html(highlight.render_transcript(case.transcript["text"], spans))
@@ -819,6 +860,29 @@ def _page_review() -> None:
 
 def _page_help() -> None:
     html(f'<p class="mm-h2">{esc(t("help.title"))}</p>')
+    if ss.gate.live:
+        st.caption(
+            "Kannada and clinical review are future work. Normal mode serves only reviewed cards."
+        )
+        question = st.text_input("Question in Kannada or English", key="live_helper_question")
+        demo = st.checkbox(
+            "Class demo: allow clearly labelled unreviewed draft cards", key="helper_demo"
+        )
+        if st.button("Find a counselling card", key="helper_ask", disabled=not question.strip()):
+            answer = ss.gate.ask_helper(question, demo)
+            if not answer.ok:
+                _refusal_box(answer.result)
+            else:
+                result = answer.data
+                if result["abstain"]:
+                    st.warning(result["kn_text"] + " / " + result["en_text"])
+                else:
+                    st.warning(result["label"])
+                    st.write(result["kn_text"])
+                    st.write(result["en_text"])
+                    st.caption("Card: " + result["card_id"])
+                    st.link_button("Card source", result["source_url"])
+        return
     _banner("mock", t("help.placeholder"))
     with st.container(horizontal=True):
         st.audio_input(t("help.voice_label"), key="help_voice")

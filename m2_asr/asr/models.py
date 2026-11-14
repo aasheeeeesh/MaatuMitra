@@ -107,11 +107,11 @@ def hardware_string(compute_type: str, threads: int) -> str:
     return f"{cpu_name()}, {os.cpu_count()} logical CPUs, {threads} threads used, CPU only (GPU NOT used), {compute_type}"
 
 
-def free_gb(path: str = "C:/") -> float:
-    return shutil.disk_usage(path).free / 1e9
+def free_gb(path: str | None = None) -> float:
+    return shutil.disk_usage(path or Path.cwd()).free / 1e9
 
 
-def require_free(extra_gb: float, path: str = "C:/") -> None:
+def require_free(extra_gb: float, path: str | None = None) -> None:
     """Refuse a download that would leave less than MIN_FREE_GB free."""
     f = free_gb(path)
     if f - extra_gb < MIN_FREE_GB:

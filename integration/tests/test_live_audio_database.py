@@ -1,0 +1,117 @@
+"""Actual local ASR + PostgreSQL workflow; simulated approval is a software test only."""
+
+import importlib.util
+import json
+from pathlib import Path
+
+import pytest
+from fastapi.testclient import TestClient
+
+from integration.live_app import attach_audio_pipeline, speech_adapter
+from integration.pipeline import write_json
+from integration.verifier_adapter import verify_record
+from m5_backend.app.auth import issue_token
+from m5_backend.app.config import load_settings, read_env_file
+from m5_backend.app.main import create_app
+from m5_backend.scripts.dbtool import prepare_test_database, probe
+
+ROOT = Path(__file__).resolve().parents[2]
+pytestmark = [pytest.mark.needs_db, pytest.mark.needs_model]
+
+
+def test_real_audio_to_draft_review_and_database_save(tmp_path):
+    settings = load_settings()
+    ready, reason = probe(settings)
+    if not ready:
+        pytest.skip(reason)
+    model_dir = read_env_file().get("MAATUMITRA_ASR_MODEL_DIR", "")
+    if not (Path(model_dir) / "model.bin").is_file() or not importlib.util.find_spec(
+        "faster_whisper"
+    ):
+        pytest.skip("local Kannada model/ASR extra unavailable")
+    wav = ROOT / "data/audio/tts/dev/mms_kan_base/clean/m1-i4-003.wav"
+    if not wav.is_file():
+        pytest.skip("synthetic DEV smoke WAV unavailable")
+    env = prepare_test_database(settings, "maatumitra_audio_test", tmp_path / "audio")
+    app = create_app(env.settings, env.api_db, env.directory, env.audio_dir, verifier=verify_record)
+    attach_audio_pipeline(app, env.settings, speech_adapter)
+    raw = wav.read_bytes()
+    with TestClient(app) as client:
+
+        def headers(key):
+            return {
+                "Authorization": "Bearer " + issue_token(env.settings, env.directory.by_key(key))
+            }
+
+        patients = client.get("/patients", headers=headers("P1")).json()
+        patient = patients[0]["id"]
+        path = f"/pipeline/audio?patient_id={patient}&synthetic=true"
+        assert client.post(path, content=raw).status_code == 401
+        assert client.post(path, content=raw, headers=headers("R1")).status_code == 403
+        assert client.post(path, content=raw, headers=headers("Ph1")).status_code == 403
+        assert client.post(path, content=raw, headers=headers("P3")).status_code == 404
+        uploaded = client.post(path, content=raw, headers=headers("P1"))
+        assert uploaded.status_code == 201, uploaded.text
+        out = uploaded.json()
+        assert out["requires_human_review"] and out["status"] == "draft"
+        assert out["transcript"]["model"]["name"] == "whisper-small-vaani-kannada"
+        rid = out["record_id"]
+        stored = client.get(f"/records/{rid}", headers=headers("P1")).json()
+        assert stored["status"] == "draft" and stored["approved_by"] is None
+        transcript = client.get(f"/records/{rid}/transcript", headers=headers("P1"))
+        assert transcript.status_code == 200 and transcript.json() == out["transcript"]
+        audio = client.get(f"/encounters/{out['encounter_id']}/audio", headers=headers("P1"))
+        assert audio.status_code == 200 and audio.content == raw
+        assert client.get(f"/records/{rid}/transcript", headers=headers("P3")).status_code == 404
+        assert (
+            client.get(
+                f"/encounters/{out['encounter_id']}/audio", headers=headers("P3")
+            ).status_code
+            == 404
+        )
+        verdict = out["verdict"]
+        body = {"verdict_id": verdict["verdict_id"], "resolutions": []}
+        assert (
+            client.post(f"/records/{rid}/save", headers=headers("N1"), json=body).status_code == 403
+        )
+        flags = sorted(
+            {
+                (c["check_id"], c["field_path"])
+                for c in verdict["verdict"]["checks"]
+                if c["status"] == "flag"
+            }
+        )
+        if flags:
+            assert (
+                client.post(f"/records/{rid}/save", headers=headers("P1"), json=body).status_code
+                == 409
+            )
+        # Simulate explicit per-field physician confirmations to test the server gate.
+        # This does not represent a human/clinical review of the transcript.
+        body["resolutions"] = [
+            {"check_id": c, "field_path": p, "action": "confirmed"} for c, p in flags
+        ]
+        saved = client.post(f"/records/{rid}/save", headers=headers("P1"), json=body)
+        assert saved.status_code == 200 and saved.json()["status"] == "saved", saved.text
+        stored = client.get(f"/records/{rid}", headers=headers("P1")).json()
+        assert stored["approved_by"] == str(env.directory.by_key("P1").id)
+        summary = {
+            "source": wav.relative_to(ROOT).as_posix(),
+            "actual_asr": True,
+            "model": out["transcript"]["model"],
+            "latency_ms": out["transcript"]["latency_ms"],
+            "draft_before_approval": True,
+            "n_flags": len(flags),
+            "saved_after_simulated_explicit_review": True,
+            "unauthenticated_upload_denied": True,
+            "unauthorized_role_upload_denied": True,
+            "other_facility_audio_and_transcript_denied": True,
+            "label": "automated software workflow test; no human/clinical validation",
+        }
+        print(json.dumps(summary))
+        write_json(summary, tmp_path / "live_audio_summary.json")
+        # Optional explicit artifact destination; ordinary tests do not touch tracked outputs.
+        import os
+
+        if os.environ.get("LIVE_AUDIO_REPORT"):
+            write_json(summary, Path(os.environ["LIVE_AUDIO_REPORT"]))

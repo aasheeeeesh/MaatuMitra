@@ -357,7 +357,7 @@ def item_counts(results: list[FieldResult]) -> dict[str, tuple[int, int, int]]:
     Duplicates and an empty follow-up (gold None, pred None) are neither."""
     c: dict[str, list[int]] = {k: [0, 0, 0] for k in ITEM_KINDS}
     for r in results:
-        if r.field != ITEM_FIELD[r.kind] or r.kind not in c or r.detail == "duplicate":
+        if r.kind not in c or r.field != ITEM_FIELD[r.kind] or r.detail == "duplicate":
             continue
         if r.code in FN_CODES:
             c[r.kind][2] += 1

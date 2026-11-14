@@ -146,6 +146,14 @@ def test_v2_perfect_and_field_count():
     assert scoring.measurable_v2(rec2(), GOLD2) is True
 
 
+def test_v2_record_fields_do_not_break_item_aggregation():
+    results = scoring.score_record(rec2(), GOLD2)
+    assert any(result.kind == "record" for result in results)
+    counts = scoring.item_counts(results)
+    assert counts["medication"] == (1, 0, 0)
+    assert scoring.summarise([("family", results)], v2=True, seed=1)["n_records"] == 1
+
+
 def test_v2_route_strength_paediatric_status():
     r = rec2()
     m = r["medications"][0]

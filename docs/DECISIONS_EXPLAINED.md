@@ -2772,3 +2772,25 @@ human validation.
 ## BEST NEXT 5 ACTIONS FOR THE HUMAN
 
 (placeholder: filled at the end)
+
+### 2026-11-14 — Resume integration on macOS (Codex)
+
+- The user deferred native Kannada review to future work; all language and counselling content remains unvalidated and draft.
+- Restricted the refreshed ASR development evaluation to synthetic TTS. Historical public-speech assets/results were preserved as provenance, not included in the refreshed ASR metrics.
+- Validated the existing unfinished m3 record.v2 outputs, fixed an m7 v2 aggregation crash, updated mock and boundary checks for the new format, and regenerated the development evaluation. The existing pretrained ASR outputs were reused; inference was not rerun.
+- Development metrics reveal substantial missed transcript errors. UI mock mode does not transcribe audio. Database, live integration, test evaluation, native language and clinical reviews remain unverified.
+- Test lock integrity check completed with warnings about missing generated audio variants; those variants must be regenerated and match their locked hashes before evaluation.
+
+### 2026-11-14 — Continue runtime and live audio integration (Codex)
+
+- Built official PostgreSQL 16.16 from source after checking its published SHA-256. This local installation needs no Docker. macOS Codex sandbox rejects `shmget` when initdb starts; prepared a Terminal launcher for the user. No working database or fresh security result is claimed.
+- Installed locked ASR/TTS dependencies and downloaded pinned Kannada safetensors; converted to CTranslate2 CPU int8. Actual inference on a synthetic DEV WAV completed in about 19 seconds (single smoke run, not a benchmark).
+- Added authenticated audio upload orchestration in integration/live_app.py, wired live UI upload and actual transcript/audio retrieval, and added integration/launch.py. The existing forced-RLS API performs all database operations as the caller. No automatic approval was added. Full database flow is pending.
+- Rebuilt and hash-verified 2,112 held-out clean/noise audio files without model evaluation or reading their gold labels. An FFmpeg speed variant hash differs on this platform (8.1.2 vs original N-124279-g0f6ba39122). Kept original test lock unchanged and failed rather than accepting different audio. Held-out scoring remains pending.
+- Tests: upload/UI selection 178 passed, 3 live-service skips; audio/ASR/upload selection 30 passed; lint passed. These are not PostgreSQL RLS or clinical validation.
+
+### 2026-11-14 — Database verification and submission test protocol
+
+PostgreSQL is now running after the user launched it in Terminal. Fixed test-database settings so live transcript paths/verifier configuration cannot leak into fixtures. Backend tests: 180 passed. Existing integration: 11 passed. Actual uploaded synthetic audio passed the local-model-to-PostgreSQL test, including draft state, explicit simulated confirmations, saved approver, role restrictions and protected transcript/audio. Fresh E5: 1,757 cases, 0 unauthorized successes / 1,642 denied cases, 0 unexpected denials, 0 integrity failures. Automated confirmations are software tests, not clinical reviews.
+
+Full pre-release suite: 1,486 passed, 4 skipped before installing the optional transliteration dependency and starting the live UI. Audit found Tornado CVE-2026-126347; upgraded lockfile from 6.6 to 6.6.1. Gitleaks history scan initially flagged two Streamlit widget identifiers in old tests; documented their two exact fingerprints in .gitleaksignore; the repeated full-history scan reported no leaks. Frozen test protocol is in docs/HELDOUT_PROTOCOL.md; preregistered hypothesis thresholds are unchanged. Helper test contamination is explicitly disclosed. Kannada and clinician review remain future work at the user's request.

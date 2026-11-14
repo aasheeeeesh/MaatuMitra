@@ -233,6 +233,13 @@ def build(
 
 def materialise_row(root: Path, row: dict, dst: Path) -> str:
     """Re-create the WAV of one index row at `dst` and verify its sha256. Raises on mismatch."""
+    if dst.exists():
+        got = _sha_file(dst)
+        if got != row["sha256"]:
+            raise ValueError(
+                f"sha256 mismatch for existing {row['audio_id']}: {got} != {row['sha256']}"
+            )
+        return got
     variant = next(v for v in VARIANTS if v.name == row["variant"])
     it = Item(row["conv_id"], row["split"], row["voice"], variant)
     if row["storage"] == "stored" or row["variant"] == "clean":

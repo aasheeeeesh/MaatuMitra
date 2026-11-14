@@ -121,28 +121,34 @@ def b_m2_to_m3() -> Check:
 
     d = REPO / "results" / "m2_asr" / "dev" / "faster-whisper-small"
     ctx = {"patient_ref": "pt-integration", "encounter_type": "asha_household_visit"}
-    for p in sorted(d.glob("*.json"))[:20]:
+    checked = 0
+    for p in sorted(d.glob("*.json")):
         tr = _load(p)
+        if tr.get("source") != "tts":
+            continue
         try:
             rec, _ = extract(tr, ctx)
-            errs = validate_doc("record", rec, transcript_text=tr["text"])
+            errs = validate_doc(rec["schema_version"], rec, transcript_text=tr["text"])
         except ValueError as exc:  # m3 refuses bad text on purpose (fail closed)
             errs = []
             c.note = f"some refused cleanly: {type(exc).__name__}"
         except Exception as exc:
             errs = [f"crash {type(exc).__name__}: {exc}"]
         c.add(_rel(p), errs)
+        checked += 1
+        if checked == 20:
+            break
     return c
 
 
 def b_m3_records(test: set[str]) -> list[Check]:
-    r = Check("m3 rules records (with spans vs transcript)", "m3 -> m4", "record.v1")
+    r = Check("m3 rules records (with spans vs transcript)", "m3 -> m4", "record.v2")
     m = Check(
         "m3 records through the m4 adapter: no input-contract flag", "m3 -> m4", "(behaviour)"
     )
     from integration.verifier_adapter import find_transcript, verify_record
 
-    files = sorted((REPO / "results" / "m3_extract" / "rules").glob("rules-m1-*.json"))
+    files = sorted((REPO / "results" / "m3_extract" / "rules_v2").glob("rules-m1-*.json"))
     files = [p for p in files if p.stem.removeprefix("rules-") not in test][:CAP]
     for p in files:
         rec = _load(p)
@@ -150,7 +156,7 @@ def b_m3_records(test: set[str]) -> list[Check]:
         if tr is None:
             r.add(_rel(p), ["no transcript for source_transcript_id"])
             continue
-        r.add(_rel(p), validate_doc("record", rec, transcript_text=tr["text"], reject_bidi=True))
+        r.add(_rel(p), validate_doc("record.v2", rec, transcript_text=tr["text"], reject_bidi=True))
         v = verify_record(rec)
         bad = [
             f"{c_['check_id']} {c_['reason'][:120]}"
