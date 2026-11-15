@@ -72,7 +72,7 @@ All paths in this section are relative to the source package's repository root. 
 | 4 | `integration/live_app.py`, `m2_asr/asr/whisper_ct2.py`, `alignment.py` | Input checks, model settings, reject-only guard, exact offsets and null timing | Explain why accepted audio is not trimmed and unmatched words stay unknown |
 | 5 | `m6_ui/app.py`, `m6_ui/review.py`, `m6_ui/gate.py` | Review state, edits/reverification, physician resolution and role UI | Demonstrate unresolved save, immutable saved state and unauthorized access |
 | 6 | `m3_extract/rules.py`, `evidence.py`, `m4_verify/checks.py`, `integration/verifier_adapter.py` | Deterministic extraction; grounding vs spoken truth; C1–C8; human control | Trace a dose or negation error through evidence and a check |
-| 7 | `m5_backend/app/main.py`, `m5_backend/migrations/020_rls.sql`, `integration/tests/test_live_audio_database.py` | Runtime DB role, forced RLS, stored verdict, audit trail and test limits | Show which server check refuses another facility, then explain simulated approval |
+| 7 | `m5_backend/app/main.py`, `m5_backend/sql/020_rls.sql`, `integration/tests/test_live_audio_database.py` | Runtime DB role, forced RLS, stored verdict, audit trail and test limits | Show which server check refuses another facility, then explain simulated approval |
 
 Everyone should also understand the common sequence:
 
