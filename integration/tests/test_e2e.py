@@ -1,7 +1,7 @@
 """End to end on 10 DEV conversations through the real m5 HTTP API with m4 wired in.
 
 Skips cleanly when PostgreSQL is not reachable (needs_db). Starts the API itself on 127.0.0.1
-(port INTEGRATION_API_PORT, default 8000) and stops it afterwards.
+(port INTEGRATION_API_PORT, default 18081) and stops it afterwards.
 """
 
 from __future__ import annotations
@@ -23,7 +23,7 @@ def res(tmp_path_factory):
         pytest.skip(
             f"needs_db: PostgreSQL 16 not reachable ({why}). Start: bash m5_backend/scripts/db_up.sh"
         )
-    out = e2e.run_all(10, int(os.environ.get("INTEGRATION_API_PORT", e2e.PORT)))
+    out = e2e.run_all(10, int(os.environ.get("INTEGRATION_API_PORT", "18081")))
     # Tests never touch tracked files: the report goes to a temp dir. Refresh the committed
     # report on purpose with `uv run python -m integration.e2e`.
     (tmp_path_factory.mktemp("e2e_report") / "e2e_dev.md").write_text(

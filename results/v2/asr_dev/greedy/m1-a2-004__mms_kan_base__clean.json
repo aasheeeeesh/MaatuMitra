@@ -1,0 +1,104 @@
+{
+ "schema_version": "transcript.v1",
+ "audio_id": "m1-a2-004__mms_kan_base__clean",
+ "source": "tts",
+ "model": {
+  "name": "whisper-small-vaani-kannada",
+  "revision": "65a803da247c0727bbd254b3c421046a60dd140b+ct2-int8"
+ },
+ "text": "ಮಗುವಿಗೆ ಕೆಮ್ಮುಗಿದೆಯಾ ಎಷ್ಟು ದಿನದಿಲ್ಲಾ ಹೌದು ಕೆಮ್ಮು ಐದು ದಿನದಿಂದ ಇದೆ ಜ್ವರ ಇದೆ",
+ "words": [
+  {
+   "w": "ಮಗುವಿಗೆ",
+   "char_start": 0,
+   "char_end": 7,
+   "start": 0.0,
+   "end": 1.12,
+   "conf": 0.9957952499389648
+  },
+  {
+   "w": "ಕೆಮ್ಮುಗಿದೆಯಾ",
+   "char_start": 8,
+   "char_end": 20,
+   "start": 1.12,
+   "end": 2.24,
+   "conf": 0.9760032011115033
+  },
+  {
+   "w": "ಎಷ್ಟು",
+   "char_start": 21,
+   "char_end": 26,
+   "start": 2.24,
+   "end": 3.06,
+   "conf": 0.9780974719259474
+  },
+  {
+   "w": "ದಿನದಿಲ್ಲಾ",
+   "char_start": 27,
+   "char_end": 36,
+   "start": 3.06,
+   "end": 3.76,
+   "conf": 0.9302044440718258
+  },
+  {
+   "w": "ಹೌದು",
+   "char_start": 37,
+   "char_end": 41,
+   "start": 3.76,
+   "end": 5.48,
+   "conf": 0.986477717757225
+  },
+  {
+   "w": "ಕೆಮ್ಮು",
+   "char_start": 42,
+   "char_end": 48,
+   "start": 5.48,
+   "end": 6.04,
+   "conf": 0.9981227083639665
+  },
+  {
+   "w": "ಐದು",
+   "char_start": 49,
+   "char_end": 52,
+   "start": 6.04,
+   "end": 6.56,
+   "conf": 0.9926327069600424
+  },
+  {
+   "w": "ದಿನದಿಂದ",
+   "char_start": 53,
+   "char_end": 60,
+   "start": 6.56,
+   "end": 7.16,
+   "conf": 0.9966275564261845
+  },
+  {
+   "w": "ಇದೆ",
+   "char_start": 61,
+   "char_end": 64,
+   "start": 7.16,
+   "end": 7.72,
+   "conf": 0.952344278494517
+  },
+  {
+   "w": "ಜ್ವರ",
+   "char_start": 65,
+   "char_end": 69,
+   "start": 7.72,
+   "end": 8.5,
+   "conf": 0.9948371648788452
+  },
+  {
+   "w": "ಇದೆ",
+   "char_start": 70,
+   "char_end": 73,
+   "start": 8.5,
+   "end": 8.96,
+   "conf": 0.9803102016448975
+  }
+ ],
+ "latency_ms": 7407.4,
+ "audio_duration_s": 9.3,
+ "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+ "created_at": "2026-11-15T11:19:17Z"
+}

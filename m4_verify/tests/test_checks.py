@@ -243,6 +243,13 @@ def test_c7_low_confidence_critical_token_flags():
     assert flags(v, "C7") == []
 
 
+def test_c7_partial_critical_confidence_does_not_pass_unknown_as_high_confidence():
+    v = run(T_AMOX, record(T_AMOX, meds=[amox()]), conf={"500": None})
+    results = [c for c in v["checks"] if c["check_id"] == "C7"]
+    assert any(c["status"] == "n/a" and "missing" in c["reason"] for c in results)
+    assert not any(c["status"] == "pass" for c in results)
+
+
 def test_c7_two_transcripts_disagree():
     second = transcript(["ಅಮಾಕ್ಸಿಸಿಲಿನ್ 50 mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ."], audio_id="t2")
     v = run(T_AMOX, record(T_AMOX, meds=[amox()]), second=second)

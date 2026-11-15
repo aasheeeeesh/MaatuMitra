@@ -1,0 +1,35 @@
+{
+ "scope": "post-publication audit of already exposed corpus; no fresh held-out claim",
+ "n_conversations": 592,
+ "invalid_gold_v2": [],
+ "conversation_id_overlap": [],
+ "template_family_overlap": [],
+ "normalised_exact_text_overlap": [],
+ "test_turn_frames": {
+  "unseen": 57,
+  "slot_only": 11,
+  "seen": 15
+ },
+ "test_lock_errors": [],
+ "missing_locked_audio": 520,
+ "counts": {
+  "dev": {
+   "conversations": 328,
+   "families": 12,
+   "with_negation": 173,
+   "code_switched": 169
+  },
+  "test": {
+   "conversations": 264,
+   "families": 10,
+   "with_negation": 155,
+   "code_switched": 180
+  }
+ },
+ "limits": [
+  "synthetic references lack native/clinical validation",
+  "one TTS speaker; pitch shifts are not independent speakers",
+  "family separation does not imply all sentence frames are new",
+  "same AI-assisted process authored gold and code"
+ ]
+}

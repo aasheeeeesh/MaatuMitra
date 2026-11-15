@@ -239,5 +239,15 @@
   "v2val.food.empty_stomach": "on an empty stomach",
   "review.saved_readonly": "Saved, read-only. This record is already saved. You can look at it but not change it.",
   "review.resolutions_title": "Answers the doctor gave when saving",
-  "review.no_stored_verdict": "No checker result is stored for this record."
+  "review.no_stored_verdict": "No checker result is stored for this record.",
+  "role.researcher": "Researcher",
+  "workspace.research.title": "Consented research export",
+  "workspace.research.note": "Synthetic, consented rows with direct identifiers removed. Pseudonymous data are not proven anonymous.",
+  "workspace.research.empty": "No consented rows are available.",
+  "workspace.pharm.title": "Medication orders for the active patient",
+  "workspace.pharm.note": "Enter the patient ID supplied with the medication order. Only ready orders at your facility are shown. Physical patient presence is not verified by this demo.",
+  "workspace.pharm.patient": "Patient ID",
+  "workspace.pharm.activate": "Open current patient orders",
+  "workspace.pharm.empty": "No ready orders for the active patient.",
+  "review.listen_attestation": "I listened to the source audio and checked the clinical fields. I will not confirm an incorrect draft."
 }

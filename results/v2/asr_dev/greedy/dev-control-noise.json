@@ -1,0 +1,320 @@
+{
+ "schema_version": "transcript.v1",
+ "audio_id": "dev-control-noise",
+ "source": "tts",
+ "model": {
+  "name": "whisper-small-vaani-kannada",
+  "revision": "65a803da247c0727bbd254b3c421046a60dd140b+ct2-int8"
+ },
+ "text": "ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ �",
+ "words": [
+  {
+   "w": "ಹಾಂ",
+   "char_start": 0,
+   "char_end": 3,
+   "start": 1.52,
+   "end": 1.62,
+   "conf": 0.8236166338125864
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 4,
+   "char_end": 7,
+   "start": 1.62,
+   "end": 1.62,
+   "conf": 0.8956477840741476
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 8,
+   "char_end": 11,
+   "start": 1.62,
+   "end": 1.62,
+   "conf": 0.907344768444697
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 12,
+   "char_end": 15,
+   "start": 1.62,
+   "end": 1.62,
+   "conf": 0.9325950543085734
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 16,
+   "char_end": 19,
+   "start": 1.62,
+   "end": 1.62,
+   "conf": 0.9241839448610941
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 20,
+   "char_end": 23,
+   "start": 1.62,
+   "end": 1.62,
+   "conf": 0.9345886607964834
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 24,
+   "char_end": 27,
+   "start": 1.62,
+   "end": 1.62,
+   "conf": 0.9550989667574564
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 28,
+   "char_end": 31,
+   "start": 1.62,
+   "end": 1.62,
+   "conf": 0.9456356167793274
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 32,
+   "char_end": 35,
+   "start": 1.62,
+   "end": 1.62,
+   "conf": 0.9582936763763428
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 36,
+   "char_end": 39,
+   "start": 1.62,
+   "end": 1.62,
+   "conf": 0.9555682341257731
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 40,
+   "char_end": 43,
+   "start": 1.62,
+   "end": 1.62,
+   "conf": 0.9654329518477122
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 44,
+   "char_end": 47,
+   "start": 1.62,
+   "end": 1.62,
+   "conf": 0.9640555580457052
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 48,
+   "char_end": 51,
+   "start": 1.62,
+   "end": 1.62,
+   "conf": 0.963005006313324
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 52,
+   "char_end": 55,
+   "start": 1.62,
+   "end": 1.62,
+   "conf": 0.971964438756307
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 56,
+   "char_end": 59,
+   "start": 1.62,
+   "end": 1.62,
+   "conf": 0.9693599243958791
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 60,
+   "char_end": 63,
+   "start": 1.62,
+   "end": 1.62,
+   "conf": 0.967705637216568
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 64,
+   "char_end": 67,
+   "start": 1.62,
+   "end": 1.62,
+   "conf": 0.9618989725907644
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 68,
+   "char_end": 71,
+   "start": 1.62,
+   "end": 1.62,
+   "conf": 0.9695691764354706
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 72,
+   "char_end": 75,
+   "start": 1.62,
+   "end": 1.62,
+   "conf": 0.9595219492912292
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 76,
+   "char_end": 79,
+   "start": 1.62,
+   "end": 1.62,
+   "conf": 0.9713952044645945
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 80,
+   "char_end": 83,
+   "start": 1.62,
+   "end": 1.62,
+   "conf": 0.9779573182264963
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 84,
+   "char_end": 87,
+   "start": 1.62,
+   "end": 1.62,
+   "conf": 0.9746728440125784
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 88,
+   "char_end": 91,
+   "start": 1.62,
+   "end": 1.62,
+   "conf": 0.9811263481775919
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 92,
+   "char_end": 95,
+   "start": 1.62,
+   "end": 1.62,
+   "conf": 0.9780027866363525
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 96,
+   "char_end": 99,
+   "start": 1.62,
+   "end": 1.64,
+   "conf": 0.9781825641791025
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 100,
+   "char_end": 103,
+   "start": 1.64,
+   "end": 1.64,
+   "conf": 0.9810858964920044
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 104,
+   "char_end": 107,
+   "start": 1.64,
+   "end": 1.64,
+   "conf": 0.9798418382803599
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 108,
+   "char_end": 111,
+   "start": 1.64,
+   "end": 1.66,
+   "conf": 0.9860830108324686
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 112,
+   "char_end": 115,
+   "start": 1.66,
+   "end": 1.66,
+   "conf": 0.9850684503714243
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 116,
+   "char_end": 119,
+   "start": 1.66,
+   "end": 1.66,
+   "conf": 0.9857157170772552
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 120,
+   "char_end": 123,
+   "start": 1.66,
+   "end": 1.66,
+   "conf": 0.9834995965162913
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 124,
+   "char_end": 127,
+   "start": 1.66,
+   "end": 1.66,
+   "conf": 0.9875166118144989
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 128,
+   "char_end": 131,
+   "start": 1.66,
+   "end": 1.66,
+   "conf": 0.9883712530136108
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 132,
+   "char_end": 135,
+   "start": 1.66,
+   "end": 1.88,
+   "conf": 0.990325262149175
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 136,
+   "char_end": 139,
+   "start": 1.88,
+   "end": 1.96,
+   "conf": 0.9880251884460449
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 140,
+   "char_end": 143,
+   "start": 1.96,
+   "end": 1.96,
+   "conf": 0.9901612798372904
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 144,
+   "char_end": 147,
+   "start": 1.96,
+   "end": 1.96,
+   "conf": 0.9898337225119272
+  },
+  {
+   "w": "�",
+   "char_start": 148,
+   "char_end": 149,
+   "start": 1.96,
+   "end": 1.98,
+   "conf": 0.9876195192337036
+  }
+ ],
+ "latency_ms": 15837.3,
+ "audio_duration_s": 2.0,
+ "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+ "created_at": "2026-11-15T11:23:06Z"
+}

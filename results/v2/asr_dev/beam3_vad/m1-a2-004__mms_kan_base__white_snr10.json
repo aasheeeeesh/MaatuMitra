@@ -1,0 +1,104 @@
+{
+ "schema_version": "transcript.v1",
+ "audio_id": "m1-a2-004__mms_kan_base__white_snr10",
+ "source": "tts",
+ "model": {
+  "name": "whisper-small-vaani-kannada",
+  "revision": "65a803da247c0727bbd254b3c421046a60dd140b+ct2-int8"
+ },
+ "text": "ಮಗುವಿಗೆ ಕೆಮ್ಮುಗಿದೆಯಾ ಎಷ್ಟು ದಿನದಿಲ್ಲ ಹೌದು ಕೆಮ್ಮು ಐದು ದಿನದಿಂದ ಇದೆ ಜ್ವರ ಇದೆ",
+ "words": [
+  {
+   "w": "ಮಗುವಿಗೆ",
+   "char_start": 0,
+   "char_end": 7,
+   "start": 0.11,
+   "end": 1.13,
+   "conf": 0.9989767074584961
+  },
+  {
+   "w": "ಕೆಮ್ಮುಗಿದೆಯಾ",
+   "char_start": 8,
+   "char_end": 20,
+   "start": 1.13,
+   "end": 2.27,
+   "conf": 0.9934671080630758
+  },
+  {
+   "w": "ಎಷ್ಟು",
+   "char_start": 21,
+   "char_end": 26,
+   "start": 2.27,
+   "end": 3.05,
+   "conf": 0.9956173963016934
+  },
+  {
+   "w": "ದಿನದಿಲ್ಲ",
+   "char_start": 27,
+   "char_end": 35,
+   "start": 3.05,
+   "end": 3.69,
+   "conf": 0.9796578288078308
+  },
+  {
+   "w": "ಹೌದು",
+   "char_start": 36,
+   "char_end": 40,
+   "start": 3.69,
+   "end": 5.49,
+   "conf": 0.9432762786746025
+  },
+  {
+   "w": "ಕೆಮ್ಮು",
+   "char_start": 41,
+   "char_end": 47,
+   "start": 5.49,
+   "end": 6.05,
+   "conf": 0.9994175379926508
+  },
+  {
+   "w": "ಐದು",
+   "char_start": 48,
+   "char_end": 51,
+   "start": 6.05,
+   "end": 6.55,
+   "conf": 0.9986462891101837
+  },
+  {
+   "w": "ದಿನದಿಂದ",
+   "char_start": 52,
+   "char_end": 59,
+   "start": 6.55,
+   "end": 7.17,
+   "conf": 0.9986886169229235
+  },
+  {
+   "w": "ಇದೆ",
+   "char_start": 60,
+   "char_end": 63,
+   "start": 7.17,
+   "end": 8.01,
+   "conf": 0.9802158971627554
+  },
+  {
+   "w": "ಜ್ವರ",
+   "char_start": 64,
+   "char_end": 68,
+   "start": 8.01,
+   "end": 8.49,
+   "conf": 0.9772209865706307
+  },
+  {
+   "w": "ಇದೆ",
+   "char_start": 69,
+   "char_end": 72,
+   "start": 8.49,
+   "end": 8.97,
+   "conf": 0.9977624913056692
+  }
+ ],
+ "latency_ms": 5943.2,
+ "audio_duration_s": 9.3,
+ "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+ "created_at": "2026-11-15T11:38:08Z"
+}

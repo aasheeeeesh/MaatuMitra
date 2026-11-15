@@ -1,0 +1,192 @@
+{
+ "schema_version": "transcript.v1",
+ "audio_id": "m1-e5-008__mms_kan_base__clean",
+ "source": "tts",
+ "model": {
+  "name": "whisper-small-vaani-kannada",
+  "revision": "65a803da247c0727bbd254b3c421046a60dd140b+ct2-int8"
+ },
+ "text": "ಸೇಥಾಂಡ್ ಆರ್ಥ್ಸಿಲ್ ತರ ಮಿಲಿಗಾ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಒಂದು ವಾರ ತೆಗೆದುಕೊಳ್ಳಿ ಇದು ಪ್ಯಾರಾಸಿತಮಾಲ್ ಮಾತ್ರೇನು ಇದು ಪ್ಯಾರಾಸಿತಮಾಲ್ ಅಲ್ಲ ನಾನು ಹೇಳಿದ ಮ ಮಾತ್ರೆ ಬೇರೆ",
+ "words": [
+  {
+   "w": "ಸೇಥಾಂಡ್",
+   "char_start": 0,
+   "char_end": 7,
+   "start": 0.0,
+   "end": 0.96,
+   "conf": 0.8463664880165687
+  },
+  {
+   "w": "ಆರ್ಥ್ಸಿಲ್",
+   "char_start": 8,
+   "char_end": 17,
+   "start": 0.96,
+   "end": 1.48,
+   "conf": 0.8475101153055827
+  },
+  {
+   "w": "ತರ",
+   "char_start": 18,
+   "char_end": 20,
+   "start": 1.48,
+   "end": 2.04,
+   "conf": 0.904636412858963
+  },
+  {
+   "w": "ಮಿಲಿಗಾ",
+   "char_start": 21,
+   "char_end": 27,
+   "start": 2.04,
+   "end": 3.16,
+   "conf": 0.8521693497896194
+  },
+  {
+   "w": "ಮಾತ್ರೆ",
+   "char_start": 28,
+   "char_end": 34,
+   "start": 3.16,
+   "end": 3.86,
+   "conf": 0.9837030389092185
+  },
+  {
+   "w": "ದಿನಕ್ಕೆ",
+   "char_start": 35,
+   "char_end": 42,
+   "start": 3.86,
+   "end": 4.66,
+   "conf": 0.994784584412208
+  },
+  {
+   "w": "ಒಂದು",
+   "char_start": 43,
+   "char_end": 47,
+   "start": 4.66,
+   "end": 5.26,
+   "conf": 0.992555245757103
+  },
+  {
+   "w": "ಬಾರಿ",
+   "char_start": 48,
+   "char_end": 52,
+   "start": 5.26,
+   "end": 5.68,
+   "conf": 0.9921497032046318
+  },
+  {
+   "w": "ಒಂದು",
+   "char_start": 53,
+   "char_end": 57,
+   "start": 5.68,
+   "end": 6.68,
+   "conf": 0.9963654354214668
+  },
+  {
+   "w": "ವಾರ",
+   "char_start": 58,
+   "char_end": 61,
+   "start": 6.68,
+   "end": 7.0,
+   "conf": 0.9986494680245718
+  },
+  {
+   "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+   "char_start": 62,
+   "char_end": 74,
+   "start": 7.0,
+   "end": 7.9,
+   "conf": 0.9633641787197279
+  },
+  {
+   "w": "ಇದು",
+   "char_start": 75,
+   "char_end": 78,
+   "start": 7.9,
+   "end": 9.52,
+   "conf": 0.9978421231110891
+  },
+  {
+   "w": "ಪ್ಯಾರಾಸಿತಮಾಲ್",
+   "char_start": 79,
+   "char_end": 92,
+   "start": 9.52,
+   "end": 10.74,
+   "conf": 0.9264954142272472
+  },
+  {
+   "w": "ಮಾತ್ರೇನು",
+   "char_start": 93,
+   "char_end": 101,
+   "start": 10.74,
+   "end": 12.1,
+   "conf": 0.9651044686635335
+  },
+  {
+   "w": "ಇದು",
+   "char_start": 102,
+   "char_end": 105,
+   "start": 12.1,
+   "end": 12.86,
+   "conf": 0.9984524349371592
+  },
+  {
+   "w": "ಪ್ಯಾರಾಸಿತಮಾಲ್",
+   "char_start": 106,
+   "char_end": 119,
+   "start": 12.86,
+   "end": 14.16,
+   "conf": 0.997896080215772
+  },
+  {
+   "w": "ಅಲ್ಲ",
+   "char_start": 120,
+   "char_end": 124,
+   "start": 14.16,
+   "end": 14.42,
+   "conf": 0.9971068756920951
+  },
+  {
+   "w": "ನಾನು",
+   "char_start": 125,
+   "char_end": 129,
+   "start": 14.42,
+   "end": 15.52,
+   "conf": 0.9329276904463768
+  },
+  {
+   "w": "ಹೇಳಿದ",
+   "char_start": 130,
+   "char_end": 135,
+   "start": 15.52,
+   "end": 15.94,
+   "conf": 0.998759001493454
+  },
+  {
+   "w": "ಮ",
+   "char_start": 136,
+   "char_end": 137,
+   "start": 15.94,
+   "end": 16.1,
+   "conf": 0.9848746359348297
+  },
+  {
+   "w": "ಮಾತ್ರೆ",
+   "char_start": 138,
+   "char_end": 144,
+   "start": 16.1,
+   "end": 16.66,
+   "conf": 0.9609923362731934
+  },
+  {
+   "w": "ಬೇರೆ",
+   "char_start": 145,
+   "char_end": 149,
+   "start": 16.66,
+   "end": 17.28,
+   "conf": 0.9959604293107986
+  }
+ ],
+ "latency_ms": 20539.7,
+ "audio_duration_s": 17.704,
+ "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+ "created_at": "2026-11-15T11:25:45Z"
+}

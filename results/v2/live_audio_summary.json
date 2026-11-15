@@ -1,0 +1,18 @@
+{
+  "source": "data/audio/tts/dev/mms_kan_base/clean/m1-c4-001.wav",
+  "actual_asr": true,
+  "model": {
+    "name": "whisper-small-vaani-kannada",
+    "revision": "65a803da247c0727bbd254b3c421046a60dd140b+ct2-int8"
+  },
+  "latency_ms": 16917.5,
+  "draft_before_approval": true,
+  "n_flags": 1,
+  "saved_after_simulated_explicit_review": true,
+  "unauthenticated_upload_denied": true,
+  "unauthorized_role_upload_denied": true,
+  "other_facility_audio_and_transcript_denied": true,
+  "label": "automated software workflow test; no human/clinical validation",
+  "nonempty_extracted_evidence_checked": true,
+  "timed_evidence_checked": true
+}

@@ -65,6 +65,33 @@ def _mock(record_id, role="physician", lang="en", page="review"):
     return at
 
 
+def test_live_audio_confirmation_requires_listen_attestation(monkeypatch):
+    class AudioReviewM5(fm.FakeM5):
+        def _verdict(self):
+            verdict = super()._verdict()
+            verdict["checks"].append(
+                {
+                    "check_id": "C7",
+                    "name": "human-audio-review",
+                    "status": "flag",
+                    "reason": "manual_audio_review_required: check source audio",
+                    "field_path": "/",
+                }
+            )
+            verdict["auto_acceptable"] = False
+            return verdict
+
+    at, _, _ = _live(monkeypatch, AudioReviewM5())
+    _login(at, fm.PHYS)
+    _open_record(at)
+    listen = next(c for c in at.checkbox if c.key.startswith("listened_"))
+    buttons = [b for b in at.button if b.key.startswith("yes_")]
+    assert any(b.disabled for b in buttons)
+    assert at.button(key="approve").disabled
+    listen.check().run()
+    assert all(not b.disabled for b in at.button if b.key.startswith("yes_"))
+
+
 # ------------------------------------------------------------------ F1: per-person login
 
 
@@ -188,10 +215,11 @@ def test_live_server_refusal_is_shown_and_nothing_is_saved(monkeypatch):
 def test_live_pharmacist_gets_not_found_from_the_server(monkeypatch):
     at, _, _ = _live(monkeypatch)
     _login(at, fm.PHARM)
-    _open_record(at)
-    text = _texts(at)
-    assert i18n.t("review.load_failed", "en") in text
-    assert htmllib.escape(i18n.t("gate.code.not_found", "en")) in text
+    assert len([e for e in at.text_input if e.key == "live_record_id"]) == 0
+    assert at.text_input(key="pharm_patient_input") is not None
+    # UI restriction complements the real server's refusal; it does not replace it.
+    result = at.session_state["gate"].load_record(fm.RECORD_ID)
+    assert not result.ok and result.result.code == "not_found"
 
 
 def test_live_edit_goes_to_the_server_and_new_verdict_is_shown(monkeypatch):

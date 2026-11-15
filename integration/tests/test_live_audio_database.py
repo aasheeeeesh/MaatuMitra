@@ -29,7 +29,7 @@ def test_real_audio_to_draft_review_and_database_save(tmp_path):
         "faster_whisper"
     ):
         pytest.skip("local Kannada model/ASR extra unavailable")
-    wav = ROOT / "data/audio/tts/dev/mms_kan_base/clean/m1-i4-003.wav"
+    wav = ROOT / "data/audio/tts/dev/mms_kan_base/clean/m1-c4-001.wav"
     if not wav.is_file():
         pytest.skip("synthetic DEV smoke WAV unavailable")
     env = prepare_test_database(settings, "maatumitra_audio_test", tmp_path / "audio")
@@ -58,6 +58,11 @@ def test_real_audio_to_draft_review_and_database_save(tmp_path):
         rid = out["record_id"]
         stored = client.get(f"/records/{rid}", headers=headers("P1")).json()
         assert stored["status"] == "draft" and stored["approved_by"] is None
+        items = [
+            item for key in ("symptoms", "medications", "advice") for item in stored["json"][key]
+        ]
+        assert items, "The live workflow test must exercise actual extracted evidence"
+        assert any(item["evidence"]["audio_start"] is not None for item in items)
         transcript = client.get(f"/records/{rid}/transcript", headers=headers("P1"))
         assert transcript.status_code == 200 and transcript.json() == out["transcript"]
         audio = client.get(f"/encounters/{out['encounter_id']}/audio", headers=headers("P1"))
@@ -70,6 +75,10 @@ def test_real_audio_to_draft_review_and_database_save(tmp_path):
             == 404
         )
         verdict = out["verdict"]
+        assert any(
+            c["status"] == "flag" and c["reason"].startswith("manual_audio_review_required:")
+            for c in verdict["verdict"]["checks"]
+        )
         body = {"verdict_id": verdict["verdict_id"], "resolutions": []}
         assert (
             client.post(f"/records/{rid}/save", headers=headers("N1"), json=body).status_code == 403

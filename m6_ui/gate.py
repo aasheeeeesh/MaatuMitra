@@ -310,6 +310,32 @@ class HttpGate:
             return Loaded(False, result=self._refusal(r))
         return Loaded(True, data=r.json())
 
+    def activate_patient(self, patient_id: str) -> Loaded:
+        if not _uuid_ok(patient_id):
+            return Loaded(False, result=GateResult(False, 422, "refused_bad_request"))
+        r, err = self._call("POST", "/pharmacist/active-patient", {"patient_id": patient_id})
+        if err:
+            return Loaded(False, result=err)
+        if r.status_code != 200:
+            return Loaded(False, result=self._refusal(r))
+        return Loaded(True, data=r.json()["orders"])
+
+    def medication_orders(self) -> Loaded:
+        r, err = self._call("GET", "/pharmacist/orders")
+        if err:
+            return Loaded(False, result=err)
+        if r.status_code != 200:
+            return Loaded(False, result=self._refusal(r))
+        return Loaded(True, data=r.json())
+
+    def research_export(self) -> Loaded:
+        r, err = self._call("GET", "/research/encounters")
+        if err:
+            return Loaded(False, result=err)
+        if r.status_code != 200:
+            return Loaded(False, result=self._refusal(r))
+        return Loaded(True, data=r.json())
+
     def transcript(self, record_id: str) -> Loaded:
         r, err = self._call("GET", f"/records/{record_id}/transcript")
         if err:

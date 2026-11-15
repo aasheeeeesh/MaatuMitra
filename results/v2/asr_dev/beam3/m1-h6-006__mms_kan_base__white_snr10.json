@@ -1,0 +1,96 @@
+{
+ "schema_version": "transcript.v1",
+ "audio_id": "m1-h6-006__mms_kan_base__white_snr10",
+ "source": "tts",
+ "model": {
+  "name": "whisper-small-vaani-kannada",
+  "revision": "65a803da247c0727bbd254b3c421046a60dd140b+ct2-int8"
+ },
+ "text": "ಮಾನ್ ಟಲುಕಾ ಮಿಲಿಗ್ರಾನ್ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹದಿನಾಲ್ಕು ದಿನ ತೆರೆದುಕೊಳ್ಳಿ",
+ "words": [
+  {
+   "w": "ಮಾನ್",
+   "char_start": 0,
+   "char_end": 4,
+   "start": 0.0,
+   "end": 0.82,
+   "conf": 0.9226585328578949
+  },
+  {
+   "w": "ಟಲುಕಾ",
+   "char_start": 5,
+   "char_end": 10,
+   "start": 0.82,
+   "end": 1.22,
+   "conf": 0.9142254620790482
+  },
+  {
+   "w": "ಮಿಲಿಗ್ರಾನ್",
+   "char_start": 11,
+   "char_end": 21,
+   "start": 1.22,
+   "end": 2.38,
+   "conf": 0.9335629029406441
+  },
+  {
+   "w": "ಮಾತ್ರೆ",
+   "char_start": 22,
+   "char_end": 28,
+   "start": 2.38,
+   "end": 2.94,
+   "conf": 0.9876103292812001
+  },
+  {
+   "w": "ದಿನಕ್ಕೆ",
+   "char_start": 29,
+   "char_end": 36,
+   "start": 2.94,
+   "end": 4.2,
+   "conf": 0.9983625778785119
+  },
+  {
+   "w": "ಒಂದು",
+   "char_start": 37,
+   "char_end": 41,
+   "start": 4.2,
+   "end": 4.8,
+   "conf": 0.9996772706508636
+  },
+  {
+   "w": "ಬಾರಿ",
+   "char_start": 42,
+   "char_end": 46,
+   "start": 4.8,
+   "end": 5.42,
+   "conf": 0.995587594807148
+  },
+  {
+   "w": "ಹದಿನಾಲ್ಕು",
+   "char_start": 47,
+   "char_end": 56,
+   "start": 5.42,
+   "end": 6.42,
+   "conf": 0.9980004990802092
+  },
+  {
+   "w": "ದಿನ",
+   "char_start": 57,
+   "char_end": 60,
+   "start": 6.42,
+   "end": 6.64,
+   "conf": 0.9850888152917227
+  },
+  {
+   "w": "ತೆರೆದುಕೊಳ್ಳಿ",
+   "char_start": 61,
+   "char_end": 73,
+   "start": 6.64,
+   "end": 7.52,
+   "conf": 0.9993905710137408
+  }
+ ],
+ "latency_ms": 17733.2,
+ "audio_duration_s": 13.092,
+ "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+ "created_at": "2026-11-15T11:27:37Z"
+}

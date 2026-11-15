@@ -199,17 +199,26 @@ def _do_login() -> None:
     ss.login_password = ""
     if res.ok:
         ss.work, ss.record_id, ss.page = {}, "", "record"  # a new person starts clean
+        ss.pharm_active_patient = None
 
 
 def _do_logout() -> None:
     ss.gate.logout()
     ss.work, ss.record_id, ss.page, ss.login_result = {}, "", "record", None
+    ss.pharm_active_patient = None
 
 
 def _answer(path: str, how: str) -> None:
     if _is_saved(ss.record_id):
         return  # F4: a saved record is read-only
     row = _row(ss.record_id, path)
+    if (
+        row is not None
+        and how == "confirmed"
+        and any("manual_audio_review_required" in f.reason for f in row.flags)
+        and not ss.get(f"listened_{ss.record_id}")
+    ):
+        return
     if row is not None:
         review.mark_row(_work(ss.record_id)["resolved"], row, how)
     _work(ss.record_id)["result"] = None
@@ -412,6 +421,8 @@ def _nav() -> None:
             st.button(t("login.logout"), key="logout", on_click=_do_logout)
         else:
             st.button(t("role.change"), key="role_change", on_click=_set, kwargs={"role": None})
+    if ss.gate.live and _role() in ("pharmacist", "researcher"):
+        return
     with st.container(horizontal=True, key="navbar"):
         for page, icon, key in NAV:
             st.button(
@@ -425,6 +436,40 @@ def _nav() -> None:
 
 
 # --------------------------------------------------------------------------- screen 2
+
+
+def _restricted_workspace() -> None:
+    """Server-returned minimum-role views; no local filtering of full clinical records."""
+    if _role() == "researcher":
+        st.subheader(t("workspace.research.title"))
+        st.caption(t("workspace.research.note"))
+        result = ss.gate.research_export()
+        if not result.ok:
+            _refusal_box(result.result)
+        elif result.data:
+            st.dataframe(result.data, width="stretch", hide_index=True)
+        else:
+            st.info(t("workspace.research.empty"))
+        return
+    st.subheader(t("workspace.pharm.title"))
+    st.caption(t("workspace.pharm.note"))
+    patient_id = st.text_input(t("workspace.pharm.patient"), key="pharm_patient_input").strip()
+    if st.button(t("workspace.pharm.activate"), key="pharm_activate", disabled=not patient_id):
+        ss.pharm_active_patient = None
+        result = ss.gate.activate_patient(patient_id)
+        if result.ok:
+            ss.pharm_active_patient = patient_id
+        else:
+            _refusal_box(result.result)
+    if ss.get("pharm_active_patient"):
+        result = ss.gate.medication_orders()
+        if result.ok and result.data:
+            st.dataframe(result.data, width="stretch", hide_index=True)
+        elif not result.ok:
+            ss.pharm_active_patient = None
+            _refusal_box(result.result)
+        else:
+            st.info(t("workspace.pharm.empty"))
 
 
 def _wav_seconds(raw: bytes) -> float | None:
@@ -737,6 +782,9 @@ def _render_row(rec: dict, row: review.Row, w: dict) -> None:
     locked = _is_saved(ss.record_id)  # F4: nothing can be answered or edited after a save
     with st.container(key=f"row_{row.slug}"):
         html(_row_head(rec, row, state))
+        audio_review = any("manual_audio_review_required" in f.reason for f in row.flags)
+        if audio_review and not locked:
+            st.checkbox(t("review.listen_attestation"), key=f"listened_{ss.record_id}")
         with st.container(horizontal=True):
             if row.flags and state is None and not locked:
                 st.button(
@@ -746,6 +794,7 @@ def _render_row(rec: dict, row: review.Row, w: dict) -> None:
                     icon=":material/check:",
                     on_click=_answer,
                     args=(row.path, "confirmed"),
+                    disabled=audio_review and not ss.get(f"listened_{ss.record_id}"),
                 )
             if row.flags and state is not None and not locked:
                 st.button(
@@ -1029,7 +1078,7 @@ def main() -> None:
         if not ss.gate.logged_in:
             _login_page()
             return
-        if _role() not in i18n.ROLES:
+        if _role() not in (*i18n.ROLES, "researcher"):
             _banner("flags", t("login.role_unsupported"), ICON_FLAG)
             st.button(t("login.logout"), key="logout", on_click=_do_logout)
             return
@@ -1037,6 +1086,9 @@ def main() -> None:
         _role_picker()
         return
     _nav()
+    if ss.gate.live and _role() in ("pharmacist", "researcher"):
+        _restricted_workspace()
+        return
     {
         "record": _page_record,
         "review": _page_review,

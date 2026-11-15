@@ -61,7 +61,15 @@ def speech_adapter():
     if not model_dir or not (Path(model_dir) / "model.bin").is_file():
         raise RuntimeError("Run integration.prepare_model and set MAATUMITRA_ASR_MODEL_DIR")
     name = "whisper-small-vaani-kannada"
-    return FasterWhisperAdapter(model_dir, name, MODELS[name]["revision"] + "+ct2-int8")
+    return FasterWhisperAdapter(
+        model_dir,
+        name,
+        MODELS[name]["revision"] + "+ct2-int8",
+        beam_size=3,
+        cpu_threads=2,
+        word_timestamps=True,
+        non_speech_guard=True,
+    )
 
 
 def check_wav(raw: bytes) -> float:
