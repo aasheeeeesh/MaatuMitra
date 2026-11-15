@@ -22,7 +22,18 @@ if str(ROOT) not in sys.path:
 import streamlit as st  # noqa: E402
 
 from contracts.validate import validate_doc  # noqa: E402
-from m6_ui import audio, data, failures, gate, highlight, i18n, review, theme, verifier  # noqa: E402
+from m6_ui import (  # noqa: E402
+    audio,
+    data,
+    failures,
+    gate,
+    highlight,
+    i18n,
+    review,
+    theme,
+    transcription_compare,
+    verifier,
+)
 from m6_ui.highlight import esc  # noqa: E402
 
 MODE = os.environ.get("MODE", "mock")
@@ -198,12 +209,14 @@ def _do_login() -> None:
     ss.login_result = None if res.ok else res
     ss.login_password = ""
     if res.ok:
+        transcription_compare.clear_widgets()
         ss.work, ss.record_id, ss.page = {}, "", "record"  # a new person starts clean
         ss.pharm_active_patient = None
 
 
 def _do_logout() -> None:
     ss.gate.logout()
+    transcription_compare.clear_widgets()
     ss.work, ss.record_id, ss.page, ss.login_result = {}, "", "record", None
     ss.pharm_active_patient = None
 
@@ -523,7 +536,9 @@ def _page_record() -> None:
     html(f'<p class="mm-h2">{esc(t("record.title"))}</p>')
     rec = st.audio_input(t("record.mic_label"), key="audio_rec")
     up = st.file_uploader(
-        t("record.upload_label"), type=["wav", "mp3", "m4a", "ogg", "webm"], key="audio_upload"
+        t("record.upload_label"),
+        type=["wav"] if ss.gate.live else ["wav", "mp3", "m4a", "ogg", "webm"],
+        key="audio_upload",
     )
     got = rec or up
     if got is None:
@@ -909,6 +924,8 @@ def _page_review() -> None:
     if case.transcript is not None:
         spans = highlight.spans_for_record(rec, w["verdict"])
         html(highlight.render_transcript(case.transcript["text"], spans))
+        if ss.gate.live:
+            transcription_compare.render(rid, case.transcript["text"], w, ss.gate, ss.lang)
     else:
         _banner("flags", t("error.load_transcript"), ICON_FLAG)
 

@@ -65,6 +65,24 @@ def test_real_audio_to_draft_review_and_database_save(tmp_path):
         assert any(item["evidence"]["audio_start"] is not None for item in items)
         transcript = client.get(f"/records/{rid}/transcript", headers=headers("P1"))
         assert transcript.status_code == 200 and transcript.json() == out["transcript"]
+        # Reference scoring uses this exact protected transcript and cannot approve it.
+        comparison_path = f"/records/{rid}/transcript/compare"
+        reference = {"reference_text": out["transcript"]["text"]}
+        compared = client.post(comparison_path, headers=headers("P1"), json=reference)
+        assert compared.status_code == 200, compared.text
+        assert compared.json()["metrics"]["cer"] == 0
+        assert compared.json()["recognized_text"] == out["transcript"]["text"]
+        assert client.post(comparison_path, json=reference).status_code == 401
+        assert (
+            client.post(comparison_path, headers=headers("P3"), json=reference).status_code == 404
+        )
+        for key in ("R1", "Ph1"):
+            assert (
+                client.post(comparison_path, headers=headers(key), json=reference).status_code
+                == 403
+            )
+        after_comparison = client.get(f"/records/{rid}", headers=headers("P1")).json()
+        assert after_comparison["status"] == "draft" and after_comparison["approved_by"] is None
         audio = client.get(f"/encounters/{out['encounter_id']}/audio", headers=headers("P1"))
         assert audio.status_code == 200 and audio.content == raw
         assert client.get(f"/records/{rid}/transcript", headers=headers("P3")).status_code == 404

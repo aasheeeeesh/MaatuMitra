@@ -302,6 +302,18 @@ class HttpGate:
             return Loaded(False, result=self._refusal(r))
         return Loaded(True, data=r.json())
 
+    def compare_transcript(self, record_id: str, reference_text: str) -> Loaded:
+        if not _uuid_ok(record_id):
+            return Loaded(False, result=GateResult(False, 422, "refused_bad_request"))
+        r, err = self._call(
+            "POST", f"/records/{record_id}/transcript/compare", {"reference_text": reference_text}
+        )
+        if err:
+            return Loaded(False, result=err)
+        if r.status_code != 200:
+            return Loaded(False, result=self._refusal(r))
+        return Loaded(True, data=r.json())
+
     def ask_helper(self, question: str, demo: bool = False) -> Loaded:
         r, err = self._call("POST", "/helper/ask", {"question": question, "demo": demo})
         if err:

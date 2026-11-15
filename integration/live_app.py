@@ -35,6 +35,11 @@ class CounsellingQuestion(BaseModel):
     demo: bool = False
 
 
+class TranscriptReference(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    reference_text: str = Field(min_length=1, max_length=4000)
+
+
 @lru_cache(maxsize=2)
 def counselling_helper(demo: bool):
     from m8_helper.helper import Helper, TfidfRetriever, load_cards
@@ -99,6 +104,36 @@ def attach_audio_pipeline(app, settings, adapter_factory=speech_adapter):
     audio_root = Path(settings.audio_dir).resolve()
     transcript_root = Path(settings.transcript_dir or audio_root / "transcripts").resolve()
     semaphore = asyncio.Semaphore(1)
+
+    @app.post("/records/{record_id}/transcript/compare")
+    async def compare_transcript(
+        record_id: uuid.UUID, body: TranscriptReference, request: Request, p: Auth
+    ):
+        from m7_eval.asr_metrics import utterance_metrics
+        from m7_eval.textnorm import compare_norm
+
+        if p.role not in ROLE_ENCOUNTER:
+            raise ApiError(403)
+        headers = {"Authorization": request.headers["authorization"]}
+        async with httpx.AsyncClient(
+            transport=httpx.ASGITransport(app=app), base_url="http://local", headers=headers
+        ) as client:
+            # Reuse the protected transcript route and its RLS checks. The caller
+            # supplies only a reference, never a replacement recognizer output.
+            response = await client.get(f"/records/{record_id}/transcript")
+        if response.status_code != 200:
+            raise ApiError(response.status_code)
+        if not compare_norm(body.reference_text):
+            raise ApiError(422, "Enter the reference words spoken in this recording.")
+        recognized = response.json()["text"]
+        metrics = await run_in_threadpool(utterance_metrics, body.reference_text, recognized)
+        return {
+            "record_id": str(record_id),
+            "reference_source": "user_supplied",
+            "reference_text": body.reference_text,
+            "recognized_text": recognized,
+            "metrics": metrics,
+        }
 
     @app.post("/helper/ask")
     def ask_counselling(body: CounsellingQuestion, p: Auth):
