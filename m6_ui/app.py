@@ -415,6 +415,14 @@ def _login_page() -> None:
 
 def _nav() -> None:
     role_name = i18n.t(f"role.{_role()}", ss.lang)
+    directory_path = ROOT / "m5_backend/seed/synthetic_users.json"
+    if ss.gate.live and directory_path.is_file():
+        import json
+
+        users = json.loads(directory_path.read_text(encoding="utf-8"))["users"]
+        account = next((u for u in users if u["id"] == ss.gate.user_id), None)
+        if account:
+            role_name += f" ({account['key']}, {account['facility']})"
     with st.container(horizontal=True, key="rolebar", vertical_alignment="center"):
         html(f'<p class="mm-sub">{esc(t("role.current", role=role_name))}</p>')
         if ss.gate.live:
@@ -489,8 +497,6 @@ def _live_record_picker() -> None:
     elif not got.data:
         _banner("mock", t("record.live_no_patients"))
     else:
-        for p in got.data:
-            html(f'<p class="mm-card">{esc(p.get("name_synthetic", ""))}</p>')
         names = {p["id"]: p.get("name_synthetic", p["id"]) for p in got.data}
         st.selectbox(
             "Synthetic patient for this recording",
@@ -498,6 +504,7 @@ def _live_record_picker() -> None:
             format_func=lambda pid: names[pid],
             key="upload_patient",
         )
+        html(f'<p class="mm-card">{esc(names.get(ss.get("upload_patient"), ""))}</p>')
     available = ss.gate.records()
     if available.ok and available.data:
         labels = {
