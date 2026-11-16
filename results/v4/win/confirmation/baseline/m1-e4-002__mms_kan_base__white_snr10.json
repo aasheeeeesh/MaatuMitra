@@ -1,0 +1,490 @@
+{
+ "input": {
+  "id": "m1-e4-002__mms_kan_base__white_snr10",
+  "conversation": "m1-e4-002",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-e4-002.wav",
+  "audio_sha256": "995c858cdec92efc54fa311f37a2a375f740003ba5c184e5ac85ef78c50ff709",
+  "reference_file": "data/transcripts/gold/m1-e4-002__gold.json",
+  "reference_sha256": "a5a3736fef332047d4ba82e34e08545484f17cc5e42553ed41c411d306932cc6",
+  "original_audio_sha256": "995c858cdec92efc54fa311f37a2a375f740003ba5c184e5ac85ef78c50ff709"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e4-002__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಲಾಸ್ಟರ್ ಚೀಟಿ ಇಲ್ಲಿಯೇ ಲೇವೋಪಾರ್ಕ್ ಸಾಸಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದುದು ಎರಿತ್ರೋಮೈಸಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಐದು ದಿವೋ ಸಾನ್ ದಬ್ಯ ಊಟ ಮಾಲು ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿನ ಊಟದ ನನ್ನ",
+  "words": [
+   {
+    "w": "ಲಾಸ್ಟರ್",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 1.0,
+    "conf": 0.9731386601924896
+   },
+   {
+    "w": "ಚೀಟಿ",
+    "char_start": 8,
+    "char_end": 12,
+    "start": 1.0,
+    "end": 1.4,
+    "conf": 0.9629943296313286
+   },
+   {
+    "w": "ಇಲ್ಲಿಯೇ",
+    "char_start": 13,
+    "char_end": 20,
+    "start": 1.4,
+    "end": 1.96,
+    "conf": 0.9299743450604953
+   },
+   {
+    "w": "ಲೇವೋಪಾರ್ಕ್",
+    "char_start": 21,
+    "char_end": 31,
+    "start": 1.96,
+    "end": 4.18,
+    "conf": 0.9197797907723321
+   },
+   {
+    "w": "ಸಾಸಿನ್",
+    "char_start": 32,
+    "char_end": 38,
+    "start": 4.18,
+    "end": 4.62,
+    "conf": 0.962130069732666
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 39,
+    "char_end": 43,
+    "start": 4.62,
+    "end": 5.16,
+    "conf": 0.9770142883062363
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 44,
+    "char_end": 50,
+    "start": 5.16,
+    "end": 5.68,
+    "conf": 0.9982192678885027
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 51,
+    "char_end": 58,
+    "start": 5.68,
+    "end": 6.82,
+    "conf": 0.9989252090454102
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 59,
+    "char_end": 63,
+    "start": 6.82,
+    "end": 7.54,
+    "conf": 0.999652162194252
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 64,
+    "char_end": 68,
+    "start": 7.54,
+    "end": 7.9,
+    "conf": 0.9987331181764603
+   },
+   {
+    "w": "ಐದುದು",
+    "char_start": 69,
+    "char_end": 74,
+    "start": 7.9,
+    "end": 9.98,
+    "conf": 0.9114702194929123
+   },
+   {
+    "w": "ಎರಿತ್ರೋಮೈಸಿನ್",
+    "char_start": 75,
+    "char_end": 88,
+    "start": 9.98,
+    "end": 11.42,
+    "conf": 0.9502665251493454
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 89,
+    "char_end": 93,
+    "start": 11.42,
+    "end": 12.06,
+    "conf": 0.9955187886953354
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 94,
+    "char_end": 100,
+    "start": 12.06,
+    "end": 12.5,
+    "conf": 0.9988364414735273
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 101,
+    "char_end": 108,
+    "start": 12.5,
+    "end": 13.66,
+    "conf": 0.999659368625054
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 109,
+    "char_end": 115,
+    "start": 13.66,
+    "end": 14.28,
+    "conf": 0.9977314147082242
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 116,
+    "char_end": 120,
+    "start": 14.28,
+    "end": 14.78,
+    "conf": 0.9993589743971825
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 121,
+    "char_end": 124,
+    "start": 14.78,
+    "end": 15.52,
+    "conf": 0.9985036154588064
+   },
+   {
+    "w": "ದಿವೋ",
+    "char_start": 125,
+    "char_end": 129,
+    "start": 15.52,
+    "end": 15.96,
+    "conf": 0.9005649834871292
+   },
+   {
+    "w": "ಸಾನ್",
+    "char_start": 130,
+    "char_end": 134,
+    "start": 15.96,
+    "end": 17.6,
+    "conf": 0.9089354021208627
+   },
+   {
+    "w": "ದಬ್ಯ",
+    "char_start": 135,
+    "char_end": 139,
+    "start": 17.6,
+    "end": 17.88,
+    "conf": 0.8254094208989825
+   },
+   {
+    "w": "ಊಟ",
+    "char_start": 140,
+    "char_end": 142,
+    "start": 17.88,
+    "end": 18.02,
+    "conf": 0.9707483500242233
+   },
+   {
+    "w": "ಮಾಲು",
+    "char_start": 143,
+    "char_end": 147,
+    "start": 18.02,
+    "end": 18.72,
+    "conf": 0.9808963313698769
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 148,
+    "char_end": 152,
+    "start": 18.72,
+    "end": 19.2,
+    "conf": 0.9998154267668724
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 153,
+    "char_end": 159,
+    "start": 19.2,
+    "end": 19.7,
+    "conf": 0.9977082068269904
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 160,
+    "char_end": 167,
+    "start": 19.7,
+    "end": 20.56,
+    "conf": 0.9990000954041114
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 168,
+    "char_end": 172,
+    "start": 20.56,
+    "end": 20.98,
+    "conf": 0.9890942946076393
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 173,
+    "char_end": 177,
+    "start": 20.98,
+    "end": 21.72,
+    "conf": 0.9897841364145279
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 178,
+    "char_end": 181,
+    "start": 21.72,
+    "end": 22.22,
+    "conf": 0.9988888998826345
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 182,
+    "char_end": 185,
+    "start": 22.22,
+    "end": 22.42,
+    "conf": 0.99852787454923
+   },
+   {
+    "w": "ಊಟದ",
+    "char_start": 186,
+    "char_end": 189,
+    "start": 22.42,
+    "end": 23.0,
+    "conf": 0.9986254672209421
+   },
+   {
+    "w": "ನನ್ನ",
+    "char_start": 190,
+    "char_end": 194,
+    "start": 23.0,
+    "end": 23.42,
+    "conf": 0.9931559307234628
+   }
+  ],
+  "latency_ms": 16179.0,
+  "audio_duration_s": 23.804,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T13:52:35Z"
+ },
+ "reference_text": "ಡಾಕ್ಟರ್ ಚೀಟಿ ಇಲ್ಲಿ ಇದೆ.\nಲೇವೋಫ್ಲಾಕ್ಸಾಸಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿನ.\nErythromycin ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಐದು ದಿವಸ.\nsalbutamol ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿನ, ಊಟದ ನಂತರ.",
+ "metrics": {
+  "ref_chars": 194,
+  "char_edits": 51,
+  "cer": 0.26288659793814434,
+  "ref_graphemes": 134,
+  "grapheme_edits": 44,
+  "gcer": 0.3283582089552239,
+  "ref_words": 30,
+  "word_edits": 14,
+  "wer": 0.4666666666666667,
+  "ref_chars_nopunct": 189,
+  "cer_nopunct": 0.24867724867724866,
+  "word_edits_nopunct": 13,
+  "ref_words_nopunct": 30,
+  "wer_nopunct": 0.43333333333333335
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "number": {
+   "hits": 8,
+   "reference_mentions": 9,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 3,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e4-002__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e4-002__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e4-002__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-e4-002__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "erythromycin.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: erythromycin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: levofloxacin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: salbutamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

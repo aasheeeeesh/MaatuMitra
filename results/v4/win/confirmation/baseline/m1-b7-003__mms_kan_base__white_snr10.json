@@ -1,0 +1,295 @@
+{
+ "input": {
+  "id": "m1-b7-003__mms_kan_base__white_snr10",
+  "conversation": "m1-b7-003",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-b7-003.wav",
+  "audio_sha256": "31185a44f1b9f53c59b671a7bfef718855647e8151f8b07379e7dbbb3c8fca67",
+  "reference_file": "data/transcripts/gold/m1-b7-003__gold.json",
+  "reference_sha256": "90f4e5d43cdd484e0a663ab4150927647c39452a1ad4408dbed00526d56f2fad",
+  "original_audio_sha256": "31185a44f1b9f53c59b671a7bfef718855647e8151f8b07379e7dbbb3c8fca67"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b7-003__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಮಗು ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆ ಇದೆ ಮೆಕ್ರೋನಿದ ಜೋನ್ ಮಾತ್ರೆ ಮಗು ತಿನ್ನುವುದಿಲ್ಲ ವೈದ್ಯರನ್ನು ಕೇಳಿ ಚಿರಪ್ ತೆಗೆದುಕೊಳ್ಳಿ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಮಗು",
+    "char_start": 0,
+    "char_end": 3,
+    "start": 0.0,
+    "end": 0.78,
+    "conf": 0.9996577302614847
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 4,
+    "char_end": 10,
+    "start": 0.78,
+    "end": 1.36,
+    "conf": 0.9480134817686948
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆ",
+    "char_start": 11,
+    "char_end": 29,
+    "start": 1.36,
+    "end": 2.58,
+    "conf": 0.9710515018771676
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 30,
+    "char_end": 33,
+    "start": 2.58,
+    "end": 2.76,
+    "conf": 0.9555394152800242
+   },
+   {
+    "w": "ಮೆಕ್ರೋನಿದ",
+    "char_start": 34,
+    "char_end": 43,
+    "start": 2.76,
+    "end": 5.0,
+    "conf": 0.9256121831781724
+   },
+   {
+    "w": "ಜೋನ್",
+    "char_start": 44,
+    "char_end": 48,
+    "start": 5.0,
+    "end": 5.44,
+    "conf": 0.9445616092000689
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 49,
+    "char_end": 55,
+    "start": 5.44,
+    "end": 5.86,
+    "conf": 0.9501261223446239
+   },
+   {
+    "w": "ಮಗು",
+    "char_start": 56,
+    "char_end": 59,
+    "start": 5.86,
+    "end": 6.78,
+    "conf": 0.9937492112318674
+   },
+   {
+    "w": "ತಿನ್ನುವುದಿಲ್ಲ",
+    "char_start": 60,
+    "char_end": 73,
+    "start": 6.78,
+    "end": 8.1,
+    "conf": 0.9996125797430674
+   },
+   {
+    "w": "ವೈದ್ಯರನ್ನು",
+    "char_start": 74,
+    "char_end": 84,
+    "start": 8.1,
+    "end": 9.8,
+    "conf": 0.9659323841333389
+   },
+   {
+    "w": "ಕೇಳಿ",
+    "char_start": 85,
+    "char_end": 89,
+    "start": 9.8,
+    "end": 10.26,
+    "conf": 0.9989970251917839
+   },
+   {
+    "w": "ಚಿರಪ್",
+    "char_start": 90,
+    "char_end": 95,
+    "start": 10.26,
+    "end": 10.96,
+    "conf": 0.9268614451090494
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 96,
+    "char_end": 108,
+    "start": 10.96,
+    "end": 11.66,
+    "conf": 0.9924428877623185
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 109,
+    "char_end": 112,
+    "start": 11.66,
+    "end": 11.86,
+    "conf": 0.8494678537050883
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 113,
+    "char_end": 116,
+    "start": 11.86,
+    "end": 12.02,
+    "conf": 0.8673629512389501
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 117,
+    "char_end": 120,
+    "start": 12.02,
+    "end": 12.02,
+    "conf": 0.8984019855658213
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 121,
+    "char_end": 124,
+    "start": 12.02,
+    "end": 12.04,
+    "conf": 0.9056621193885803
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 125,
+    "char_end": 128,
+    "start": 12.04,
+    "end": 12.04,
+    "conf": 0.9278732041517893
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 129,
+    "char_end": 132,
+    "start": 12.04,
+    "end": 12.04,
+    "conf": 0.9338581462701162
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 133,
+    "char_end": 136,
+    "start": 12.04,
+    "end": 12.04,
+    "conf": 0.9500526984532675
+   }
+  ],
+  "latency_ms": 21138.5,
+  "audio_duration_s": 12.072,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T13:50:07Z"
+ },
+ "reference_text": "ಮಗು ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯಾ?\nಮೆಟ್ರೋನಿಡಜೋಲ್ ಮಾತ್ರೆ ಮಗು ತಿನ್ನುವುದಿಲ್ಲ.\nವೈದ್ಯರನ್ನು ಕೇಳಿ ಸಿರಪ್ ತೆಗೆದುಕೊಳ್ಳಿ.",
+ "metrics": {
+  "ref_chars": 108,
+  "char_edits": 38,
+  "cer": 0.35185185185185186,
+  "ref_graphemes": 64,
+  "grapheme_edits": 23,
+  "gcer": 0.359375,
+  "ref_words": 11,
+  "word_edits": 14,
+  "wer": 1.2727272727272727,
+  "ref_chars_nopunct": 105,
+  "cer_nopunct": 0.3523809523809524,
+  "word_edits_nopunct": 12,
+  "ref_words_nopunct": 11,
+  "wer_nopunct": 1.0909090909090908
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b7-003__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b7-003__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗು",
+    "char_start": 0,
+    "char_end": 3,
+    "audio_start": 0.0,
+    "audio_end": 0.78
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b7-003__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-b7-003__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: metronidazole",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.status",
+   "reference": "not_taken",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

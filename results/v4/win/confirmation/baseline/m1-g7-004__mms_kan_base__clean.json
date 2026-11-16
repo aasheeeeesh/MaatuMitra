@@ -1,0 +1,554 @@
+{
+ "input": {
+  "id": "m1-g7-004__mms_kan_base__clean",
+  "conversation": "m1-g7-004",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-g7-004.wav",
+  "audio_sha256": "e597dd139af51577618c7c1da6ef1d841e913606f8bb6d3e30646bec3aa7c9e3",
+  "reference_file": "data/transcripts/gold/m1-g7-004__gold.json",
+  "reference_sha256": "3492120ec49c770de5188774f1d3ae901c052bb063482238571ec36fccc53eee",
+  "original_audio_sha256": "e597dd139af51577618c7c1da6ef1d841e913606f8bb6d3e30646bec3aa7c9e3"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g7-004__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಸೆಥಾ ಜೋಲಿನ್ ಕ್ರೋತ್ಸರ ಮಿಲಿಗ್ರಾನ್ ಇಂಜೆಕ್ಷನ್ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿನ ಕೊಡುತ್ತೇವೆ ಕ್ಯಾಲ ಸಿತಮಾಗ್ ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಸಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ ಸರೀದಾಕ್ಕಾ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಸೆಥಾ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": 0.0,
+    "end": 0.8,
+    "conf": 0.9278731122612953
+   },
+   {
+    "w": "ಜೋಲಿನ್",
+    "char_start": 5,
+    "char_end": 11,
+    "start": 0.8,
+    "end": 1.78,
+    "conf": 0.9439511136575178
+   },
+   {
+    "w": "ಕ್ರೋತ್ಸರ",
+    "char_start": 12,
+    "char_end": 20,
+    "start": 1.78,
+    "end": 2.36,
+    "conf": 0.8907124346920422
+   },
+   {
+    "w": "ಮಿಲಿಗ್ರಾನ್",
+    "char_start": 21,
+    "char_end": 31,
+    "start": 2.36,
+    "end": 3.82,
+    "conf": 0.9558559391233656
+   },
+   {
+    "w": "ಇಂಜೆಕ್ಷನ್",
+    "char_start": 32,
+    "char_end": 41,
+    "start": 3.82,
+    "end": 4.68,
+    "conf": 0.9962922558188438
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 42,
+    "char_end": 49,
+    "start": 4.68,
+    "end": 5.16,
+    "conf": 0.9972358712783227
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 50,
+    "char_end": 54,
+    "start": 5.16,
+    "end": 5.6,
+    "conf": 0.9818608462810516
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 55,
+    "char_end": 59,
+    "start": 5.6,
+    "end": 6.06,
+    "conf": 0.995402604341507
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 60,
+    "char_end": 63,
+    "start": 6.06,
+    "end": 7.1,
+    "conf": 0.989528069893519
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 64,
+    "char_end": 67,
+    "start": 7.1,
+    "end": 7.34,
+    "conf": 0.9993362327416738
+   },
+   {
+    "w": "ಕೊಡುತ್ತೇವೆ",
+    "char_start": 68,
+    "char_end": 78,
+    "start": 7.34,
+    "end": 8.58,
+    "conf": 0.993554667422646
+   },
+   {
+    "w": "ಕ್ಯಾಲ",
+    "char_start": 79,
+    "char_end": 84,
+    "start": 8.58,
+    "end": 9.78,
+    "conf": 0.9814323451783922
+   },
+   {
+    "w": "ಸಿತಮಾಗ್",
+    "char_start": 85,
+    "char_end": 92,
+    "start": 9.78,
+    "end": 10.5,
+    "conf": 0.8729278215995202
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 93,
+    "char_end": 97,
+    "start": 10.5,
+    "end": 10.84,
+    "conf": 0.9588833898305893
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 98,
+    "char_end": 104,
+    "start": 10.84,
+    "end": 11.34,
+    "conf": 0.9785614772276445
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 105,
+    "char_end": 112,
+    "start": 11.34,
+    "end": 12.44,
+    "conf": 0.9873266632740314
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 113,
+    "char_end": 119,
+    "start": 12.44,
+    "end": 13.4,
+    "conf": 0.9838504249399359
+   },
+   {
+    "w": "ಸಾರಿ",
+    "char_start": 120,
+    "char_end": 124,
+    "start": 13.4,
+    "end": 13.82,
+    "conf": 0.9949680790305138
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 125,
+    "char_end": 137,
+    "start": 13.82,
+    "end": 14.58,
+    "conf": 0.9775599940963413
+   },
+   {
+    "w": "ಸರೀದಾಕ್ಕಾ",
+    "char_start": 138,
+    "char_end": 147,
+    "start": 14.58,
+    "end": 16.9,
+    "conf": 0.892121178262374
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 148,
+    "char_end": 151,
+    "start": 16.9,
+    "end": 16.9,
+    "conf": 0.8905315101146698
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 152,
+    "char_end": 155,
+    "start": 16.9,
+    "end": 17.04,
+    "conf": 0.9048568904399872
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 156,
+    "char_end": 159,
+    "start": 17.04,
+    "end": 17.04,
+    "conf": 0.9386056959629059
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 160,
+    "char_end": 163,
+    "start": 17.04,
+    "end": 17.04,
+    "conf": 0.9555580119291941
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 164,
+    "char_end": 167,
+    "start": 17.04,
+    "end": 17.04,
+    "conf": 0.9596907595793406
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 168,
+    "char_end": 171,
+    "start": 17.04,
+    "end": 17.04,
+    "conf": 0.9625724951426188
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 172,
+    "char_end": 175,
+    "start": 17.04,
+    "end": 17.04,
+    "conf": 0.9612108469009399
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 176,
+    "char_end": 179,
+    "start": 17.04,
+    "end": 17.04,
+    "conf": 0.8470535079638163
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 180,
+    "char_end": 183,
+    "start": 17.04,
+    "end": 17.06,
+    "conf": 0.8714160869518915
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 184,
+    "char_end": 187,
+    "start": 17.06,
+    "end": 17.06,
+    "conf": 0.9244075814882914
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 188,
+    "char_end": 191,
+    "start": 17.06,
+    "end": 17.06,
+    "conf": 0.9217173755168915
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 192,
+    "char_end": 195,
+    "start": 17.06,
+    "end": 17.16,
+    "conf": 0.9334977269172668
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 196,
+    "char_end": 199,
+    "start": 17.16,
+    "end": 17.2,
+    "conf": 0.9567264517148336
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 200,
+    "char_end": 203,
+    "start": 17.2,
+    "end": 17.2,
+    "conf": 0.9622826874256134
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 204,
+    "char_end": 207,
+    "start": 17.2,
+    "end": 17.2,
+    "conf": 0.9617903729279836
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 208,
+    "char_end": 211,
+    "start": 17.2,
+    "end": 17.2,
+    "conf": 0.9669048885504404
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 212,
+    "char_end": 215,
+    "start": 17.2,
+    "end": 17.22,
+    "conf": 0.9698164959748586
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 216,
+    "char_end": 219,
+    "start": 17.22,
+    "end": 17.26,
+    "conf": 0.8270510335763296
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 220,
+    "char_end": 223,
+    "start": 17.26,
+    "end": 17.28,
+    "conf": 0.899282693862915
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 224,
+    "char_end": 227,
+    "start": 17.28,
+    "end": 17.3,
+    "conf": 0.938827912012736
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 228,
+    "char_end": 231,
+    "start": 17.3,
+    "end": 17.3,
+    "conf": 0.9335244099299113
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 232,
+    "char_end": 235,
+    "start": 17.3,
+    "end": 17.3,
+    "conf": 0.9464657704035441
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 236,
+    "char_end": 239,
+    "start": 17.3,
+    "end": 17.3,
+    "conf": 0.9458857278029124
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 240,
+    "char_end": 243,
+    "start": 17.3,
+    "end": 17.3,
+    "conf": 0.9566259880860647
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 244,
+    "char_end": 247,
+    "start": 17.3,
+    "end": 17.3,
+    "conf": 0.9533640742301941
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 248,
+    "char_end": 251,
+    "start": 17.3,
+    "end": 17.3,
+    "conf": 0.9556123713652293
+   }
+  ],
+  "latency_ms": 40835.3,
+  "audio_duration_s": 17.32,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T13:54:15Z"
+ },
+ "reference_text": "Cefazolin 1000 mg injection ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿನ ಕೊಡುತ್ತೇವೆ.\nParacetamol ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಸಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ.\nಸರಿ ಡಾಕ್ಟರ್.",
+ "metrics": {
+  "ref_chars": 136,
+  "char_edits": 162,
+  "cer": 1.1911764705882353,
+  "ref_graphemes": 100,
+  "grapheme_edits": 94,
+  "gcer": 0.94,
+  "ref_words": 19,
+  "word_edits": 36,
+  "wer": 1.894736842105263,
+  "ref_chars_nopunct": 133,
+  "cer_nopunct": 1.2030075187969924,
+  "word_edits_nopunct": 34,
+  "ref_words_nopunct": 19,
+  "wer_nopunct": 1.7894736842105263
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 4,
+   "reference_mentions": 5,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g7-004__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g7-004__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g7-004__mms_kan_base__clean",
+  "source_transcript_id": "m1-g7-004__mms_kan_base__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cefazolin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefazolin.dose_value",
+   "reference": 1000,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefazolin.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefazolin.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefazolin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefazolin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefazolin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

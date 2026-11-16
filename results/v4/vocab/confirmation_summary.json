@@ -1,0 +1,149 @@
+{
+ "criteria_document": "results/v4/vocab/CONFIRMATION.md",
+ "criteria_sha256": "4e69cc017cb799fa8b79673462422fb619266deab43eba128fa7b2c6b511a2b0",
+ "frozen_sha256": "3dc85133da1228b7bc5a9f386b12d95c095f1f9dbad6b902939821f722bb07c6",
+ "candidate": "v34_w20",
+ "report": {
+  "baseline": {
+   "speech_clips": 36,
+   "cer": 0.317043813192104,
+   "wer": 0.7571428571428571,
+   "drug": {
+    "hits": 2,
+    "reference_mentions": 40,
+    "extra": 0
+   },
+   "number": {
+    "hits": 73,
+    "reference_mentions": 84,
+    "extra": 1
+   },
+   "unit": {
+    "hits": 30,
+    "reference_mentions": 42,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 9,
+    "reference_mentions": 20,
+    "extra": 3
+   },
+   "control_nonempty": 0,
+   "controls": 2,
+   "medication_entries_missing": 38,
+   "false_medication_entries": 0,
+   "fields": {
+    "match": 16,
+    "different": 9,
+    "missing": 231,
+    "extra": 3
+   }
+  },
+  "v34_w20": {
+   "speech_clips": 36,
+   "cer": 0.15214251324025035,
+   "wer": 0.44107142857142856,
+   "drug": {
+    "hits": 26,
+    "reference_mentions": 40,
+    "extra": 2
+   },
+   "number": {
+    "hits": 69,
+    "reference_mentions": 84,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 22,
+    "reference_mentions": 42,
+    "extra": 1
+   },
+   "negation": {
+    "hits": 15,
+    "reference_mentions": 20,
+    "extra": 1
+   },
+   "control_nonempty": 0,
+   "controls": 2,
+   "medication_entries_missing": 14,
+   "false_medication_entries": 2,
+   "fields": {
+    "match": 128,
+    "different": 29,
+    "missing": 99,
+    "extra": 12
+   }
+  },
+  "greedy": {
+   "speech_clips": 36,
+   "cer": 0.15599422243620606,
+   "wer": 0.44642857142857145,
+   "drug": {
+    "hits": 4,
+    "reference_mentions": 40,
+    "extra": 1
+   },
+   "number": {
+    "hits": 76,
+    "reference_mentions": 84,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 20,
+    "reference_mentions": 42,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 15,
+    "reference_mentions": 20,
+    "extra": 1
+   },
+   "control_nonempty": 0,
+   "controls": 2,
+   "medication_entries_missing": 36,
+   "false_medication_entries": 1,
+   "fields": {
+    "match": 24,
+    "different": 17,
+    "missing": 215,
+    "extra": 7
+   }
+  }
+ },
+ "paired_conversation_cer": {
+  "unit": "conversation, mean of clean and noisy CER",
+  "difference": "candidate minus baseline",
+  "n": 18,
+  "mean_diff": -0.1676748873994361,
+  "ci_lo": -0.23413514713194902,
+  "ci_hi": -0.10641006353066387,
+  "excludes_zero": true,
+  "seed": 20261116,
+  "n_resamples": 1000
+ },
+ "criteria": {
+  "1_medication_rows_missing_le_0.8x": true,
+  "2_no_new_invention_problem": false,
+  "3_more_drug_names": true,
+  "4_paired_cer_ci_below_zero": true,
+  "5_numbers_and_negation_not_worse": false,
+  "6_controls_empty": true
+ },
+ "candidate_invented_drug_cases": [
+  {
+   "clip": "m1-b7-003__mms_kan_base__white_snr10",
+   "drug_extra_words": 1,
+   "false_rows": [
+    "medication entry: zinc"
+   ]
+  },
+  {
+   "clip": "m1-h6-003__mms_kan_base__white_snr10",
+   "drug_extra_words": 1,
+   "false_rows": [
+    "medication entry: zinc"
+   ]
+  }
+ ],
+ "deploy": false
+}

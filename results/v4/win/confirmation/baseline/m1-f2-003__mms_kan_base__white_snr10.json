@@ -1,0 +1,196 @@
+{
+ "input": {
+  "id": "m1-f2-003__mms_kan_base__white_snr10",
+  "conversation": "m1-f2-003",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-f2-003.wav",
+  "audio_sha256": "150aadba558a44a3eba5b990551f8f9050803a42a64aa8e76d391b9764cb4972",
+  "reference_file": "data/transcripts/gold/m1-f2-003__gold.json",
+  "reference_sha256": "325b9a37016cd4d017bc23e134a1afb6a311657a40fefe9994342bc8afa5eb56",
+  "original_audio_sha256": "150aadba558a44a3eba5b990551f8f9050803a42a64aa8e76d391b9764cb4972"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-f2-003__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಏನು ತೊಂದೆ ಅತಿಸಾರ ಇಲ್ಲ ಮತ್ತು ಜ್ವರಿಗೆ ಸರಿ ಸರ್",
+  "words": [
+   {
+    "w": "ಏನು",
+    "char_start": 0,
+    "char_end": 3,
+    "start": 0.0,
+    "end": 0.72,
+    "conf": 0.953771303097407
+   },
+   {
+    "w": "ತೊಂದೆ",
+    "char_start": 4,
+    "char_end": 9,
+    "start": 0.72,
+    "end": 1.14,
+    "conf": 0.9756722390651703
+   },
+   {
+    "w": "ಅತಿಸಾರ",
+    "char_start": 10,
+    "char_end": 16,
+    "start": 1.14,
+    "end": 3.18,
+    "conf": 0.9079061721762022
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 17,
+    "char_end": 21,
+    "start": 3.18,
+    "end": 3.56,
+    "conf": 0.9440918053899493
+   },
+   {
+    "w": "ಮತ್ತು",
+    "char_start": 22,
+    "char_end": 27,
+    "start": 3.56,
+    "end": 4.58,
+    "conf": 0.995290736357371
+   },
+   {
+    "w": "ಜ್ವರಿಗೆ",
+    "char_start": 28,
+    "char_end": 35,
+    "start": 4.58,
+    "end": 5.2,
+    "conf": 0.9499890024845417
+   },
+   {
+    "w": "ಸರಿ",
+    "char_start": 36,
+    "char_end": 39,
+    "start": 5.2,
+    "end": 5.36,
+    "conf": 0.857205202182134
+   },
+   {
+    "w": "ಸರ್",
+    "char_start": 40,
+    "char_end": 43,
+    "start": 5.36,
+    "end": 5.5,
+    "conf": 0.8489876866340638
+   }
+  ],
+  "latency_ms": 9687.7,
+  "audio_duration_s": 5.652,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T13:53:21Z"
+ },
+ "reference_text": "ಏನು ತೊಂದರೆ?\nಅತಿಸಾರ ಇಲ್ಲ ಮತ್ತು ಜ್ವರ ಇದೆ.",
+ "metrics": {
+  "ref_chars": 39,
+  "char_edits": 12,
+  "cer": 0.3076923076923077,
+  "ref_graphemes": 28,
+  "grapheme_edits": 10,
+  "gcer": 0.35714285714285715,
+  "ref_words": 7,
+  "word_edits": 4,
+  "wer": 0.5714285714285714,
+  "ref_chars_nopunct": 37,
+  "cer_nopunct": 0.2972972972972973,
+  "word_edits_nopunct": 4,
+  "ref_words_nopunct": 7,
+  "wer_nopunct": 0.5714285714285714
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-f2-003__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-f2-003__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "diarrhoea",
+    "present": false,
+    "evidence": {
+     "span_text": "ಅತಿಸಾರ ಇಲ್ಲ",
+     "char_start": 10,
+     "char_end": 21,
+     "audio_start": 1.14,
+     "audio_end": 3.56
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-f2-003__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-f2-003__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: diarrhoea",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

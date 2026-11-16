@@ -1,0 +1,223 @@
+{
+ "input": {
+  "id": "m1-b6-000__mms_kan_base__white_snr10",
+  "conversation": "m1-b6-000",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-b6-000.wav",
+  "audio_sha256": "ab768ab269490c1623332bff21dc2e67bc70af4aeee9d55e9380ae92d53c7b84",
+  "reference_file": "data/transcripts/gold/m1-b6-000__gold.json",
+  "reference_sha256": "950b306ce8c3cad4c461fbca67a7c6fd1b76ffbfbbf37bd19adae1a6f2e9bc8b",
+  "original_audio_sha256": "ab768ab269490c1623332bff21dc2e67bc70af4aeee9d55e9380ae92d53c7b84"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b6-000__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಮಗುವಿಗೆ ಕೌಶದಿ ಕೊಡುತ್ತಿದ್ದೀರ ಕೊಡುತ್ತೇವೆ ಆದರೆ ಮಗು ಅಮಾತ್ರಿಸಲಿಂತಿರ ಪುಡಿಯುತ್ತೆ ಸ್ವಂತ ಸ್ವಂತ ಕೊಡಿಸಿ",
+  "words": [
+   {
+    "w": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 1.34,
+    "conf": 0.9985294469765255
+   },
+   {
+    "w": "ಕೌಶದಿ",
+    "char_start": 8,
+    "char_end": 13,
+    "start": 1.34,
+    "end": 2.14,
+    "conf": 0.7898813664913178
+   },
+   {
+    "w": "ಕೊಡುತ್ತಿದ್ದೀರ",
+    "char_start": 14,
+    "char_end": 27,
+    "start": 2.14,
+    "end": 3.04,
+    "conf": 0.9646007443467776
+   },
+   {
+    "w": "ಕೊಡುತ್ತೇವೆ",
+    "char_start": 28,
+    "char_end": 38,
+    "start": 3.04,
+    "end": 5.44,
+    "conf": 0.9735208687029386
+   },
+   {
+    "w": "ಆದರೆ",
+    "char_start": 39,
+    "char_end": 43,
+    "start": 5.44,
+    "end": 6.2,
+    "conf": 0.9992916136980057
+   },
+   {
+    "w": "ಮಗು",
+    "char_start": 44,
+    "char_end": 47,
+    "start": 6.2,
+    "end": 6.7,
+    "conf": 0.9997083445390066
+   },
+   {
+    "w": "ಅಮಾತ್ರಿಸಲಿಂತಿರ",
+    "char_start": 48,
+    "char_end": 62,
+    "start": 6.7,
+    "end": 7.86,
+    "conf": 0.8970646924442716
+   },
+   {
+    "w": "ಪುಡಿಯುತ್ತೆ",
+    "char_start": 63,
+    "char_end": 73,
+    "start": 7.86,
+    "end": 9.32,
+    "conf": 0.9527954239594308
+   },
+   {
+    "w": "ಸ್ವಂತ",
+    "char_start": 74,
+    "char_end": 79,
+    "start": 9.32,
+    "end": 10.52,
+    "conf": 0.9975445138083564
+   },
+   {
+    "w": "ಸ್ವಂತ",
+    "char_start": 80,
+    "char_end": 85,
+    "start": 10.52,
+    "end": 11.02,
+    "conf": 0.9991575148370531
+   },
+   {
+    "w": "ಕೊಡಿಸಿ",
+    "char_start": 86,
+    "char_end": 92,
+    "start": 11.02,
+    "end": 11.66,
+    "conf": 0.992542897661527
+   }
+  ],
+  "latency_ms": 9518.8,
+  "audio_duration_s": 11.992,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T13:49:36Z"
+ },
+ "reference_text": "ಮಗುವಿಗೆ ಔಷಧಿ ಕೊಡುತ್ತಿದ್ದೀರಾ?\nಕೊಡುತ್ತೇವೆ, ಆದರೆ ಮಗು ಅಮಾಕ್ಸಿಸಿಲಿನ್ ಸಿರಪ್ ಕುಡಿಯುತ್ತೆ.\nಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಕುಡಿಸಿ.",
+ "metrics": {
+  "ref_chars": 103,
+  "char_edits": 26,
+  "cer": 0.2524271844660194,
+  "ref_graphemes": 65,
+  "grapheme_edits": 24,
+  "gcer": 0.36923076923076925,
+  "ref_words": 12,
+  "word_edits": 9,
+  "wer": 0.75,
+  "ref_chars_nopunct": 99,
+  "cer_nopunct": 0.2222222222222222,
+  "word_edits_nopunct": 8,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 0.6666666666666666
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b6-000__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b6-000__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "audio_start": 0.0,
+    "audio_end": 1.34
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b6-000__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-b6-000__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "amoxicillin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "amoxicillin.status",
+   "reference": "already_taken",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: amoxicillin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

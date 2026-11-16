@@ -1,0 +1,416 @@
+{
+ "input": {
+  "id": "m1-c4-007__mms_kan_base__clean",
+  "conversation": "m1-c4-007",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-c4-007.wav",
+  "audio_sha256": "3ecf9f8acab5f7f71eeb86dea3c0bebb86e1491e6f4e85b0a290cb04d103c546",
+  "reference_file": "data/transcripts/gold/m1-c4-007__gold.json",
+  "reference_sha256": "4395201b8e0ade54cea743b92318f7de69c0b6f8edec8e66b4f14732cc441a7a",
+  "original_audio_sha256": "3ecf9f8acab5f7f71eeb86dea3c0bebb86e1491e6f4e85b0a290cb04d103c546"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-c4-007__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಜ್ವರ ಕಡಿಮೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದೆಯೇ ಈ ಡಾಕ್ಸಿ ಸೈಕ್ಲಿನ್ ಒಂದು ಕ್ಯಾಬ್ ಸುಲ್ಲತೆಗೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ ಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳ ಕೂಡಿನು ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": 0.0,
+    "end": 0.98,
+    "conf": 0.9777288351740155
+   },
+   {
+    "w": "ಕಡಿಮೆ",
+    "char_start": 5,
+    "char_end": 10,
+    "start": 0.98,
+    "end": 1.62,
+    "conf": 0.9919287860393524
+   },
+   {
+    "w": "ಆದ",
+    "char_start": 11,
+    "char_end": 13,
+    "start": 1.62,
+    "end": 1.94,
+    "conf": 0.9913055300712585
+   },
+   {
+    "w": "ಮೇಲೆ",
+    "char_start": 14,
+    "char_end": 18,
+    "start": 1.94,
+    "end": 2.52,
+    "conf": 0.9604135379195213
+   },
+   {
+    "w": "ಏನು",
+    "char_start": 19,
+    "char_end": 22,
+    "start": 2.52,
+    "end": 2.92,
+    "conf": 0.989539623260498
+   },
+   {
+    "w": "ಮಾಡಿದೆಯೇ",
+    "char_start": 23,
+    "char_end": 31,
+    "start": 2.92,
+    "end": 3.92,
+    "conf": 0.9254696667194366
+   },
+   {
+    "w": "ಈ",
+    "char_start": 32,
+    "char_end": 33,
+    "start": 3.92,
+    "end": 4.0,
+    "conf": 0.6644338567275554
+   },
+   {
+    "w": "ಡಾಕ್ಸಿ",
+    "char_start": 34,
+    "char_end": 40,
+    "start": 4.0,
+    "end": 5.38,
+    "conf": 0.8587742285294966
+   },
+   {
+    "w": "ಸೈಕ್ಲಿನ್",
+    "char_start": 41,
+    "char_end": 49,
+    "start": 5.38,
+    "end": 6.2,
+    "conf": 0.9763554760387966
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 50,
+    "char_end": 54,
+    "start": 6.2,
+    "end": 6.76,
+    "conf": 0.9894911497831345
+   },
+   {
+    "w": "ಕ್ಯಾಬ್",
+    "char_start": 55,
+    "char_end": 61,
+    "start": 6.76,
+    "end": 7.2,
+    "conf": 0.9779281914234161
+   },
+   {
+    "w": "ಸುಲ್ಲತೆಗೆದುಕೊಳ್ಳದೆ",
+    "char_start": 62,
+    "char_end": 80,
+    "start": 7.2,
+    "end": 8.28,
+    "conf": 0.9084258824586868
+   },
+   {
+    "w": "ಬಿಟ್ಟೆ",
+    "char_start": 81,
+    "char_end": 87,
+    "start": 8.28,
+    "end": 9.02,
+    "conf": 0.9825869798660278
+   },
+   {
+    "w": "ಉಳಿದ",
+    "char_start": 88,
+    "char_end": 92,
+    "start": 9.02,
+    "end": 10.24,
+    "conf": 0.9965619966387749
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 93,
+    "char_end": 99,
+    "start": 10.24,
+    "end": 11.02,
+    "conf": 0.9830448898402128
+   },
+   {
+    "w": "ಹಂಚಿಕೊಳ್ಳ",
+    "char_start": 100,
+    "char_end": 109,
+    "start": 11.02,
+    "end": 11.88,
+    "conf": 0.9883959433611702
+   },
+   {
+    "w": "ಕೂಡಿನು",
+    "char_start": 110,
+    "char_end": 116,
+    "start": 11.88,
+    "end": 12.42,
+    "conf": 0.9120046943426132
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 117,
+    "char_end": 120,
+    "start": 12.42,
+    "end": 12.42,
+    "conf": 0.878296693166097
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 121,
+    "char_end": 124,
+    "start": 12.42,
+    "end": 12.46,
+    "conf": 0.8953399558862051
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 125,
+    "char_end": 128,
+    "start": 12.46,
+    "end": 12.46,
+    "conf": 0.9251241286595663
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 129,
+    "char_end": 132,
+    "start": 12.46,
+    "end": 12.58,
+    "conf": 0.9402888913949331
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 133,
+    "char_end": 136,
+    "start": 12.58,
+    "end": 12.74,
+    "conf": 0.9573986728986105
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 137,
+    "char_end": 140,
+    "start": 12.74,
+    "end": 12.74,
+    "conf": 0.9561043580373129
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 141,
+    "char_end": 144,
+    "start": 12.74,
+    "end": 12.74,
+    "conf": 0.9681249062220255
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 145,
+    "char_end": 148,
+    "start": 12.74,
+    "end": 12.74,
+    "conf": 0.9648025830586752
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 149,
+    "char_end": 152,
+    "start": 12.74,
+    "end": 12.74,
+    "conf": 0.9655562440554301
+   }
+  ],
+  "latency_ms": 24741.4,
+  "audio_duration_s": 12.776,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T13:50:48Z"
+ },
+ "reference_text": "ಜ್ವರ ಕಡಿಮೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದಿರಿ?\ndoxy ಒಂದು ಕ್ಯಾಪ್ಸೂಲ್ ತೆಗೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ.\nಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳ ಕೂಡದು.",
+ "metrics": {
+  "ref_chars": 104,
+  "char_edits": 63,
+  "cer": 0.6057692307692307,
+  "ref_graphemes": 68,
+  "grapheme_edits": 37,
+  "gcer": 0.5441176470588235,
+  "ref_words": 15,
+  "word_edits": 17,
+  "wer": 1.1333333333333333,
+  "ref_chars_nopunct": 101,
+  "cer_nopunct": 0.6039603960396039,
+  "word_edits_nopunct": 16,
+  "ref_words_nopunct": 15,
+  "wer_nopunct": 1.0666666666666667
+ },
+ "critical": {
+  "drug": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-c4-007__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-c4-007__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "fever",
+    "present": true,
+    "evidence": {
+     "span_text": "ಜ್ವರ",
+     "char_start": 0,
+     "char_end": 4,
+     "audio_start": 0.0,
+     "audio_end": 0.98
+    }
+   }
+  ],
+  "medications": [
+   {
+    "drug": "doxycycline",
+    "dose_value": null,
+    "dose_unit": null,
+    "frequency_per_day": null,
+    "duration_days": null,
+    "negated": false,
+    "evidence": {
+     "span_text": "ಡಾಕ್ಸಿ",
+     "char_start": 34,
+     "char_end": 40,
+     "audio_start": 4.0,
+     "audio_end": 5.38
+    },
+    "route": "oral",
+    "strength_value": null,
+    "strength_unit": null,
+    "formulation": "tablet",
+    "as_needed": null,
+    "food_timing": null,
+    "status": "unknown",
+    "speaker": "unknown",
+    "field_evidence": {
+     "route": {
+      "span_text": "ಮಾತ್ರೆ",
+      "char_start": 93,
+      "char_end": 99,
+      "audio_start": 10.24,
+      "audio_end": 11.02
+     },
+     "formulation": {
+      "span_text": "ಮಾತ್ರೆ",
+      "char_start": 93,
+      "char_end": 99,
+      "audio_start": 10.24,
+      "audio_end": 11.02
+     }
+    }
+   }
+  ],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-c4-007__mms_kan_base__clean",
+  "source_transcript_id": "m1-c4-007__mms_kan_base__clean",
+  "events": [
+   {
+    "rule": "drug_match",
+    "drug": "doxycycline",
+    "match_type": "variant",
+    "form": "ಡಾಕ್ಸಿ",
+    "char_start": 34
+   },
+   {
+    "rule": "advice_skipped_drug_clause",
+    "pattern": "ADV-LEFTOVER-SHARE"
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "doxycycline.dose_unit",
+   "reference": "capsule",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "doxycycline.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "doxycycline.negated",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  },
+  {
+   "field": "doxycycline.status",
+   "reference": "stopped_early",
+   "output": "unknown",
+   "comparison": "different"
+  },
+  {
+   "field": "medication entry: doxycycline",
+   "reference": "entry exists",
+   "output": "entry exists",
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": null,
+   "output": true,
+   "comparison": "extra"
+  }
+ ]
+}

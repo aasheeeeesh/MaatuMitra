@@ -1,0 +1,402 @@
+{
+ "input": {
+  "id": "m1-g7-009__mms_kan_base__white_snr10",
+  "conversation": "m1-g7-009",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-g7-009.wav",
+  "audio_sha256": "ed986f04fd1bc7957eeae0dd4434a109b61efc9445c5c1ee54b4df3076048943",
+  "reference_file": "data/transcripts/gold/m1-g7-009__gold.json",
+  "reference_sha256": "5341112f877079d415c806402a9e08d4be5e2462181f2eb958f440b7cf30a6c7",
+  "original_audio_sha256": "ed986f04fd1bc7957eeae0dd4434a109b61efc9445c5c1ee54b4df3076048943"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g7-009__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಸಫಾಜೋಲಿನ್ ಮಿಲಿಗ್ರಾನ್ ಇಂಜೆಕ್ಷನ್ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿನ ಕೊಡುತ್ತೇವೆ ಯಾರ ಸೀಟಮಾಲು ಒಂದು ಮಾತ್ರ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಸೆಗೆದುಕೊಳ್ಳಿ ಸರಿ ಡಾಕ್ಟಾ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಸಫಾಜೋಲಿನ್",
+    "char_start": 0,
+    "char_end": 9,
+    "start": 0.0,
+    "end": 1.38,
+    "conf": 0.9403138406136456
+   },
+   {
+    "w": "ಮಿಲಿಗ್ರಾನ್",
+    "char_start": 10,
+    "char_end": 20,
+    "start": 1.38,
+    "end": 2.18,
+    "conf": 0.9668590989377763
+   },
+   {
+    "w": "ಇಂಜೆಕ್ಷನ್",
+    "char_start": 21,
+    "char_end": 30,
+    "start": 2.18,
+    "end": 3.06,
+    "conf": 0.9946893006563187
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 31,
+    "char_end": 38,
+    "start": 3.06,
+    "end": 3.56,
+    "conf": 0.9989045124787551
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 39,
+    "char_end": 43,
+    "start": 3.56,
+    "end": 4.32,
+    "conf": 0.995524600148201
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 44,
+    "char_end": 48,
+    "start": 4.32,
+    "end": 4.76,
+    "conf": 0.9981301575899124
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 49,
+    "char_end": 52,
+    "start": 4.76,
+    "end": 5.66,
+    "conf": 0.998082439104716
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 53,
+    "char_end": 56,
+    "start": 5.66,
+    "end": 5.88,
+    "conf": 0.9972438017527262
+   },
+   {
+    "w": "ಕೊಡುತ್ತೇವೆ",
+    "char_start": 57,
+    "char_end": 67,
+    "start": 5.88,
+    "end": 6.78,
+    "conf": 0.9946658297588951
+   },
+   {
+    "w": "ಯಾರ",
+    "char_start": 68,
+    "char_end": 71,
+    "start": 6.78,
+    "end": 8.4,
+    "conf": 0.995193769534429
+   },
+   {
+    "w": "ಸೀಟಮಾಲು",
+    "char_start": 72,
+    "char_end": 79,
+    "start": 8.4,
+    "end": 9.24,
+    "conf": 0.8016401891197477
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 80,
+    "char_end": 84,
+    "start": 9.24,
+    "end": 9.9,
+    "conf": 0.9732539653778076
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 85,
+    "char_end": 90,
+    "start": 9.9,
+    "end": 10.3,
+    "conf": 0.9948769410451254
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 91,
+    "char_end": 98,
+    "start": 10.3,
+    "end": 11.2,
+    "conf": 0.9804125703298129
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 99,
+    "char_end": 103,
+    "start": 11.2,
+    "end": 11.7,
+    "conf": 0.9990845695137978
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 104,
+    "char_end": 108,
+    "start": 11.7,
+    "end": 12.06,
+    "conf": 0.9994401559233665
+   },
+   {
+    "w": "ಸೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 109,
+    "char_end": 121,
+    "start": 12.06,
+    "end": 14.04,
+    "conf": 0.956191739310389
+   },
+   {
+    "w": "ಸರಿ",
+    "char_start": 122,
+    "char_end": 125,
+    "start": 14.04,
+    "end": 14.66,
+    "conf": 0.9485126237074534
+   },
+   {
+    "w": "ಡಾಕ್ಟಾ",
+    "char_start": 126,
+    "char_end": 132,
+    "start": 14.66,
+    "end": 15.18,
+    "conf": 0.9773650657046925
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 133,
+    "char_end": 136,
+    "start": 15.18,
+    "end": 15.42,
+    "conf": 0.8409071962038676
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 137,
+    "char_end": 140,
+    "start": 15.42,
+    "end": 15.52,
+    "conf": 0.8629740327596664
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 141,
+    "char_end": 144,
+    "start": 15.52,
+    "end": 15.58,
+    "conf": 0.8994816342989603
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 145,
+    "char_end": 148,
+    "start": 15.58,
+    "end": 15.62,
+    "conf": 0.8998102645079294
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 149,
+    "char_end": 152,
+    "start": 15.62,
+    "end": 15.62,
+    "conf": 0.9313968519369761
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 153,
+    "char_end": 156,
+    "start": 15.62,
+    "end": 15.62,
+    "conf": 0.9295019706090292
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 157,
+    "char_end": 160,
+    "start": 15.62,
+    "end": 15.62,
+    "conf": 0.9428309003512064
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 161,
+    "char_end": 164,
+    "start": 15.62,
+    "end": 15.62,
+    "conf": 0.9541792869567871
+   }
+  ],
+  "latency_ms": 20395.0,
+  "audio_duration_s": 15.656,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T13:55:11Z"
+ },
+ "reference_text": "Cefazolin ೧೦೦೦ mg injection ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿನ ಕೊಡುತ್ತೇವೆ.\nparacetamol ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ.\nಸರಿ ಡಾಕ್ಟರ್.",
+ "metrics": {
+  "ref_chars": 134,
+  "char_edits": 76,
+  "cer": 0.5671641791044776,
+  "ref_graphemes": 99,
+  "grapheme_edits": 57,
+  "gcer": 0.5757575757575758,
+  "ref_words": 19,
+  "word_edits": 18,
+  "wer": 0.9473684210526315,
+  "ref_chars_nopunct": 131,
+  "cer_nopunct": 0.5648854961832062,
+  "word_edits_nopunct": 17,
+  "ref_words_nopunct": 19,
+  "wer_nopunct": 0.8947368421052632
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 4,
+   "reference_mentions": 5,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g7-009__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g7-009__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g7-009__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-g7-009__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cefazolin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefazolin.dose_value",
+   "reference": 1000,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefazolin.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefazolin.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefazolin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefazolin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefazolin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}
