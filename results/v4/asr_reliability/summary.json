@@ -1,0 +1,715 @@
+{
+ "scope": "Synthetic DEV comparison, no native or clinical validation",
+ "reports": [
+  {
+   "phase": "selection",
+   "config": "baseline",
+   "variant": "all_speech",
+   "n": 18,
+   "char_edits": 680,
+   "ref_chars": 1702,
+   "word_edits": 215,
+   "ref_words": 240,
+   "word_edits_nopunct": 185,
+   "ref_words_nopunct": 242,
+   "cer": 0.399529964747356,
+   "wer": 0.8958333333333334,
+   "wer_nopunct": 0.7644628099173554,
+   "macro_cer": 0.3762222565019563,
+   "latency_ms_median": 18899.55,
+   "nonempty_outputs": 18,
+   "drug": {
+    "hits": 0,
+    "reference_mentions": 20,
+    "extra": 0
+   },
+   "number": {
+    "hits": 16,
+    "reference_mentions": 26,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 10,
+    "reference_mentions": 22,
+    "extra": 1
+   },
+   "negation": {
+    "hits": 6,
+    "reference_mentions": 12,
+    "extra": 3
+   },
+   "field_comparison": {
+    "match": 6,
+    "different": 4,
+    "missing": 96,
+    "extra": 2
+   }
+  },
+  {
+   "phase": "selection",
+   "config": "baseline",
+   "variant": "clean",
+   "n": 9,
+   "char_edits": 252,
+   "ref_chars": 851,
+   "word_edits": 89,
+   "ref_words": 120,
+   "word_edits_nopunct": 76,
+   "ref_words_nopunct": 121,
+   "cer": 0.29612220916568743,
+   "wer": 0.7416666666666667,
+   "wer_nopunct": 0.628099173553719,
+   "macro_cer": 0.27071116815899027,
+   "latency_ms_median": 16779.4,
+   "nonempty_outputs": 9,
+   "drug": {
+    "hits": 0,
+    "reference_mentions": 10,
+    "extra": 0
+   },
+   "number": {
+    "hits": 8,
+    "reference_mentions": 13,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 6,
+    "reference_mentions": 11,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 2,
+    "reference_mentions": 6,
+    "extra": 2
+   },
+   "field_comparison": {
+    "match": 4,
+    "missing": 48,
+    "extra": 1,
+    "different": 1
+   }
+  },
+  {
+   "phase": "selection",
+   "config": "baseline",
+   "variant": "white_snr10",
+   "n": 9,
+   "char_edits": 428,
+   "ref_chars": 851,
+   "word_edits": 126,
+   "ref_words": 120,
+   "word_edits_nopunct": 109,
+   "ref_words_nopunct": 121,
+   "cer": 0.5029377203290247,
+   "wer": 1.05,
+   "wer_nopunct": 0.9008264462809917,
+   "macro_cer": 0.4817333448449223,
+   "latency_ms_median": 22634.9,
+   "nonempty_outputs": 9,
+   "drug": {
+    "hits": 0,
+    "reference_mentions": 10,
+    "extra": 0
+   },
+   "number": {
+    "hits": 8,
+    "reference_mentions": 13,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 4,
+    "reference_mentions": 11,
+    "extra": 1
+   },
+   "negation": {
+    "hits": 4,
+    "reference_mentions": 6,
+    "extra": 1
+   },
+   "field_comparison": {
+    "different": 3,
+    "missing": 48,
+    "match": 2,
+    "extra": 1
+   }
+  },
+  {
+   "phase": "selection",
+   "config": "baseline",
+   "variant": "non_speech",
+   "n": 2,
+   "char_edits": 0,
+   "ref_chars": 0,
+   "word_edits": 0,
+   "ref_words": 0,
+   "word_edits_nopunct": 0,
+   "ref_words_nopunct": 0,
+   "cer": null,
+   "wer": null,
+   "wer_nopunct": null,
+   "macro_cer": null,
+   "latency_ms_median": 131.95,
+   "nonempty_outputs": 0,
+   "drug": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "number": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "field_comparison": {}
+  },
+  {
+   "phase": "selection",
+   "config": "medium_beam3",
+   "variant": "all_speech",
+   "n": 8,
+   "char_edits": 421,
+   "ref_chars": 702,
+   "word_edits": 90,
+   "ref_words": 96,
+   "word_edits_nopunct": 76,
+   "ref_words_nopunct": 96,
+   "cer": 0.5997150997150997,
+   "wer": 0.9375,
+   "wer_nopunct": 0.7916666666666666,
+   "macro_cer": 0.5391979297201337,
+   "latency_ms_median": 77634.25,
+   "nonempty_outputs": 8,
+   "drug": {
+    "hits": 1,
+    "reference_mentions": 6,
+    "extra": 0
+   },
+   "number": {
+    "hits": 1,
+    "reference_mentions": 4,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 1,
+    "reference_mentions": 6,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 6,
+    "reference_mentions": 10,
+    "extra": 2
+   },
+   "field_comparison": {
+    "different": 5,
+    "missing": 22,
+    "match": 3,
+    "extra": 2
+   }
+  },
+  {
+   "phase": "selection",
+   "config": "medium_beam3",
+   "variant": "clean",
+   "n": 4,
+   "char_edits": 244,
+   "ref_chars": 351,
+   "word_edits": 53,
+   "ref_words": 48,
+   "word_edits_nopunct": 44,
+   "ref_words_nopunct": 48,
+   "cer": 0.6951566951566952,
+   "wer": 1.1041666666666667,
+   "wer_nopunct": 0.9166666666666666,
+   "macro_cer": 0.6030858989329384,
+   "latency_ms_median": 64735.45,
+   "nonempty_outputs": 4,
+   "drug": {
+    "hits": 0,
+    "reference_mentions": 3,
+    "extra": 0
+   },
+   "number": {
+    "hits": 1,
+    "reference_mentions": 2,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 0,
+    "reference_mentions": 3,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 3,
+    "reference_mentions": 5,
+    "extra": 1
+   },
+   "field_comparison": {
+    "different": 2,
+    "missing": 12,
+    "match": 1,
+    "extra": 1
+   }
+  },
+  {
+   "phase": "selection",
+   "config": "medium_beam3",
+   "variant": "white_snr10",
+   "n": 4,
+   "char_edits": 177,
+   "ref_chars": 351,
+   "word_edits": 37,
+   "ref_words": 48,
+   "word_edits_nopunct": 32,
+   "ref_words_nopunct": 48,
+   "cer": 0.5042735042735043,
+   "wer": 0.7708333333333334,
+   "wer_nopunct": 0.6666666666666666,
+   "macro_cer": 0.47530996050732893,
+   "latency_ms_median": 84696.0,
+   "nonempty_outputs": 4,
+   "drug": {
+    "hits": 1,
+    "reference_mentions": 3,
+    "extra": 0
+   },
+   "number": {
+    "hits": 0,
+    "reference_mentions": 2,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 1,
+    "reference_mentions": 3,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 3,
+    "reference_mentions": 5,
+    "extra": 1
+   },
+   "field_comparison": {
+    "different": 3,
+    "missing": 10,
+    "extra": 1,
+    "match": 2
+   }
+  },
+  {
+   "phase": "selection",
+   "config": "medium_beam3",
+   "variant": "non_speech",
+   "n": 2,
+   "char_edits": 0,
+   "ref_chars": 0,
+   "word_edits": 0,
+   "ref_words": 0,
+   "word_edits_nopunct": 0,
+   "ref_words_nopunct": 0,
+   "cer": null,
+   "wer": null,
+   "wer_nopunct": null,
+   "macro_cer": null,
+   "latency_ms_median": 161.3,
+   "nonempty_outputs": 0,
+   "drug": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "number": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "field_comparison": {}
+  },
+  {
+   "phase": "selection",
+   "config": "indic_ctc",
+   "variant": "all_speech",
+   "n": 18,
+   "char_edits": 330,
+   "ref_chars": 1702,
+   "word_edits": 124,
+   "ref_words": 240,
+   "word_edits_nopunct": 96,
+   "ref_words_nopunct": 242,
+   "cer": 0.19388954171562867,
+   "wer": 0.5166666666666667,
+   "wer_nopunct": 0.39669421487603307,
+   "macro_cer": 0.17605518833494485,
+   "latency_ms_median": 2783.1,
+   "nonempty_outputs": 18,
+   "drug": {
+    "hits": 2,
+    "reference_mentions": 20,
+    "extra": 0
+   },
+   "number": {
+    "hits": 18,
+    "reference_mentions": 26,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 7,
+    "reference_mentions": 22,
+    "extra": 1
+   },
+   "negation": {
+    "hits": 8,
+    "reference_mentions": 12,
+    "extra": 1
+   },
+   "field_comparison": {
+    "different": 5,
+    "match": 9,
+    "missing": 92,
+    "extra": 4
+   }
+  },
+  {
+   "phase": "selection",
+   "config": "indic_ctc",
+   "variant": "clean",
+   "n": 9,
+   "char_edits": 167,
+   "ref_chars": 851,
+   "word_edits": 63,
+   "ref_words": 120,
+   "word_edits_nopunct": 48,
+   "ref_words_nopunct": 121,
+   "cer": 0.19623971797884843,
+   "wer": 0.525,
+   "wer_nopunct": 0.39669421487603307,
+   "macro_cer": 0.17803118606203905,
+   "latency_ms_median": 2959.0,
+   "nonempty_outputs": 9,
+   "drug": {
+    "hits": 1,
+    "reference_mentions": 10,
+    "extra": 0
+   },
+   "number": {
+    "hits": 9,
+    "reference_mentions": 13,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 2,
+    "reference_mentions": 11,
+    "extra": 1
+   },
+   "negation": {
+    "hits": 4,
+    "reference_mentions": 6,
+    "extra": 1
+   },
+   "field_comparison": {
+    "different": 3,
+    "missing": 46,
+    "extra": 2,
+    "match": 4
+   }
+  },
+  {
+   "phase": "selection",
+   "config": "indic_ctc",
+   "variant": "white_snr10",
+   "n": 9,
+   "char_edits": 163,
+   "ref_chars": 851,
+   "word_edits": 61,
+   "ref_words": 120,
+   "word_edits_nopunct": 48,
+   "ref_words_nopunct": 121,
+   "cer": 0.19153936545240893,
+   "wer": 0.5083333333333333,
+   "wer_nopunct": 0.39669421487603307,
+   "macro_cer": 0.1740791906078506,
+   "latency_ms_median": 2763.5,
+   "nonempty_outputs": 9,
+   "drug": {
+    "hits": 1,
+    "reference_mentions": 10,
+    "extra": 0
+   },
+   "number": {
+    "hits": 9,
+    "reference_mentions": 13,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 5,
+    "reference_mentions": 11,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 4,
+    "reference_mentions": 6,
+    "extra": 0
+   },
+   "field_comparison": {
+    "match": 5,
+    "missing": 46,
+    "extra": 2,
+    "different": 2
+   }
+  },
+  {
+   "phase": "selection",
+   "config": "indic_ctc",
+   "variant": "non_speech",
+   "n": 2,
+   "char_edits": 0,
+   "ref_chars": 0,
+   "word_edits": 0,
+   "ref_words": 0,
+   "word_edits_nopunct": 0,
+   "ref_words_nopunct": 0,
+   "cer": null,
+   "wer": null,
+   "wer_nopunct": null,
+   "macro_cer": null,
+   "latency_ms_median": 146.8,
+   "nonempty_outputs": 0,
+   "drug": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "number": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "field_comparison": {}
+  },
+  {
+   "phase": "selection",
+   "config": "vaani_tdt",
+   "variant": "all_speech",
+   "n": 18,
+   "char_edits": 364,
+   "ref_chars": 1702,
+   "word_edits": 131,
+   "ref_words": 240,
+   "word_edits_nopunct": 97,
+   "ref_words_nopunct": 242,
+   "cer": 0.21386603995299647,
+   "wer": 0.5458333333333333,
+   "wer_nopunct": 0.40082644628099173,
+   "macro_cer": 0.1918986844968961,
+   "latency_ms_median": 1835.1,
+   "nonempty_outputs": 18,
+   "drug": {
+    "hits": 0,
+    "reference_mentions": 20,
+    "extra": 0
+   },
+   "number": {
+    "hits": 19,
+    "reference_mentions": 26,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 11,
+    "reference_mentions": 22,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 8,
+    "reference_mentions": 12,
+    "extra": 1
+   },
+   "field_comparison": {
+    "different": 4,
+    "match": 7,
+    "missing": 95,
+    "extra": 2
+   }
+  },
+  {
+   "phase": "selection",
+   "config": "vaani_tdt",
+   "variant": "clean",
+   "n": 9,
+   "char_edits": 181,
+   "ref_chars": 851,
+   "word_edits": 67,
+   "ref_words": 120,
+   "word_edits_nopunct": 51,
+   "ref_words_nopunct": 121,
+   "cer": 0.21269095182138661,
+   "wer": 0.5583333333333333,
+   "wer_nopunct": 0.4214876033057851,
+   "macro_cer": 0.19289145777538097,
+   "latency_ms_median": 1920.8,
+   "nonempty_outputs": 9,
+   "drug": {
+    "hits": 0,
+    "reference_mentions": 10,
+    "extra": 0
+   },
+   "number": {
+    "hits": 10,
+    "reference_mentions": 13,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 5,
+    "reference_mentions": 11,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 4,
+    "reference_mentions": 6,
+    "extra": 1
+   },
+   "field_comparison": {
+    "different": 3,
+    "missing": 48,
+    "match": 2,
+    "extra": 1
+   }
+  },
+  {
+   "phase": "selection",
+   "config": "vaani_tdt",
+   "variant": "white_snr10",
+   "n": 9,
+   "char_edits": 183,
+   "ref_chars": 851,
+   "word_edits": 64,
+   "ref_words": 120,
+   "word_edits_nopunct": 46,
+   "ref_words_nopunct": 121,
+   "cer": 0.21504112808460635,
+   "wer": 0.5333333333333333,
+   "wer_nopunct": 0.38016528925619836,
+   "macro_cer": 0.19090591121841122,
+   "latency_ms_median": 1711.6,
+   "nonempty_outputs": 9,
+   "drug": {
+    "hits": 0,
+    "reference_mentions": 10,
+    "extra": 0
+   },
+   "number": {
+    "hits": 9,
+    "reference_mentions": 13,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 6,
+    "reference_mentions": 11,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 4,
+    "reference_mentions": 6,
+    "extra": 0
+   },
+   "field_comparison": {
+    "match": 5,
+    "missing": 47,
+    "extra": 1,
+    "different": 1
+   }
+  },
+  {
+   "phase": "selection",
+   "config": "vaani_tdt",
+   "variant": "non_speech",
+   "n": 2,
+   "char_edits": 0,
+   "ref_chars": 0,
+   "word_edits": 0,
+   "ref_words": 0,
+   "word_edits_nopunct": 0,
+   "ref_words_nopunct": 0,
+   "cer": null,
+   "wer": null,
+   "wer_nopunct": null,
+   "macro_cer": null,
+   "latency_ms_median": 85.55,
+   "nonempty_outputs": 0,
+   "drug": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "number": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "field_comparison": {}
+  }
+ ],
+ "comparisons": [
+  {
+   "phase": "selection",
+   "candidate": "indic_ctc",
+   "unit": "conversation, paired clean/noise average CER",
+   "n": 9,
+   "mean_diff": -0.20016706816701146,
+   "ci_lo": -0.36357682367919436,
+   "ci_hi": -0.0675951370809087,
+   "excludes_zero": true,
+   "seed": 20261116,
+   "n_resamples": 1000
+  },
+  {
+   "phase": "selection",
+   "candidate": "vaani_tdt",
+   "unit": "conversation, paired clean/noise average CER",
+   "n": 9,
+   "mean_diff": -0.18432357200506017,
+   "ci_lo": -0.33101613679327496,
+   "ci_hi": -0.06514016535291771,
+   "excludes_zero": true,
+   "seed": 20261116,
+   "n_resamples": 1000
+  }
+ ]
+}

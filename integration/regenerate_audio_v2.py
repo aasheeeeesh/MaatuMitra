@@ -22,9 +22,11 @@ REPORT = ROOT / "results/v2/audio_regeneration.json"
 def main():
     rows = [
         json.loads(line)
-        for line in (ROOT / "data/audio_index/tts_index.jsonl").read_text().splitlines()
+        for line in (ROOT / "data/audio_index/tts_index.jsonl")
+        .read_text(encoding="utf-8")
+        .splitlines()
     ]
-    old = json.loads(REPORT.read_text())["rows"] if REPORT.exists() else []
+    old = json.loads(REPORT.read_text(encoding="utf-8"))["rows"] if REPORT.exists() else []
     done = {row["audio_id"]: row for row in old}
     for previous in old:
         path = ROOT / previous["file"]

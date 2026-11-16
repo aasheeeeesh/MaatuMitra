@@ -56,9 +56,11 @@ def main():
     for config in ("greedy", "beam3", "beam3_glossary", "beam3_vad"):
         counts, predicted = Counter(), []
         for row in plan():
-            asr = json.loads((OUT / config / f"{row['audio_id']}.json").read_text())
+            asr = json.loads((OUT / config / f"{row['audio_id']}.json").read_text(encoding="utf-8"))
             reference = json.loads(
-                (ROOT / f"data/transcripts/gold/{row['conv_id']}__gold.json").read_text()
+                (ROOT / f"data/transcripts/gold/{row['conv_id']}__gold.json").read_text(
+                    encoding="utf-8"
+                )
             )["text"]
             observed = observations(asr, reference, lexicon)
             counts.update({k: v for k, v in observed.items() if k != "predicted"})

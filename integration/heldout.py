@@ -103,7 +103,9 @@ def main():
 
                 lock = dict(
                     line.split(maxsplit=1)[::-1]
-                    for line in (ROOT / "data/splits/test.lock").read_text().splitlines()
+                    for line in (ROOT / "data/splits/test.lock")
+                    .read_text(encoding="utf-8")
+                    .splitlines()
                     if line and not line.startswith("#")
                 )
                 expected = lock.get(path.relative_to(ROOT).as_posix())
