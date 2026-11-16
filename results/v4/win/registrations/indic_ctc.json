@@ -1,0 +1,29 @@
+{
+ "config": "indic_ctc",
+ "settings": {
+  "language": "kn",
+  "decoder": "ctc_greedy",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "non_speech_guard": true,
+  "vad_trimming": false,
+  "word_timestamps": false,
+  "word_confidence": false
+ },
+ "model": {
+  "kind": "sherpa_ctc",
+  "repo": "Docglasses-AI/indic-conformer-600m-sherpa-onnx-int8",
+  "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1",
+  "licence": "MIT",
+  "patterns": [
+   "README.md",
+   "indicconformer-kn.int8.onnx",
+   "indicconformer-tokens.txt"
+  ],
+  "weights": "indicconformer-kn.int8.onnx",
+  "sha256": "cd402a375b7af0f64e3e3cb38d451535dfc1f9c053c67bc39232210e01f9e649",
+  "base_model": "ai4bharat/indic-conformer-600m-multilingual",
+  "kannada": "Community int8 CTC export with a fixed Kannada token mask; evaluate locally before selection"
+ },
+ "plan_sha256": "e83ec0fd2d8f5d69c1688c8849b1175ccc62bf267c85bd1b1ae5a2bb81ddeeec"
+}

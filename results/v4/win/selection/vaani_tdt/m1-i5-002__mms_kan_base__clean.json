@@ -1,0 +1,237 @@
+{
+ "input": {
+  "id": "m1-i5-002__mms_kan_base__clean",
+  "conversation": "m1-i5-002",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-i5-002.wav",
+  "audio_sha256": "bf1439155cc2995aed4e36f6db4eceb36464853c8596026f86a511500dcda793",
+  "reference_file": "data/transcripts/gold/m1-i5-002__gold.json",
+  "reference_sha256": "7aea0a00c2f72d6ca6cd1020abfabeac0dd0c2c726aa35f19cc59b12ca65eaec",
+  "original_audio_sha256": "bf1439155cc2995aed4e36f6db4eceb36464853c8596026f86a511500dcda793"
+ },
+ "config": "vaani_tdt",
+ "settings": {
+  "language": "kn",
+  "decoder": "tdt",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "non_speech_guard": true,
+  "vad_trimming": false,
+  "word_timestamps": false,
+  "word_confidence": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-i5-002__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "vaani-fastconformer-kannada-int8",
+   "revision": "0f0f0080ea1e3da6e18eb6fbbbf1a4d0340b29b2"
+  },
+  "text": "ಮಗುವಿಗೆ ದ್ವರ ಬಂದಿದೆ ಧ್ವರ ಇದ್ದರೆ ಮಾತ್ರ ಪ್ಯಾರಸಿಟ ಮೋಲ್ ಸೇವ್ ಎರಡೂವರೆ ಎನ್ನೈಕುಡಿ",
+  "words": [
+   {
+    "w": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದ್ವರ",
+    "char_start": 8,
+    "char_end": 12,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಂದಿದೆ",
+    "char_start": 13,
+    "char_end": 19,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಧ್ವರ",
+    "char_start": 20,
+    "char_end": 24,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದ್ದರೆ",
+    "char_start": 25,
+    "char_end": 31,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 32,
+    "char_end": 37,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಪ್ಯಾರಸಿಟ",
+    "char_start": 38,
+    "char_end": 46,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೋಲ್",
+    "char_start": 47,
+    "char_end": 51,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸೇವ್",
+    "char_start": 52,
+    "char_end": 56,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎರಡೂವರೆ",
+    "char_start": 57,
+    "char_end": 64,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎನ್ನೈಕುಡಿ",
+    "char_start": 65,
+    "char_end": 74,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 1030.2,
+  "audio_duration_s": 8.1,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX TDT",
+  "created_at": "2026-11-16T13:16:56Z"
+ },
+ "reference_text": "ಮಗುವಿಗೆ ಜ್ವರ ಬಂದಿದೆ.\nಜ್ವರ ಇದ್ದರೆ ಮಾತ್ರ ಪ್ಯಾರಸಿಟಮೋಲ್ ಸಿರಪ್ ಎರಡೂವರೆ ಎಂ.ಎಲ್ ಕೊಡಿ.",
+ "metrics": {
+  "ref_chars": 78,
+  "char_edits": 15,
+  "cer": 0.19230769230769232,
+  "ref_graphemes": 53,
+  "grapheme_edits": 13,
+  "gcer": 0.24528301886792453,
+  "ref_words": 11,
+  "word_edits": 8,
+  "wer": 0.7272727272727273,
+  "ref_chars_nopunct": 76,
+  "cer_nopunct": 0.17105263157894737,
+  "word_edits_nopunct": 8,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 0.6666666666666666
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-i5-002__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-i5-002__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "audio_start": null,
+    "audio_end": null
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-i5-002__mms_kan_base__clean",
+  "source_transcript_id": "m1-i5-002__mms_kan_base__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "ml",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 2.5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

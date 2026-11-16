@@ -1,0 +1,514 @@
+{
+ "input": {
+  "id": "m1-g5-012__mms_kan_base__white_snr10",
+  "conversation": "m1-g5-012",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-g5-012.wav",
+  "audio_sha256": "4cedbb5c3911c7674ec0324ab2e0cf63c06cc981f2c14ab12c17cf2c4e57faea",
+  "reference_file": "data/transcripts/gold/m1-g5-012__gold.json",
+  "reference_sha256": "cb80ca963c1787c4c0e961086d2be9f68b0e21fd023d6863cb4fe64ac3ede970",
+  "original_audio_sha256": "4cedbb5c3911c7674ec0324ab2e0cf63c06cc981f2c14ab12c17cf2c4e57faea"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g5-012__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಕ್ಯಾಬ್ಲೆಕ್ಸ್ ದಾಸಿ ಸೈಕ್ಲಿಂದ್ ಒಂದು ಕ್ಯಾಬ್ ಸುಲ್ ದಿನಕ್ಕೆ ಒಂದು ಸಾರಿ ಹೇಳುದ್ವಿ ಯಾ ರಸಿ ತಮಾಲ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಸ್ವಾರಿ ಮಾತ್ರ ಆಕ್ಟಿವರ್ ಇದ್ದರೆ ಮಾತ್ರ ಮೇ ಹ್ಞೂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಕ್ಯಾಬ್ಲೆಕ್ಸ್",
+    "char_start": 0,
+    "char_end": 12,
+    "start": 0.0,
+    "end": 1.08,
+    "conf": 0.9009730815887451
+   },
+   {
+    "w": "ದಾಸಿ",
+    "char_start": 13,
+    "char_end": 17,
+    "start": 1.08,
+    "end": 1.66,
+    "conf": 0.975333608686924
+   },
+   {
+    "w": "ಸೈಕ್ಲಿಂದ್",
+    "char_start": 18,
+    "char_end": 27,
+    "start": 1.66,
+    "end": 2.16,
+    "conf": 0.8916919939219952
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 28,
+    "char_end": 32,
+    "start": 2.16,
+    "end": 2.46,
+    "conf": 0.9971460029482841
+   },
+   {
+    "w": "ಕ್ಯಾಬ್",
+    "char_start": 33,
+    "char_end": 39,
+    "start": 2.46,
+    "end": 3.0,
+    "conf": 0.9971561670303345
+   },
+   {
+    "w": "ಸುಲ್",
+    "char_start": 40,
+    "char_end": 44,
+    "start": 3.0,
+    "end": 3.26,
+    "conf": 0.8910397716930935
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 45,
+    "char_end": 52,
+    "start": 3.26,
+    "end": 3.72,
+    "conf": 0.9840869628466092
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 53,
+    "char_end": 57,
+    "start": 3.72,
+    "end": 4.1,
+    "conf": 0.9984059035778046
+   },
+   {
+    "w": "ಸಾರಿ",
+    "char_start": 58,
+    "char_end": 62,
+    "start": 4.1,
+    "end": 4.82,
+    "conf": 0.9986069872975349
+   },
+   {
+    "w": "ಹೇಳುದ್ವಿ",
+    "char_start": 63,
+    "char_end": 71,
+    "start": 4.82,
+    "end": 6.0,
+    "conf": 0.9100201308727265
+   },
+   {
+    "w": "ಯಾ",
+    "char_start": 72,
+    "char_end": 74,
+    "start": 6.0,
+    "end": 7.2,
+    "conf": 0.9978818297386169
+   },
+   {
+    "w": "ರಸಿ",
+    "char_start": 75,
+    "char_end": 78,
+    "start": 7.2,
+    "end": 7.62,
+    "conf": 0.9415905773639679
+   },
+   {
+    "w": "ತಮಾಲ್",
+    "char_start": 79,
+    "char_end": 84,
+    "start": 7.62,
+    "end": 8.08,
+    "conf": 0.8911348978678385
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 85,
+    "char_end": 89,
+    "start": 8.08,
+    "end": 8.46,
+    "conf": 0.9788714721798897
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 90,
+    "char_end": 96,
+    "start": 8.46,
+    "end": 8.98,
+    "conf": 0.9862169840119102
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 97,
+    "char_end": 104,
+    "start": 8.98,
+    "end": 9.82,
+    "conf": 0.9980077193333552
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 105,
+    "char_end": 109,
+    "start": 9.82,
+    "end": 10.28,
+    "conf": 0.9984539523720741
+   },
+   {
+    "w": "ಸ್ವಾರಿ",
+    "char_start": 110,
+    "char_end": 116,
+    "start": 10.28,
+    "end": 10.62,
+    "conf": 0.9108464230190624
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 117,
+    "char_end": 122,
+    "start": 10.62,
+    "end": 11.0,
+    "conf": 0.9982669684622023
+   },
+   {
+    "w": "ಆಕ್ಟಿವರ್",
+    "char_start": 123,
+    "char_end": 131,
+    "start": 11.0,
+    "end": 11.72,
+    "conf": 0.9219467384474618
+   },
+   {
+    "w": "ಇದ್ದರೆ",
+    "char_start": 132,
+    "char_end": 138,
+    "start": 11.72,
+    "end": 12.16,
+    "conf": 0.9692779020829634
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 139,
+    "char_end": 144,
+    "start": 12.16,
+    "end": 13.62,
+    "conf": 0.9878983100255331
+   },
+   {
+    "w": "ಮೇ",
+    "char_start": 145,
+    "char_end": 147,
+    "start": 13.62,
+    "end": 14.0,
+    "conf": 0.858054094016552
+   },
+   {
+    "w": "ಹ್ಞೂ",
+    "char_start": 148,
+    "char_end": 152,
+    "start": 14.0,
+    "end": 14.18,
+    "conf": 0.9591629164559501
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 153,
+    "char_end": 156,
+    "start": 14.18,
+    "end": 14.32,
+    "conf": 0.6870858669281006
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 157,
+    "char_end": 160,
+    "start": 14.32,
+    "end": 14.36,
+    "conf": 0.9138619204362234
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 161,
+    "char_end": 164,
+    "start": 14.36,
+    "end": 14.36,
+    "conf": 0.947443554798762
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 165,
+    "char_end": 168,
+    "start": 14.36,
+    "end": 14.36,
+    "conf": 0.9504654208819071
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 169,
+    "char_end": 172,
+    "start": 14.36,
+    "end": 14.36,
+    "conf": 0.9527738491694132
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 173,
+    "char_end": 176,
+    "start": 14.36,
+    "end": 14.36,
+    "conf": 0.9585147301355997
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 177,
+    "char_end": 180,
+    "start": 14.36,
+    "end": 14.36,
+    "conf": 0.9619464576244354
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 181,
+    "char_end": 184,
+    "start": 14.36,
+    "end": 14.36,
+    "conf": 0.9542176425457001
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 185,
+    "char_end": 188,
+    "start": 14.36,
+    "end": 14.36,
+    "conf": 0.9631985425949097
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 189,
+    "char_end": 192,
+    "start": 14.36,
+    "end": 14.36,
+    "conf": 0.95860755443573
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 193,
+    "char_end": 196,
+    "start": 14.36,
+    "end": 14.36,
+    "conf": 0.9615565141042074
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 197,
+    "char_end": 200,
+    "start": 14.36,
+    "end": 14.36,
+    "conf": 0.8386649787425995
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 201,
+    "char_end": 204,
+    "start": 14.36,
+    "end": 14.36,
+    "conf": 0.8525553196668625
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 205,
+    "char_end": 208,
+    "start": 14.36,
+    "end": 14.38,
+    "conf": 0.8759231269359589
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 209,
+    "char_end": 212,
+    "start": 14.38,
+    "end": 14.38,
+    "conf": 0.9024488826592764
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 213,
+    "char_end": 216,
+    "start": 14.38,
+    "end": 14.38,
+    "conf": 0.9319786926110586
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 217,
+    "char_end": 220,
+    "start": 14.38,
+    "end": 14.38,
+    "conf": 0.9199669659137726
+   }
+  ],
+  "latency_ms": 35599.2,
+  "audio_duration_s": 14.408,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T13:14:08Z"
+ },
+ "reference_text": "Tablet doxy ಒಂದು ಕ್ಯಾಪ್ಸೂಲ್ ದಿನಕ್ಕೆ ಒಂದು ಸಾರಿ ಏಳು ದಿನ.\nParacetamol ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ ಮಾತ್ರ, fever ಇದ್ದರೆ ಮಾತ್ರ.\nಸರಿ.",
+ "metrics": {
+  "ref_chars": 128,
+  "char_edits": 133,
+  "cer": 1.0390625,
+  "ref_graphemes": 93,
+  "grapheme_edits": 78,
+  "gcer": 0.8387096774193549,
+  "ref_words": 20,
+  "word_edits": 32,
+  "wer": 1.6,
+  "ref_chars_nopunct": 124,
+  "cer_nopunct": 1.064516129032258,
+  "word_edits_nopunct": 30,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 1.5
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 4,
+   "reference_mentions": 5,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g5-012__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g5-012__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g5-012__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-g5-012__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "doxycycline.dose_unit",
+   "reference": "capsule",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "doxycycline.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "doxycycline.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "doxycycline.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "doxycycline.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "doxycycline.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: doxycycline",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

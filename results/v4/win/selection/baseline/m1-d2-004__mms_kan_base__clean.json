@@ -1,0 +1,264 @@
+{
+ "input": {
+  "id": "m1-d2-004__mms_kan_base__clean",
+  "conversation": "m1-d2-004",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-d2-004.wav",
+  "audio_sha256": "67133640300804b6f48306ddd2df49f93fa4da53cf9ff5b54ebec46f140d0b29",
+  "reference_file": "data/transcripts/gold/m1-d2-004__gold.json",
+  "reference_sha256": "225cea5f42a34a2fb9ac5900632fa897d4b483cba64b2c6a63fb10c53553d9e7",
+  "original_audio_sha256": "67133640300804b6f48306ddd2df49f93fa4da53cf9ff5b54ebec46f140d0b29"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-d2-004__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ನೆಗಡಿ ಇದೆ ಆಂತಿ ಬಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಮೆತ್ರೋನಿರ ಜೋನ್ ದೇರ್ ವೈದ್ಯರ ಚೀಟಿ ಇಲ್ಲದೆ ಆಂತಿ ಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲಾ",
+  "words": [
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": 0.0,
+    "end": 0.92,
+    "conf": 0.9908586263656616
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 6,
+    "char_end": 9,
+    "start": 0.92,
+    "end": 1.66,
+    "conf": 0.9676338732242584
+   },
+   {
+    "w": "ಆಂತಿ",
+    "char_start": 10,
+    "char_end": 14,
+    "start": 1.66,
+    "end": 2.44,
+    "conf": 0.8994159623980522
+   },
+   {
+    "w": "ಬಯಾಟಿಕ್",
+    "char_start": 15,
+    "char_end": 22,
+    "start": 2.44,
+    "end": 3.14,
+    "conf": 0.9508598561470325
+   },
+   {
+    "w": "ಕೊಡಿ",
+    "char_start": 23,
+    "char_end": 27,
+    "start": 3.14,
+    "end": 3.48,
+    "conf": 0.9739432334899902
+   },
+   {
+    "w": "ನೆಗಡಿಗೆ",
+    "char_start": 28,
+    "char_end": 35,
+    "start": 3.48,
+    "end": 5.36,
+    "conf": 0.9906720689364842
+   },
+   {
+    "w": "ಮೆತ್ರೋನಿರ",
+    "char_start": 36,
+    "char_end": 45,
+    "start": 5.36,
+    "end": 6.04,
+    "conf": 0.9236789415864384
+   },
+   {
+    "w": "ಜೋನ್",
+    "char_start": 46,
+    "char_end": 50,
+    "start": 6.04,
+    "end": 6.5,
+    "conf": 0.9152090804917472
+   },
+   {
+    "w": "ದೇರ್",
+    "char_start": 51,
+    "char_end": 55,
+    "start": 6.5,
+    "end": 7.8,
+    "conf": 0.8946388534137181
+   },
+   {
+    "w": "ವೈದ್ಯರ",
+    "char_start": 56,
+    "char_end": 62,
+    "start": 7.8,
+    "end": 8.62,
+    "conf": 0.9913621815768155
+   },
+   {
+    "w": "ಚೀಟಿ",
+    "char_start": 63,
+    "char_end": 67,
+    "start": 8.62,
+    "end": 9.24,
+    "conf": 0.9772307351231575
+   },
+   {
+    "w": "ಇಲ್ಲದೆ",
+    "char_start": 68,
+    "char_end": 74,
+    "start": 9.24,
+    "end": 10.02,
+    "conf": 0.9809228886257518
+   },
+   {
+    "w": "ಆಂತಿ",
+    "char_start": 75,
+    "char_end": 79,
+    "start": 10.02,
+    "end": 10.62,
+    "conf": 0.9884071797132492
+   },
+   {
+    "w": "ಬಯಾಟಿಕ್",
+    "char_start": 80,
+    "char_end": 87,
+    "start": 10.62,
+    "end": 11.36,
+    "conf": 0.9966362714767456
+   },
+   {
+    "w": "ಕೊಡುವಂತಿಲ್ಲಾ",
+    "char_start": 88,
+    "char_end": 100,
+    "start": 11.36,
+    "end": 12.24,
+    "conf": 0.9955198687055836
+   }
+  ],
+  "latency_ms": 9709.9,
+  "audio_duration_s": 12.584,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T13:12:07Z"
+ },
+ "reference_text": "ನೆಗಡಿ ಇದೆ, ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ.\nನೆಗಡಿಗೆ ಮೆಟ್ರೋನಿಡಜೋಲ್ ಬೇಡ.\nವೈದ್ಯರ ಚೀಟಿ ಇಲ್ಲದೆ ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ.",
+ "metrics": {
+  "ref_chars": 99,
+  "char_edits": 14,
+  "cer": 0.1414141414141414,
+  "ref_graphemes": 63,
+  "grapheme_edits": 15,
+  "gcer": 0.23809523809523808,
+  "ref_words": 12,
+  "word_edits": 10,
+  "wer": 0.8333333333333334,
+  "ref_chars_nopunct": 95,
+  "cer_nopunct": 0.12631578947368421,
+  "word_edits_nopunct": 8,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 0.6666666666666666
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-d2-004__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-d2-004__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cold",
+    "present": false,
+    "evidence": {
+     "span_text": "ನೆಗಡಿ ಇದೆ ಆಂತಿ ಬಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಮೆತ್ರೋನಿರ ಜೋನ್ ದೇರ್ ವೈದ್ಯರ ಚೀಟಿ ಇಲ್ಲದೆ ಆಂತಿ ಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲಾ",
+     "char_start": 0,
+     "char_end": 100,
+     "audio_start": 0.0,
+     "audio_end": 12.24
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-d2-004__mms_kan_base__clean",
+  "source_transcript_id": "m1-d2-004__mms_kan_base__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: metronidazole",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.status",
+   "reference": "advised_against",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cold",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ]
+}

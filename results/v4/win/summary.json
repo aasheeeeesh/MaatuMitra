@@ -1,0 +1,544 @@
+{
+ "scope": "Synthetic DEV comparison, no native or clinical validation",
+ "reports": [
+  {
+   "phase": "selection",
+   "config": "baseline",
+   "variant": "all_speech",
+   "n": 18,
+   "char_edits": 764,
+   "ref_chars": 1702,
+   "word_edits": 231,
+   "ref_words": 240,
+   "word_edits_nopunct": 203,
+   "ref_words_nopunct": 242,
+   "cer": 0.4488836662749706,
+   "wer": 0.9625,
+   "wer_nopunct": 0.8388429752066116,
+   "macro_cer": 0.441409502664607,
+   "latency_ms_median": 12268.849999999999,
+   "nonempty_outputs": 18,
+   "drug": {
+    "hits": 0,
+    "reference_mentions": 20,
+    "extra": 0
+   },
+   "number": {
+    "hits": 16,
+    "reference_mentions": 26,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 10,
+    "reference_mentions": 22,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 5,
+    "reference_mentions": 12,
+    "extra": 4
+   },
+   "field_comparison": {
+    "match": 6,
+    "different": 4,
+    "missing": 96,
+    "extra": 2
+   }
+  },
+  {
+   "phase": "selection",
+   "config": "baseline",
+   "variant": "clean",
+   "n": 9,
+   "char_edits": 225,
+   "ref_chars": 851,
+   "word_edits": 81,
+   "ref_words": 120,
+   "word_edits_nopunct": 71,
+   "ref_words_nopunct": 121,
+   "cer": 0.26439482961222094,
+   "wer": 0.675,
+   "wer_nopunct": 0.5867768595041323,
+   "macro_cer": 0.24213474046259137,
+   "latency_ms_median": 9679.1,
+   "nonempty_outputs": 9,
+   "drug": {
+    "hits": 0,
+    "reference_mentions": 10,
+    "extra": 0
+   },
+   "number": {
+    "hits": 8,
+    "reference_mentions": 13,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 5,
+    "reference_mentions": 11,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 1,
+    "reference_mentions": 6,
+    "extra": 3
+   },
+   "field_comparison": {
+    "match": 4,
+    "missing": 48,
+    "extra": 1,
+    "different": 1
+   }
+  },
+  {
+   "phase": "selection",
+   "config": "baseline",
+   "variant": "white_snr10",
+   "n": 9,
+   "char_edits": 539,
+   "ref_chars": 851,
+   "word_edits": 150,
+   "ref_words": 120,
+   "word_edits_nopunct": 132,
+   "ref_words_nopunct": 121,
+   "cer": 0.6333725029377203,
+   "wer": 1.25,
+   "wer_nopunct": 1.0909090909090908,
+   "macro_cer": 0.6406842648666227,
+   "latency_ms_median": 18517.7,
+   "nonempty_outputs": 9,
+   "drug": {
+    "hits": 0,
+    "reference_mentions": 10,
+    "extra": 0
+   },
+   "number": {
+    "hits": 8,
+    "reference_mentions": 13,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 5,
+    "reference_mentions": 11,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 4,
+    "reference_mentions": 6,
+    "extra": 1
+   },
+   "field_comparison": {
+    "different": 3,
+    "missing": 48,
+    "match": 2,
+    "extra": 1
+   }
+  },
+  {
+   "phase": "selection",
+   "config": "baseline",
+   "variant": "non_speech",
+   "n": 2,
+   "char_edits": 0,
+   "ref_chars": 0,
+   "word_edits": 0,
+   "ref_words": 0,
+   "word_edits_nopunct": 0,
+   "ref_words_nopunct": 0,
+   "cer": null,
+   "wer": null,
+   "wer_nopunct": null,
+   "macro_cer": null,
+   "latency_ms_median": 800.25,
+   "nonempty_outputs": 0,
+   "drug": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "number": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "field_comparison": {}
+  },
+  {
+   "phase": "selection",
+   "config": "indic_ctc",
+   "variant": "all_speech",
+   "n": 18,
+   "char_edits": 335,
+   "ref_chars": 1702,
+   "word_edits": 126,
+   "ref_words": 240,
+   "word_edits_nopunct": 97,
+   "ref_words_nopunct": 242,
+   "cer": 0.19682726204465334,
+   "wer": 0.525,
+   "wer_nopunct": 0.40082644628099173,
+   "macro_cer": 0.1795152910969797,
+   "latency_ms_median": 4176.35,
+   "nonempty_outputs": 18,
+   "drug": {
+    "hits": 2,
+    "reference_mentions": 20,
+    "extra": 0
+   },
+   "number": {
+    "hits": 17,
+    "reference_mentions": 26,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 7,
+    "reference_mentions": 22,
+    "extra": 2
+   },
+   "negation": {
+    "hits": 8,
+    "reference_mentions": 12,
+    "extra": 1
+   },
+   "field_comparison": {
+    "different": 5,
+    "match": 9,
+    "missing": 92,
+    "extra": 4
+   }
+  },
+  {
+   "phase": "selection",
+   "config": "indic_ctc",
+   "variant": "clean",
+   "n": 9,
+   "char_edits": 168,
+   "ref_chars": 851,
+   "word_edits": 64,
+   "ref_words": 120,
+   "word_edits_nopunct": 48,
+   "ref_words_nopunct": 121,
+   "cer": 0.19741480611045828,
+   "wer": 0.5333333333333333,
+   "wer_nopunct": 0.39669421487603307,
+   "macro_cer": 0.18011536769760453,
+   "latency_ms_median": 4174.4,
+   "nonempty_outputs": 9,
+   "drug": {
+    "hits": 1,
+    "reference_mentions": 10,
+    "extra": 0
+   },
+   "number": {
+    "hits": 8,
+    "reference_mentions": 13,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 2,
+    "reference_mentions": 11,
+    "extra": 1
+   },
+   "negation": {
+    "hits": 4,
+    "reference_mentions": 6,
+    "extra": 1
+   },
+   "field_comparison": {
+    "different": 3,
+    "missing": 46,
+    "extra": 2,
+    "match": 4
+   }
+  },
+  {
+   "phase": "selection",
+   "config": "indic_ctc",
+   "variant": "white_snr10",
+   "n": 9,
+   "char_edits": 167,
+   "ref_chars": 851,
+   "word_edits": 62,
+   "ref_words": 120,
+   "word_edits_nopunct": 49,
+   "ref_words_nopunct": 121,
+   "cer": 0.19623971797884843,
+   "wer": 0.5166666666666667,
+   "wer_nopunct": 0.4049586776859504,
+   "macro_cer": 0.17891521449635486,
+   "latency_ms_median": 4178.3,
+   "nonempty_outputs": 9,
+   "drug": {
+    "hits": 1,
+    "reference_mentions": 10,
+    "extra": 0
+   },
+   "number": {
+    "hits": 9,
+    "reference_mentions": 13,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 5,
+    "reference_mentions": 11,
+    "extra": 1
+   },
+   "negation": {
+    "hits": 4,
+    "reference_mentions": 6,
+    "extra": 0
+   },
+   "field_comparison": {
+    "match": 5,
+    "missing": 46,
+    "extra": 2,
+    "different": 2
+   }
+  },
+  {
+   "phase": "selection",
+   "config": "indic_ctc",
+   "variant": "non_speech",
+   "n": 2,
+   "char_edits": 0,
+   "ref_chars": 0,
+   "word_edits": 0,
+   "ref_words": 0,
+   "word_edits_nopunct": 0,
+   "ref_words_nopunct": 0,
+   "cer": null,
+   "wer": null,
+   "wer_nopunct": null,
+   "macro_cer": null,
+   "latency_ms_median": 79.9,
+   "nonempty_outputs": 0,
+   "drug": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "number": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "field_comparison": {}
+  },
+  {
+   "phase": "selection",
+   "config": "vaani_tdt",
+   "variant": "all_speech",
+   "n": 18,
+   "char_edits": 367,
+   "ref_chars": 1702,
+   "word_edits": 134,
+   "ref_words": 240,
+   "word_edits_nopunct": 100,
+   "ref_words_nopunct": 242,
+   "cer": 0.2156286721504113,
+   "wer": 0.5583333333333333,
+   "wer_nopunct": 0.4132231404958678,
+   "macro_cer": 0.1935364314755006,
+   "latency_ms_median": 2166.8,
+   "nonempty_outputs": 18,
+   "drug": {
+    "hits": 0,
+    "reference_mentions": 20,
+    "extra": 0
+   },
+   "number": {
+    "hits": 19,
+    "reference_mentions": 26,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 10,
+    "reference_mentions": 22,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 8,
+    "reference_mentions": 12,
+    "extra": 1
+   },
+   "field_comparison": {
+    "different": 4,
+    "match": 7,
+    "missing": 95,
+    "extra": 2
+   }
+  },
+  {
+   "phase": "selection",
+   "config": "vaani_tdt",
+   "variant": "clean",
+   "n": 9,
+   "char_edits": 187,
+   "ref_chars": 851,
+   "word_edits": 68,
+   "ref_words": 120,
+   "word_edits_nopunct": 52,
+   "ref_words_nopunct": 121,
+   "cer": 0.21974148061104584,
+   "wer": 0.5666666666666667,
+   "wer_nopunct": 0.4297520661157025,
+   "macro_cer": 0.1987628402915003,
+   "latency_ms_median": 2154.0,
+   "nonempty_outputs": 9,
+   "drug": {
+    "hits": 0,
+    "reference_mentions": 10,
+    "extra": 0
+   },
+   "number": {
+    "hits": 10,
+    "reference_mentions": 13,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 5,
+    "reference_mentions": 11,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 4,
+    "reference_mentions": 6,
+    "extra": 1
+   },
+   "field_comparison": {
+    "different": 3,
+    "missing": 48,
+    "match": 2,
+    "extra": 1
+   }
+  },
+  {
+   "phase": "selection",
+   "config": "vaani_tdt",
+   "variant": "white_snr10",
+   "n": 9,
+   "char_edits": 180,
+   "ref_chars": 851,
+   "word_edits": 66,
+   "ref_words": 120,
+   "word_edits_nopunct": 48,
+   "ref_words_nopunct": 121,
+   "cer": 0.21151586368977673,
+   "wer": 0.55,
+   "wer_nopunct": 0.39669421487603307,
+   "macro_cer": 0.1883100226595009,
+   "latency_ms_median": 2179.6,
+   "nonempty_outputs": 9,
+   "drug": {
+    "hits": 0,
+    "reference_mentions": 10,
+    "extra": 0
+   },
+   "number": {
+    "hits": 9,
+    "reference_mentions": 13,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 5,
+    "reference_mentions": 11,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 4,
+    "reference_mentions": 6,
+    "extra": 0
+   },
+   "field_comparison": {
+    "match": 5,
+    "missing": 47,
+    "extra": 1,
+    "different": 1
+   }
+  },
+  {
+   "phase": "selection",
+   "config": "vaani_tdt",
+   "variant": "non_speech",
+   "n": 2,
+   "char_edits": 0,
+   "ref_chars": 0,
+   "word_edits": 0,
+   "ref_words": 0,
+   "word_edits_nopunct": 0,
+   "ref_words_nopunct": 0,
+   "cer": null,
+   "wer": null,
+   "wer_nopunct": null,
+   "macro_cer": null,
+   "latency_ms_median": 146.45,
+   "nonempty_outputs": 0,
+   "drug": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "number": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "unit": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 0,
+    "reference_mentions": 0,
+    "extra": 0
+   },
+   "field_comparison": {}
+  }
+ ],
+ "comparisons": [
+  {
+   "phase": "selection",
+   "candidate": "indic_ctc",
+   "unit": "conversation, paired clean/noise average CER",
+   "n": 9,
+   "mean_diff": -0.2618942115676273,
+   "ci_lo": -0.4311487382233162,
+   "ci_hi": -0.09959311199304534,
+   "excludes_zero": true,
+   "seed": 20261116,
+   "n_resamples": 1000
+  },
+  {
+   "phase": "selection",
+   "candidate": "vaani_tdt",
+   "unit": "conversation, paired clean/noise average CER",
+   "n": 9,
+   "mean_diff": -0.24787307118910645,
+   "ci_lo": -0.4209277616057902,
+   "ci_hi": -0.0958353813772938,
+   "excludes_zero": true,
+   "seed": 20261116,
+   "n_resamples": 1000
+  }
+ ]
+}
