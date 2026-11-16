@@ -167,6 +167,7 @@ def _work(record_id: str) -> dict | None:
         else:
             w = _new_work(d["record"], d["verdict"], d["verdict_id"], case)
         w["audio_bytes"] = ss.gate.record_audio(record_id)
+        w["drug_suggestions"] = ss.gate.drug_suggestions(record_id)
     else:
         case = _catalogue().case(record_id)
         if _is_saved(record_id):  # saved is final: show what the "server" stored, never verify
@@ -786,6 +787,31 @@ def _edit_form(rec: dict, row: review.Row) -> None:
             )
 
 
+def _drug_suggestions(items: list[dict]) -> None:
+    """Round v6: possible drug names for garbled words. Shown as unconfirmed; they are not in
+    the transcript or the record, and accepting one means editing the field by hand after
+    listening to the recording."""
+    if not items:
+        return
+    html(
+        f'<p class="mm-h2">{esc(t("suggest.title"))}</p>'
+        f'<p class="mm-sub">{esc(t("suggest.note"))}</p>'
+    )
+    rows = "".join(
+        "<li>"
+        + esc(
+            t(
+                "suggest.item",
+                drug=s["drug"],
+                text=(s.get("plain_span") or {}).get("text") or t("suggest.no_span"),
+            )
+        )
+        + "</li>"
+        for s in items
+    )
+    html(f'<ul class="mm-sub" data-testid="drug-suggestions">{rows}</ul>')
+
+
 def _player(row: review.Row) -> None:
     ev = row.evidence or {}
     w = _work(ss.record_id) or {}
@@ -924,6 +950,7 @@ def _page_review() -> None:
     if case.transcript is not None:
         spans = highlight.spans_for_record(rec, w["verdict"])
         html(highlight.render_transcript(case.transcript["text"], spans))
+        _drug_suggestions(w.get("drug_suggestions") or [])
         if ss.gate.live:
             transcription_compare.render(rid, case.transcript["text"], w, ss.gate, ss.lang)
     else:

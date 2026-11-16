@@ -54,3 +54,19 @@ was said and missed** (coverage 0.38, Wilson 95% [0.28, 0.49]); **10 were wrong*
   0.60.
 - The new recognizer gives no word timings, so per-field audio snippets would need another way
   to locate the audio (or be shown as whole-recording playback).
+
+## Integration into the main app (after this evaluation)
+
+The app's recognizer is now `integration/speech_v6.py` (default; `MAATUMITRA_ASR_ENGINE=whisper`
+restores the earlier model). It calls the exact v6 functions, and
+`integration/tests/test_speech_v6.py` checks that it reproduces the committed v6 outputs
+(text and suggestions) on three clips, including a wrong "zinc" suggestion and a control.
+Suggestions are stored beside the transcript (`<encounter>.suggestions.json`), served by
+`GET /records/{id}/drug-suggestions` through the protected transcript route (pharmacist and
+researcher roles refused; hidden records stay hidden), and shown on the review screen as
+"Possible drug names (unconfirmed)". They are never written into the transcript or the record.
+The real audio → API → database test passed with the new recognizer (2.95 s for the test clip
+on this PC); fields have no audio timings, so per-field playback shows "no timing available".
+
+Not covered by the v6 criteria, and worse than the previous model on this set: units found
+42 → 36 of 94; extra negation words 2 → 4.
