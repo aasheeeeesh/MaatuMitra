@@ -115,11 +115,31 @@ def load_audio(path: Path) -> tuple[np.ndarray, bool]:
     return samples, bool(get_speech_timestamps(samples))
 
 
-def run() -> Path:
+def frozen_config() -> str:
+    """The frozen configuration, refusing if anything it depends on has changed since."""
+    frozen = json.loads((OUT / "frozen.json").read_text(encoding="utf-8"))
+    name = frozen["frozen_config"]
+    method, vocab_name, weight = configs()[name]
+    current = {"method": method, **BEAM, "hotword_weight": weight}
+    if frozen["decoder"] != current or frozen["vocabulary"] != vocab_name:
+        raise ValueError("Decoder settings differ from frozen.json")
+    if frozen["vocabulary_terms"] != vocabularies()[vocab_name]:
+        raise ValueError("Drug vocabulary differs from frozen.json")
+    if frozen["model"] != MODELS[MODEL]:
+        raise ValueError("Model pin differs from frozen.json")
+    return name
+
+
+def run(phase: str = "selection") -> Path:
+    """Selection: every configuration. Confirmation: only the frozen configuration plus the
+    secondary greedy decode, from the same model outputs; refuses to overwrite outputs."""
     from ctc_beam_decoder import build_ctcdecoder
 
+    names = list(configs()) if phase == "selection" else ["greedy", frozen_config()]
+    if phase == "confirmation" and (OUT / "confirmation").exists():
+        raise SystemExit("Confirmation outputs already exist; the round is used only once")
     plan = json.loads((PLAN_DIR / "plan.json").read_text(encoding="utf-8"))
-    entries = [e for e in plan["entries"] if e["phase"] == "selection"]
+    entries = [e for e in plan["entries"] if e["phase"] == phase]
     acoustic = Acoustic()
     vocab = vocabularies()
     terms = load_terms(ROOT, ROOT / "m7_eval/configs/critical_terms.yaml")
@@ -138,7 +158,8 @@ def run() -> Path:
             decoder = build_ctcdecoder(labels)
             if decoder.n_columns != len(labels) or labels[decoder.blank_id] != "":
                 raise ValueError("Decoder vocabulary does not line up with the model columns")
-        for name, (method, vocab_name, weight) in configs().items():
+        for name in names:
+            method, vocab_name, weight = configs()[name]
             t0 = time.perf_counter()
             if lp is None:
                 text = ""
@@ -174,10 +195,10 @@ def run() -> Path:
             result = evaluate(entry, transcript, terms)
             write_json(
                 {"input": entry, "config": name, "settings": settings, **result},
-                OUT / "selection" / name / f"{entry['id']}.json",
+                OUT / phase / name / f"{entry['id']}.json",
             )
         print(f"decoded {entry['id']}", flush=True)
-    return summarise()
+    return summarise() if phase == "selection" else OUT / phase
 
 
 def totals(rows: list[dict]) -> dict:
@@ -292,5 +313,101 @@ def summarise() -> Path:
     return OUT / "summary.json"
 
 
+BASELINE_CONFIRMATION = ROOT / "results/v4/win/confirmation/baseline"
+
+
+def conversation_cer(rows: list[dict]) -> dict[str, float]:
+    """Per conversation: mean CER of its clean and noisy clip (controls excluded)."""
+    by: dict[str, list[float]] = {}
+    for r in rows:
+        if r["input"]["variant"] != "non_speech":
+            by.setdefault(r["input"]["conversation"], []).append(r["metrics"]["cer"])
+    return {cid: float(np.mean(v)) for cid, v in by.items()}
+
+
+def confirmation_criteria(base: dict, cand: dict, cer_ci_hi: float) -> dict[str, bool]:
+    """The six deployment criteria of results/v4/vocab/CONFIRMATION.md."""
+    return {
+        "1_medication_rows_missing_le_0.8x": cand["medication_entries_missing"]
+        <= 0.8 * base["medication_entries_missing"],
+        "2_no_new_invention_problem": cand["false_medication_entries"]
+        <= base["false_medication_entries"] + 1
+        and cand["drug"]["extra"] <= 2,
+        "3_more_drug_names": cand["drug"]["hits"] > base["drug"]["hits"],
+        "4_paired_cer_ci_below_zero": cer_ci_hi < 0,
+        "5_numbers_and_negation_not_worse": cand["number"]["hits"] >= base["number"]["hits"]
+        and cand["negation"]["hits"] >= base["negation"]["hits"],
+        "6_controls_empty": cand["control_nonempty"] == 0,
+    }
+
+
+def confirm() -> Path:
+    from m7_eval.stats import paired_bootstrap
+
+    name = frozen_config()
+
+    def load(folder: Path) -> list[dict]:
+        return [json.loads(f.read_text(encoding="utf-8")) for f in sorted(folder.glob("*.json"))]
+
+    plan = json.loads((PLAN_DIR / "plan.json").read_text(encoding="utf-8"))
+    expected = {e["id"] for e in plan["entries"] if e["phase"] == "confirmation"}
+    rows = {
+        "baseline": load(BASELINE_CONFIRMATION),
+        name: load(OUT / "confirmation" / name),
+        "greedy": load(OUT / "confirmation" / "greedy"),
+    }
+    for system, r in rows.items():
+        if {x["input"]["id"] for x in r} != expected:
+            raise ValueError(f"{system}: confirmation outputs incomplete")
+    report = {system: totals(r) for system, r in rows.items()}
+    b, c = conversation_cer(rows["baseline"]), conversation_cer(rows[name])
+    conversations = sorted(b)
+    paired = paired_bootstrap(
+        [c[k] for k in conversations], [b[k] for k in conversations], 20261116
+    )
+    criteria = confirmation_criteria(report["baseline"], report[name], paired["ci_hi"])
+    invented = [
+        {
+            "clip": r["input"]["id"],
+            "drug_extra_words": r["critical"]["drug"]["extra"],
+            "false_rows": [
+                f["field"]
+                for f in r["field_comparison"]
+                if f["field"].startswith("medication entry: ") and f["comparison"] == "extra"
+            ],
+        }
+        for r in rows[name]
+        if r["critical"]["drug"]["extra"]
+        or any(
+            f["field"].startswith("medication entry: ") and f["comparison"] == "extra"
+            for f in r["field_comparison"]
+        )
+    ]
+    summary = {
+        "criteria_document": "results/v4/vocab/CONFIRMATION.md",
+        "criteria_sha256": checksum(OUT / "CONFIRMATION.md"),
+        "frozen_sha256": checksum(OUT / "frozen.json"),
+        "candidate": name,
+        "report": report,
+        "paired_conversation_cer": {
+            "unit": "conversation, mean of clean and noisy CER",
+            "difference": "candidate minus baseline",
+            "n": len(conversations),
+            **paired,
+        },
+        "criteria": criteria,
+        "candidate_invented_drug_cases": invented,
+        "deploy": all(criteria.values()),
+    }
+    write_json(summary, OUT / "confirmation_summary.json")
+    return OUT / "confirmation_summary.json"
+
+
 if __name__ == "__main__":
-    print(run())
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--phase", choices=("selection", "confirmation"), default="selection")
+    parser.add_argument("--confirm", action="store_true", help="apply CONFIRMATION.md criteria")
+    args = parser.parse_args()
+    print(confirm() if args.confirm else run(args.phase))

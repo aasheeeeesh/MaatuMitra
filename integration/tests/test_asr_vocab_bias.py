@@ -78,3 +78,24 @@ def test_rule_rejects_worse_cer_numbers_or_negation():
         )
     )
     assert not {"v34_w3", "v34_w6", "v34_w10"} & set(d["eligible"])
+
+
+def test_confirmation_criteria_require_every_condition():
+    base = _report(2, missing=40, false=0)
+    good = _report(12, extras=1, missing=30, false=1)
+    assert all(vb.confirmation_criteria(base, good, cer_ci_hi=-0.01).values())
+    assert not vb.confirmation_criteria(base, good, cer_ci_hi=0.01)["4_paired_cer_ci_below_zero"]
+    too_many = _report(12, extras=3, missing=30, false=1)
+    assert not vb.confirmation_criteria(base, too_many, -0.01)["2_no_new_invention_problem"]
+    weak = _report(12, missing=33)
+    assert not vb.confirmation_criteria(base, weak, -0.01)["1_medication_rows_missing_le_0.8x"]
+    noisy = _report(12, missing=30, controls=1)
+    assert not vb.confirmation_criteria(base, noisy, -0.01)["6_controls_empty"]
+
+
+def test_frozen_config_matches_current_settings():
+    if not (vb.OUT / "frozen.json").is_file():
+        import pytest
+
+        pytest.skip("no frozen configuration in this checkout")
+    assert vb.frozen_config() in vb.configs()
