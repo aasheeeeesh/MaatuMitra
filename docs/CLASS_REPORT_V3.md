@@ -94,6 +94,57 @@ Paired per-conversation CER difference (v6 − previous, n = 26): −0.282, 95% 
 0.38, Wilson 95% 0.28–0.49); 10 of 40 suggestions wrong (precision 0.75, 0.60–0.86), all "zinc" on
 noisy clips; no suggestions on the controls.
 
+## Why word error differs between rounds
+
+The deployed text's word error rose from round to round (primary WER 44.6% in v4, 50.7% in v5,
+51.4% in v6). The model and settings did not change; the clip sets did. Rounds should therefore
+be compared **within** a round (previous vs new model on the same clips), never across rounds.
+Reproduce with `uv run python -m integration.asr_round_mix` (`results/v6/round_mix.json`;
+punctuation removed, so values are lower than the primary WER).
+
+| | v4 | v5 | v6 |
+|---|---|---|---|
+| Speech clips | 36 | 36 | 52 |
+| Reference words per clip | 15.6 | 15.2 | 19.2 |
+| Drug mentions per 100 words | 7.1 | 7.3 | 8.6 |
+| Reference words in Latin script | 5.0% | 7.7% | 7.0% |
+| WER, new model | 29.5% | 36.4% | 39.4% |
+| WER, previous model (same clips) | 62.9% | 56.2% | 76.7% |
+
+| Conversation type (template) | WER, new model, pooled | Clips v4 / v5 / v6 |
+|---|---|---|
+| d — no antibiotic for a cold | 8.7% | 4 / 0 / **0** |
+| a — ASHA fever/cough | 19.0% | 4 / 4 / 4 |
+| h — follow-up | 19.3% | 4 / 4 / **0** |
+| f — nurse symptoms | 25.0% | 4 / 4 / **0** |
+| i — negation traps | 27.7% | 4 / 4 / 6 |
+| e — pharmacist | 37.9% | 4 / 6 / **20** |
+| g — physician (English-heavy) | 43.2% | 4 / 6 / **12** |
+| c — stopped early | 47.5% | 4 / 4 / 2 |
+| b — answers across turns | 59.4% | 4 / 4 / **8** |
+
+v4 drew two conversations from every category; v5 drew from what remained; v6 used the remaining
+reserve, which held mostly the large and harder pharmacist and physician groups and none of the
+three easiest categories. v6 clips are also longer and denser in drug names. The previous model's
+WER rose on the same v6 clips too (62.9% → 76.7%), which a worse new model would not explain.
+English words in Latin script, which the Kannada-only model cannot output, are a small and similar
+share in every round.
+
+## What is not improving
+
+On the v6 set, compared with the previous model on the same clips:
+
+- **Units found fell** (42 → 36 of 94), and **extra negation words rose** (2 → 4).
+- **Drug names in the text barely moved** (3 → 7 of 86); most missed names are reachable only
+  through unconfirmed suggestions (30 of 79).
+- **The record itself barely improved:** missing medication rows 79 → 75.
+- **The paracetamol example (`m1-b3-000`) is still not solved.**
+- Word error is still about half of all words (51.4%).
+- The primary verifier hypothesis (33% of planted critical errors caught) was not re-tested and
+  still fails.
+- New issues: spurious "zinc" suggestions on noisy audio, and occasional malformed Kannada
+  (a dependent vowel sign left without its consonant).
+
 ## Interpretation
 
 - **Biasing text toward a drug list is unsafe as a silent replacement.** It turns a visibly

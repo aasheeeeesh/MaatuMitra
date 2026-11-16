@@ -1,0 +1,112 @@
+{
+ "note": "WER here removes punctuation, so it is lower than the primary WER in RESULTS.md files; the comparison between rounds is the same.",
+ "rounds": {
+  "v4": {
+   "speech_clips": 36,
+   "reference_words_per_clip": 15.555555555555555,
+   "latin_script_word_share": 0.05,
+   "drug_mentions_per_100_words": 7.142857142857143,
+   "wer_nopunct_new_indicconformer": 0.29464285714285715,
+   "wer_nopunct_previous_whisper": 0.6285714285714286
+  },
+  "v5": {
+   "speech_clips": 36,
+   "reference_words_per_clip": 15.166666666666666,
+   "latin_script_word_share": 0.07692307692307693,
+   "drug_mentions_per_100_words": 7.326007326007326,
+   "wer_nopunct_new_indicconformer": 0.36446886446886445,
+   "wer_nopunct_previous_whisper": 0.5622710622710623
+  },
+  "v6": {
+   "speech_clips": 52,
+   "reference_words_per_clip": 19.153846153846153,
+   "latin_script_word_share": 0.07028112449799197,
+   "drug_mentions_per_100_words": 8.634538152610443,
+   "wer_nopunct_new_indicconformer": 0.39357429718875503,
+   "wer_nopunct_previous_whisper": 0.7670682730923695
+  }
+ },
+ "categories": {
+  "a": {
+   "name": "ASHA fever/cough",
+   "wer_nopunct_new_pooled": 0.189873417721519,
+   "clips": {
+    "v4": 4,
+    "v5": 4,
+    "v6": 4
+   }
+  },
+  "b": {
+   "name": "answers across turns",
+   "wer_nopunct_new_pooled": 0.5942028985507246,
+   "clips": {
+    "v4": 4,
+    "v5": 4,
+    "v6": 8
+   }
+  },
+  "c": {
+   "name": "stopped early",
+   "wer_nopunct_new_pooled": 0.475,
+   "clips": {
+    "v4": 4,
+    "v5": 4,
+    "v6": 2
+   }
+  },
+  "d": {
+   "name": "no antibiotic for a cold",
+   "wer_nopunct_new_pooled": 0.0875,
+   "clips": {
+    "v4": 4,
+    "v5": 0,
+    "v6": 0
+   }
+  },
+  "e": {
+   "name": "pharmacist",
+   "wer_nopunct_new_pooled": 0.3788300835654596,
+   "clips": {
+    "v4": 4,
+    "v5": 6,
+    "v6": 20
+   }
+  },
+  "f": {
+   "name": "nurse symptoms",
+   "wer_nopunct_new_pooled": 0.25,
+   "clips": {
+    "v4": 4,
+    "v5": 4,
+    "v6": 0
+   }
+  },
+  "g": {
+   "name": "physician (English-heavy)",
+   "wer_nopunct_new_pooled": 0.43248945147679324,
+   "clips": {
+    "v4": 4,
+    "v5": 6,
+    "v6": 12
+   }
+  },
+  "h": {
+   "name": "follow-up",
+   "wer_nopunct_new_pooled": 0.19298245614035087,
+   "clips": {
+    "v4": 4,
+    "v5": 4,
+    "v6": 0
+   }
+  },
+  "i": {
+   "name": "negation traps",
+   "wer_nopunct_new_pooled": 0.2767857142857143,
+   "clips": {
+    "v4": 4,
+    "v5": 4,
+    "v6": 6
+   }
+  }
+ }
+}
