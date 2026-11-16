@@ -20,7 +20,7 @@ import numpy as np
 
 from integration.asr_reliability import OUT as PLAN_DIR
 from integration.asr_reliability import candidate_dir, checksum, evaluate
-from integration.pipeline import write_json
+from integration.pipeline import fs_path, read_json, write_json
 from m2_asr.asr.base import build_transcript, wav_duration_s
 from m2_asr.asr.models import MODELS, hardware_string
 from m7_eval.asr_metrics import CLASSES, load_terms
@@ -115,6 +115,20 @@ def load_audio(path: Path) -> tuple[np.ndarray, bool]:
     return samples, bool(get_speech_timestamps(samples))
 
 
+def settings_for(name: str) -> dict:
+    method, vocab_name, weight = configs()[name]
+    return {
+        "language": "kn",
+        "features": "onnx_asr 0.12.0 NemoPreprocessorNumpy('nemo80')",
+        "decoder": method,
+        **({} if method == "greedy" else {"ctc_beam_decoder": "0.2.0", **BEAM}),
+        "vocabulary": vocab_name,
+        "hotword_weight": weight,
+        "non_speech_guard": True,
+        "vad_trimming": False,
+    }
+
+
 def frozen_config() -> str:
     """The frozen configuration, refusing if anything it depends on has changed since."""
     frozen = json.loads((OUT / "frozen.json").read_text(encoding="utf-8"))
@@ -132,12 +146,12 @@ def frozen_config() -> str:
 
 def run(phase: str = "selection") -> Path:
     """Selection: every configuration. Confirmation: only the frozen configuration plus the
-    secondary greedy decode, from the same model outputs; refuses to overwrite outputs."""
+    secondary greedy decode, from the same model outputs. Never overwrites: an output that
+    already exists is kept only if its input and settings are identical, else it refuses
+    (so an interrupted run resumes with exactly the same settings)."""
     from ctc_beam_decoder import build_ctcdecoder
 
     names = list(configs()) if phase == "selection" else ["greedy", frozen_config()]
-    if phase == "confirmation" and (OUT / "confirmation").exists():
-        raise SystemExit("Confirmation outputs already exist; the round is used only once")
     plan = json.loads((PLAN_DIR / "plan.json").read_text(encoding="utf-8"))
     entries = [e for e in plan["entries"] if e["phase"] == phase]
     acoustic = Acoustic()
@@ -149,6 +163,18 @@ def run(phase: str = "selection") -> Path:
         path = ROOT / entry["audio_file"]
         if checksum(path) != entry["audio_sha256"]:
             raise ValueError("Audio hash mismatch before inference")
+        todo = []
+        for name in names:
+            output = OUT / phase / name / f"{entry['id']}.json"
+            if fs_path(output).is_file():
+                previous = read_json(output)
+                if previous["input"] != entry or previous["settings"] != settings_for(name):
+                    raise ValueError(f"Existing output differs in input or settings: {output}")
+            else:
+                todo.append(name)
+        if not todo:
+            print(f"kept existing {entry['id']}", flush=True)
+            continue
         start = time.perf_counter()
         samples, speech = load_audio(path)
         lp = acoustic.log_probs(samples) if speech else None
@@ -158,7 +184,7 @@ def run(phase: str = "selection") -> Path:
             decoder = build_ctcdecoder(labels)
             if decoder.n_columns != len(labels) or labels[decoder.blank_id] != "":
                 raise ValueError("Decoder vocabulary does not line up with the model columns")
-        for name in names:
+        for name in todo:
             method, vocab_name, weight = configs()[name]
             t0 = time.perf_counter()
             if lp is None:
@@ -172,16 +198,7 @@ def run(phase: str = "selection") -> Path:
                     hotwords=vocab[vocab_name] if vocab_name else None,
                     hotword_weight=weight if weight is not None else 0.0,
                 )
-            settings = {
-                "language": "kn",
-                "features": "onnx_asr 0.12.0 NemoPreprocessorNumpy('nemo80')",
-                "decoder": method,
-                **({} if method == "greedy" else {"ctc_beam_decoder": "0.2.0", **BEAM}),
-                "vocabulary": vocab_name,
-                "hotword_weight": weight,
-                "non_speech_guard": True,
-                "vad_trimming": False,
-            }
+            settings = settings_for(name)
             transcript = build_transcript(
                 entry["id"],
                 "tts",
@@ -279,7 +296,7 @@ def decide(report: dict[str, dict]) -> dict:
 def summarise() -> Path:
     report = {}
     for name in configs():
-        files = sorted((OUT / "selection" / name).glob("*.json"))
+        files = sorted(fs_path(OUT / "selection" / name).glob("*.json"))
         rows = [json.loads(f.read_text(encoding="utf-8")) for f in files]
         report[name] = totals(rows)
     decision = decide(report)
@@ -347,7 +364,7 @@ def confirm() -> Path:
     name = frozen_config()
 
     def load(folder: Path) -> list[dict]:
-        return [json.loads(f.read_text(encoding="utf-8")) for f in sorted(folder.glob("*.json"))]
+        return [read_json(f) for f in sorted(fs_path(folder).glob("*.json"))]
 
     plan = json.loads((PLAN_DIR / "plan.json").read_text(encoding="utf-8"))
     expected = {e["id"] for e in plan["entries"] if e["phase"] == "confirmation"}

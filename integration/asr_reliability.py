@@ -19,7 +19,7 @@ import numpy as np
 
 from contracts.validate import validate_doc
 from integration.benchmark_v2 import plan as previous_selection
-from integration.pipeline import write_json
+from integration.pipeline import fs_path, read_json, write_json
 from integration.trace_examples import compare_fields
 from m2_asr.asr.guard import DevGuard
 from m2_asr.asr.models import MODELS
@@ -210,8 +210,8 @@ def run(config: str, phase: str, out: Path = OUT):
     entries = [row for row in plan["entries"] if row["phase"] == phase]
     for index, entry in enumerate(entries, 1):
         output = out / phase / config / f"{entry['id']}.json"
-        if output.is_file():
-            previous = json.loads(output.read_text(encoding="utf-8"))
+        if fs_path(output).is_file():
+            previous = read_json(output)
             if previous["settings"] != settings or previous["input"] != entry:
                 raise ValueError("Cached recognition has different inputs or settings")
             continue
@@ -285,7 +285,7 @@ def summarise(out: Path = OUT):
     results = {}
     for phase in ("selection", "confirmation"):
         for config in CONFIGS:
-            files = sorted((out / phase / config).glob("*.json"))
+            files = sorted(fs_path(out / phase / config).glob("*.json"))
             if not files:
                 continue
             rows = [json.loads(file.read_text(encoding="utf-8")) for file in files]
