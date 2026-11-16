@@ -250,12 +250,20 @@ def totals(rows: list[dict]) -> dict:
     }
 
 
-def decide(report: dict[str, dict]) -> dict:
-    """The protocol's selection rule, applied mechanically."""
-    g, b = report["greedy"], report["beam"]
+def decide(
+    report: dict[str, dict],
+    grid: dict | None = None,
+    greedy_name: str = "greedy",
+    beam_name: str = "beam",
+    prefer_vocab: str = "v34",
+) -> dict:
+    """The protocol's selection rule, applied mechanically. `grid` maps config name to
+    (method, vocabulary, weight); defaults to the v4 grid. v5 passes its own grid and names."""
+    grid = configs() if grid is None else grid
+    g, b = report[greedy_name], report[beam_name]
     checks = {}
     for name, r in report.items():
-        if name in ("greedy", "beam"):
+        if name in (greedy_name, beam_name):
             continue
         checks[name] = {
             "controls_empty": r["control_nonempty"] == 0,
@@ -272,8 +280,8 @@ def decide(report: dict[str, dict]) -> dict:
         key=lambda n: (
             -report[n]["drug"]["hits"],
             report[n]["medication_entries_missing"],
-            configs()[n][2],
-            0 if configs()[n][1] == "v34" else 1,
+            grid[n][2],
+            0 if grid[n][1] == prefer_vocab else 1,
         ),
     )
     chosen = order[0] if order else None
