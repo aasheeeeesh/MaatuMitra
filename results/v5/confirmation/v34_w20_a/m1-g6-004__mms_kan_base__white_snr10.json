@@ -1,0 +1,508 @@
+{
+ "input": {
+  "id": "m1-g6-004__mms_kan_base__white_snr10",
+  "conversation": "m1-g6-004",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-g6-004.wav",
+  "audio_sha256": "82487fd58feeedc0d288e0a5cca397263fe15f697d9c45c4f4ddb7520cf00f2f",
+  "reference_file": "data/transcripts/gold/m1-g6-004__gold.json",
+  "reference_sha256": "7adbbb184d1afa8636cc0590ba50a401718ce57e9be1a0da8d44851a80001b33",
+  "original_audio_sha256": "82487fd58feeedc0d288e0a5cca397263fe15f697d9c45c4f4ddb7520cf00f2f"
+ },
+ "config": "v34_w20_a",
+ "settings": {
+  "language": "kn",
+  "features": "onnx_asr 0.12.0 NemoPreprocessorNumpy('nemo80')",
+  "decoder": "beam",
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "vocabulary": "v34",
+  "hotword_weight": 20.0,
+  "fix_a_rejoin_before_vowel_sign": true,
+  "fix_b_min_grapheme_clusters": null,
+  "non_speech_guard": true,
+  "vad_trimming": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g6-004__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ತಲೆನೋವು ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ ನಾಲ್ಕು ದಿನದಿಂದ ಚಳಿ ಇಲ್ಲ ಊಟೆ ಪಿಂದ ಮೈಸನ್ ಅರ ಮಿಲಿ ಗ್ರಾಂಗ್ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಪ್ಯಾರಸಿಟಮಾಲ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ ಮೂರು ದಿವಸ ಆತು",
+  "words": [
+   {
+    "w": "ತಲೆನೋವು",
+    "char_start": 0,
+    "char_end": 7,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎಷ್ಟು",
+    "char_start": 8,
+    "char_end": 13,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 14,
+    "char_end": 21,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 22,
+    "char_end": 25,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 26,
+    "char_end": 32,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 33,
+    "char_end": 40,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಚಳಿ",
+    "char_start": 41,
+    "char_end": 44,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 45,
+    "char_end": 49,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಊಟೆ",
+    "char_start": 50,
+    "char_end": 53,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಪಿಂದ",
+    "char_start": 54,
+    "char_end": 58,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೈಸನ್",
+    "char_start": 59,
+    "char_end": 64,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಅರ",
+    "char_start": 65,
+    "char_end": 67,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಿಲಿ",
+    "char_start": 68,
+    "char_end": 72,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಗ್ರಾಂಗ್",
+    "char_start": 73,
+    "char_end": 80,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 81,
+    "char_end": 88,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 89,
+    "char_end": 93,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 94,
+    "char_end": 98,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 99,
+    "char_end": 102,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 103,
+    "char_end": 106,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 107,
+    "char_end": 119,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಪ್ಯಾರಸಿಟಮಾಲ್",
+    "char_start": 120,
+    "char_end": 132,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 133,
+    "char_end": 137,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 138,
+    "char_end": 144,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 145,
+    "char_end": 152,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 153,
+    "char_end": 157,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಾರಿ",
+    "char_start": 158,
+    "char_end": 162,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 163,
+    "char_end": 167,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿವಸ",
+    "char_start": 168,
+    "char_end": 172,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆತು",
+    "char_start": 173,
+    "char_end": 176,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 8765.6,
+  "audio_duration_s": 21.128,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-16T14:19:37Z"
+ },
+ "reference_text": "ತಲೆನೋವು ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ?\nನಾಲ್ಕು ದಿನದಿಂದ, ಚಳಿ ಇಲ್ಲಾ.\nOK. clindamycin 300 mg ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ. Paracetamol ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ ಮೂರು ದಿವಸ ಕೂಡ.",
+ "metrics": {
+  "ref_chars": 173,
+  "char_edits": 47,
+  "cer": 0.27167630057803466,
+  "ref_graphemes": 124,
+  "grapheme_edits": 39,
+  "gcer": 0.31451612903225806,
+  "ref_words": 27,
+  "word_edits": 12,
+  "wer": 0.4444444444444444,
+  "ref_chars_nopunct": 167,
+  "cer_nopunct": 0.25748502994011974,
+  "word_edits_nopunct": 9,
+  "ref_words_nopunct": 27,
+  "wer_nopunct": 0.3333333333333333
+ },
+ "critical": {
+  "drug": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 6,
+   "reference_mentions": 7,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g6-004__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g6-004__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "headache",
+    "present": false,
+    "evidence": {
+     "span_text": "ತಲೆನೋವು ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ ನಾಲ್ಕು ದಿನದಿಂದ ಚಳಿ ಇಲ್ಲ",
+     "char_start": 0,
+     "char_end": 49,
+     "audio_start": null,
+     "audio_end": null
+    }
+   },
+   {
+    "name": "chills",
+    "present": false,
+    "evidence": {
+     "span_text": "ಚಳಿ ಇಲ್ಲ",
+     "char_start": 41,
+     "char_end": 49,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [
+   {
+    "drug": "paracetamol",
+    "dose_value": 1,
+    "dose_unit": "tablet",
+    "frequency_per_day": 3,
+    "duration_days": 3,
+    "negated": true,
+    "evidence": {
+     "span_text": "ಇಲ್ಲ ಊಟೆ ಪಿಂದ ಮೈಸನ್ ಅರ ಮಿಲಿ ಗ್ರಾಂಗ್ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಪ್ಯಾರಸಿಟಮಾಲ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ ಮೂರು ದಿವಸ",
+     "char_start": 45,
+     "char_end": 172,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "route": "oral",
+    "strength_value": null,
+    "strength_unit": null,
+    "formulation": "tablet",
+    "as_needed": null,
+    "food_timing": null,
+    "status": "unknown",
+    "speaker": "unknown",
+    "field_evidence": {
+     "route": {
+      "span_text": "ಮಾತ್ರೆ",
+      "char_start": 138,
+      "char_end": 144,
+      "audio_start": null,
+      "audio_end": null
+     },
+     "formulation": {
+      "span_text": "ಮಾತ್ರೆ",
+      "char_start": 138,
+      "char_end": 144,
+      "audio_start": null,
+      "audio_end": null
+     }
+    }
+   }
+  ],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g6-004__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-g6-004__mms_kan_base__white_snr10",
+  "events": [
+   {
+    "rule": "drug_match",
+    "drug": "paracetamol",
+    "match_type": "exact",
+    "form": "ಪ್ಯಾರಸಿಟಮಾಲ್",
+    "char_start": 120
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "clindamycin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clindamycin.dose_value",
+   "reference": 300,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clindamycin.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clindamycin.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clindamycin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clindamycin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: clindamycin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": "entry exists",
+   "comparison": "match"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": "tablet",
+   "comparison": "match"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 1,
+   "output": 1,
+   "comparison": "match"
+  },
+  {
+   "field": "paracetamol.duration_days",
+   "reference": 3,
+   "output": 3,
+   "comparison": "match"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 3,
+   "output": 3,
+   "comparison": "match"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": true,
+   "comparison": "different"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": "unknown",
+   "comparison": "different"
+  },
+  {
+   "field": "symptom: chills",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: headache",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ]
+}

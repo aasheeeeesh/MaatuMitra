@@ -1,0 +1,354 @@
+{
+ "input": {
+  "id": "m1-h4-005__mms_kan_base__white_snr10",
+  "conversation": "m1-h4-005",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-h4-005.wav",
+  "audio_sha256": "37917dbea5f1e08c96f9d050589983f843f3c276b2ac3126eebf9675fb56d821",
+  "reference_file": "data/transcripts/gold/m1-h4-005__gold.json",
+  "reference_sha256": "0a9582409a8fcb85d70ea8f490fef0b1b0196773003ef7d2acf81bfa58c5a6bb",
+  "original_audio_sha256": "37917dbea5f1e08c96f9d050589983f843f3c276b2ac3126eebf9675fb56d821"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-h4-005__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಮಲೆನೋವು ಇದೆಯಾ ಹ್ವು ಅಮಾಕ್ಸಿ ರ್ ಮಿಲಿಗ್ರಾನ್ ಯಾಕ್ಸು ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಮೂರು ದಿನದಲ್ಲಿ ಸುಧಾರಿತದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ",
+  "words": [
+   {
+    "w": "ಮಲೆನೋವು",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 1.2,
+    "conf": 0.9117347661937986
+   },
+   {
+    "w": "ಇದೆಯಾ",
+    "char_start": 8,
+    "char_end": 13,
+    "start": 1.2,
+    "end": 2.36,
+    "conf": 0.9818385183811188
+   },
+   {
+    "w": "ಹ್ವು",
+    "char_start": 14,
+    "char_end": 18,
+    "start": 2.36,
+    "end": 3.68,
+    "conf": 0.827321720974786
+   },
+   {
+    "w": "ಅಮಾಕ್ಸಿ",
+    "char_start": 19,
+    "char_end": 26,
+    "start": 3.68,
+    "end": 4.98,
+    "conf": 0.9534975932194636
+   },
+   {
+    "w": "ರ್",
+    "char_start": 27,
+    "char_end": 29,
+    "start": 4.98,
+    "end": 6.0,
+    "conf": 0.7304876645406088
+   },
+   {
+    "w": "ಮಿಲಿಗ್ರಾನ್",
+    "char_start": 30,
+    "char_end": 40,
+    "start": 6.0,
+    "end": 7.04,
+    "conf": 0.9537022312482198
+   },
+   {
+    "w": "ಯಾಕ್ಸು",
+    "char_start": 41,
+    "char_end": 47,
+    "start": 7.04,
+    "end": 7.7,
+    "conf": 0.9206948659636758
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 48,
+    "char_end": 55,
+    "start": 7.7,
+    "end": 8.28,
+    "conf": 0.993648363993718
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 56,
+    "char_end": 60,
+    "start": 8.28,
+    "end": 8.7,
+    "conf": 0.9980359598994255
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 61,
+    "char_end": 65,
+    "start": 8.7,
+    "end": 9.34,
+    "conf": 0.9973071366548538
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 66,
+    "char_end": 69,
+    "start": 9.34,
+    "end": 10.02,
+    "conf": 0.9996573527654012
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 70,
+    "char_end": 73,
+    "start": 10.02,
+    "end": 10.28,
+    "conf": 0.9997775057951609
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 74,
+    "char_end": 86,
+    "start": 10.28,
+    "end": 11.16,
+    "conf": 0.9986121265784554
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 87,
+    "char_end": 91,
+    "start": 11.16,
+    "end": 13.0,
+    "conf": 0.9992937669157982
+   },
+   {
+    "w": "ದಿನದಲ್ಲಿ",
+    "char_start": 92,
+    "char_end": 100,
+    "start": 13.0,
+    "end": 13.72,
+    "conf": 0.9996710379918416
+   },
+   {
+    "w": "ಸುಧಾರಿತದಿದ್ದರೆ",
+    "char_start": 101,
+    "char_end": 115,
+    "start": 13.72,
+    "end": 15.28,
+    "conf": 0.9749761157565646
+   },
+   {
+    "w": "ಮತ್ತೆ",
+    "char_start": 116,
+    "char_end": 121,
+    "start": 15.28,
+    "end": 15.88,
+    "conf": 0.9973600970374213
+   },
+   {
+    "w": "ಬನ್ನಿ",
+    "char_start": 122,
+    "char_end": 127,
+    "start": 15.88,
+    "end": 16.38,
+    "conf": 0.9987380703290304
+   }
+  ],
+  "latency_ms": 15656.1,
+  "audio_duration_s": 16.812,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:16:15Z"
+ },
+ "reference_text": "ತಲೆನೋವು ಇದೆಯಾ?\nಹೌದು.\nಅಮಾಕ್ಸಿ 250 mg ಕ್ಯಾಪ್ಸೂಲ್ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.\nಮೂರು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ.",
+ "metrics": {
+  "ref_chars": 128,
+  "char_edits": 24,
+  "cer": 0.1875,
+  "ref_graphemes": 84,
+  "grapheme_edits": 19,
+  "gcer": 0.2261904761904762,
+  "ref_words": 18,
+  "word_edits": 9,
+  "wer": 0.5,
+  "ref_chars_nopunct": 124,
+  "cer_nopunct": 0.16129032258064516,
+  "word_edits_nopunct": 6,
+  "ref_words_nopunct": 18,
+  "wer_nopunct": 0.3333333333333333
+ },
+ "critical": {
+  "drug": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 4,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-h4-005__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-h4-005__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [
+   {
+    "drug": "amoxicillin",
+    "dose_value": null,
+    "dose_unit": null,
+    "frequency_per_day": 2,
+    "duration_days": 5,
+    "negated": false,
+    "evidence": {
+     "span_text": "ಅಮಾಕ್ಸಿ ರ್ ಮಿಲಿಗ್ರಾನ್ ಯಾಕ್ಸು ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿನ",
+     "char_start": 19,
+     "char_end": 73,
+     "audio_start": 3.68,
+     "audio_end": 10.28
+    },
+    "route": null,
+    "strength_value": null,
+    "strength_unit": null,
+    "formulation": null,
+    "as_needed": null,
+    "food_timing": null,
+    "status": "prescribed",
+    "speaker": "unknown",
+    "field_evidence": {
+     "status": {
+      "span_text": "ತೆಗೆದುಕೊಳ್ಳಿ",
+      "char_start": 74,
+      "char_end": 86,
+      "audio_start": 10.28,
+      "audio_end": 11.16
+     }
+    }
+   }
+  ],
+  "advice": [],
+  "follow_up": {
+   "text": "[untranslated] ಮಲೆನೋವು ಇದೆಯಾ ಹ್ವು ಅಮಾಕ್ಸಿ ರ್ ಮಿಲಿಗ್ರಾನ್ ಯಾಕ್ಸು ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಮೂರು ದಿನದಲ್ಲಿ ಸುಧಾರಿತದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ",
+   "evidence": {
+    "span_text": "ಮಲೆನೋವು ಇದೆಯಾ ಹ್ವು ಅಮಾಕ್ಸಿ ರ್ ಮಿಲಿಗ್ರಾನ್ ಯಾಕ್ಸು ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಮೂರು ದಿನದಲ್ಲಿ ಸುಧಾರಿತದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ",
+    "char_start": 0,
+    "char_end": 127,
+    "audio_start": 0.0,
+    "audio_end": 16.38
+   }
+  },
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-h4-005__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-h4-005__mms_kan_base__white_snr10",
+  "events": [
+   {
+    "rule": "drug_match",
+    "drug": "amoxicillin",
+    "match_type": "variant",
+    "form": "ಅಮಾಕ್ಸಿ",
+    "char_start": 19
+   },
+   {
+    "rule": "follow_up_fallback",
+    "char_start": 0
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "amoxicillin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "amoxicillin.dose_value",
+   "reference": 250,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "amoxicillin.duration_days",
+   "reference": 5,
+   "output": 5,
+   "comparison": "match"
+  },
+  {
+   "field": "amoxicillin.frequency_per_day",
+   "reference": 2,
+   "output": 2,
+   "comparison": "match"
+  },
+  {
+   "field": "amoxicillin.negated",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  },
+  {
+   "field": "amoxicillin.status",
+   "reference": "prescribed",
+   "output": "prescribed",
+   "comparison": "match"
+  },
+  {
+   "field": "medication entry: amoxicillin",
+   "reference": "entry exists",
+   "output": "entry exists",
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: headache",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

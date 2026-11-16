@@ -1,0 +1,198 @@
+{
+ "input": {
+  "id": "m1-c3-005__mms_kan_base__white_snr10",
+  "conversation": "m1-c3-005",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-c3-005.wav",
+  "audio_sha256": "170352ff16432a66f712cf7a91f917b7c45d7e56581c6793a05b94899b994b61",
+  "reference_file": "data/transcripts/gold/m1-c3-005__gold.json",
+  "reference_sha256": "feac4652a0481af066563eae99479a7d95f1ba7aba42fc66ad0221050a99e843",
+  "original_audio_sha256": "170352ff16432a66f712cf7a91f917b7c45d7e56581c6793a05b94899b994b61"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-c3-005__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಲಾರಿಸೋ ಮೈಸಿನ್ ಎಲ್ಲಾ ಮುಡಿಸಿದೆಯಾ ಹುಲಿದ ಮಾತ್ರೆ ಬೇರೆಯವರಿಗೆ ಕೊಡ ಬೇಗಿ",
+  "words": [
+   {
+    "w": "ಲಾರಿಸೋ",
+    "char_start": 0,
+    "char_end": 6,
+    "start": 0.0,
+    "end": 1.14,
+    "conf": 0.9573029975096384
+   },
+   {
+    "w": "ಮೈಸಿನ್",
+    "char_start": 7,
+    "char_end": 13,
+    "start": 1.14,
+    "end": 1.92,
+    "conf": 0.9787245392799377
+   },
+   {
+    "w": "ಎಲ್ಲಾ",
+    "char_start": 14,
+    "char_end": 19,
+    "start": 1.92,
+    "end": 2.38,
+    "conf": 0.9479013482729594
+   },
+   {
+    "w": "ಮುಡಿಸಿದೆಯಾ",
+    "char_start": 20,
+    "char_end": 30,
+    "start": 2.38,
+    "end": 3.8,
+    "conf": 0.9519168227910996
+   },
+   {
+    "w": "ಹುಲಿದ",
+    "char_start": 31,
+    "char_end": 36,
+    "start": 3.8,
+    "end": 5.88,
+    "conf": 0.8854920566082001
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 37,
+    "char_end": 43,
+    "start": 5.88,
+    "end": 6.68,
+    "conf": 0.9936557087031278
+   },
+   {
+    "w": "ಬೇರೆಯವರಿಗೆ",
+    "char_start": 44,
+    "char_end": 54,
+    "start": 6.68,
+    "end": 7.8,
+    "conf": 0.9971779227256775
+   },
+   {
+    "w": "ಕೊಡ",
+    "char_start": 55,
+    "char_end": 58,
+    "start": 7.8,
+    "end": 8.06,
+    "conf": 0.9741092522939047
+   },
+   {
+    "w": "ಬೇಗಿ",
+    "char_start": 59,
+    "char_end": 63,
+    "start": 8.06,
+    "end": 8.6,
+    "conf": 0.9416462853550911
+   }
+  ],
+  "latency_ms": 6650.2,
+  "audio_duration_s": 8.984,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:12:28Z"
+ },
+ "reference_text": "ಕ್ಲಾರಿಥ್ರೋಮೈಸಿನ್ ಎಲ್ಲ ಮುಗಿಸಿದಿರಾ?\nಹೌದು.\nಉಳಿದ ಮಾತ್ರೆ ಬೇರೆಯವರಿಗೆ ಕೊಡ ಬೇಡಿ.",
+ "metrics": {
+  "ref_chars": 72,
+  "char_edits": 19,
+  "cer": 0.2638888888888889,
+  "ref_graphemes": 45,
+  "grapheme_edits": 16,
+  "gcer": 0.35555555555555557,
+  "ref_words": 9,
+  "word_edits": 6,
+  "wer": 0.6666666666666666,
+  "ref_chars_nopunct": 69,
+  "cer_nopunct": 0.2318840579710145,
+  "word_edits_nopunct": 6,
+  "ref_words_nopunct": 9,
+  "wer_nopunct": 0.6666666666666666
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-c3-005__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-c3-005__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-c3-005__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-c3-005__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "clarithromycin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clarithromycin.status",
+   "reference": "already_taken",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: clarithromycin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

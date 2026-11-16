@@ -1,0 +1,208 @@
+{
+ "input": {
+  "id": "m1-b3-006__mms_kan_base__white_snr10",
+  "conversation": "m1-b3-006",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-b3-006.wav",
+  "audio_sha256": "4cdfee27484e27299dac127fdcec23da5f4f7e9c38eb91404da18fbfcd942488",
+  "reference_file": "data/transcripts/gold/m1-b3-006__gold.json",
+  "reference_sha256": "7e310f2d6ecb59141260d978aac897a4879cbc4a1f63de482225c30dedd5065a",
+  "original_audio_sha256": "4cdfee27484e27299dac127fdcec23da5f4f7e9c38eb91404da18fbfcd942488"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b3-006__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಈ ವಾರ ಅಮಾತ್ರಿಕ ತೆಗೆದುಕೊಂಡಿದ್ದೆಯೇ ಇಲ್ಲ ವಾಂತಿ ವಿಧಿಯ ಕಳು",
+  "words": [
+   {
+    "w": "ಈ",
+    "char_start": 0,
+    "char_end": 1,
+    "start": 0.0,
+    "end": 0.64,
+    "conf": 0.9382922649383545
+   },
+   {
+    "w": "ವಾರ",
+    "char_start": 2,
+    "char_end": 5,
+    "start": 0.64,
+    "end": 1.0,
+    "conf": 0.9940511683622996
+   },
+   {
+    "w": "ಅಮಾತ್ರಿಕ",
+    "char_start": 6,
+    "char_end": 14,
+    "start": 1.0,
+    "end": 1.94,
+    "conf": 0.9114818414052327
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಂಡಿದ್ದೆಯೇ",
+    "char_start": 15,
+    "char_end": 32,
+    "start": 1.94,
+    "end": 3.52,
+    "conf": 0.9533371690547827
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 33,
+    "char_end": 37,
+    "start": 3.52,
+    "end": 5.04,
+    "conf": 0.9159545941012246
+   },
+   {
+    "w": "ವಾಂತಿ",
+    "char_start": 38,
+    "char_end": 43,
+    "start": 5.04,
+    "end": 6.66,
+    "conf": 0.9541483342647552
+   },
+   {
+    "w": "ವಿಧಿಯ",
+    "char_start": 44,
+    "char_end": 49,
+    "start": 6.66,
+    "end": 7.14,
+    "conf": 0.9632121980190277
+   },
+   {
+    "w": "ಕಳು",
+    "char_start": 50,
+    "char_end": 53,
+    "start": 7.14,
+    "end": 8.4,
+    "conf": 0.8632507423559824
+   }
+  ],
+  "latency_ms": 6544.5,
+  "audio_duration_s": 8.7,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:11:48Z"
+ },
+ "reference_text": "ಈ ವಾರ amoxicillin-clavulanate ತೆಗೆದುಕೊಂಡಿದ್ದೀರಾ?\nಇಲ್ಲ.\nವಾಂತಿ ಇದೆಯಾ?\nಹೌದು.",
+ "metrics": {
+  "ref_chars": 73,
+  "char_edits": 38,
+  "cer": 0.5205479452054794,
+  "ref_graphemes": 55,
+  "grapheme_edits": 34,
+  "gcer": 0.6181818181818182,
+  "ref_words": 8,
+  "word_edits": 5,
+  "wer": 0.625,
+  "ref_chars_nopunct": 69,
+  "cer_nopunct": 0.4927536231884058,
+  "word_edits_nopunct": 5,
+  "ref_words_nopunct": 9,
+  "wer_nopunct": 0.5555555555555556
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b3-006__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b3-006__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "vomiting",
+    "present": false,
+    "evidence": {
+     "span_text": "ಇಲ್ಲ ವಾಂತಿ",
+     "char_start": 33,
+     "char_end": 43,
+     "audio_start": 3.52,
+     "audio_end": 6.66
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b3-006__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-b3-006__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "amoxicillin-clavulanate.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "amoxicillin-clavulanate.status",
+   "reference": "not_taken",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: amoxicillin-clavulanate",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: vomiting",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ]
+}

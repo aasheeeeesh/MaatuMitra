@@ -1,0 +1,497 @@
+{
+ "input": {
+  "id": "m1-g6-004__mms_kan_base__clean",
+  "conversation": "m1-g6-004",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-g6-004.wav",
+  "audio_sha256": "a4816cec45f0b7e84fbf4d0c2a5c5b9029d1f6b6f42f42c6a824f1e7505af5c3",
+  "reference_file": "data/transcripts/gold/m1-g6-004__gold.json",
+  "reference_sha256": "7adbbb184d1afa8636cc0590ba50a401718ce57e9be1a0da8d44851a80001b33",
+  "original_audio_sha256": "a4816cec45f0b7e84fbf4d0c2a5c5b9029d1f6b6f42f42c6a824f1e7505af5c3"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g6-004__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ತಲೆ ನೋವು ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ ನಾಲ್ಕು ದಿನದಿಂದ ಚಳಿ ಇಲ್ಲಾರ್ ಓಕೆ ಕಿಂದಾ ಮೈಸಿನ್ ಅರ ಮಿಲಿ ಗಾನ್ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕುಳ್ಳಿ ತ್ಯಾರ ಸಿಗ ಮಾಡು ಒಂ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ ಮೂರು ದಿವಸ ಕು",
+  "words": [
+   {
+    "w": "ತಲೆ",
+    "char_start": 0,
+    "char_end": 3,
+    "start": 0.0,
+    "end": 0.68,
+    "conf": 0.9933120707670847
+   },
+   {
+    "w": "ನೋವು",
+    "char_start": 4,
+    "char_end": 8,
+    "start": 0.68,
+    "end": 1.24,
+    "conf": 0.9153000749647617
+   },
+   {
+    "w": "ಎಷ್ಟು",
+    "char_start": 9,
+    "char_end": 14,
+    "start": 1.24,
+    "end": 1.82,
+    "conf": 0.9860843684938219
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 15,
+    "char_end": 22,
+    "start": 1.82,
+    "end": 2.32,
+    "conf": 0.9926853861127581
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 23,
+    "char_end": 26,
+    "start": 2.32,
+    "end": 3.02,
+    "conf": 0.9896413683891296
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 27,
+    "char_end": 33,
+    "start": 3.02,
+    "end": 4.56,
+    "conf": 0.9845503243533048
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 34,
+    "char_end": 41,
+    "start": 4.56,
+    "end": 5.2,
+    "conf": 0.998246329171317
+   },
+   {
+    "w": "ಚಳಿ",
+    "char_start": 42,
+    "char_end": 45,
+    "start": 5.2,
+    "end": 5.62,
+    "conf": 0.9839443763097128
+   },
+   {
+    "w": "ಇಲ್ಲಾರ್",
+    "char_start": 46,
+    "char_end": 53,
+    "start": 5.62,
+    "end": 6.5,
+    "conf": 0.8488181506594022
+   },
+   {
+    "w": "ಓಕೆ",
+    "char_start": 54,
+    "char_end": 57,
+    "start": 6.5,
+    "end": 7.86,
+    "conf": 0.8229155192772547
+   },
+   {
+    "w": "ಕಿಂದಾ",
+    "char_start": 58,
+    "char_end": 63,
+    "start": 7.86,
+    "end": 8.86,
+    "conf": 0.890696007013321
+   },
+   {
+    "w": "ಮೈಸಿನ್",
+    "char_start": 64,
+    "char_end": 70,
+    "start": 8.86,
+    "end": 9.94,
+    "conf": 0.9126957763325084
+   },
+   {
+    "w": "ಅರ",
+    "char_start": 71,
+    "char_end": 73,
+    "start": 9.94,
+    "end": 10.18,
+    "conf": 0.9335724860429764
+   },
+   {
+    "w": "ಮಿಲಿ",
+    "char_start": 74,
+    "char_end": 78,
+    "start": 10.18,
+    "end": 10.84,
+    "conf": 0.898449007421732
+   },
+   {
+    "w": "ಗಾನ್",
+    "char_start": 79,
+    "char_end": 83,
+    "start": 10.84,
+    "end": 11.24,
+    "conf": 0.8998556222234454
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 84,
+    "char_end": 91,
+    "start": 11.24,
+    "end": 11.74,
+    "conf": 0.9839664514248188
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 92,
+    "char_end": 96,
+    "start": 11.74,
+    "end": 12.18,
+    "conf": 0.9869927689433098
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 97,
+    "char_end": 101,
+    "start": 12.18,
+    "end": 12.62,
+    "conf": 0.989593155682087
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 102,
+    "char_end": 105,
+    "start": 12.62,
+    "end": 13.76,
+    "conf": 0.9958983461062113
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 106,
+    "char_end": 109,
+    "start": 13.76,
+    "end": 13.94,
+    "conf": 0.9979392190774282
+   },
+   {
+    "w": "ತೆಗೆದುಕುಳ್ಳಿ",
+    "char_start": 110,
+    "char_end": 122,
+    "start": 13.94,
+    "end": 14.7,
+    "conf": 0.9538915986600129
+   },
+   {
+    "w": "ತ್ಯಾರ",
+    "char_start": 123,
+    "char_end": 128,
+    "start": 14.7,
+    "end": 15.1,
+    "conf": 0.9842904872364469
+   },
+   {
+    "w": "ಸಿಗ",
+    "char_start": 129,
+    "char_end": 132,
+    "start": 15.1,
+    "end": 15.42,
+    "conf": 0.9632390042146047
+   },
+   {
+    "w": "ಮಾಡು",
+    "char_start": 133,
+    "char_end": 137,
+    "start": 15.42,
+    "end": 15.84,
+    "conf": 0.856402724981308
+   },
+   {
+    "w": "ಒಂ",
+    "char_start": 138,
+    "char_end": 140,
+    "start": 15.84,
+    "end": 16.12,
+    "conf": 0.9598445147275925
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 141,
+    "char_end": 145,
+    "start": 16.12,
+    "end": 16.28,
+    "conf": 0.9534765332937241
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 146,
+    "char_end": 152,
+    "start": 16.28,
+    "end": 17.06,
+    "conf": 0.9861473874612288
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 153,
+    "char_end": 160,
+    "start": 17.06,
+    "end": 17.92,
+    "conf": 0.9973064615176275
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 161,
+    "char_end": 165,
+    "start": 17.92,
+    "end": 18.44,
+    "conf": 0.9990494027733803
+   },
+   {
+    "w": "ಸಾರಿ",
+    "char_start": 166,
+    "char_end": 170,
+    "start": 18.44,
+    "end": 19.24,
+    "conf": 0.9946528226137161
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 171,
+    "char_end": 175,
+    "start": 19.24,
+    "end": 19.94,
+    "conf": 0.9987682774662971
+   },
+   {
+    "w": "ದಿವಸ",
+    "char_start": 176,
+    "char_end": 180,
+    "start": 19.94,
+    "end": 20.3,
+    "conf": 0.9783585742115974
+   },
+   {
+    "w": "ಕು",
+    "char_start": 181,
+    "char_end": 183,
+    "start": 20.3,
+    "end": 20.72,
+    "conf": 0.831812709569931
+   }
+  ],
+  "latency_ms": 10814.8,
+  "audio_duration_s": 21.128,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:14:38Z"
+ },
+ "reference_text": "ತಲೆನೋವು ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ?\nನಾಲ್ಕು ದಿನದಿಂದ, ಚಳಿ ಇಲ್ಲಾ.\nOK. clindamycin 300 mg ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ. Paracetamol ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ ಮೂರು ದಿವಸ ಕೂಡ.",
+ "metrics": {
+  "ref_chars": 173,
+  "char_edits": 52,
+  "cer": 0.30057803468208094,
+  "ref_graphemes": 124,
+  "grapheme_edits": 39,
+  "gcer": 0.31451612903225806,
+  "ref_words": 27,
+  "word_edits": 17,
+  "wer": 0.6296296296296297,
+  "ref_chars_nopunct": 167,
+  "cer_nopunct": 0.2934131736526946,
+  "word_edits_nopunct": 15,
+  "ref_words_nopunct": 27,
+  "wer_nopunct": 0.5555555555555556
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 6,
+   "reference_mentions": 7,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g6-004__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g6-004__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "pain",
+    "present": true,
+    "evidence": {
+     "span_text": "ನೋವು",
+     "char_start": 4,
+     "char_end": 8,
+     "audio_start": 0.68,
+     "audio_end": 1.24
+    }
+   },
+   {
+    "name": "chills",
+    "present": true,
+    "evidence": {
+     "span_text": "ಚಳಿ",
+     "char_start": 42,
+     "char_end": 45,
+     "audio_start": 5.2,
+     "audio_end": 5.62
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g6-004__mms_kan_base__clean",
+  "source_transcript_id": "m1-g6-004__mms_kan_base__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "clindamycin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clindamycin.dose_value",
+   "reference": 300,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clindamycin.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clindamycin.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clindamycin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clindamycin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: clindamycin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.duration_days",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: chills",
+   "reference": false,
+   "output": true,
+   "comparison": "different"
+  },
+  {
+   "field": "symptom: headache",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: pain",
+   "reference": null,
+   "output": true,
+   "comparison": "extra"
+  }
+ ]
+}
