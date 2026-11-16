@@ -219,62 +219,65 @@ def run(config: str, phase: str, out: Path = OUT):
         if checksum(path) != entry["audio_sha256"]:
             raise ValueError("Audio hash mismatch before inference")
         transcript = recognizer.transcribe(path, entry["id"], "tts")
-        if validate_doc("transcript.v1", transcript):
-            raise ValueError("Invalid recognizer contract")
-        reference = (
-            json.loads((ROOT / entry["reference_file"]).read_text(encoding="utf-8"))["text"]
-            if entry["reference_file"]
-            else ""
-        )
-        metrics = utterance_metrics(reference, transcript["text"])
-        rw, hw = (
-            strip_punct(compare_norm(reference)).split(),
-            strip_punct(compare_norm(transcript["text"])).split(),
-        )
-        metrics["word_edits_nopunct"] = levenshtein(rw, hw)
-        metrics["ref_words_nopunct"] = len(rw)
-        metrics["wer_nopunct"] = metrics["word_edits_nopunct"] / len(rw) if rw else None
-        reference_terms, actual_terms = terms.extract(reference), terms.extract(transcript["text"])
-        critical = {}
-        for category, (hits, total) in terms.recall(reference, transcript["text"]).items():
-            critical[category] = {
-                "hits": hits,
-                "reference_mentions": total,
-                "extra": sum(
-                    (Counter(actual_terms[category]) - Counter(reference_terms[category])).values()
-                ),
-            }
-        context = {"patient_ref": "synthetic-asr-benchmark", "encounter_type": "physician_consult"}
-        record, log = extract(transcript, context)
-        if validate_doc("record.v2", record, transcript_text=transcript["text"]):
-            raise ValueError("Invalid extracted record")
-        gold = (
-            json.loads(
-                (ROOT / f"data/gold_v2/{entry['conversation']}.json").read_text(encoding="utf-8")
-            )["gold_record"]
-            if entry["reference_file"]
-            else None
-        )
-        write_json(
-            {
-                "input": entry,
-                "config": config,
-                "settings": settings,
-                "transcript": transcript,
-                "reference_text": reference,
-                "metrics": metrics,
-                "critical": critical,
-                "record": record,
-                "extraction_log": log,
-                "field_comparison": compare_fields(gold, record) if gold else [],
-            },
-            output,
-        )
+        result = evaluate(entry, transcript, terms)
+        write_json({"input": entry, "config": config, "settings": settings, **result}, output)
         print(
-            f"{phase} {config}: {index}/{len(entries)} {entry['id']} CER={metrics['cer']}",
+            f"{phase} {config}: {index}/{len(entries)} {entry['id']} "
+            f"CER={result['metrics']['cer']}",
             flush=True,
         )
     summarise(out)
+
+
+def evaluate(entry: dict, transcript: dict, terms) -> dict:
+    """Score one recognized transcript against its plan entry: text metrics, exact
+    critical-term hits/extras, and the extracted record compared with gold.v2.
+    Shared by every experiment runner so all of them use identical scoring."""
+    if validate_doc("transcript.v1", transcript):
+        raise ValueError("Invalid recognizer contract")
+    reference = (
+        json.loads((ROOT / entry["reference_file"]).read_text(encoding="utf-8"))["text"]
+        if entry["reference_file"]
+        else ""
+    )
+    metrics = utterance_metrics(reference, transcript["text"])
+    rw, hw = (
+        strip_punct(compare_norm(reference)).split(),
+        strip_punct(compare_norm(transcript["text"])).split(),
+    )
+    metrics["word_edits_nopunct"] = levenshtein(rw, hw)
+    metrics["ref_words_nopunct"] = len(rw)
+    metrics["wer_nopunct"] = metrics["word_edits_nopunct"] / len(rw) if rw else None
+    reference_terms, actual_terms = terms.extract(reference), terms.extract(transcript["text"])
+    critical = {}
+    for category, (hits, total) in terms.recall(reference, transcript["text"]).items():
+        critical[category] = {
+            "hits": hits,
+            "reference_mentions": total,
+            "extra": sum(
+                (Counter(actual_terms[category]) - Counter(reference_terms[category])).values()
+            ),
+        }
+    context = {"patient_ref": "synthetic-asr-benchmark", "encounter_type": "physician_consult"}
+    record, log = extract(transcript, context)
+    if validate_doc("record.v2", record, transcript_text=transcript["text"]):
+        raise ValueError("Invalid extracted record")
+    gold = (
+        json.loads(
+            (ROOT / f"data/gold_v2/{entry['conversation']}.json").read_text(encoding="utf-8")
+        )["gold_record"]
+        if entry["reference_file"]
+        else None
+    )
+    return {
+        "transcript": transcript,
+        "reference_text": reference,
+        "metrics": metrics,
+        "critical": critical,
+        "record": record,
+        "extraction_log": log,
+        "field_comparison": compare_fields(gold, record) if gold else [],
+    }
 
 
 def summarise(out: Path = OUT):
