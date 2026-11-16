@@ -1,0 +1,472 @@
+{
+ "input": {
+  "id": "m1-g6-009__mms_kan_base__clean",
+  "conversation": "m1-g6-009",
+  "phase": "evaluation",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-g6-009.wav",
+  "audio_sha256": "641bf71bc9921348b3975bba1351e50c80e66396f0288b209e6792568ef32e80",
+  "reference_file": "data/transcripts/gold/m1-g6-009__gold.json",
+  "reference_sha256": "c554fe6c38700569dd486b7a2233087d7ecdda1feaaccc84b9232f1dbe2f4d76",
+  "original_audio_sha256": "641bf71bc9921348b3975bba1351e50c80e66396f0288b209e6792568ef32e80"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g6-009__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಹೆಮ್ಮು ಎಸ್ಟು ದಿನದಿಂದ ಇದೆ ಎರಡು ದಿನದಿಂದ ವಾಂತಿ ಇಲ್ಲಾ ಓಕೆ ಸೆಟಿಕ್ಸಿನ್ ಪ್ರದಲ್ಲು ಮಿಲಿಗಾನ್ ದಿಲಕ್ಕೆ ಒಂದು ಸಾವಿ ಕಲಿತು ದಿಲ ಕರೆದು ಕುಳ್ಳಿ ಸೆಕರಿ ಜಿನ್ ಒಂದ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಹೆಮ್ಮು",
+    "char_start": 0,
+    "char_end": 6,
+    "start": 0.0,
+    "end": 0.86,
+    "conf": 0.9810629812153903
+   },
+   {
+    "w": "ಎಸ್ಟು",
+    "char_start": 7,
+    "char_end": 12,
+    "start": 0.86,
+    "end": 1.3,
+    "conf": 0.8969268500804901
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 13,
+    "char_end": 20,
+    "start": 1.3,
+    "end": 1.86,
+    "conf": 0.9972779665674482
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 21,
+    "char_end": 24,
+    "start": 1.86,
+    "end": 2.38,
+    "conf": 0.9896863400936127
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 25,
+    "char_end": 29,
+    "start": 2.38,
+    "end": 4.0,
+    "conf": 0.9952793046832085
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 30,
+    "char_end": 37,
+    "start": 4.0,
+    "end": 4.58,
+    "conf": 0.9989259157861982
+   },
+   {
+    "w": "ವಾಂತಿ",
+    "char_start": 38,
+    "char_end": 43,
+    "start": 4.58,
+    "end": 5.14,
+    "conf": 0.9972494304180145
+   },
+   {
+    "w": "ಇಲ್ಲಾ",
+    "char_start": 44,
+    "char_end": 49,
+    "start": 5.14,
+    "end": 6.0,
+    "conf": 0.8593600723478529
+   },
+   {
+    "w": "ಓಕೆ",
+    "char_start": 50,
+    "char_end": 53,
+    "start": 6.0,
+    "end": 6.98,
+    "conf": 0.8941748837629954
+   },
+   {
+    "w": "ಸೆಟಿಕ್ಸಿನ್",
+    "char_start": 54,
+    "char_end": 64,
+    "start": 6.98,
+    "end": 7.78,
+    "conf": 0.8879518376456367
+   },
+   {
+    "w": "ಪ್ರದಲ್ಲು",
+    "char_start": 65,
+    "char_end": 73,
+    "start": 7.78,
+    "end": 8.36,
+    "conf": 0.8576683934245791
+   },
+   {
+    "w": "ಮಿಲಿಗಾನ್",
+    "char_start": 74,
+    "char_end": 82,
+    "start": 8.36,
+    "end": 9.36,
+    "conf": 0.9521064082781474
+   },
+   {
+    "w": "ದಿಲಕ್ಕೆ",
+    "char_start": 83,
+    "char_end": 90,
+    "start": 9.36,
+    "end": 9.94,
+    "conf": 0.9532134487078741
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 91,
+    "char_end": 95,
+    "start": 9.94,
+    "end": 10.52,
+    "conf": 0.9978172704577446
+   },
+   {
+    "w": "ಸಾವಿ",
+    "char_start": 96,
+    "char_end": 100,
+    "start": 10.52,
+    "end": 10.98,
+    "conf": 0.9776550605893135
+   },
+   {
+    "w": "ಕಲಿತು",
+    "char_start": 101,
+    "char_end": 106,
+    "start": 10.98,
+    "end": 12.02,
+    "conf": 0.9060728907585144
+   },
+   {
+    "w": "ದಿಲ",
+    "char_start": 107,
+    "char_end": 110,
+    "start": 12.02,
+    "end": 12.16,
+    "conf": 0.8072041297952334
+   },
+   {
+    "w": "ಕರೆದು",
+    "char_start": 111,
+    "char_end": 116,
+    "start": 12.16,
+    "end": 12.66,
+    "conf": 0.9566447973251343
+   },
+   {
+    "w": "ಕುಳ್ಳಿ",
+    "char_start": 117,
+    "char_end": 123,
+    "start": 12.66,
+    "end": 12.92,
+    "conf": 0.9081837372346357
+   },
+   {
+    "w": "ಸೆಕರಿ",
+    "char_start": 124,
+    "char_end": 129,
+    "start": 12.92,
+    "end": 13.44,
+    "conf": 0.8781578242778778
+   },
+   {
+    "w": "ಜಿನ್",
+    "char_start": 130,
+    "char_end": 134,
+    "start": 13.44,
+    "end": 14.0,
+    "conf": 0.9357532347951617
+   },
+   {
+    "w": "ಒಂದ",
+    "char_start": 135,
+    "char_end": 138,
+    "start": 14.0,
+    "end": 18.14,
+    "conf": 0.9965520600477854
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 139,
+    "char_end": 142,
+    "start": 18.14,
+    "end": 18.16,
+    "conf": 0.8577053646246592
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 143,
+    "char_end": 146,
+    "start": 18.16,
+    "end": 18.2,
+    "conf": 0.8697117269039154
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 147,
+    "char_end": 150,
+    "start": 18.2,
+    "end": 18.22,
+    "conf": 0.9274677932262421
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 151,
+    "char_end": 154,
+    "start": 18.22,
+    "end": 18.38,
+    "conf": 0.9514108002185822
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 155,
+    "char_end": 158,
+    "start": 18.38,
+    "end": 18.38,
+    "conf": 0.952549546957016
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 159,
+    "char_end": 162,
+    "start": 18.38,
+    "end": 18.38,
+    "conf": 0.960172196229299
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 163,
+    "char_end": 166,
+    "start": 18.38,
+    "end": 18.38,
+    "conf": 0.9616406460603079
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 167,
+    "char_end": 170,
+    "start": 18.38,
+    "end": 18.38,
+    "conf": 0.9627126852671305
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 171,
+    "char_end": 174,
+    "start": 18.38,
+    "end": 18.38,
+    "conf": 0.9610966344674429
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 175,
+    "char_end": 178,
+    "start": 18.38,
+    "end": 18.38,
+    "conf": 0.9663442273934683
+   }
+  ],
+  "latency_ms": 10816.2,
+  "audio_duration_s": 18.408,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:41:16Z"
+ },
+ "reference_text": "ಕೆಮ್ಮು ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ?\nಎರಡು ದಿನದಿಂದ, ವಾಂತಿ ಇಲ್ಲ.\nOK. Cefixime 400 mg ದಿನಕ್ಕೆ ಒಂದು ಸಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ. Cetirizine ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿನ ಕೂಡ.",
+ "metrics": {
+  "ref_chars": 165,
+  "char_edits": 90,
+  "cer": 0.5454545454545454,
+  "ref_graphemes": 118,
+  "grapheme_edits": 65,
+  "gcer": 0.5508474576271186,
+  "ref_words": 27,
+  "word_edits": 28,
+  "wer": 1.037037037037037,
+  "ref_chars_nopunct": 159,
+  "cer_nopunct": 0.5408805031446541,
+  "word_edits_nopunct": 26,
+  "ref_words_nopunct": 27,
+  "wer_nopunct": 0.9629629629629629
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 2,
+   "reference_mentions": 7,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g6-009__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g6-009__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "vomiting",
+    "present": false,
+    "evidence": {
+     "span_text": "ವಾಂತಿ ಇಲ್ಲಾ",
+     "char_start": 38,
+     "char_end": 49,
+     "audio_start": 4.58,
+     "audio_end": 6.0
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g6-009__mms_kan_base__clean",
+  "source_transcript_id": "m1-g6-009__mms_kan_base__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cefixime.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.dose_value",
+   "reference": 400,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cetirizine.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cetirizine.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cetirizine.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cetirizine.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cetirizine.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cetirizine.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefixime",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cetirizine",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cough",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: vomiting",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  }
+ ]
+}

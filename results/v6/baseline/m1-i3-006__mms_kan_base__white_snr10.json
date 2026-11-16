@@ -1,0 +1,425 @@
+{
+ "input": {
+  "id": "m1-i3-006__mms_kan_base__white_snr10",
+  "conversation": "m1-i3-006",
+  "phase": "evaluation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-i3-006.wav",
+  "audio_sha256": "0b94240bd4ba8cb4e1b80e1643dda618b34fcea378664160dc0da095829af6aa",
+  "reference_file": "data/transcripts/gold/m1-i3-006__gold.json",
+  "reference_sha256": "9b281292f315664e6bfc3300f2367700dd4ab4f7642bf7c208d58960f917f21c",
+  "original_audio_sha256": "0b94240bd4ba8cb4e1b80e1643dda618b34fcea378664160dc0da095829af6aa"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-i3-006__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಈ ಮಾತ್ರೆಗೆ ತುಂಬ ಬೇಡಿಕೆ ಇದೆ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹದಿನಾರ್ಕು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಊಟದ ನಂತರ ತೆಗೆದುಕೊಳ್ಳಬೇಕು ಹ್ಞೂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಈ",
+    "char_start": 0,
+    "char_end": 1,
+    "start": 0.0,
+    "end": 0.56,
+    "conf": 0.9944835603237152
+   },
+   {
+    "w": "ಮಾತ್ರೆಗೆ",
+    "char_start": 2,
+    "char_end": 10,
+    "start": 0.56,
+    "end": 1.32,
+    "conf": 0.9924398303031922
+   },
+   {
+    "w": "ತುಂಬ",
+    "char_start": 11,
+    "char_end": 15,
+    "start": 1.32,
+    "end": 1.96,
+    "conf": 0.9994231089949608
+   },
+   {
+    "w": "ಬೇಡಿಕೆ",
+    "char_start": 16,
+    "char_end": 22,
+    "start": 1.96,
+    "end": 2.8,
+    "conf": 0.9840240329504013
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 23,
+    "char_end": 26,
+    "start": 2.8,
+    "end": 4.36,
+    "conf": 0.9650300641854604
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 27,
+    "char_end": 31,
+    "start": 4.36,
+    "end": 5.36,
+    "conf": 0.9171970188617706
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 32,
+    "char_end": 38,
+    "start": 5.36,
+    "end": 5.9,
+    "conf": 0.9948243552988226
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 39,
+    "char_end": 46,
+    "start": 5.9,
+    "end": 6.56,
+    "conf": 0.9988924448306744
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 47,
+    "char_end": 51,
+    "start": 6.56,
+    "end": 7.32,
+    "conf": 0.9998060911893845
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 52,
+    "char_end": 56,
+    "start": 7.32,
+    "end": 7.82,
+    "conf": 0.995379202067852
+   },
+   {
+    "w": "ಹದಿನಾರ್ಕು",
+    "char_start": 57,
+    "char_end": 66,
+    "start": 7.82,
+    "end": 8.84,
+    "conf": 0.990788971676546
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 67,
+    "char_end": 70,
+    "start": 8.84,
+    "end": 9.06,
+    "conf": 0.9990489582220713
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 71,
+    "char_end": 83,
+    "start": 9.06,
+    "end": 9.98,
+    "conf": 0.9987190987752832
+   },
+   {
+    "w": "ಊಟದ",
+    "char_start": 84,
+    "char_end": 87,
+    "start": 9.98,
+    "end": 11.68,
+    "conf": 0.9984998007615408
+   },
+   {
+    "w": "ನಂತರ",
+    "char_start": 88,
+    "char_end": 92,
+    "start": 11.68,
+    "end": 12.22,
+    "conf": 0.9996775463223457
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಬೇಕು",
+    "char_start": 93,
+    "char_end": 108,
+    "start": 12.22,
+    "end": 13.74,
+    "conf": 0.9983185550262188
+   },
+   {
+    "w": "ಹ್ಞೂ",
+    "char_start": 109,
+    "char_end": 113,
+    "start": 13.74,
+    "end": 15.56,
+    "conf": 0.9250872901507786
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 114,
+    "char_end": 117,
+    "start": 15.56,
+    "end": 15.58,
+    "conf": 0.8186822732289633
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 118,
+    "char_end": 121,
+    "start": 15.58,
+    "end": 15.6,
+    "conf": 0.8614324579636256
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 122,
+    "char_end": 125,
+    "start": 15.6,
+    "end": 15.6,
+    "conf": 0.9067773322264353
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 126,
+    "char_end": 129,
+    "start": 15.6,
+    "end": 15.62,
+    "conf": 0.9229691823323568
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 130,
+    "char_end": 133,
+    "start": 15.62,
+    "end": 15.64,
+    "conf": 0.9184854924678802
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 134,
+    "char_end": 137,
+    "start": 15.64,
+    "end": 15.64,
+    "conf": 0.9273016651471456
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 138,
+    "char_end": 141,
+    "start": 15.64,
+    "end": 15.7,
+    "conf": 0.9359346330165863
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 142,
+    "char_end": 145,
+    "start": 15.7,
+    "end": 15.78,
+    "conf": 0.8430748184521993
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 146,
+    "char_end": 149,
+    "start": 15.78,
+    "end": 15.78,
+    "conf": 0.8485297858715057
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 150,
+    "char_end": 153,
+    "start": 15.78,
+    "end": 15.78,
+    "conf": 0.9162077109018961
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 154,
+    "char_end": 157,
+    "start": 15.78,
+    "end": 15.78,
+    "conf": 0.9161605437596639
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 158,
+    "char_end": 161,
+    "start": 15.78,
+    "end": 15.78,
+    "conf": 0.9255036811033884
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 162,
+    "char_end": 165,
+    "start": 15.78,
+    "end": 15.78,
+    "conf": 0.9211474458376566
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 166,
+    "char_end": 169,
+    "start": 15.78,
+    "end": 15.78,
+    "conf": 0.9340870976448059
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 170,
+    "char_end": 173,
+    "start": 15.78,
+    "end": 15.78,
+    "conf": 0.9466999967892965
+   }
+  ],
+  "latency_ms": 11864.6,
+  "audio_duration_s": 15.804,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:43:32Z"
+ },
+ "reference_text": "ಈ ಮಾತ್ರೆಗೆ ತುಂಬಾ ಬೇಡಿಕೆ ಇದೆ.\nಜಿಂಕ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹದಿನಾಲ್ಕು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.\nಊಟದ ನಂತರ ತೆಗೆದುಕೊಳ್ಳಬೇಕು, ಅಲ್ವ?\nಹೌದು.",
+ "metrics": {
+  "ref_chars": 130,
+  "char_edits": 72,
+  "cer": 0.5538461538461539,
+  "ref_graphemes": 82,
+  "grapheme_edits": 38,
+  "gcer": 0.4634146341463415,
+  "ref_words": 19,
+  "word_edits": 22,
+  "wer": 1.1578947368421053,
+  "ref_chars_nopunct": 125,
+  "cer_nopunct": 0.56,
+  "word_edits_nopunct": 19,
+  "ref_words_nopunct": 19,
+  "wer_nopunct": 1.0
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 2,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-i3-006__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-i3-006__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [
+   {
+    "text": "take after food",
+    "negated": false,
+    "evidence": {
+     "span_text": "ಊಟದ ನಂತರ",
+     "char_start": 84,
+     "char_end": 92,
+     "audio_start": 9.98,
+     "audio_end": 12.22
+    },
+    "speaker": "unknown"
+   }
+  ],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-i3-006__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-i3-006__mms_kan_base__white_snr10",
+  "events": [
+   {
+    "rule": "phrase",
+    "pattern": "ADV-AFTER-FOOD",
+    "negated": false
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: zinc",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.duration_days",
+   "reference": 14,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

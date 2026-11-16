@@ -1,0 +1,473 @@
+{
+ "input": {
+  "id": "m1-e8-007__mms_kan_base__white_snr10",
+  "conversation": "m1-e8-007",
+  "phase": "evaluation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-e8-007.wav",
+  "audio_sha256": "efdfb22c63c38ddfec0bcc27613e541d94cf0478f66b5ba22cb95ffe14141892",
+  "reference_file": "data/transcripts/gold/m1-e8-007__gold.json",
+  "reference_sha256": "f3ed7cc2a0720504c10cb743ab5da08202eede6c6cd12d1964a539085c324c16",
+  "original_audio_sha256": "efdfb22c63c38ddfec0bcc27613e541d94cf0478f66b5ba22cb95ffe14141892"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e8-007__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಮಗುವಿಗೆ ವಾಂತಿ ಮತ್ತು ಧ್ವರೈನೇ ಓಬಾರಿ ಎಸೆ ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಕುಡಿಕೆ ಯಾರ ಸೀಟಮಾಲ್ಸಿನಕ್ಕೆ ಎರಡುವರೆ ನೆನ್ನೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಮೂರು ದಿನ ಕೊಡಿ ಲೇ ಹ್ಞೂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 1.14,
+    "conf": 0.9995800725051335
+   },
+   {
+    "w": "ವಾಂತಿ",
+    "char_start": 8,
+    "char_end": 13,
+    "start": 1.14,
+    "end": 1.7,
+    "conf": 0.9953722536563874
+   },
+   {
+    "w": "ಮತ್ತು",
+    "char_start": 14,
+    "char_end": 19,
+    "start": 1.7,
+    "end": 2.24,
+    "conf": 0.9938296344545152
+   },
+   {
+    "w": "ಧ್ವರೈನೇ",
+    "char_start": 20,
+    "char_end": 27,
+    "start": 2.24,
+    "end": 3.0,
+    "conf": 0.8839175494817587
+   },
+   {
+    "w": "ಓಬಾರಿ",
+    "char_start": 28,
+    "char_end": 33,
+    "start": 3.0,
+    "end": 4.76,
+    "conf": 0.9209821343421936
+   },
+   {
+    "w": "ಎಸೆ",
+    "char_start": 34,
+    "char_end": 37,
+    "start": 4.76,
+    "end": 5.0,
+    "conf": 0.8094678670167923
+   },
+   {
+    "w": "ಸ್ವಲ್ಪ",
+    "char_start": 38,
+    "char_end": 44,
+    "start": 5.0,
+    "end": 5.4,
+    "conf": 0.9992817103862762
+   },
+   {
+    "w": "ಸ್ವಲ್ಪ",
+    "char_start": 45,
+    "char_end": 51,
+    "start": 5.4,
+    "end": 5.92,
+    "conf": 0.999767392873764
+   },
+   {
+    "w": "ಕುಡಿಕೆ",
+    "char_start": 52,
+    "char_end": 58,
+    "start": 5.92,
+    "end": 7.68,
+    "conf": 0.9313929229974747
+   },
+   {
+    "w": "ಯಾರ",
+    "char_start": 59,
+    "char_end": 62,
+    "start": 7.68,
+    "end": 8.22,
+    "conf": 0.9180847108364105
+   },
+   {
+    "w": "ಸೀಟಮಾಲ್ಸಿನಕ್ಕೆ",
+    "char_start": 63,
+    "char_end": 77,
+    "start": 8.22,
+    "end": 9.3,
+    "conf": 0.8369131099719268
+   },
+   {
+    "w": "ಎರಡುವರೆ",
+    "char_start": 78,
+    "char_end": 85,
+    "start": 9.3,
+    "end": 9.96,
+    "conf": 0.9798773441995893
+   },
+   {
+    "w": "ನೆನ್ನೆ",
+    "char_start": 86,
+    "char_end": 92,
+    "start": 9.96,
+    "end": 10.38,
+    "conf": 0.8605144674127753
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 93,
+    "char_end": 100,
+    "start": 10.38,
+    "end": 10.94,
+    "conf": 0.9279192158809075
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 101,
+    "char_end": 107,
+    "start": 10.94,
+    "end": 11.6,
+    "conf": 0.9983086585998535
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 108,
+    "char_end": 112,
+    "start": 11.6,
+    "end": 12.02,
+    "conf": 0.9825733378529549
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 113,
+    "char_end": 117,
+    "start": 12.02,
+    "end": 12.38,
+    "conf": 0.9995207339525223
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 118,
+    "char_end": 121,
+    "start": 12.38,
+    "end": 12.62,
+    "conf": 0.9997079869111379
+   },
+   {
+    "w": "ಕೊಡಿ",
+    "char_start": 122,
+    "char_end": 126,
+    "start": 12.62,
+    "end": 13.08,
+    "conf": 0.9705332443118095
+   },
+   {
+    "w": "ಲೇ",
+    "char_start": 127,
+    "char_end": 129,
+    "start": 13.08,
+    "end": 14.26,
+    "conf": 0.7702571861445904
+   },
+   {
+    "w": "ಹ್ಞೂ",
+    "char_start": 130,
+    "char_end": 134,
+    "start": 14.26,
+    "end": 14.38,
+    "conf": 0.9375380533082145
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 135,
+    "char_end": 138,
+    "start": 14.38,
+    "end": 14.62,
+    "conf": 0.7101380576690038
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 139,
+    "char_end": 142,
+    "start": 14.62,
+    "end": 14.62,
+    "conf": 0.9085829357306162
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 143,
+    "char_end": 146,
+    "start": 14.62,
+    "end": 14.62,
+    "conf": 0.9455089072386423
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 147,
+    "char_end": 150,
+    "start": 14.62,
+    "end": 14.62,
+    "conf": 0.9475358327229818
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 151,
+    "char_end": 154,
+    "start": 14.62,
+    "end": 14.62,
+    "conf": 0.9508819977442423
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 155,
+    "char_end": 158,
+    "start": 14.62,
+    "end": 14.62,
+    "conf": 0.9580864012241364
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 159,
+    "char_end": 162,
+    "start": 14.62,
+    "end": 14.62,
+    "conf": 0.9582069118817648
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 163,
+    "char_end": 166,
+    "start": 14.62,
+    "end": 14.62,
+    "conf": 0.9563725392023722
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 167,
+    "char_end": 170,
+    "start": 14.62,
+    "end": 14.62,
+    "conf": 0.9570468962192535
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 171,
+    "char_end": 174,
+    "start": 14.62,
+    "end": 14.62,
+    "conf": 0.9605837464332581
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 175,
+    "char_end": 178,
+    "start": 14.62,
+    "end": 14.62,
+    "conf": 0.9504300256570181
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 179,
+    "char_end": 182,
+    "start": 14.62,
+    "end": 14.62,
+    "conf": 0.9621565838654836
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 183,
+    "char_end": 186,
+    "start": 14.62,
+    "end": 14.62,
+    "conf": 0.9645685454209646
+   }
+  ],
+  "latency_ms": 10721.0,
+  "audio_duration_s": 14.652,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:40:07Z"
+ },
+ "reference_text": "ಮಗುವಿಗೆ ವಾಂತಿ ಮತ್ತು ಜ್ವರ ಇದೆ.\nಓ.ಆರ್.ಎಸ್ ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಕುಡಿಸಿ.\nಪ್ಯಾರಸಿಟಮಾಲ್ ಸಿರಪ್ ಎರಡೂವರೆ ಎಂ.ಎಲ್ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಮೂರು ದಿನ ಕೊಡಿ.\nಸರಿ.",
+ "metrics": {
+  "ref_chars": 135,
+  "char_edits": 89,
+  "cer": 0.6592592592592592,
+  "ref_graphemes": 91,
+  "grapheme_edits": 55,
+  "gcer": 0.6043956043956044,
+  "ref_words": 20,
+  "word_edits": 24,
+  "wer": 1.2,
+  "ref_chars_nopunct": 131,
+  "cer_nopunct": 0.6564885496183206,
+  "word_edits_nopunct": 26,
+  "ref_words_nopunct": 23,
+  "wer_nopunct": 1.1304347826086956
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e8-007__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e8-007__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "vomiting",
+    "present": true,
+    "evidence": {
+     "span_text": "ವಾಂತಿ",
+     "char_start": 8,
+     "char_end": 13,
+     "audio_start": 1.14,
+     "audio_end": 1.7
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "audio_start": 0.0,
+    "audio_end": 1.14
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e8-007__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-e8-007__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: ors",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ors.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ors.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "ml",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 2.5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.duration_days",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: vomiting",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  }
+ ]
+}

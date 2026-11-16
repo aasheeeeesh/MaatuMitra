@@ -1,0 +1,506 @@
+{
+ "input": {
+  "id": "m1-g7-000__mms_kan_base__white_snr10",
+  "conversation": "m1-g7-000",
+  "phase": "evaluation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-g7-000.wav",
+  "audio_sha256": "c09a5763d93354e8b75e72a8670cbfe6524b3185fe7e163be6c4352b46d4fd3d",
+  "reference_file": "data/transcripts/gold/m1-g7-000__gold.json",
+  "reference_sha256": "3275e02b3a4d0f6b522e0340abca7922bc98551b6da2e15e93823ffaad644918",
+  "original_audio_sha256": "c09a5763d93354e8b75e72a8670cbfe6524b3185fe7e163be6c4352b46d4fd3d"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g7-000__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಸೆಟ್ಟರ್ ತ್ರಳಿಯಾಗ್ ಸೋನ್ ಸ್ರೋತ್ಸಾರ ಎನ್ ಜಿ ಇಂಜೆಕ್ಷನ್ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹೈರಿದು ದಿವಸ ಕೊಡುತ್ತೇವೆ ಯಾರು ಸೀಟ ಮಾಲು ಒಂದು ಮಾತ್ರ ದಿನ್ನಕ್ಕೆ ಮೂರು ಭಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ ಸರೀತ ಡಾಕ್ಟರ್ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಸೆಟ್ಟರ್",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 1.02,
+    "conf": 0.8735691010951996
+   },
+   {
+    "w": "ತ್ರಳಿಯಾಗ್",
+    "char_start": 8,
+    "char_end": 17,
+    "start": 1.02,
+    "end": 1.58,
+    "conf": 0.8957201037555933
+   },
+   {
+    "w": "ಸೋನ್",
+    "char_start": 18,
+    "char_end": 22,
+    "start": 1.58,
+    "end": 2.1,
+    "conf": 0.9691890222685677
+   },
+   {
+    "w": "ಸ್ರೋತ್ಸಾರ",
+    "char_start": 23,
+    "char_end": 32,
+    "start": 2.1,
+    "end": 3.08,
+    "conf": 0.8413564804941416
+   },
+   {
+    "w": "ಎನ್",
+    "char_start": 33,
+    "char_end": 36,
+    "start": 3.08,
+    "end": 4.18,
+    "conf": 0.9142344474792481
+   },
+   {
+    "w": "ಜಿ",
+    "char_start": 37,
+    "char_end": 39,
+    "start": 4.18,
+    "end": 4.3,
+    "conf": 0.9833203703165054
+   },
+   {
+    "w": "ಇಂಜೆಕ್ಷನ್",
+    "char_start": 40,
+    "char_end": 49,
+    "start": 4.3,
+    "end": 5.36,
+    "conf": 0.9844190403819084
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 50,
+    "char_end": 57,
+    "start": 5.36,
+    "end": 5.92,
+    "conf": 0.9934298854607803
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 58,
+    "char_end": 62,
+    "start": 5.92,
+    "end": 6.7,
+    "conf": 0.9667022228240967
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 63,
+    "char_end": 67,
+    "start": 6.7,
+    "end": 7.1,
+    "conf": 0.9968450516462326
+   },
+   {
+    "w": "ಹೈರಿದು",
+    "char_start": 68,
+    "char_end": 74,
+    "start": 7.1,
+    "end": 8.08,
+    "conf": 0.869208075106144
+   },
+   {
+    "w": "ದಿವಸ",
+    "char_start": 75,
+    "char_end": 79,
+    "start": 8.08,
+    "end": 8.48,
+    "conf": 0.9996700882911682
+   },
+   {
+    "w": "ಕೊಡುತ್ತೇವೆ",
+    "char_start": 80,
+    "char_end": 90,
+    "start": 8.48,
+    "end": 9.36,
+    "conf": 0.9986581582772104
+   },
+   {
+    "w": "ಯಾರು",
+    "char_start": 91,
+    "char_end": 95,
+    "start": 9.36,
+    "end": 10.96,
+    "conf": 0.9761699289083481
+   },
+   {
+    "w": "ಸೀಟ",
+    "char_start": 96,
+    "char_end": 99,
+    "start": 10.96,
+    "end": 11.2,
+    "conf": 0.9293511211872101
+   },
+   {
+    "w": "ಮಾಲು",
+    "char_start": 100,
+    "char_end": 104,
+    "start": 11.2,
+    "end": 11.66,
+    "conf": 0.9141805693507195
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 105,
+    "char_end": 109,
+    "start": 11.66,
+    "end": 12.16,
+    "conf": 0.9849468544125557
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 110,
+    "char_end": 115,
+    "start": 12.16,
+    "end": 12.58,
+    "conf": 0.9990426169501411
+   },
+   {
+    "w": "ದಿನ್ನಕ್ಕೆ",
+    "char_start": 116,
+    "char_end": 125,
+    "start": 12.58,
+    "end": 13.72,
+    "conf": 0.9093206375837326
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 126,
+    "char_end": 130,
+    "start": 13.72,
+    "end": 14.32,
+    "conf": 0.9980276077985764
+   },
+   {
+    "w": "ಭಾರಿ",
+    "char_start": 131,
+    "char_end": 135,
+    "start": 14.32,
+    "end": 14.7,
+    "conf": 0.9812958016991615
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 136,
+    "char_end": 148,
+    "start": 14.7,
+    "end": 15.4,
+    "conf": 0.99263443376707
+   },
+   {
+    "w": "ಸರೀತ",
+    "char_start": 149,
+    "char_end": 153,
+    "start": 15.4,
+    "end": 17.12,
+    "conf": 0.8420292362570763
+   },
+   {
+    "w": "ಡಾಕ್ಟರ್",
+    "char_start": 154,
+    "char_end": 161,
+    "start": 17.12,
+    "end": 17.86,
+    "conf": 0.974095751841863
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 162,
+    "char_end": 165,
+    "start": 17.86,
+    "end": 17.9,
+    "conf": 0.8464810649553934
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 166,
+    "char_end": 169,
+    "start": 17.9,
+    "end": 17.9,
+    "conf": 0.8596328894297282
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 170,
+    "char_end": 173,
+    "start": 17.9,
+    "end": 17.94,
+    "conf": 0.9063115318616232
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 174,
+    "char_end": 177,
+    "start": 17.94,
+    "end": 17.98,
+    "conf": 0.9299079279104868
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 178,
+    "char_end": 181,
+    "start": 17.98,
+    "end": 17.98,
+    "conf": 0.94040979941686
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 182,
+    "char_end": 185,
+    "start": 17.98,
+    "end": 17.98,
+    "conf": 0.9318224787712097
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 186,
+    "char_end": 189,
+    "start": 17.98,
+    "end": 17.98,
+    "conf": 0.9526250064373016
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 190,
+    "char_end": 193,
+    "start": 17.98,
+    "end": 17.98,
+    "conf": 0.9475989441076914
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 194,
+    "char_end": 197,
+    "start": 17.98,
+    "end": 17.98,
+    "conf": 0.9594952364762624
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 198,
+    "char_end": 201,
+    "start": 17.98,
+    "end": 17.98,
+    "conf": 0.8522181610266367
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 202,
+    "char_end": 205,
+    "start": 17.98,
+    "end": 17.98,
+    "conf": 0.8519454648097357
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 206,
+    "char_end": 209,
+    "start": 17.98,
+    "end": 18.0,
+    "conf": 0.9113482435544332
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 210,
+    "char_end": 213,
+    "start": 18.0,
+    "end": 18.0,
+    "conf": 0.9130513866742452
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 214,
+    "char_end": 217,
+    "start": 18.0,
+    "end": 18.0,
+    "conf": 0.9298151433467865
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 218,
+    "char_end": 221,
+    "start": 18.0,
+    "end": 18.0,
+    "conf": 0.9205319186051687
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 222,
+    "char_end": 225,
+    "start": 18.0,
+    "end": 18.0,
+    "conf": 0.9372777541478475
+   }
+  ],
+  "latency_ms": 16407.3,
+  "audio_duration_s": 18.024,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:42:28Z"
+ },
+ "reference_text": "ceftriaxone 1000 ಎಂ.ಜಿ injection ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿವಸ ಕೊಡುತ್ತೇವೆ.\nparacetamol ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ.\nಸರಿ ಡಾಕ್ಟರ್.",
+ "metrics": {
+  "ref_chars": 140,
+  "char_edits": 132,
+  "cer": 0.9428571428571428,
+  "ref_graphemes": 102,
+  "grapheme_edits": 81,
+  "gcer": 0.7941176470588235,
+  "ref_words": 19,
+  "word_edits": 34,
+  "wer": 1.7894736842105263,
+  "ref_chars_nopunct": 137,
+  "cer_nopunct": 0.9416058394160584,
+  "word_edits_nopunct": 30,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 1.5
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 5,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g7-000__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g7-000__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g7-000__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-g7-000__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "ceftriaxone.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ceftriaxone.dose_value",
+   "reference": 1000,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ceftriaxone.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ceftriaxone.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ceftriaxone.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ceftriaxone.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ceftriaxone",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

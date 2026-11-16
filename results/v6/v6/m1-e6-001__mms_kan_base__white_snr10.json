@@ -1,0 +1,429 @@
+{
+ "input": {
+  "id": "m1-e6-001__mms_kan_base__white_snr10",
+  "conversation": "m1-e6-001",
+  "phase": "evaluation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-e6-001.wav",
+  "audio_sha256": "d88a251df9ab1cef7723fd017cb2f0654a68506c325fb76da433c4c5e2de9f04",
+  "reference_file": "data/transcripts/gold/m1-e6-001__gold.json",
+  "reference_sha256": "1373ffffd60e8affce4038178241aa2195537133afc7e84c6fb04ef21083b2ed",
+  "original_audio_sha256": "d88a251df9ab1cef7723fd017cb2f0654a68506c325fb76da433c4c5e2de9f04"
+ },
+ "config": "v6",
+ "settings": {
+  "text": {
+   "language": "kn",
+   "features": "onnx_asr 0.12.0 NemoPreprocessorNumpy('nemo80')",
+   "decoder": "greedy",
+   "vocabulary": null,
+   "hotword_weight": null,
+   "fix_a_rejoin_before_vowel_sign": true,
+   "fix_b_min_grapheme_clusters": null,
+   "non_speech_guard": true,
+   "vad_trimming": false
+  },
+  "suggestions_from": {
+   "language": "kn",
+   "features": "onnx_asr 0.12.0 NemoPreprocessorNumpy('nemo80')",
+   "decoder": "beam",
+   "ctc_beam_decoder": "0.2.0",
+   "beam_width": 128,
+   "token_min_logp": -12.0,
+   "beam_prune_logp": -15.0,
+   "vocabulary": "v34",
+   "hotword_weight": 20.0,
+   "fix_a_rejoin_before_vowel_sign": true,
+   "fix_b_min_grapheme_clusters": null,
+   "non_speech_guard": true,
+   "vad_trimming": false
+  },
+  "suggestion_rule": "difflib word alignment; drug names in the biased decode absent from the aligned plain words; never written into text or record"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e6-001__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಅಂದುೋಡಿ ಪೈಿ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಸಾರಿ ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳಿ ದಿನಕ್ಕೆ ಒಂದು ಸಾರಿ ಅಲ್ವಾ ಹೌದು ಲೇವೋ ಪ್ಲಾಸ್ ಸಾಕಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರೆ ಒಂದು ವಾರ ಕೂಡ ತೆಗೆದುಕೊಳ್ಳಿ",
+  "words": [
+   {
+    "w": "ಅಂದುೋಡಿ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಪೈಿ",
+    "char_start": 8,
+    "char_end": 11,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 12,
+    "char_end": 16,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 17,
+    "char_end": 23,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 24,
+    "char_end": 31,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 32,
+    "char_end": 36,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಾರಿ",
+    "char_start": 37,
+    "char_end": 41,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 42,
+    "char_end": 47,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 48,
+    "char_end": 60,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 61,
+    "char_end": 68,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 69,
+    "char_end": 73,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಾರಿ",
+    "char_start": 74,
+    "char_end": 78,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಅಲ್ವಾ",
+    "char_start": 79,
+    "char_end": 84,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಹೌದು",
+    "char_start": 85,
+    "char_end": 89,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಲೇವೋ",
+    "char_start": 90,
+    "char_end": 94,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಪ್ಲಾಸ್",
+    "char_start": 95,
+    "char_end": 101,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಾಕಿನ್",
+    "char_start": 102,
+    "char_end": 108,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 109,
+    "char_end": 113,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 114,
+    "char_end": 120,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 121,
+    "char_end": 128,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 129,
+    "char_end": 133,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರೆ",
+    "char_start": 134,
+    "char_end": 138,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 139,
+    "char_end": 143,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವಾರ",
+    "char_start": 144,
+    "char_end": 147,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೂಡ",
+    "char_start": 148,
+    "char_end": 151,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 152,
+    "char_end": 164,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 4003.8,
+  "audio_duration_s": 19.464,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-16T14:45:01Z"
+ },
+ "reference_text": "ಅಮ್ಲೋಡಿಪೈನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಸಾರಿ ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳಿ.\nದಿನಕ್ಕೆ ಒಂದು ಸಾರಿ, ಅಲ್ವಾ?\nಹೌದು. ಲೇವೋಫ್ಲಾಕ್ಸಾಸಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಒಂದು ವಾರ ಕೂಡ ತೆಗೆದುಕೊಳ್ಳಿ.",
+ "metrics": {
+  "ref_chars": 167,
+  "char_edits": 17,
+  "cer": 0.10179640718562874,
+  "ref_graphemes": 101,
+  "grapheme_edits": 16,
+  "gcer": 0.15841584158415842,
+  "ref_words": 23,
+  "word_edits": 11,
+  "wer": 0.4782608695652174,
+  "ref_chars_nopunct": 162,
+  "cer_nopunct": 0.07407407407407407,
+  "word_edits_nopunct": 6,
+  "ref_words_nopunct": 23,
+  "wer_nopunct": 0.2608695652173913
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 6,
+   "reference_mentions": 6,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e6-001__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e6-001__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e6-001__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-e6-001__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "amlodipine.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "amlodipine.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "amlodipine.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "amlodipine.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "amlodipine.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: amlodipine",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: levofloxacin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "biased_text_not_used_in_record": "ಅಂದುೋಡಿ ಪೈಿ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಸಾರಿ ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳಿ ದಿನಕ್ಕೆ ಒಂದು ಸಾರಿ ಅಲ್ವಾ ಹೌದು ಲೇವೋಫ್ಲಾಕ್ಸಾಸಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರೆ ಒಂದು ವಾರ ಕೂಡ ತೆಗೆದುಕೊಳ್ಳಿ",
+ "suggestions": [
+  {
+   "drug": "levofloxacin",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 90,
+    "end": 108,
+    "text": "ಲೇವೋ ಪ್ಲಾಸ್ ಸಾಕಿನ್"
+   },
+   "biased_text": "ಲೇವೋಫ್ಲಾಕ್ಸಾಸಿನ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 2,
+  "suggestions": 1,
+  "correct": 1,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "input": {
+  "id": "m1-b4-004__mms_kan_base__clean",
+  "conversation": "m1-b4-004",
+  "phase": "evaluation",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-b4-004.wav",
+  "audio_sha256": "2399681116a78276d1ed1615bf9755b12f307bd5364d028844a67745971cc690",
+  "reference_file": "data/transcripts/gold/m1-b4-004__gold.json",
+  "reference_sha256": "27c6a266e476023eea061273d15db4255a097f85e2dff02032e65d36987beece",
+  "original_audio_sha256": "2399681116a78276d1ed1615bf9755b12f307bd5364d028844a67745971cc690"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b4-004__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಚಳಿದಿದೆಯ ಇಲೋ ಅತಿ ಸಾಲ ಇದೆಯೇ ಇಲೋ",
+  "words": [
+   {
+    "w": "ಚಳಿದಿದೆಯ",
+    "char_start": 0,
+    "char_end": 8,
+    "start": 0.0,
+    "end": 1.08,
+    "conf": 0.9567732848227024
+   },
+   {
+    "w": "ಇಲೋ",
+    "char_start": 9,
+    "char_end": 12,
+    "start": 1.08,
+    "end": 3.52,
+    "conf": 0.7235036343336105
+   },
+   {
+    "w": "ಅತಿ",
+    "char_start": 13,
+    "char_end": 16,
+    "start": 3.52,
+    "end": 4.28,
+    "conf": 0.9024502237637838
+   },
+   {
+    "w": "ಸಾಲ",
+    "char_start": 17,
+    "char_end": 20,
+    "start": 4.28,
+    "end": 4.54,
+    "conf": 0.9568514227867126
+   },
+   {
+    "w": "ಇದೆಯೇ",
+    "char_start": 21,
+    "char_end": 26,
+    "start": 4.54,
+    "end": 5.5,
+    "conf": 0.9679566919803619
+   },
+   {
+    "w": "ಇಲೋ",
+    "char_start": 27,
+    "char_end": 30,
+    "start": 5.5,
+    "end": 6.64,
+    "conf": 0.9903052548567454
+   }
+  ],
+  "latency_ms": 2631.0,
+  "audio_duration_s": 7.02,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:36:11Z"
+ },
+ "reference_text": "ಚಳಿ ಇದೆಯಾ?\nಇಲ್ಲ.\nಅತಿಸಾರ ಇದೆಯಾ?\nಇಲ್ಲ.",
+ "metrics": {
+  "ref_chars": 36,
+  "char_edits": 14,
+  "cer": 0.3888888888888889,
+  "ref_graphemes": 27,
+  "grapheme_edits": 14,
+  "gcer": 0.5185185185185185,
+  "ref_words": 6,
+  "word_edits": 6,
+  "wer": 1.0,
+  "ref_chars_nopunct": 32,
+  "cer_nopunct": 0.3125,
+  "word_edits_nopunct": 6,
+  "ref_words_nopunct": 6,
+  "wer_nopunct": 1.0
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b4-004__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b4-004__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b4-004__mms_kan_base__clean",
+  "source_transcript_id": "m1-b4-004__mms_kan_base__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: chills",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: diarrhoea",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

@@ -1,0 +1,345 @@
+{
+ "input": {
+  "id": "m1-i3-000__mms_kan_base__white_snr10",
+  "conversation": "m1-i3-000",
+  "phase": "evaluation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-i3-000.wav",
+  "audio_sha256": "cbfbeb46072e1f5e0484a250cb09ed24c892801b6ec07f822149481ec8dfc5cf",
+  "reference_file": "data/transcripts/gold/m1-i3-000__gold.json",
+  "reference_sha256": "2e51f2802efbb8a3767cede23bb4869d1486dbc1d2a1a59c33bb8bac140f3752",
+  "original_audio_sha256": "cbfbeb46072e1f5e0484a250cb09ed24c892801b6ec07f822149481ec8dfc5cf"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-i3-000__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಈ ಮಾತ್ರೆಗೆ ತುಂಬ ಬೇಡಿಕೆ ಏ ನೈಟ್ರೋಕ್ಯೂರಾ ಅಂಟೋಯಿತರ ಮಿಲೀಕಾನ್ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಒಂದು ವಾರ ತೆಗೆದುಕೊಳ್ಳಿ ಊಟದ ನಂತರ ತೆಗೆದುಕೊಳ್ಳಬೇಕು ಆಲೋ ಹ ಹ್ಞೂ ಹ್ಞೂ",
+  "words": [
+   {
+    "w": "ಈ",
+    "char_start": 0,
+    "char_end": 1,
+    "start": 0.0,
+    "end": 0.6,
+    "conf": 0.9952104985713959
+   },
+   {
+    "w": "ಮಾತ್ರೆಗೆ",
+    "char_start": 2,
+    "char_end": 10,
+    "start": 0.6,
+    "end": 1.42,
+    "conf": 0.9935717026392619
+   },
+   {
+    "w": "ತುಂಬ",
+    "char_start": 11,
+    "char_end": 15,
+    "start": 1.42,
+    "end": 2.04,
+    "conf": 0.999934732913971
+   },
+   {
+    "w": "ಬೇಡಿಕೆ",
+    "char_start": 16,
+    "char_end": 22,
+    "start": 2.04,
+    "end": 2.82,
+    "conf": 0.9942305187384287
+   },
+   {
+    "w": "ಏ",
+    "char_start": 23,
+    "char_end": 24,
+    "start": 2.82,
+    "end": 3.08,
+    "conf": 0.5642260909080505
+   },
+   {
+    "w": "ನೈಟ್ರೋಕ್ಯೂರಾ",
+    "char_start": 25,
+    "char_end": 37,
+    "start": 3.08,
+    "end": 5.4,
+    "conf": 0.9437039792537689
+   },
+   {
+    "w": "ಅಂಟೋಯಿತರ",
+    "char_start": 38,
+    "char_end": 46,
+    "start": 5.4,
+    "end": 6.44,
+    "conf": 0.8514853566884995
+   },
+   {
+    "w": "ಮಿಲೀಕಾನ್",
+    "char_start": 47,
+    "char_end": 55,
+    "start": 6.44,
+    "end": 7.5,
+    "conf": 0.8244055847326914
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 56,
+    "char_end": 62,
+    "start": 7.5,
+    "end": 7.98,
+    "conf": 0.998459978537126
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 63,
+    "char_end": 70,
+    "start": 7.98,
+    "end": 8.9,
+    "conf": 0.9968382120132446
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 71,
+    "char_end": 77,
+    "start": 8.9,
+    "end": 9.58,
+    "conf": 0.9977854869582437
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 78,
+    "char_end": 82,
+    "start": 9.58,
+    "end": 10.36,
+    "conf": 0.9961528182029724
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 83,
+    "char_end": 87,
+    "start": 10.36,
+    "end": 11.02,
+    "conf": 0.9998824745416641
+   },
+   {
+    "w": "ವಾರ",
+    "char_start": 88,
+    "char_end": 91,
+    "start": 11.02,
+    "end": 11.26,
+    "conf": 0.9994569718837738
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 92,
+    "char_end": 104,
+    "start": 11.26,
+    "end": 12.22,
+    "conf": 0.9984458270280258
+   },
+   {
+    "w": "ಊಟದ",
+    "char_start": 105,
+    "char_end": 108,
+    "start": 12.22,
+    "end": 14.04,
+    "conf": 0.9973398347695669
+   },
+   {
+    "w": "ನಂತರ",
+    "char_start": 109,
+    "char_end": 113,
+    "start": 14.04,
+    "end": 14.58,
+    "conf": 0.9992309510707855
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಬೇಕು",
+    "char_start": 114,
+    "char_end": 129,
+    "start": 14.58,
+    "end": 16.18,
+    "conf": 0.9979658825644131
+   },
+   {
+    "w": "ಆಲೋ",
+    "char_start": 130,
+    "char_end": 133,
+    "start": 16.18,
+    "end": 16.88,
+    "conf": 0.8800020813941956
+   },
+   {
+    "w": "ಹ",
+    "char_start": 134,
+    "char_end": 135,
+    "start": 16.88,
+    "end": 17.64,
+    "conf": 0.9450456202030182
+   },
+   {
+    "w": "ಹ್ಞೂ",
+    "char_start": 136,
+    "char_end": 140,
+    "start": 17.64,
+    "end": 17.88,
+    "conf": 0.8337823173829487
+   },
+   {
+    "w": "ಹ್ಞೂ",
+    "char_start": 141,
+    "char_end": 145,
+    "start": 17.88,
+    "end": 17.98,
+    "conf": 0.7476727760263852
+   }
+  ],
+  "latency_ms": 8497.4,
+  "audio_duration_s": 18.22,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:43:12Z"
+ },
+ "reference_text": "ಈ ಮಾತ್ರೆಗೆ ತುಂಬಾ ಬೇಡಿಕೆ ಇದೆ.\nನೈಟ್ರೋಫ್ಯುರಾಂಟೋಯಿನ್ 100 mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಒಂದು ವಾರ ತೆಗೆದುಕೊಳ್ಳಿ.\nಊಟದ ನಂತರ ತೆಗೆದುಕೊಳ್ಳಬೇಕು, ಅಲ್ವ?\nಹೌದು.",
+ "metrics": {
+  "ref_chars": 143,
+  "char_edits": 33,
+  "cer": 0.23076923076923078,
+  "ref_graphemes": 91,
+  "grapheme_edits": 28,
+  "gcer": 0.3076923076923077,
+  "ref_words": 20,
+  "word_edits": 11,
+  "wer": 0.55,
+  "ref_chars_nopunct": 138,
+  "cer_nopunct": 0.21014492753623187,
+  "word_edits_nopunct": 9,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 0.45
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-i3-000__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-i3-000__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [
+   {
+    "text": "take after food",
+    "negated": false,
+    "evidence": {
+     "span_text": "ಊಟದ ನಂತರ",
+     "char_start": 105,
+     "char_end": 113,
+     "audio_start": 12.22,
+     "audio_end": 14.58
+    },
+    "speaker": "unknown"
+   }
+  ],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-i3-000__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-i3-000__mms_kan_base__white_snr10",
+  "events": [
+   {
+    "rule": "phrase",
+    "pattern": "ADV-AFTER-FOOD",
+    "negated": false
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: nitrofurantoin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.dose_value",
+   "reference": 100,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

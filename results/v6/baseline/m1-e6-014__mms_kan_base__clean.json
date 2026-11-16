@@ -1,0 +1,290 @@
+{
+ "input": {
+  "id": "m1-e6-014__mms_kan_base__clean",
+  "conversation": "m1-e6-014",
+  "phase": "evaluation",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-e6-014.wav",
+  "audio_sha256": "9f6bcadbf5b44f89b3141ee99d652439be3995f45be3963de6d4707b54f2a0d3",
+  "reference_file": "data/transcripts/gold/m1-e6-014__gold.json",
+  "reference_sha256": "e0dc9994cf72ee45edd105b31d3c54421bd08e1d260fd0f8fa4ad9bfdf6f10b0",
+  "original_audio_sha256": "9f6bcadbf5b44f89b3141ee99d652439be3995f45be3963de6d4707b54f2a0d3"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e6-014__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಅವನೆ ಪ್ರಜೋಲ್ ಒಂದು ಕ್ಯಾಪ್ಸೂನ್ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳಿ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಅಲ್ವಾ",
+  "words": [
+   {
+    "w": "ಅವನೆ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": 0.0,
+    "end": 0.78,
+    "conf": 0.804283332079649
+   },
+   {
+    "w": "ಪ್ರಜೋಲ್",
+    "char_start": 5,
+    "char_end": 12,
+    "start": 0.78,
+    "end": 1.38,
+    "conf": 0.9437515487273535
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 13,
+    "char_end": 17,
+    "start": 1.38,
+    "end": 1.78,
+    "conf": 0.9951654598116875
+   },
+   {
+    "w": "ಕ್ಯಾಪ್ಸೂನ್",
+    "char_start": 18,
+    "char_end": 28,
+    "start": 1.78,
+    "end": 2.52,
+    "conf": 0.9372594040982863
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 29,
+    "char_end": 36,
+    "start": 2.52,
+    "end": 3.1,
+    "conf": 0.9941545770718501
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 37,
+    "char_end": 41,
+    "start": 3.1,
+    "end": 3.8,
+    "conf": 0.9980746284127235
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 42,
+    "char_end": 46,
+    "start": 3.8,
+    "end": 4.18,
+    "conf": 0.98234973102808
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 47,
+    "char_end": 52,
+    "start": 4.18,
+    "end": 4.68,
+    "conf": 0.9983324011166891
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 53,
+    "char_end": 65,
+    "start": 4.68,
+    "end": 5.56,
+    "conf": 0.9838705658912659
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 66,
+    "char_end": 73,
+    "start": 5.56,
+    "end": 7.46,
+    "conf": 0.9979860140727117
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 74,
+    "char_end": 78,
+    "start": 7.46,
+    "end": 8.1,
+    "conf": 0.9988184720277786
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 79,
+    "char_end": 83,
+    "start": 8.1,
+    "end": 8.62,
+    "conf": 0.9991213232278824
+   },
+   {
+    "w": "ಅಲ್ವಾ",
+    "char_start": 84,
+    "char_end": 89,
+    "start": 8.62,
+    "end": 9.76,
+    "conf": 0.9481334487597147
+   }
+  ],
+  "latency_ms": 5551.4,
+  "audio_duration_s": 19.48,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:39:25Z"
+ },
+ "reference_text": "ಒಮೆಪ್ರಜೋಲ್ ಒಂದು ಕ್ಯಾಪ್ಸೂಲ್ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳಿ.\nದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ, ಅಲ್ವಾ?\nಹೌದು. ಒಂಡಾನ್ಸೆಟ್ರಾನ್ 4 mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಮೂರು ದಿವಸ ಕೂಡ ತೆಗೆದುಕೊಳ್ಳಿ.",
+ "metrics": {
+  "ref_chars": 169,
+  "char_edits": 87,
+  "cer": 0.514792899408284,
+  "ref_graphemes": 106,
+  "grapheme_edits": 59,
+  "gcer": 0.5566037735849056,
+  "ref_words": 24,
+  "word_edits": 17,
+  "wer": 0.7083333333333334,
+  "ref_chars_nopunct": 164,
+  "cer_nopunct": 0.5,
+  "word_edits_nopunct": 15,
+  "ref_words_nopunct": 24,
+  "wer_nopunct": 0.625
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 6,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e6-014__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e6-014__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e6-014__mms_kan_base__clean",
+  "source_transcript_id": "m1-e6-014__mms_kan_base__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: omeprazole",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ondansetron",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "omeprazole.dose_unit",
+   "reference": "capsule",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "omeprazole.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "omeprazole.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "omeprazole.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "omeprazole.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ondansetron.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ondansetron.dose_value",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ondansetron.duration_days",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ondansetron.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ondansetron.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ondansetron.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

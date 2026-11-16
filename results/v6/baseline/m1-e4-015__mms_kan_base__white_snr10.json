@@ -1,0 +1,498 @@
+{
+ "input": {
+  "id": "m1-e4-015__mms_kan_base__white_snr10",
+  "conversation": "m1-e4-015",
+  "phase": "evaluation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-e4-015.wav",
+  "audio_sha256": "35cc425bc5fbdd8493493b48dd76d423b73378d3b6c24910261f3b3b76afd1f6",
+  "reference_file": "data/transcripts/gold/m1-e4-015__gold.json",
+  "reference_sha256": "11a658d1b8c0930c07d703bc55c8adb9fbd6eab9a273f111e4931d0d67a62c8a",
+  "original_audio_sha256": "35cc425bc5fbdd8493493b48dd76d423b73378d3b6c24910261f3b3b76afd1f6"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e4-015__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಲಾಸ್ಟರ್ ಖೀಟಿ ಇಲ್ಲಿಲ್ಲೇ ಸೆಫಾಟ್ ಡಾಕ್ಟ್ರಿಲ್ ಶತರಗೆ ಎಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿವ ಫ್ರೆಡ್ನಿಸೋಲು ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದುದು ಕ್ಯಾರ ಇದರ ಸೀತ ಮಾಲು ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಮೂರು ದಿನಕ್ಕೆ ಊಟದ ನನ್ನ",
+  "words": [
+   {
+    "w": "ಲಾಸ್ಟರ್",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 1.04,
+    "conf": 0.8816938449939092
+   },
+   {
+    "w": "ಖೀಟಿ",
+    "char_start": 8,
+    "char_end": 12,
+    "start": 1.04,
+    "end": 1.5,
+    "conf": 0.9210230112075806
+   },
+   {
+    "w": "ಇಲ್ಲಿಲ್ಲೇ",
+    "char_start": 13,
+    "char_end": 22,
+    "start": 1.5,
+    "end": 2.1,
+    "conf": 0.899194210767746
+   },
+   {
+    "w": "ಸೆಫಾಟ್",
+    "char_start": 23,
+    "char_end": 29,
+    "start": 2.1,
+    "end": 3.98,
+    "conf": 0.8393188714981079
+   },
+   {
+    "w": "ಡಾಕ್ಟ್ರಿಲ್",
+    "char_start": 30,
+    "char_end": 40,
+    "start": 3.98,
+    "end": 4.76,
+    "conf": 0.8822427321882809
+   },
+   {
+    "w": "ಶತರಗೆ",
+    "char_start": 41,
+    "char_end": 46,
+    "start": 4.76,
+    "end": 5.52,
+    "conf": 0.7842395424842834
+   },
+   {
+    "w": "ಎಂದು",
+    "char_start": 47,
+    "char_end": 51,
+    "start": 5.52,
+    "end": 5.8,
+    "conf": 0.8074730560183525
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 52,
+    "char_end": 58,
+    "start": 5.8,
+    "end": 6.54,
+    "conf": 0.9636347564783964
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 59,
+    "char_end": 66,
+    "start": 6.54,
+    "end": 7.34,
+    "conf": 0.9991223720403818
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 67,
+    "char_end": 71,
+    "start": 7.34,
+    "end": 7.74,
+    "conf": 0.9986867308616638
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 72,
+    "char_end": 76,
+    "start": 7.74,
+    "end": 8.2,
+    "conf": 0.9994543120265007
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 77,
+    "char_end": 80,
+    "start": 8.2,
+    "end": 9.02,
+    "conf": 0.9961256980895996
+   },
+   {
+    "w": "ದಿವ",
+    "char_start": 81,
+    "char_end": 84,
+    "start": 9.02,
+    "end": 9.32,
+    "conf": 0.867234448591868
+   },
+   {
+    "w": "ಫ್ರೆಡ್ನಿಸೋಲು",
+    "char_start": 85,
+    "char_end": 97,
+    "start": 9.32,
+    "end": 11.38,
+    "conf": 0.916336327791214
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 98,
+    "char_end": 102,
+    "start": 11.38,
+    "end": 11.94,
+    "conf": 0.9968384727835655
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 103,
+    "char_end": 109,
+    "start": 11.94,
+    "end": 12.38,
+    "conf": 0.9980320496992632
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 110,
+    "char_end": 117,
+    "start": 12.38,
+    "end": 13.34,
+    "conf": 0.9990984476529635
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 118,
+    "char_end": 122,
+    "start": 13.34,
+    "end": 14.0,
+    "conf": 0.9998170658946037
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 123,
+    "char_end": 127,
+    "start": 14.0,
+    "end": 14.34,
+    "conf": 0.999540887773037
+   },
+   {
+    "w": "ಐದುದು",
+    "char_start": 128,
+    "char_end": 133,
+    "start": 14.34,
+    "end": 16.28,
+    "conf": 0.9068733274936676
+   },
+   {
+    "w": "ಕ್ಯಾರ",
+    "char_start": 134,
+    "char_end": 139,
+    "start": 16.28,
+    "end": 17.0,
+    "conf": 0.8918053739600711
+   },
+   {
+    "w": "ಇದರ",
+    "char_start": 140,
+    "char_end": 143,
+    "start": 17.0,
+    "end": 17.1,
+    "conf": 0.7398892355461916
+   },
+   {
+    "w": "ಸೀತ",
+    "char_start": 144,
+    "char_end": 147,
+    "start": 17.1,
+    "end": 17.32,
+    "conf": 0.9334731101989746
+   },
+   {
+    "w": "ಮಾಲು",
+    "char_start": 148,
+    "char_end": 152,
+    "start": 17.32,
+    "end": 17.76,
+    "conf": 0.9451706856489182
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 153,
+    "char_end": 157,
+    "start": 17.76,
+    "end": 18.16,
+    "conf": 0.9938379526138306
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 158,
+    "char_end": 164,
+    "start": 18.16,
+    "end": 18.72,
+    "conf": 0.9817962646484375
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 165,
+    "char_end": 172,
+    "start": 18.72,
+    "end": 19.52,
+    "conf": 0.9989007436312162
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 173,
+    "char_end": 179,
+    "start": 19.52,
+    "end": 20.28,
+    "conf": 0.9933004921132867
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 180,
+    "char_end": 184,
+    "start": 20.28,
+    "end": 21.1,
+    "conf": 0.9889334067702293
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 185,
+    "char_end": 189,
+    "start": 21.1,
+    "end": 21.7,
+    "conf": 0.9993327632546425
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 190,
+    "char_end": 197,
+    "start": 21.7,
+    "end": 22.14,
+    "conf": 0.9542136054772598
+   },
+   {
+    "w": "ಊಟದ",
+    "char_start": 198,
+    "char_end": 201,
+    "start": 22.14,
+    "end": 22.5,
+    "conf": 0.9966209332148234
+   },
+   {
+    "w": "ನನ್ನ",
+    "char_start": 202,
+    "char_end": 206,
+    "start": 22.5,
+    "end": 22.98,
+    "conf": 0.9965541618210929
+   }
+  ],
+  "latency_ms": 9497.2,
+  "audio_duration_s": 23.356,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:37:45Z"
+ },
+ "reference_text": "ಡಾಕ್ಟರ್ ಚೀಟಿ ಇಲ್ಲಿ ಇದೆ.\nCefadroxil 500 ಎಂ.ಜಿ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿವಸ.\nPrednisolone ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿನ.\nParacetamol ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಮೂರು ದಿನ, ಊಟದ ನಂತರ.",
+ "metrics": {
+  "ref_chars": 195,
+  "char_edits": 72,
+  "cer": 0.36923076923076925,
+  "ref_graphemes": 144,
+  "grapheme_edits": 58,
+  "gcer": 0.4027777777777778,
+  "ref_words": 31,
+  "word_edits": 16,
+  "wer": 0.5161290322580645,
+  "ref_chars_nopunct": 190,
+  "cer_nopunct": 0.3684210526315789,
+  "word_edits_nopunct": 17,
+  "ref_words_nopunct": 32,
+  "wer_nopunct": 0.53125
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "number": {
+   "hits": 7,
+   "reference_mentions": 9,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 3,
+   "reference_mentions": 4,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e4-015__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e4-015__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e4-015__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-e4-015__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cefadroxil.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.dose_value",
+   "reference": 500,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefadroxil",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: prednisolone",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.duration_days",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "prednisolone.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "prednisolone.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "prednisolone.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "prednisolone.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "prednisolone.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "prednisolone.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

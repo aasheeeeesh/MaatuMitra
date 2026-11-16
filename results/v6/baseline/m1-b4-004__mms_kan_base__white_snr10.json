@@ -1,0 +1,288 @@
+{
+ "input": {
+  "id": "m1-b4-004__mms_kan_base__white_snr10",
+  "conversation": "m1-b4-004",
+  "phase": "evaluation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-b4-004.wav",
+  "audio_sha256": "737e6d6efc41a65f1fd1aa9796c1f194e213250d21a512bf6dd445f479e1d354",
+  "reference_file": "data/transcripts/gold/m1-b4-004__gold.json",
+  "reference_sha256": "27c6a266e476023eea061273d15db4255a097f85e2dff02032e65d36987beece",
+  "original_audio_sha256": "737e6d6efc41a65f1fd1aa9796c1f194e213250d21a512bf6dd445f479e1d354"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b4-004__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಚಳಿದಿದ್ದೆಯಾ ಇದು ಅತಿ ಸಾಲ ಇದೆಯಾ ಇಲ್ಲು ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಗೂ ಹಾಗೂ ಹಾಗೂ ಹಾಗೂ ಹಾಗೂ",
+  "words": [
+   {
+    "w": "ಚಳಿದಿದ್ದೆಯಾ",
+    "char_start": 0,
+    "char_end": 11,
+    "start": 0.0,
+    "end": 2.02,
+    "conf": 0.9092525328908648
+   },
+   {
+    "w": "ಇದು",
+    "char_start": 12,
+    "char_end": 15,
+    "start": 2.02,
+    "end": 3.24,
+    "conf": 0.947958360115687
+   },
+   {
+    "w": "ಅತಿ",
+    "char_start": 16,
+    "char_end": 19,
+    "start": 3.24,
+    "end": 4.3,
+    "conf": 0.8782708048820496
+   },
+   {
+    "w": "ಸಾಲ",
+    "char_start": 20,
+    "char_end": 23,
+    "start": 4.3,
+    "end": 4.56,
+    "conf": 0.9843103885650635
+   },
+   {
+    "w": "ಇದೆಯಾ",
+    "char_start": 24,
+    "char_end": 29,
+    "start": 4.56,
+    "end": 5.44,
+    "conf": 0.9504448413848877
+   },
+   {
+    "w": "ಇಲ್ಲು",
+    "char_start": 30,
+    "char_end": 35,
+    "start": 5.44,
+    "end": 6.6,
+    "conf": 0.8083759811189439
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 36,
+    "char_end": 39,
+    "start": 6.6,
+    "end": 6.78,
+    "conf": 0.8477189143498739
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 40,
+    "char_end": 43,
+    "start": 6.78,
+    "end": 6.9,
+    "conf": 0.8828223546346029
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 44,
+    "char_end": 47,
+    "start": 6.9,
+    "end": 6.94,
+    "conf": 0.9301091531912485
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 48,
+    "char_end": 51,
+    "start": 6.94,
+    "end": 6.96,
+    "conf": 0.9397055904070536
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 52,
+    "char_end": 55,
+    "start": 6.96,
+    "end": 6.96,
+    "conf": 0.9506650567054749
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 56,
+    "char_end": 59,
+    "start": 6.96,
+    "end": 6.96,
+    "conf": 0.9546939134597778
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 60,
+    "char_end": 63,
+    "start": 6.96,
+    "end": 6.96,
+    "conf": 0.9589326679706573
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 64,
+    "char_end": 67,
+    "start": 6.96,
+    "end": 6.96,
+    "conf": 0.9617841243743896
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 68,
+    "char_end": 71,
+    "start": 6.96,
+    "end": 6.96,
+    "conf": 0.9569739600022634
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 72,
+    "char_end": 75,
+    "start": 6.96,
+    "end": 6.96,
+    "conf": 0.9681518971920013
+   },
+   {
+    "w": "ಹಾಗೂ",
+    "char_start": 76,
+    "char_end": 80,
+    "start": 6.96,
+    "end": 6.96,
+    "conf": 0.6650232635438442
+   },
+   {
+    "w": "ಹಾಗೂ",
+    "char_start": 81,
+    "char_end": 85,
+    "start": 6.96,
+    "end": 7.0,
+    "conf": 0.8515487369149923
+   },
+   {
+    "w": "ಹಾಗೂ",
+    "char_start": 86,
+    "char_end": 90,
+    "start": 7.0,
+    "end": 7.0,
+    "conf": 0.8662082627415657
+   },
+   {
+    "w": "ಹಾಗೂ",
+    "char_start": 91,
+    "char_end": 95,
+    "start": 7.0,
+    "end": 7.0,
+    "conf": 0.8993618041276932
+   },
+   {
+    "w": "ಹಾಗೂ",
+    "char_start": 96,
+    "char_end": 100,
+    "start": 7.0,
+    "end": 7.0,
+    "conf": 0.9018991328775883
+   }
+  ],
+  "latency_ms": 9776.4,
+  "audio_duration_s": 7.02,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:36:20Z"
+ },
+ "reference_text": "ಚಳಿ ಇದೆಯಾ?\nಇಲ್ಲ.\nಅತಿಸಾರ ಇದೆಯಾ?\nಇಲ್ಲ.",
+ "metrics": {
+  "ref_chars": 36,
+  "char_edits": 78,
+  "cer": 2.1666666666666665,
+  "ref_graphemes": 27,
+  "grapheme_edits": 45,
+  "gcer": 1.6666666666666667,
+  "ref_words": 6,
+  "word_edits": 21,
+  "wer": 3.5,
+  "ref_chars_nopunct": 32,
+  "cer_nopunct": 2.34375,
+  "word_edits_nopunct": 20,
+  "ref_words_nopunct": 6,
+  "wer_nopunct": 3.3333333333333335
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b4-004__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b4-004__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b4-004__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-b4-004__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: chills",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: diarrhoea",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}
