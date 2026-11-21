@@ -1,0 +1,26 @@
+{
+ "config": "protected_lm_a05_b05_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam, regions replaced by LM-fused beam unless critical (negation/number/unit)",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.5,
+  "beta": 0.5,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "eligible": [
+  "protected_lm_a05_b05_R",
+  "protected_lm_a05_b05_RW",
+  "protected_lm_a08_b05_R",
+  "protected_lm_a08_b05_RW",
+  "protected_lm_a08_b10_R",
+  "protected_lm_a08_b10_RW"
+ ]
+}
