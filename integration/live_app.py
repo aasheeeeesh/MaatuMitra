@@ -58,18 +58,23 @@ ROLE_ENCOUNTER = {
 
 @lru_cache(maxsize=1)
 def speech_adapter():
-    """The app's recognizer. Default since round v6: IndicConformer plain text + unconfirmed
-    drug suggestions (integration/speech_v6.py). MAATUMITRA_ASR_ENGINE=whisper restores the
-    earlier whisper-small-vaani-kannada recognizer."""
+    """The app's recognizer. Default since round v8: IndicConformer beam text with a protected
+    Wikipedia language model + unconfirmed drug suggestions (integration/speech_v8.py).
+    MAATUMITRA_ASR_ENGINE=v6 restores the round-v6 text; =whisper the earlier
+    whisper-small-vaani-kannada recognizer."""
     engine = os.environ.get("MAATUMITRA_ASR_ENGINE") or read_env_file().get(
-        "MAATUMITRA_ASR_ENGINE", "v6"
+        "MAATUMITRA_ASR_ENGINE", "v8"
     )
+    if engine == "v8":
+        from integration.speech_v8 import ProtectedLmRecognizer
+
+        return ProtectedLmRecognizer()
     if engine == "v6":
         from integration.speech_v6 import SuggestingRecognizer
 
         return SuggestingRecognizer()
     if engine != "whisper":
-        raise RuntimeError("MAATUMITRA_ASR_ENGINE must be 'v6' or 'whisper'")
+        raise RuntimeError("MAATUMITRA_ASR_ENGINE must be 'v8', 'v6' or 'whisper'")
     from m2_asr.asr.models import MODELS
     from m2_asr.asr.whisper_ct2 import FasterWhisperAdapter
 
