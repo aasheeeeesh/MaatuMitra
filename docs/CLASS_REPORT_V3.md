@@ -174,7 +174,11 @@ share in every round.
 
 ## What is not improving
 
-After v8: negation is unchanged by design (31 of 64 found); drug names in the text barely moved
+After v8: negation is unchanged by design (31 of 64 found). A post-hoc check (not
+pre-registered; `results/v8/negation_variants.json`) shows that 13 of the 33 misses and 13 of
+the 19 extras are only the colloquial spelling ಇಲ್ಲಾ written as ಇಲ್ಲ (the same word "no");
+counting them as one gives 44 of 64 found and 6 extras, equally for v6 and v8. The other 20
+misses (for example ಬೇಡ "don't", ಕೂಡದು "must not") are real errors. Drug names in the text barely moved
 on new conversations (2 → 3 of 82); without the formatting step character error is slightly
 worse than v6 (20.6% vs 20.1%); the paracetamol example is still not solved. On the v6 set,
 compared with the previous model on the same clips:

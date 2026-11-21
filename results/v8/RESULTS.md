@@ -54,6 +54,22 @@ Suggestion coverage 38/79 = 0.48 (Wilson 0.37-0.59); precision 38/39 = 0.97 (0.8
 | 6 controls empty, no suggestions | pass |
 | 7 suggestion coverage ≥ 0.30, precision ≥ 0.75 | pass |
 
+## Post-hoc: most negation "misses" are a spelling variant (not pre-registered)
+
+`integration/negation_variants.py` → `negation_variants.json`. The gold text often writes "no"
+as the colloquial ಇಲ್ಲಾ; the recognizers write ಇಲ್ಲ, the same word. Counting the two as one
+(primary exact-match numbers above are unchanged):
+
+| System | Negation found (exact) | Found, ಇಲ್ಲಾ = ಇಲ್ಲ | Extra (exact) | Extra, ಇಲ್ಲಾ = ಇಲ್ಲ |
+|---|---|---|---|---|
+| Previous (Whisper) | 29 / 64 | 37 / 64 | 19 | 11 |
+| v6 text | 31 / 64 | 44 / 64 | 19 | 6 |
+| v8 | 31 / 64 | 44 / 64 | 19 | 6 |
+
+So about 13 of v8's 33 missed negations, and 13 of its 19 "extra" ones, are this variant. The
+remaining 20 misses (for example ಬೇಡ "don't", ಕೂಡದು "must not") are real recognition errors.
+This was examined after the confirmation and is reported as an explanation, not as a result.
+
 ## Limits
 
 - About a third of the WER gain is the written-form step (formatting to the notes' convention);
