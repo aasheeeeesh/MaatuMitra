@@ -57,3 +57,14 @@ punctuation-free WER; ties go to the simpler configuration (greedy before LM, sm
 All seven must pass to replace v6 in the app. Results are reported whatever the outcome,
 including the primary WER with punctuation and the comparison with the previous Whisper model.
 This is the fourth round on the same question, which raises the chance of a lucky pass.
+
+## Amendment 1 (2026-11-21, selection phase; no confirmation output had been inspected)
+
+On the selection clips, LM fusion at alpha 0.3 / beta 1.0 recovered more drug names
+(22 → 34) but split words ("ತೆಗೆದು ಕೊಳ್ಳಿ") and pulled ಮಾತ್ರೆ ("tablet") to the common word
+ಮಾತ್ರ ("only"), lowering negation hits (54 → 50) and raising negation extras (13 → 18).
+Stronger settings (alpha 0.5-1.0, beta 1.5-3.0) were therefore not completed. Added to the
+selection grid: beam search without an LM (beam 128, no hotwords), and weaker LM settings
+with little or no insertion bonus: (0.2, 0.0), (0.3, 0.0), (0.5, 0.5). The selection rule and
+the seven confirmation criteria are unchanged. The previous Whisper model was already being run
+on the confirmation clips (its outputs are not inspected before freezing).
