@@ -1,0 +1,405 @@
+{
+ "input": {
+  "id": "m1-e8-005__v7audio__white_snr10",
+  "conversation": "m1-e8-005",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-e8-005.wav",
+  "audio_sha256": "086381d66088d384516fb4ae41622ba815712725a06003375dbb6eccd14a884c",
+  "reference_file": "data/transcripts/gold/m1-e8-005__gold.json",
+  "reference_sha256": "b3ff2f37ca4920782b77cf7268d4fb3e7d611299881f3487db655d22bd777bc8"
+ },
+ "config": "protected_lm_a08_b05_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam, regions replaced by LM-fused beam unless critical (negation/number/unit)",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.8,
+  "beta": 0.5,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e8-005__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಮಗುವಿಗೆ ವಾಂತಿ ಮತ್ತು ಜ್ವರ ಇದೆ ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಕುಡಿಸಿ ಪ್ಯಾರಸಿಟಮಾಲ್ ಹತ್ತು ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿನ ಕೊಡಿ",
+  "words": [
+   {
+    "w": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವಾಂತಿ",
+    "char_start": 8,
+    "char_end": 13,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮತ್ತು",
+    "char_start": 14,
+    "char_end": 19,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 20,
+    "char_end": 24,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 25,
+    "char_end": 28,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸ್ವಲ್ಪ",
+    "char_start": 29,
+    "char_end": 35,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸ್ವಲ್ಪ",
+    "char_start": 36,
+    "char_end": 42,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕುಡಿಸಿ",
+    "char_start": 43,
+    "char_end": 49,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಪ್ಯಾರಸಿಟಮಾಲ್",
+    "char_start": 50,
+    "char_end": 62,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಹತ್ತು",
+    "char_start": 63,
+    "char_end": 68,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 69,
+    "char_end": 76,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 77,
+    "char_end": 81,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 82,
+    "char_end": 86,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 87,
+    "char_end": 91,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 92,
+    "char_end": 95,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡಿ",
+    "char_start": 96,
+    "char_end": 100,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 2057.9,
+  "audio_duration_s": 14.86,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:14:52Z"
+ },
+ "reference_text": "ಮಗುವಿಗೆ ವಾಂತಿ ಮತ್ತು ಜ್ವರ ಇದೆ.\nಓ ಆರ್ ಎಸ್ ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಕುಡಿಸಿ.\nParacetamol ಸಿರಪ್ ಹತ್ತು ಎಂ.ಎಲ್ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿನ ಕೊಡಿ.\nಸರಿ.",
+ "metrics": {
+  "ref_chars": 130,
+  "char_edits": 41,
+  "cer": 0.3153846153846154,
+  "ref_graphemes": 92,
+  "grapheme_edits": 35,
+  "gcer": 0.3804347826086957,
+  "ref_words": 22,
+  "word_edits": 10,
+  "wer": 0.45454545454545453,
+  "ref_chars_nopunct": 126,
+  "cer_nopunct": 0.29365079365079366,
+  "word_edits_nopunct": 8,
+  "ref_words_nopunct": 23,
+  "wer_nopunct": 0.34782608695652173
+ },
+ "critical": {
+  "drug": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e8-005__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e8-005__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "vomiting",
+    "present": true,
+    "evidence": {
+     "span_text": "ವಾಂತಿ",
+     "char_start": 8,
+     "char_end": 13,
+     "audio_start": null,
+     "audio_end": null
+    }
+   },
+   {
+    "name": "fever",
+    "present": true,
+    "evidence": {
+     "span_text": "ಜ್ವರ ಇದೆ",
+     "char_start": 20,
+     "char_end": 28,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [
+   {
+    "drug": "paracetamol",
+    "dose_value": null,
+    "dose_unit": null,
+    "frequency_per_day": null,
+    "duration_days": 3,
+    "negated": false,
+    "evidence": {
+     "span_text": "ಪ್ಯಾರಸಿಟಮಾಲ್ ಹತ್ತು ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿನ",
+     "char_start": 50,
+     "char_end": 95,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "route": "oral",
+    "strength_value": null,
+    "strength_unit": null,
+    "formulation": null,
+    "as_needed": null,
+    "food_timing": null,
+    "status": "prescribed",
+    "speaker": "unknown",
+    "field_evidence": {
+     "route": {
+      "span_text": "ಕುಡಿಸಿ",
+      "char_start": 43,
+      "char_end": 49,
+      "audio_start": null,
+      "audio_end": null
+     },
+     "status": {
+      "span_text": "ಕುಡಿಸಿ",
+      "char_start": 43,
+      "char_end": 49,
+      "audio_start": null,
+      "audio_end": null
+     }
+    }
+   }
+  ],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "audio_start": null,
+    "audio_end": null
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e8-005__v7audio__white_snr10",
+  "source_transcript_id": "m1-e8-005__v7audio__white_snr10",
+  "events": [
+   {
+    "rule": "drug_match",
+    "drug": "paracetamol",
+    "match_type": "exact",
+    "form": "ಪ್ಯಾರಸಿಟಮಾಲ್",
+    "char_start": 50
+   },
+   {
+    "rule": "frequency_not_per_day",
+    "char_start": 69,
+    "item": "paracetamol"
+   },
+   {
+    "rule": "advice_skipped_drug_clause",
+    "pattern": "ADV-LITTLE"
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: ors",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": "entry exists",
+   "comparison": "match"
+  },
+  {
+   "field": "ors.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ors.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "ml",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 10,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.duration_days",
+   "reference": 3,
+   "output": 3,
+   "comparison": "match"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": "prescribed",
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: vomiting",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

@@ -1,0 +1,374 @@
+{
+ "input": {
+  "id": "m1-e7-004__v7audio__white_snr10",
+  "conversation": "m1-e7-004",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-e7-004.wav",
+  "audio_sha256": "093d2a1668178036e5b1050ef43b8b8acc79abbc5715e176a13f0c82a0e3ef44",
+  "reference_file": "data/transcripts/gold/m1-e7-004__gold.json",
+  "reference_sha256": "c3ee3d5d1709d4486dd735a40f0c20963511db285de884e71c8bbf75cc981dde"
+ },
+ "config": "protected_lm_a08_b05_R",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam, regions replaced by LM-fused beam unless critical (negation/number/unit)",
+  "fix_a": true,
+  "repair": true,
+  "written_form": false,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.8,
+  "beta": 0.5,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e7-004__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಮಗುವಿಗೆ ಅತಿಸಾರ ಪದ ಆಗ ಆಗ ಕುಡಿಸಿ ಒಂದು ಮಾತ್ರ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹದಿನಾಲ್ಕು ದಿವಸ ಕೊಡಿ ಮಗು ಕುಡಿಯದಿದ್ದರೆ ಆಸ್ಪತ್ರೆಗೆ ಕರೆದುಕೊಂಡು ಬನ್ನಿ",
+  "words": [
+   {
+    "w": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಅತಿಸಾರ",
+    "char_start": 8,
+    "char_end": 14,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಪದ",
+    "char_start": 15,
+    "char_end": 17,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆಗ",
+    "char_start": 18,
+    "char_end": 20,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆಗ",
+    "char_start": 21,
+    "char_end": 23,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕುಡಿಸಿ",
+    "char_start": 24,
+    "char_end": 30,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 31,
+    "char_end": 35,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 36,
+    "char_end": 41,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 42,
+    "char_end": 49,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 50,
+    "char_end": 54,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 55,
+    "char_end": 59,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಹದಿನಾಲ್ಕು",
+    "char_start": 60,
+    "char_end": 69,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿವಸ",
+    "char_start": 70,
+    "char_end": 74,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡಿ",
+    "char_start": 75,
+    "char_end": 79,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಗು",
+    "char_start": 80,
+    "char_end": 83,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕುಡಿಯದಿದ್ದರೆ",
+    "char_start": 84,
+    "char_end": 96,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆಸ್ಪತ್ರೆಗೆ",
+    "char_start": 97,
+    "char_end": 107,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕರೆದುಕೊಂಡು",
+    "char_start": 108,
+    "char_end": 118,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬನ್ನಿ",
+    "char_start": 119,
+    "char_end": 124,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 1682.4,
+  "audio_duration_s": 17.176,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:09:59Z"
+ },
+ "reference_text": "ಮಗುವಿಗೆ ಅತಿಸಾರ ಇದೆ.\nಓ.ಆರ್.ಎಸ್ ಆಗಾಗ ಕುಡಿಸಿ. ಜಿಂಕ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹದಿನಾಲ್ಕು ದಿವಸ ಕೊಡಿ.\nಮಗು ಕುಡಿಯದಿದ್ದರೆ ಆಸ್ಪತ್ರೆಗೆ ಕರೆದುಕೊಂಡು ಬನ್ನಿ.",
+ "metrics": {
+  "ref_chars": 145,
+  "char_edits": 23,
+  "cer": 0.15862068965517243,
+  "ref_graphemes": 94,
+  "grapheme_edits": 17,
+  "gcer": 0.18085106382978725,
+  "ref_words": 20,
+  "word_edits": 8,
+  "wer": 0.4,
+  "ref_chars_nopunct": 141,
+  "cer_nopunct": 0.1347517730496454,
+  "word_edits_nopunct": 7,
+  "ref_words_nopunct": 22,
+  "wer_nopunct": 0.3181818181818182
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 2,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e7-004__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e7-004__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": {
+   "text": "if the child does not drink, bring the child to hospital",
+   "evidence": {
+    "span_text": "ಮಗು ಕುಡಿಯದಿದ್ದರೆ ಆಸ್ಪತ್ರೆಗೆ ಕರೆದುಕೊಂಡು ಬನ್ನಿ",
+    "char_start": 80,
+    "char_end": 124,
+    "audio_start": null,
+    "audio_end": null
+   }
+  },
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "audio_start": null,
+    "audio_end": null
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e7-004__v7audio__white_snr10",
+  "source_transcript_id": "m1-e7-004__v7audio__white_snr10",
+  "events": [
+   {
+    "rule": "symptom_skipped_conditional",
+    "item": "diarrhoea",
+    "char_start": 8
+   },
+   {
+    "rule": "phrase",
+    "pattern": "FU-DRINK-HOSPITAL",
+    "negated": false
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: ors",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: zinc",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ors.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ors.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: diarrhoea",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.duration_days",
+   "reference": 14,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "zinc",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 31,
+    "end": 31,
+    "text": ""
+   },
+   "biased_text": "ಜಿಂಕ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 2,
+  "suggestions": 1,
+  "correct": 1,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

@@ -1,0 +1,328 @@
+{
+ "input": {
+  "id": "m1-i3-003__v7audio__clean",
+  "conversation": "m1-i3-003",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-i3-003.wav",
+  "audio_sha256": "f045d4e9421eb8e644e5c517b522810b96b1a8583852ee5d652ae1a035d35957",
+  "reference_file": "data/transcripts/gold/m1-i3-003__gold.json",
+  "reference_sha256": "4b0eb780b75776efbe08ca6a6c3f8747de751eb2f4cdc007e8e65cfb2ba8e3ce"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-i3-003__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಈ ಮಾತ್ರೆಗೆ ತುಂಬಾ ಬೇಡಿಕೆ ಎ ಮೆತ್ರೋ ನಿರಜೋಲ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಊಟದ ನಂತರ ತೆಗೆದುಕೊಳ್ಳಬೇಕು ಆಲೋ ಹೂವು",
+  "words": [
+   {
+    "w": "ಈ",
+    "char_start": 0,
+    "char_end": 1,
+    "start": 0.0,
+    "end": 0.56,
+    "conf": 0.9874905943870544
+   },
+   {
+    "w": "ಮಾತ್ರೆಗೆ",
+    "char_start": 2,
+    "char_end": 10,
+    "start": 0.56,
+    "end": 1.36,
+    "conf": 0.9854259093602499
+   },
+   {
+    "w": "ತುಂಬಾ",
+    "char_start": 11,
+    "char_end": 16,
+    "start": 1.36,
+    "end": 2.26,
+    "conf": 0.9894206345081329
+   },
+   {
+    "w": "ಬೇಡಿಕೆ",
+    "char_start": 17,
+    "char_end": 23,
+    "start": 2.26,
+    "end": 2.86,
+    "conf": 0.9946541488170624
+   },
+   {
+    "w": "ಎ",
+    "char_start": 24,
+    "char_end": 25,
+    "start": 2.86,
+    "end": 3.18,
+    "conf": 0.7041561901569366
+   },
+   {
+    "w": "ಮೆತ್ರೋ",
+    "char_start": 26,
+    "char_end": 32,
+    "start": 3.18,
+    "end": 4.94,
+    "conf": 0.9196562360633503
+   },
+   {
+    "w": "ನಿರಜೋಲ್",
+    "char_start": 33,
+    "char_end": 40,
+    "start": 4.94,
+    "end": 5.52,
+    "conf": 0.8994043194330655
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 41,
+    "char_end": 45,
+    "start": 5.52,
+    "end": 6.36,
+    "conf": 0.9856172278523445
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 46,
+    "char_end": 52,
+    "start": 6.36,
+    "end": 6.88,
+    "conf": 0.9988722096789967
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 53,
+    "char_end": 60,
+    "start": 6.88,
+    "end": 7.72,
+    "conf": 0.9946238581950848
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 61,
+    "char_end": 65,
+    "start": 7.72,
+    "end": 8.12,
+    "conf": 0.986371286213398
+   },
+   {
+    "w": "ಸಾರಿ",
+    "char_start": 66,
+    "char_end": 70,
+    "start": 8.12,
+    "end": 8.84,
+    "conf": 0.9805612713098526
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 71,
+    "char_end": 74,
+    "start": 8.84,
+    "end": 9.44,
+    "conf": 0.99342147509257
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 75,
+    "char_end": 78,
+    "start": 9.44,
+    "end": 9.68,
+    "conf": 0.998611569404602
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 79,
+    "char_end": 91,
+    "start": 9.68,
+    "end": 10.46,
+    "conf": 0.9630222190981326
+   },
+   {
+    "w": "ಊಟದ",
+    "char_start": 92,
+    "char_end": 95,
+    "start": 10.46,
+    "end": 12.3,
+    "conf": 0.9448410471280416
+   },
+   {
+    "w": "ನಂತರ",
+    "char_start": 96,
+    "char_end": 100,
+    "start": 12.3,
+    "end": 12.8,
+    "conf": 0.9977205917239189
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಬೇಕು",
+    "char_start": 101,
+    "char_end": 116,
+    "start": 12.8,
+    "end": 14.3,
+    "conf": 0.9896800764675798
+   },
+   {
+    "w": "ಆಲೋ",
+    "char_start": 117,
+    "char_end": 120,
+    "start": 14.3,
+    "end": 15.0,
+    "conf": 0.9304437736670176
+   },
+   {
+    "w": "ಹೂವು",
+    "char_start": 121,
+    "char_end": 125,
+    "start": 15.0,
+    "end": 16.16,
+    "conf": 0.9644039645791054
+   }
+  ],
+  "latency_ms": 5556.8,
+  "audio_duration_s": 16.412,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:14:08Z"
+ },
+ "reference_text": "ಈ ಮಾತ್ರೆಗೆ ತುಂಬಾ ಬೇಡಿಕೆ ಇದೆ.\nMetronidazole ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.\nಊಟದ ನಂತರ ತೆಗೆದುಕೊಳ್ಳಬೇಕು, ಅಲ್ವ?\nಹೌದು.",
+ "metrics": {
+  "ref_chars": 132,
+  "char_edits": 27,
+  "cer": 0.20454545454545456,
+  "ref_graphemes": 90,
+  "grapheme_edits": 25,
+  "gcer": 0.2777777777777778,
+  "ref_words": 19,
+  "word_edits": 7,
+  "wer": 0.3684210526315789,
+  "ref_chars_nopunct": 127,
+  "cer_nopunct": 0.1732283464566929,
+  "word_edits_nopunct": 5,
+  "ref_words_nopunct": 19,
+  "wer_nopunct": 0.2631578947368421
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-i3-003__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-i3-003__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [
+   {
+    "text": "take after food",
+    "negated": false,
+    "evidence": {
+     "span_text": "ಊಟದ ನಂತರ",
+     "char_start": 92,
+     "char_end": 100,
+     "audio_start": 10.46,
+     "audio_end": 12.8
+    },
+    "speaker": "unknown"
+   }
+  ],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-i3-003__v7audio__clean",
+  "source_transcript_id": "m1-i3-003__v7audio__clean",
+  "events": [
+   {
+    "rule": "phrase",
+    "pattern": "ADV-AFTER-FOOD",
+    "negated": false
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: metronidazole",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

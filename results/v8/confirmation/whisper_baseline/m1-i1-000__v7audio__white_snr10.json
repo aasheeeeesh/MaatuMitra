@@ -1,0 +1,407 @@
+{
+ "input": {
+  "id": "m1-i1-000__v7audio__white_snr10",
+  "conversation": "m1-i1-000",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-i1-000.wav",
+  "audio_sha256": "6dfe92ee2667fb9a03212ec8dedc1637f7937d934cac8343d402e01561a4662c",
+  "reference_file": "data/transcripts/gold/m1-i1-000__gold.json",
+  "reference_sha256": "da728cfd08c6bb7190e3a0fc065e6daccd4e17c13ee0962fc6a01530c2fcbb62"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-i1-000__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಎರಿತ್ರೋ ಮೆಸಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಮಾತರ ತೆಗೆದುಕೊಳ್ಳಿ ಎಲ್ಲಾ ಮಾತ್ರೆ ಇಲ್ಲಿ ಇವೆ ಅಲ್ವಾ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಎರಿತ್ರೋ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 1.08,
+    "conf": 0.8763456436303946
+   },
+   {
+    "w": "ಮೆಸಿನ್",
+    "char_start": 8,
+    "char_end": 14,
+    "start": 1.08,
+    "end": 1.96,
+    "conf": 0.911834413355047
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 15,
+    "char_end": 19,
+    "start": 1.96,
+    "end": 2.5,
+    "conf": 0.9975303560495377
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 20,
+    "char_end": 26,
+    "start": 2.5,
+    "end": 3.02,
+    "conf": 0.9929727532646873
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 27,
+    "char_end": 34,
+    "start": 3.02,
+    "end": 4.18,
+    "conf": 0.9967847879116352
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 35,
+    "char_end": 41,
+    "start": 4.18,
+    "end": 4.84,
+    "conf": 0.9921091957525774
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 42,
+    "char_end": 46,
+    "start": 4.84,
+    "end": 5.26,
+    "conf": 0.9971600770950317
+   },
+   {
+    "w": "ಮಾತರ",
+    "char_start": 47,
+    "char_end": 51,
+    "start": 5.26,
+    "end": 6.2,
+    "conf": 0.9087352082133293
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 52,
+    "char_end": 64,
+    "start": 6.2,
+    "end": 7.08,
+    "conf": 0.9926225128381149
+   },
+   {
+    "w": "ಎಲ್ಲಾ",
+    "char_start": 65,
+    "char_end": 70,
+    "start": 7.08,
+    "end": 8.82,
+    "conf": 0.9790816108385721
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 71,
+    "char_end": 77,
+    "start": 8.82,
+    "end": 9.32,
+    "conf": 0.9900519035079263
+   },
+   {
+    "w": "ಇಲ್ಲಿ",
+    "char_start": 78,
+    "char_end": 83,
+    "start": 9.32,
+    "end": 9.62,
+    "conf": 0.9978596104515923
+   },
+   {
+    "w": "ಇವೆ",
+    "char_start": 84,
+    "char_end": 87,
+    "start": 9.62,
+    "end": 9.92,
+    "conf": 0.9711711506048838
+   },
+   {
+    "w": "ಅಲ್ವಾ",
+    "char_start": 88,
+    "char_end": 93,
+    "start": 9.92,
+    "end": 10.48,
+    "conf": 0.9605347911516825
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 94,
+    "char_end": 97,
+    "start": 10.48,
+    "end": 10.58,
+    "conf": 0.8255003790060679
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 98,
+    "char_end": 101,
+    "start": 10.58,
+    "end": 10.74,
+    "conf": 0.8666520367066065
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 102,
+    "char_end": 105,
+    "start": 10.74,
+    "end": 10.74,
+    "conf": 0.8910775085290273
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 106,
+    "char_end": 109,
+    "start": 10.74,
+    "end": 10.74,
+    "conf": 0.91843048731486
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 110,
+    "char_end": 113,
+    "start": 10.74,
+    "end": 10.74,
+    "conf": 0.9252953231334686
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 114,
+    "char_end": 117,
+    "start": 10.74,
+    "end": 10.74,
+    "conf": 0.9304874042669932
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 118,
+    "char_end": 121,
+    "start": 10.74,
+    "end": 10.74,
+    "conf": 0.9461380044619242
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 122,
+    "char_end": 125,
+    "start": 10.74,
+    "end": 10.74,
+    "conf": 0.9373516043027242
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 126,
+    "char_end": 129,
+    "start": 10.74,
+    "end": 10.74,
+    "conf": 0.9460563460985819
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 130,
+    "char_end": 133,
+    "start": 10.74,
+    "end": 10.74,
+    "conf": 0.9483350416024526
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 134,
+    "char_end": 137,
+    "start": 10.74,
+    "end": 10.74,
+    "conf": 0.9538770715395609
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 138,
+    "char_end": 141,
+    "start": 10.74,
+    "end": 10.74,
+    "conf": 0.8319044907887777
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 142,
+    "char_end": 145,
+    "start": 10.74,
+    "end": 10.74,
+    "conf": 0.85407654941082
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 146,
+    "char_end": 149,
+    "start": 10.74,
+    "end": 10.76,
+    "conf": 0.8831365406513214
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 150,
+    "char_end": 153,
+    "start": 10.76,
+    "end": 10.76,
+    "conf": 0.8952729205290476
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 154,
+    "char_end": 157,
+    "start": 10.76,
+    "end": 10.76,
+    "conf": 0.9152610599994659
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 158,
+    "char_end": 161,
+    "start": 10.76,
+    "end": 10.76,
+    "conf": 0.9169633885224661
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 162,
+    "char_end": 165,
+    "start": 10.76,
+    "end": 10.76,
+    "conf": 0.9433910946051279
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 166,
+    "char_end": 169,
+    "start": 10.76,
+    "end": 10.76,
+    "conf": 0.9313672780990601
+   }
+  ],
+  "latency_ms": 11955.6,
+  "audio_duration_s": 10.788,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:13:52Z"
+ },
+ "reference_text": "ಎರಿಥ್ರೋಮೈಸಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳಿ.\nಎಲ್ಲಾ ಮಾತ್ರೆ ಇಲ್ಲಿ ಇವೆ, ಅಲ್ವಾ?",
+ "metrics": {
+  "ref_chars": 96,
+  "char_edits": 82,
+  "cer": 0.8541666666666666,
+  "ref_graphemes": 59,
+  "grapheme_edits": 44,
+  "gcer": 0.7457627118644068,
+  "ref_words": 13,
+  "word_edits": 25,
+  "wer": 1.9230769230769231,
+  "ref_chars_nopunct": 93,
+  "cer_nopunct": 0.8602150537634409,
+  "word_edits_nopunct": 22,
+  "ref_words_nopunct": 13,
+  "wer_nopunct": 1.6923076923076923
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 2,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-i1-000__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-i1-000__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-i1-000__v7audio__white_snr10",
+  "source_transcript_id": "m1-i1-000__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "erythromycin.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: erythromycin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

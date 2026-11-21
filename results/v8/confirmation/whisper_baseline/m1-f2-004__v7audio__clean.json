@@ -1,0 +1,159 @@
+{
+ "input": {
+  "id": "m1-f2-004__v7audio__clean",
+  "conversation": "m1-f2-004",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-f2-004.wav",
+  "audio_sha256": "0c0f0767c85913404e084a3f6cbc843fb141bbcfb5a141155b67cc2b5217ce9d",
+  "reference_file": "data/transcripts/gold/m1-f2-004__gold.json",
+  "reference_sha256": "f37bb33a92f4f452703d303dae5e7d9b34aad9ab465b8c69938d2701ca3c89c0"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-f2-004__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಏನು ತೊಂದೆ ಹೆಮ್ಮುಗಿಲ್ಲಾ ಮತ್ತು ಅತಿಸಾರಾಯಿಗೆ",
+  "words": [
+   {
+    "w": "ಏನು",
+    "char_start": 0,
+    "char_end": 3,
+    "start": 0.0,
+    "end": 0.7,
+    "conf": 0.9762327373027802
+   },
+   {
+    "w": "ತೊಂದೆ",
+    "char_start": 4,
+    "char_end": 9,
+    "start": 0.7,
+    "end": 1.48,
+    "conf": 0.9941822171211243
+   },
+   {
+    "w": "ಹೆಮ್ಮುಗಿಲ್ಲಾ",
+    "char_start": 10,
+    "char_end": 22,
+    "start": 1.48,
+    "end": 3.34,
+    "conf": 0.9457871426235546
+   },
+   {
+    "w": "ಮತ್ತು",
+    "char_start": 23,
+    "char_end": 28,
+    "start": 3.34,
+    "end": 4.06,
+    "conf": 0.9918295873536004
+   },
+   {
+    "w": "ಅತಿಸಾರಾಯಿಗೆ",
+    "char_start": 29,
+    "char_end": 40,
+    "start": 4.06,
+    "end": 5.04,
+    "conf": 0.9127308523113077
+   }
+  ],
+  "latency_ms": 2840.9,
+  "audio_duration_s": 5.46,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:10:28Z"
+ },
+ "reference_text": "ಏನು ತೊಂದರೆ?\nಕೆಮ್ಮು ಇಲ್ಲಾ ಮತ್ತು ಅತಿಸಾರ ಇದೆ.",
+ "metrics": {
+  "ref_chars": 42,
+  "char_edits": 10,
+  "cer": 0.23809523809523808,
+  "ref_graphemes": 28,
+  "grapheme_edits": 11,
+  "gcer": 0.39285714285714285,
+  "ref_words": 7,
+  "word_edits": 5,
+  "wer": 0.7142857142857143,
+  "ref_chars_nopunct": 40,
+  "cer_nopunct": 0.2,
+  "word_edits_nopunct": 5,
+  "ref_words_nopunct": 7,
+  "wer_nopunct": 0.7142857142857143
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-f2-004__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-f2-004__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-f2-004__v7audio__clean",
+  "source_transcript_id": "m1-f2-004__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: cough",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: diarrhoea",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

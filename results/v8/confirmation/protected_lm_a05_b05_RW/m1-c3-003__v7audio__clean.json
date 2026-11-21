@@ -1,0 +1,209 @@
+{
+ "input": {
+  "id": "m1-c3-003__v7audio__clean",
+  "conversation": "m1-c3-003",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-c3-003.wav",
+  "audio_sha256": "42f8374f7f3b4a4d9552c7a4eb07eab11ef56c683be068e67ea4461bf137f303",
+  "reference_file": "data/transcripts/gold/m1-c3-003__gold.json",
+  "reference_sha256": "e9885c5ae3963c6da5e4af7efa178d233402f97771c0879db382f63618084ac6"
+ },
+ "config": "protected_lm_a05_b05_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam, regions replaced by LM-fused beam unless critical (negation/number/unit)",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.5,
+  "beta": 0.5,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-c3-003__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಸೆಥಲೆಕ್ಸಿನ್ ಎಲ್ಲಾ ಮುಗಿಸಿದರ ಇಲ್ಲು ಉಳಿದ ಮಾತೆ ಬೇಯವರಿಗೆ ಕೊಡಕೂಡರು",
+  "words": [
+   {
+    "w": "ಸೆಥಲೆಕ್ಸಿನ್",
+    "char_start": 0,
+    "char_end": 11,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎಲ್ಲಾ",
+    "char_start": 12,
+    "char_end": 17,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮುಗಿಸಿದರ",
+    "char_start": 18,
+    "char_end": 26,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲು",
+    "char_start": 27,
+    "char_end": 32,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಉಳಿದ",
+    "char_start": 33,
+    "char_end": 37,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತೆ",
+    "char_start": 38,
+    "char_end": 42,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬೇಯವರಿಗೆ",
+    "char_start": 43,
+    "char_end": 51,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡಕೂಡರು",
+    "char_start": 52,
+    "char_end": 60,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 492.2,
+  "audio_duration_s": 8.968,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:31:12Z"
+ },
+ "reference_text": "ಸೆಫಲೆಕ್ಸಿನ್ ಎಲ್ಲ ಮುಗಿಸಿದಿರಾ?\nಇಲ್ಲಾ.\nಉಳಿದ ಮಾತ್ರೆ ಬೇರೆಯವರಿಗೆ ಕೊಡಕೂಡದು.",
+ "metrics": {
+  "ref_chars": 68,
+  "char_edits": 13,
+  "cer": 0.19117647058823528,
+  "ref_graphemes": 44,
+  "grapheme_edits": 12,
+  "gcer": 0.2727272727272727,
+  "ref_words": 8,
+  "word_edits": 7,
+  "wer": 0.875,
+  "ref_chars_nopunct": 65,
+  "cer_nopunct": 0.15384615384615385,
+  "word_edits_nopunct": 7,
+  "ref_words_nopunct": 8,
+  "wer_nopunct": 0.875
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-c3-003__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-c3-003__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-c3-003__v7audio__clean",
+  "source_transcript_id": "m1-c3-003__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cephalexin.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cephalexin.status",
+   "reference": "stopped_early",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cephalexin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "cephalexin",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 0,
+    "end": 11,
+    "text": "ಸೆಥಲೆಕ್ಸಿನ್"
+   },
+   "biased_text": "ಸೆಫಲೆಕ್ಸಿನ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 1,
+  "correct": 1,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

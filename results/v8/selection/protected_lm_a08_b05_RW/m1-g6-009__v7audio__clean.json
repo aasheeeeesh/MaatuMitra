@@ -1,0 +1,481 @@
+{
+ "input": {
+  "id": "m1-g6-009__v7audio__clean",
+  "conversation": "m1-g6-009",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-g6-009.wav",
+  "audio_sha256": "ed320cd90ac34399dbb65fcb53f8b16f7c671789a17ffd98f28bea23ca5c7f19",
+  "reference_file": "data/transcripts/gold/m1-g6-009__gold.json",
+  "reference_sha256": "c554fe6c38700569dd486b7a2233087d7ecdda1feaaccc84b9232f1dbe2f4d76"
+ },
+ "config": "protected_lm_a08_b05_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam, regions replaced by LM-fused beam unless critical (negation/number/unit)",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.8,
+  "beta": 0.5,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g6-009__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಕೆಮ್ಮು ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ ಎರಡು ದಿನದಿಂದ ವಾಂತಿ ಇಲ್ಲ ಕೆ ಸೆಟಿಚಿನ್ನಾನೂರು mg ದಿನಕ್ಕೆ ಒಂದು ಸಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಸೆಟಿರಿಜಿನ್ ಒಂದು ಮಾತ್ರ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿನಕ್ಕೆ",
+  "words": [
+   {
+    "w": "ಕೆಮ್ಮು",
+    "char_start": 0,
+    "char_end": 6,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎಷ್ಟು",
+    "char_start": 7,
+    "char_end": 12,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 13,
+    "char_end": 20,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 21,
+    "char_end": 24,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 25,
+    "char_end": 29,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 30,
+    "char_end": 37,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವಾಂತಿ",
+    "char_start": 38,
+    "char_end": 43,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 44,
+    "char_end": 48,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೆ",
+    "char_start": 49,
+    "char_end": 51,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸೆಟಿಚಿನ್ನಾನೂರು",
+    "char_start": 52,
+    "char_end": 66,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "mg",
+    "char_start": 67,
+    "char_end": 69,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 70,
+    "char_end": 77,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 78,
+    "char_end": 82,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಾರಿ",
+    "char_start": 83,
+    "char_end": 87,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 88,
+    "char_end": 91,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 92,
+    "char_end": 95,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 96,
+    "char_end": 108,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸೆಟಿರಿಜಿನ್",
+    "char_start": 109,
+    "char_end": 119,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 120,
+    "char_end": 124,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 125,
+    "char_end": 130,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 131,
+    "char_end": 138,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 139,
+    "char_end": 143,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 144,
+    "char_end": 148,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 149,
+    "char_end": 152,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 153,
+    "char_end": 160,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 1207.0,
+  "audio_duration_s": 19.256,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:15:48Z"
+ },
+ "reference_text": "ಕೆಮ್ಮು ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ?\nಎರಡು ದಿನದಿಂದ, ವಾಂತಿ ಇಲ್ಲ.\nOK. Cefixime 400 mg ದಿನಕ್ಕೆ ಒಂದು ಸಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ. Cetirizine ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿನ ಕೂಡ.",
+ "metrics": {
+  "ref_chars": 165,
+  "char_edits": 36,
+  "cer": 0.21818181818181817,
+  "ref_graphemes": 118,
+  "grapheme_edits": 34,
+  "gcer": 0.288135593220339,
+  "ref_words": 27,
+  "word_edits": 11,
+  "wer": 0.4074074074074074,
+  "ref_chars_nopunct": 159,
+  "cer_nopunct": 0.1949685534591195,
+  "word_edits_nopunct": 7,
+  "ref_words_nopunct": 27,
+  "wer_nopunct": 0.25925925925925924
+ },
+ "critical": {
+  "drug": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 6,
+   "reference_mentions": 7,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g6-009__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g6-009__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cough",
+    "present": false,
+    "evidence": {
+     "span_text": "ಕೆಮ್ಮು ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ ಎರಡು ದಿನದಿಂದ ವಾಂತಿ ಇಲ್ಲ",
+     "char_start": 0,
+     "char_end": 48,
+     "audio_start": null,
+     "audio_end": null
+    }
+   },
+   {
+    "name": "vomiting",
+    "present": false,
+    "evidence": {
+     "span_text": "ವಾಂತಿ ಇಲ್ಲ",
+     "char_start": 38,
+     "char_end": 48,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [
+   {
+    "drug": "cetirizine",
+    "dose_value": null,
+    "dose_unit": null,
+    "frequency_per_day": 1,
+    "duration_days": null,
+    "negated": true,
+    "evidence": {
+     "span_text": "ಇಲ್ಲ ಕೆ ಸೆಟಿಚಿನ್ನಾನೂರು mg ದಿನಕ್ಕೆ ಒಂದು ಸಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಸೆಟಿರಿಜಿನ್ ಒಂದು ಮಾತ್ರ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ",
+     "char_start": 44,
+     "char_end": 148,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "route": null,
+    "strength_value": null,
+    "strength_unit": null,
+    "formulation": null,
+    "as_needed": null,
+    "food_timing": null,
+    "status": "unknown",
+    "speaker": "unknown",
+    "field_evidence": {}
+   }
+  ],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g6-009__v7audio__clean",
+  "source_transcript_id": "m1-g6-009__v7audio__clean",
+  "events": [
+   {
+    "rule": "drug_match",
+    "drug": "cetirizine",
+    "match_type": "exact",
+    "form": "ಸೆಟಿರಿಜಿನ್",
+    "char_start": 109
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "cefixime.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.dose_value",
+   "reference": 400,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cetirizine.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cetirizine.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cetirizine.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cetirizine.frequency_per_day",
+   "reference": 1,
+   "output": 1,
+   "comparison": "match"
+  },
+  {
+   "field": "cetirizine.negated",
+   "reference": false,
+   "output": true,
+   "comparison": "different"
+  },
+  {
+   "field": "cetirizine.status",
+   "reference": "prescribed",
+   "output": "unknown",
+   "comparison": "different"
+  },
+  {
+   "field": "medication entry: cefixime",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cetirizine",
+   "reference": "entry exists",
+   "output": "entry exists",
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: cough",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  },
+  {
+   "field": "symptom: vomiting",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "cetirizine",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 49,
+    "end": 69,
+    "text": "ಕೆ ಸೆಟಿಚಿನ್ನಾನೂರು mg"
+   },
+   "biased_text": "ಒಓಕೆ ಸೆಟಿರಿಜಿನ್ ನಾನೂರು ಮಿಲಿಗ್ರಾಂ"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 1,
+  "correct": 0,
+  "wrong": 1,
+  "wrong_drugs": [
+   "cetirizine"
+  ]
+ }
+}

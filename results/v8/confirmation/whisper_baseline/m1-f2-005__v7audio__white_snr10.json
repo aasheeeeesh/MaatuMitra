@@ -1,0 +1,195 @@
+{
+ "input": {
+  "id": "m1-f2-005__v7audio__white_snr10",
+  "conversation": "m1-f2-005",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-f2-005.wav",
+  "audio_sha256": "1f27c5d03b2336b684c67ec540dff7ef513929c7a30e3b06a4750107b7156899",
+  "reference_file": "data/transcripts/gold/m1-f2-005__gold.json",
+  "reference_sha256": "2d99a28a612f704fb9452b7430e0598b8c9bdce47620df1b1df3a92d4697dc40"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-f2-005__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಏನು ತೊಂದೆ ಯಾವುದೇ ದ್ವರ ಇಲ್ಲ ಮತ್ತು ತಲೆನೋವು ಇಲ್ಲ",
+  "words": [
+   {
+    "w": "ಏನು",
+    "char_start": 0,
+    "char_end": 3,
+    "start": 0.0,
+    "end": 0.72,
+    "conf": 0.9877878030141195
+   },
+   {
+    "w": "ತೊಂದೆ",
+    "char_start": 4,
+    "char_end": 9,
+    "start": 0.72,
+    "end": 1.18,
+    "conf": 0.9980600953102112
+   },
+   {
+    "w": "ಯಾವುದೇ",
+    "char_start": 10,
+    "char_end": 16,
+    "start": 1.18,
+    "end": 3.08,
+    "conf": 0.9884885301192602
+   },
+   {
+    "w": "ದ್ವರ",
+    "char_start": 17,
+    "char_end": 21,
+    "start": 3.08,
+    "end": 3.4,
+    "conf": 0.9928799612181527
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 22,
+    "char_end": 26,
+    "start": 3.4,
+    "end": 3.84,
+    "conf": 0.9921245319502694
+   },
+   {
+    "w": "ಮತ್ತು",
+    "char_start": 27,
+    "char_end": 32,
+    "start": 3.84,
+    "end": 4.82,
+    "conf": 0.9966501394907633
+   },
+   {
+    "w": "ತಲೆನೋವು",
+    "char_start": 33,
+    "char_end": 40,
+    "start": 4.82,
+    "end": 5.56,
+    "conf": 0.9656335200582232
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 41,
+    "char_end": 45,
+    "start": 5.56,
+    "end": 5.82,
+    "conf": 0.9998924051012311
+   }
+  ],
+  "latency_ms": 2823.9,
+  "audio_duration_s": 6.34,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:10:41Z"
+ },
+ "reference_text": "ಏನು ತೊಂದರೆ?\nಯಾವುದೇ ಜ್ವರ ಇಲ್ಲ ಮತ್ತು ತಲೆನೋವು ಇಲ್ಲಾ.",
+ "metrics": {
+  "ref_chars": 49,
+  "char_edits": 5,
+  "cer": 0.10204081632653061,
+  "ref_graphemes": 33,
+  "grapheme_edits": 6,
+  "gcer": 0.18181818181818182,
+  "ref_words": 8,
+  "word_edits": 3,
+  "wer": 0.375,
+  "ref_chars_nopunct": 47,
+  "cer_nopunct": 0.06382978723404255,
+  "word_edits_nopunct": 3,
+  "ref_words_nopunct": 8,
+  "wer_nopunct": 0.375
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-f2-005__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-f2-005__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "headache",
+    "present": false,
+    "evidence": {
+     "span_text": "ತಲೆನೋವು ಇಲ್ಲ",
+     "char_start": 33,
+     "char_end": 45,
+     "audio_start": 4.82,
+     "audio_end": 5.82
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-f2-005__v7audio__white_snr10",
+  "source_transcript_id": "m1-f2-005__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: fever",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: headache",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  }
+ ]
+}

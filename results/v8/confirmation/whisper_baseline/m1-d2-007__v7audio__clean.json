@@ -1,0 +1,311 @@
+{
+ "input": {
+  "id": "m1-d2-007__v7audio__clean",
+  "conversation": "m1-d2-007",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-d2-007.wav",
+  "audio_sha256": "e3fe00289c0d316aed81627540ac3d73c69b25d0e4953f6e412b0329c24ba032",
+  "reference_file": "data/transcripts/gold/m1-d2-007__gold.json",
+  "reference_sha256": "b1931762db15e9b4fc2a33ffa05b4ef9a8fa836750ec2b6c1c7e11efe90487c9"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-d2-007__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ನೆಗಡಿ ಇದೆ ಆಂತಿಬಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಸೆಫಾಟ್ರಾಕ್ಸಿರಿದೆಯ ವೈದ್ಯರ ಸೀತಿ ಇಲ್ಲದೆ ಆಂತಿಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": 0.0,
+    "end": 0.9,
+    "conf": 0.986123776435852
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 6,
+    "char_end": 9,
+    "start": 0.9,
+    "end": 1.68,
+    "conf": 0.923776795466741
+   },
+   {
+    "w": "ಆಂತಿಬಯಾಟಿಕ್",
+    "char_start": 10,
+    "char_end": 21,
+    "start": 1.68,
+    "end": 3.32,
+    "conf": 0.9373406455630348
+   },
+   {
+    "w": "ಕೊಡಿ",
+    "char_start": 22,
+    "char_end": 26,
+    "start": 3.32,
+    "end": 3.7,
+    "conf": 0.9556756168603897
+   },
+   {
+    "w": "ನೆಗಡಿಗೆ",
+    "char_start": 27,
+    "char_end": 34,
+    "start": 3.7,
+    "end": 5.54,
+    "conf": 0.9902317694255284
+   },
+   {
+    "w": "ಸೆಫಾಟ್ರಾಕ್ಸಿರಿದೆಯ",
+    "char_start": 35,
+    "char_end": 52,
+    "start": 5.54,
+    "end": 7.18,
+    "conf": 0.8039811784401536
+   },
+   {
+    "w": "ವೈದ್ಯರ",
+    "char_start": 53,
+    "char_end": 59,
+    "start": 7.18,
+    "end": 9.08,
+    "conf": 0.9500597661191766
+   },
+   {
+    "w": "ಸೀತಿ",
+    "char_start": 60,
+    "char_end": 64,
+    "start": 9.08,
+    "end": 9.74,
+    "conf": 0.9393200874328613
+   },
+   {
+    "w": "ಇಲ್ಲದೆ",
+    "char_start": 65,
+    "char_end": 71,
+    "start": 9.74,
+    "end": 10.3,
+    "conf": 0.9810450131242926
+   },
+   {
+    "w": "ಆಂತಿಬಯಾಟಿಕ್",
+    "char_start": 72,
+    "char_end": 83,
+    "start": 10.3,
+    "end": 11.88,
+    "conf": 0.9882290448461261
+   },
+   {
+    "w": "ಕೊಡುವಂತಿಲ್ಲ",
+    "char_start": 84,
+    "char_end": 95,
+    "start": 11.88,
+    "end": 12.66,
+    "conf": 0.9915244465782529
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 96,
+    "char_end": 99,
+    "start": 12.76,
+    "end": 12.84,
+    "conf": 0.8831130663553873
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 100,
+    "char_end": 103,
+    "start": 12.84,
+    "end": 12.88,
+    "conf": 0.829462801416715
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 104,
+    "char_end": 107,
+    "start": 12.88,
+    "end": 12.9,
+    "conf": 0.8753276864687601
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 108,
+    "char_end": 111,
+    "start": 12.9,
+    "end": 13.04,
+    "conf": 0.9269660611947378
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 112,
+    "char_end": 115,
+    "start": 13.04,
+    "end": 13.04,
+    "conf": 0.9368326266606649
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 116,
+    "char_end": 119,
+    "start": 13.04,
+    "end": 13.04,
+    "conf": 0.9486819008986155
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 120,
+    "char_end": 123,
+    "start": 13.04,
+    "end": 13.04,
+    "conf": 0.9637850324312845
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 124,
+    "char_end": 127,
+    "start": 13.04,
+    "end": 13.04,
+    "conf": 0.9615387519200643
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 128,
+    "char_end": 131,
+    "start": 13.04,
+    "end": 13.04,
+    "conf": 0.9628648459911346
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 132,
+    "char_end": 135,
+    "start": 13.04,
+    "end": 13.06,
+    "conf": 0.9742401639620463
+   }
+  ],
+  "latency_ms": 9587.8,
+  "audio_duration_s": 13.096,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:08:21Z"
+ },
+ "reference_text": "ನೆಗಡಿ ಇದೆ, ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ.\nನೆಗಡಿಗೆ ಸೆಫಾಡ್ರಾಕ್ಸಿಲ್ ಬೇಡ.\nವೈದ್ಯರ ಚೀಟಿ ಇಲ್ಲದೆ ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ.",
+ "metrics": {
+  "ref_chars": 100,
+  "char_edits": 54,
+  "cer": 0.54,
+  "ref_graphemes": 63,
+  "grapheme_edits": 32,
+  "gcer": 0.5079365079365079,
+  "ref_words": 12,
+  "word_edits": 18,
+  "wer": 1.5,
+  "ref_chars_nopunct": 96,
+  "cer_nopunct": 0.53125,
+  "word_edits_nopunct": 15,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 1.25
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-d2-007__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-d2-007__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cold",
+    "present": false,
+    "evidence": {
+     "span_text": "ನೆಗಡಿ ಇದೆ ಆಂತಿಬಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಸೆಫಾಟ್ರಾಕ್ಸಿರಿದೆಯ ವೈದ್ಯರ ಸೀತಿ ಇಲ್ಲದೆ ಆಂತಿಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ",
+     "char_start": 0,
+     "char_end": 95,
+     "audio_start": 0.0,
+     "audio_end": 12.66
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-d2-007__v7audio__clean",
+  "source_transcript_id": "m1-d2-007__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cefadroxil.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.status",
+   "reference": "advised_against",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefadroxil",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cold",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ]
+}

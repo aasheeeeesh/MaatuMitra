@@ -1,0 +1,559 @@
+{
+ "input": {
+  "id": "m1-h4-007__v7audio__clean",
+  "conversation": "m1-h4-007",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-h4-007.wav",
+  "audio_sha256": "480acd69cb633cb28e3cd2d30500bfa328b5566ee53e0ece99fd751bc137a745",
+  "reference_file": "data/transcripts/gold/m1-h4-007__gold.json",
+  "reference_sha256": "b019954432e51868df92ac6815a89bc638afb3947211a9624c7c761f8590c921"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-h4-007__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ನೆಗಡಿ ಇದೆಯಾ ಕರು ಲೈಕ್ಯೋಸನ್ನ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಸಾರಿ ಮೂರು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ ಮೂರು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹ್ಞೂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": 0.0,
+    "end": 0.82,
+    "conf": 0.9913155853748321
+   },
+   {
+    "w": "ಇದೆಯಾ",
+    "char_start": 6,
+    "char_end": 11,
+    "start": 0.82,
+    "end": 1.52,
+    "conf": 0.9583145141601562
+   },
+   {
+    "w": "ಕರು",
+    "char_start": 12,
+    "char_end": 15,
+    "start": 1.52,
+    "end": 2.92,
+    "conf": 0.8735385735829672
+   },
+   {
+    "w": "ಲೈಕ್ಯೋಸನ್ನ",
+    "char_start": 16,
+    "char_end": 26,
+    "start": 2.92,
+    "end": 5.06,
+    "conf": 0.8823100990719266
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 27,
+    "char_end": 31,
+    "start": 5.06,
+    "end": 5.8,
+    "conf": 0.9829805418848991
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 32,
+    "char_end": 38,
+    "start": 5.8,
+    "end": 6.26,
+    "conf": 0.9246843511408026
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 39,
+    "char_end": 46,
+    "start": 6.26,
+    "end": 6.84,
+    "conf": 0.9917990565299988
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 47,
+    "char_end": 51,
+    "start": 6.84,
+    "end": 7.36,
+    "conf": 0.9347760006785393
+   },
+   {
+    "w": "ಸಾರಿ",
+    "char_start": 52,
+    "char_end": 56,
+    "start": 7.36,
+    "end": 7.82,
+    "conf": 0.9897789880633354
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 57,
+    "char_end": 61,
+    "start": 7.82,
+    "end": 8.78,
+    "conf": 0.9974672272801399
+   },
+   {
+    "w": "ದಿವಸ",
+    "char_start": 62,
+    "char_end": 66,
+    "start": 8.78,
+    "end": 9.16,
+    "conf": 0.9986672624945641
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 67,
+    "char_end": 79,
+    "start": 9.16,
+    "end": 10.0,
+    "conf": 0.9905884084494218
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 80,
+    "char_end": 84,
+    "start": 10.0,
+    "end": 11.68,
+    "conf": 0.9967342466115952
+   },
+   {
+    "w": "ದಿನದಲ್ಲಿ",
+    "char_start": 85,
+    "char_end": 93,
+    "start": 11.68,
+    "end": 12.36,
+    "conf": 0.9985113859176635
+   },
+   {
+    "w": "ಸುಧಾರಿಸದಿದ್ದರೆ",
+    "char_start": 94,
+    "char_end": 108,
+    "start": 12.36,
+    "end": 13.88,
+    "conf": 0.9909082010940269
+   },
+   {
+    "w": "ಮತ್ತೆ",
+    "char_start": 109,
+    "char_end": 114,
+    "start": 13.88,
+    "end": 14.56,
+    "conf": 0.9973377585411072
+   },
+   {
+    "w": "ಬನ್ನಿ",
+    "char_start": 115,
+    "char_end": 120,
+    "start": 14.56,
+    "end": 15.08,
+    "conf": 0.995673418045044
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 121,
+    "char_end": 124,
+    "start": 15.08,
+    "end": 15.1,
+    "conf": 0.8580087522665659
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 125,
+    "char_end": 128,
+    "start": 15.1,
+    "end": 15.12,
+    "conf": 0.8934630751609802
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 129,
+    "char_end": 132,
+    "start": 15.12,
+    "end": 15.14,
+    "conf": 0.9132639567057291
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 133,
+    "char_end": 136,
+    "start": 15.14,
+    "end": 15.18,
+    "conf": 0.9398644268512726
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 137,
+    "char_end": 140,
+    "start": 15.18,
+    "end": 15.18,
+    "conf": 0.9528870483239492
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 141,
+    "char_end": 144,
+    "start": 15.18,
+    "end": 15.2,
+    "conf": 0.9624646306037903
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 145,
+    "char_end": 148,
+    "start": 15.2,
+    "end": 15.2,
+    "conf": 0.948422392209371
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 149,
+    "char_end": 152,
+    "start": 15.2,
+    "end": 15.2,
+    "conf": 0.9568560123443604
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 153,
+    "char_end": 156,
+    "start": 15.2,
+    "end": 15.2,
+    "conf": 0.9624450703461965
+   },
+   {
+    "w": "ಹ್ಞೂ",
+    "char_start": 157,
+    "char_end": 161,
+    "start": 15.2,
+    "end": 15.22,
+    "conf": 0.8261876425572804
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 162,
+    "char_end": 165,
+    "start": 15.22,
+    "end": 15.22,
+    "conf": 0.682569682598114
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 166,
+    "char_end": 169,
+    "start": 15.22,
+    "end": 15.22,
+    "conf": 0.8824408253033956
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 170,
+    "char_end": 173,
+    "start": 15.22,
+    "end": 15.22,
+    "conf": 0.9370598693688711
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 174,
+    "char_end": 177,
+    "start": 15.22,
+    "end": 15.28,
+    "conf": 0.9418434302012125
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 178,
+    "char_end": 181,
+    "start": 15.28,
+    "end": 15.28,
+    "conf": 0.9455504814783732
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 182,
+    "char_end": 185,
+    "start": 15.28,
+    "end": 15.28,
+    "conf": 0.9407042264938354
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 186,
+    "char_end": 189,
+    "start": 15.28,
+    "end": 15.3,
+    "conf": 0.9526355266571045
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 190,
+    "char_end": 193,
+    "start": 15.3,
+    "end": 15.3,
+    "conf": 0.9582542876402537
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 194,
+    "char_end": 197,
+    "start": 15.3,
+    "end": 15.3,
+    "conf": 0.9491123755772909
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 198,
+    "char_end": 201,
+    "start": 15.3,
+    "end": 15.32,
+    "conf": 0.9683910210927328
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 202,
+    "char_end": 205,
+    "start": 15.32,
+    "end": 15.34,
+    "conf": 0.9682682454586029
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 206,
+    "char_end": 209,
+    "start": 15.34,
+    "end": 15.34,
+    "conf": 0.9734694361686707
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 210,
+    "char_end": 213,
+    "start": 15.34,
+    "end": 15.34,
+    "conf": 0.8630257745583853
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 214,
+    "char_end": 217,
+    "start": 15.34,
+    "end": 15.36,
+    "conf": 0.8787973473469416
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 218,
+    "char_end": 221,
+    "start": 15.36,
+    "end": 15.48,
+    "conf": 0.9371583064397176
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 222,
+    "char_end": 225,
+    "start": 15.48,
+    "end": 15.48,
+    "conf": 0.9380028247833252
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 226,
+    "char_end": 229,
+    "start": 15.48,
+    "end": 15.48,
+    "conf": 0.9435719847679138
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 230,
+    "char_end": 233,
+    "start": 15.48,
+    "end": 15.48,
+    "conf": 0.9389564196268717
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 234,
+    "char_end": 237,
+    "start": 15.48,
+    "end": 15.48,
+    "conf": 0.9550219774246216
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 238,
+    "char_end": 241,
+    "start": 15.48,
+    "end": 15.48,
+    "conf": 0.9500900606314341
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 242,
+    "char_end": 245,
+    "start": 15.48,
+    "end": 15.48,
+    "conf": 0.9649192889531454
+   }
+  ],
+  "latency_ms": 16488.5,
+  "audio_duration_s": 15.5,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:12:44Z"
+ },
+ "reference_text": "ನೆಗಡಿ ಇದೆಯಾ?\nಹೌದು.\nಡೈಕ್ಲೋಫೆನಾಕ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಸಾರಿ ಮೂರು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ.\nಮೂರು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ.",
+ "metrics": {
+  "ref_chars": 127,
+  "char_edits": 138,
+  "cer": 1.0866141732283465,
+  "ref_graphemes": 80,
+  "grapheme_edits": 73,
+  "gcer": 0.9125,
+  "ref_words": 17,
+  "word_edits": 36,
+  "wer": 2.1176470588235294,
+  "ref_chars_nopunct": 123,
+  "cer_nopunct": 1.0975609756097562,
+  "word_edits_nopunct": 33,
+  "ref_words_nopunct": 17,
+  "wer_nopunct": 1.9411764705882353
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 4,
+   "reference_mentions": 4,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-h4-007__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-h4-007__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": {
+   "text": "if you do not improve in three days, come back",
+   "evidence": {
+    "span_text": "ಮೂರು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ",
+    "char_start": 80,
+    "char_end": 120,
+    "audio_start": 10.0,
+    "audio_end": 15.08
+   }
+  },
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-h4-007__v7audio__clean",
+  "source_transcript_id": "m1-h4-007__v7audio__clean",
+  "events": [
+   {
+    "rule": "symptom_skipped_conditional",
+    "item": "cold",
+    "char_start": 0
+   },
+   {
+    "rule": "phrase",
+    "pattern": "FU-IMPROVE-N-DAYS",
+    "negated": false
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "diclofenac.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.duration_days",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: diclofenac",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cold",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

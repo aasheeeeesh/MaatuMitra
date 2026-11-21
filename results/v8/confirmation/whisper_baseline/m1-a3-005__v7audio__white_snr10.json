@@ -1,0 +1,304 @@
+{
+ "input": {
+  "id": "m1-a3-005__v7audio__white_snr10",
+  "conversation": "m1-a3-005",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-a3-005.wav",
+  "audio_sha256": "062cee55ab03efb765351a2a885a2fce118e1986cf4b523ca1abaf0ce57a1ecc",
+  "reference_file": "data/transcripts/gold/m1-a3-005__gold.json",
+  "reference_sha256": "a2713f57d7b6e9aa457bd042afcb534b2521f66c26dc86f79e9dae50c20a60f9"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-a3-005__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಜ್ವರ ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ ಜ್ವರ ಮೂರು ದಿನದಿಂದ ಇದೆ ನಿನ್ನೆ ರಾತ್ರಿ ಯಾರು ಸೀಟಮಾಲ್ ಸೀರಕ್ ಕೊಟ್ಟೆ ಅತಿಸಾರ ಇದೆಯೇ ಇಲ್ಲ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": 0.0,
+    "end": 0.72,
+    "conf": 0.9953080926622663
+   },
+   {
+    "w": "ಎಷ್ಟು",
+    "char_start": 5,
+    "char_end": 10,
+    "start": 0.72,
+    "end": 1.32,
+    "conf": 0.9991966485977173
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 11,
+    "char_end": 18,
+    "start": 1.32,
+    "end": 1.86,
+    "conf": 0.9985670362200055
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 19,
+    "char_end": 22,
+    "start": 1.86,
+    "end": 2.38,
+    "conf": 0.9990452726682028
+   },
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 23,
+    "char_end": 27,
+    "start": 2.38,
+    "end": 3.94,
+    "conf": 0.9992842674255371
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 28,
+    "char_end": 32,
+    "start": 3.94,
+    "end": 4.4,
+    "conf": 0.9994582459330559
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 33,
+    "char_end": 40,
+    "start": 4.4,
+    "end": 4.98,
+    "conf": 0.9992612642901284
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 41,
+    "char_end": 44,
+    "start": 4.98,
+    "end": 5.9,
+    "conf": 0.9985978205998739
+   },
+   {
+    "w": "ನಿನ್ನೆ",
+    "char_start": 45,
+    "char_end": 51,
+    "start": 5.9,
+    "end": 6.48,
+    "conf": 0.9862533861940558
+   },
+   {
+    "w": "ರಾತ್ರಿ",
+    "char_start": 52,
+    "char_end": 58,
+    "start": 6.48,
+    "end": 7.16,
+    "conf": 0.9982132586565885
+   },
+   {
+    "w": "ಯಾರು",
+    "char_start": 59,
+    "char_end": 63,
+    "start": 7.16,
+    "end": 8.12,
+    "conf": 0.8797743320465088
+   },
+   {
+    "w": "ಸೀಟಮಾಲ್",
+    "char_start": 64,
+    "char_end": 71,
+    "start": 8.12,
+    "end": 8.78,
+    "conf": 0.8382242161494035
+   },
+   {
+    "w": "ಸೀರಕ್",
+    "char_start": 72,
+    "char_end": 77,
+    "start": 8.78,
+    "end": 9.2,
+    "conf": 0.8517272803518507
+   },
+   {
+    "w": "ಕೊಟ್ಟೆ",
+    "char_start": 78,
+    "char_end": 84,
+    "start": 9.2,
+    "end": 9.8,
+    "conf": 0.9906078631227667
+   },
+   {
+    "w": "ಅತಿಸಾರ",
+    "char_start": 85,
+    "char_end": 91,
+    "start": 9.8,
+    "end": 11.4,
+    "conf": 0.9355366875727972
+   },
+   {
+    "w": "ಇದೆಯೇ",
+    "char_start": 92,
+    "char_end": 97,
+    "start": 11.4,
+    "end": 12.78,
+    "conf": 0.9703282117843628
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 98,
+    "char_end": 102,
+    "start": 12.78,
+    "end": 13.44,
+    "conf": 0.9956276842526027
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 103,
+    "char_end": 106,
+    "start": 13.44,
+    "end": 13.62,
+    "conf": 0.9072451790173849
+   }
+  ],
+  "latency_ms": 8926.1,
+  "audio_duration_s": 13.9,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:03:37Z"
+ },
+ "reference_text": "ಜ್ವರ ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ?\nಜ್ವರ ಮೂರು ದಿನದಿಂದ ಇದೆ. ನಿನ್ನೆ ರಾತ್ರಿ ಪ್ಯಾರಸಿಟಮಾಲ್ ಸಿರಪ್ ಕೊಟ್ಟೆ.\nಅತಿಸಾರ ಇದೆಯಾ?\nಇಲ್ಲಾ.",
+ "metrics": {
+  "ref_chars": 108,
+  "char_edits": 15,
+  "cer": 0.1388888888888889,
+  "ref_graphemes": 72,
+  "grapheme_edits": 14,
+  "gcer": 0.19444444444444445,
+  "ref_words": 16,
+  "word_edits": 9,
+  "wer": 0.5625,
+  "ref_chars_nopunct": 103,
+  "cer_nopunct": 0.10679611650485436,
+  "word_edits_nopunct": 6,
+  "ref_words_nopunct": 16,
+  "wer_nopunct": 0.375
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-a3-005__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-a3-005__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "fever",
+    "present": false,
+    "evidence": {
+     "span_text": "ಜ್ವರ ಮೂರು ದಿನದಿಂದ ಇದೆ ನಿನ್ನೆ ರಾತ್ರಿ ಯಾರು ಸೀಟಮಾಲ್ ಸೀರಕ್ ಕೊಟ್ಟೆ ಅತಿಸಾರ ಇದೆಯೇ ಇಲ್ಲ",
+     "char_start": 23,
+     "char_end": 102,
+     "audio_start": 2.38,
+     "audio_end": 13.44
+    }
+   },
+   {
+    "name": "diarrhoea",
+    "present": false,
+    "evidence": {
+     "span_text": "ಅತಿಸಾರ ಇದೆಯೇ ಇಲ್ಲ",
+     "char_start": 85,
+     "char_end": 102,
+     "audio_start": 9.8,
+     "audio_end": 13.44
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-a3-005__v7audio__white_snr10",
+  "source_transcript_id": "m1-a3-005__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "already_taken",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: diarrhoea",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ]
+}

@@ -1,0 +1,374 @@
+{
+ "input": {
+  "id": "m1-b6-007__v7audio__white_snr10",
+  "conversation": "m1-b6-007",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-b6-007.wav",
+  "audio_sha256": "46d47825897326c54f943b0631fc7b9e5d479bdfad45b1de9ca0246d30667e5d",
+  "reference_file": "data/transcripts/gold/m1-b6-007__gold.json",
+  "reference_sha256": "6d6218b0dffcf78b5f4bb3ae0dacbd111527710d8ea78974b54bccc452ab7c03"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b6-007__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಮಗುರಿಗೆ ವರ್ಷದಿ ಕೊಡುತ್ತಿದ್ದೆಯಾ ಕೊಡುತ್ತೇವೆ ಆದರೆ ಮಗು ಐದು ಪ್ರೊಫೆನ್ ಸಿರಪ್ ಕುಡಿಯಲಿಲ್ಲ ಸ್ವಂತ ಸ್ವಂತ ಕೊಡಿಸಿ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಮಗುರಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 1.42,
+    "conf": 0.9670453114168984
+   },
+   {
+    "w": "ವರ್ಷದಿ",
+    "char_start": 8,
+    "char_end": 14,
+    "start": 1.42,
+    "end": 1.98,
+    "conf": 0.9337139238010753
+   },
+   {
+    "w": "ಕೊಡುತ್ತಿದ್ದೆಯಾ",
+    "char_start": 15,
+    "char_end": 29,
+    "start": 1.98,
+    "end": 3.08,
+    "conf": 0.9066069229291036
+   },
+   {
+    "w": "ಕೊಡುತ್ತೇವೆ",
+    "char_start": 30,
+    "char_end": 40,
+    "start": 3.08,
+    "end": 4.94,
+    "conf": 0.999514783683576
+   },
+   {
+    "w": "ಆದರೆ",
+    "char_start": 41,
+    "char_end": 45,
+    "start": 4.94,
+    "end": 6.28,
+    "conf": 0.9987710490822792
+   },
+   {
+    "w": "ಮಗು",
+    "char_start": 46,
+    "char_end": 49,
+    "start": 6.28,
+    "end": 6.94,
+    "conf": 0.9946758647759756
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 50,
+    "char_end": 53,
+    "start": 6.94,
+    "end": 7.72,
+    "conf": 0.985239714384079
+   },
+   {
+    "w": "ಪ್ರೊಫೆನ್",
+    "char_start": 54,
+    "char_end": 62,
+    "start": 7.72,
+    "end": 8.42,
+    "conf": 0.8544314290796008
+   },
+   {
+    "w": "ಸಿರಪ್",
+    "char_start": 63,
+    "char_end": 68,
+    "start": 8.42,
+    "end": 8.8,
+    "conf": 0.8958117730087705
+   },
+   {
+    "w": "ಕುಡಿಯಲಿಲ್ಲ",
+    "char_start": 69,
+    "char_end": 79,
+    "start": 8.8,
+    "end": 9.42,
+    "conf": 0.9871793420691239
+   },
+   {
+    "w": "ಸ್ವಂತ",
+    "char_start": 80,
+    "char_end": 85,
+    "start": 9.42,
+    "end": 11.16,
+    "conf": 0.9627026385731168
+   },
+   {
+    "w": "ಸ್ವಂತ",
+    "char_start": 86,
+    "char_end": 91,
+    "start": 11.16,
+    "end": 11.64,
+    "conf": 0.9991810785399543
+   },
+   {
+    "w": "ಕೊಡಿಸಿ",
+    "char_start": 92,
+    "char_end": 98,
+    "start": 11.64,
+    "end": 12.26,
+    "conf": 0.9831509292125702
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 99,
+    "char_end": 102,
+    "start": 12.26,
+    "end": 12.26,
+    "conf": 0.831730475028356
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 103,
+    "char_end": 106,
+    "start": 12.26,
+    "end": 12.28,
+    "conf": 0.881189614534378
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 107,
+    "char_end": 110,
+    "start": 12.28,
+    "end": 12.28,
+    "conf": 0.9210953811804453
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 111,
+    "char_end": 114,
+    "start": 12.28,
+    "end": 12.36,
+    "conf": 0.9263530373573303
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 115,
+    "char_end": 118,
+    "start": 12.36,
+    "end": 12.36,
+    "conf": 0.9383485416571299
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 119,
+    "char_end": 122,
+    "start": 12.36,
+    "end": 12.36,
+    "conf": 0.9271121422449747
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 123,
+    "char_end": 126,
+    "start": 12.36,
+    "end": 12.36,
+    "conf": 0.9394097725550333
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 127,
+    "char_end": 130,
+    "start": 12.36,
+    "end": 12.36,
+    "conf": 0.9479780892531077
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 131,
+    "char_end": 134,
+    "start": 12.36,
+    "end": 12.36,
+    "conf": 0.9594842493534088
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 135,
+    "char_end": 138,
+    "start": 12.36,
+    "end": 12.46,
+    "conf": 0.9556434154510498
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 139,
+    "char_end": 142,
+    "start": 12.46,
+    "end": 12.58,
+    "conf": 0.8299715717633566
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 143,
+    "char_end": 146,
+    "start": 12.58,
+    "end": 12.58,
+    "conf": 0.8756784101327261
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 147,
+    "char_end": 150,
+    "start": 12.58,
+    "end": 12.58,
+    "conf": 0.9041129251321157
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 151,
+    "char_end": 154,
+    "start": 12.58,
+    "end": 12.58,
+    "conf": 0.9061622122923533
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 155,
+    "char_end": 158,
+    "start": 12.58,
+    "end": 12.58,
+    "conf": 0.9307902654012045
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 159,
+    "char_end": 162,
+    "start": 12.58,
+    "end": 12.58,
+    "conf": 0.9228887756665548
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 163,
+    "char_end": 166,
+    "start": 12.58,
+    "end": 12.58,
+    "conf": 0.9369183083375295
+   }
+  ],
+  "latency_ms": 12025.1,
+  "audio_duration_s": 12.616,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:05:32Z"
+ },
+ "reference_text": "ಮಗುವಿಗೆ ಔಷಧಿ ಕೊಡುತ್ತಿದ್ದೀರಾ?\nಕೊಡುತ್ತೇವೆ, ಆದರೆ ಮಗು ಐಬ್ಯುಪ್ರೊಫೆನ್ ಸಿರಪ್ ಕುಡಿಯಲಿಲ್ಲ.\nಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಕುಡಿಸಿ.",
+ "metrics": {
+  "ref_chars": 103,
+  "char_edits": 89,
+  "cer": 0.8640776699029126,
+  "ref_graphemes": 66,
+  "grapheme_edits": 52,
+  "gcer": 0.7878787878787878,
+  "ref_words": 12,
+  "word_edits": 27,
+  "wer": 2.25,
+  "ref_chars_nopunct": 99,
+  "cer_nopunct": 0.8686868686868687,
+  "word_edits_nopunct": 25,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 2.0833333333333335
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 1
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b6-007__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b6-007__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗುರಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "audio_start": 0.0,
+    "audio_end": 1.42
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b6-007__v7audio__white_snr10",
+  "source_transcript_id": "m1-b6-007__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "ibuprofen.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.status",
+   "reference": "not_taken",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ibuprofen",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

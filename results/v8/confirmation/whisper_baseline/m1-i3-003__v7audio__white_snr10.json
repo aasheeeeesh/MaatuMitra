@@ -1,0 +1,384 @@
+{
+ "input": {
+  "id": "m1-i3-003__v7audio__white_snr10",
+  "conversation": "m1-i3-003",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-i3-003.wav",
+  "audio_sha256": "dcdbfcef20bc17c9a8ac9dc91162ad61924bf38d19c7e21a2abe284e71c4610d",
+  "reference_file": "data/transcripts/gold/m1-i3-003__gold.json",
+  "reference_sha256": "4b0eb780b75776efbe08ca6a6c3f8747de751eb2f4cdc007e8e65cfb2ba8e3ce"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-i3-003__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಈ ಮಾತ್ರೆಗೆ ತುಂಬ ಬೇಡಿದೆ ಎ ಮೆಕ್ರೋ ನೀರು ಜೋಲ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಸಾವಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಊಟದ ನಂತರ ತೆಗೆದುಕೊಳ್ಳಬೇಕು ಆಲೂ ಹೂವು ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಈ",
+    "char_start": 0,
+    "char_end": 1,
+    "start": 0.0,
+    "end": 0.56,
+    "conf": 0.9973092675209045
+   },
+   {
+    "w": "ಮಾತ್ರೆಗೆ",
+    "char_start": 2,
+    "char_end": 10,
+    "start": 0.56,
+    "end": 1.4,
+    "conf": 0.997521189848582
+   },
+   {
+    "w": "ತುಂಬ",
+    "char_start": 11,
+    "char_end": 15,
+    "start": 1.4,
+    "end": 2.14,
+    "conf": 0.9999353215098381
+   },
+   {
+    "w": "ಬೇಡಿದೆ",
+    "char_start": 16,
+    "char_end": 22,
+    "start": 2.14,
+    "end": 2.9,
+    "conf": 0.944180004298687
+   },
+   {
+    "w": "ಎ",
+    "char_start": 23,
+    "char_end": 24,
+    "start": 2.9,
+    "end": 3.16,
+    "conf": 0.5916454195976257
+   },
+   {
+    "w": "ಮೆಕ್ರೋ",
+    "char_start": 25,
+    "char_end": 31,
+    "start": 3.16,
+    "end": 4.94,
+    "conf": 0.9253664341839877
+   },
+   {
+    "w": "ನೀರು",
+    "char_start": 32,
+    "char_end": 36,
+    "start": 4.94,
+    "end": 5.22,
+    "conf": 0.9091205224394798
+   },
+   {
+    "w": "ಜೋಲ್",
+    "char_start": 37,
+    "char_end": 41,
+    "start": 5.22,
+    "end": 5.52,
+    "conf": 0.9630636828286308
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 42,
+    "char_end": 46,
+    "start": 5.52,
+    "end": 6.38,
+    "conf": 0.9891972541809082
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 47,
+    "char_end": 53,
+    "start": 6.38,
+    "end": 6.88,
+    "conf": 0.9996684085239064
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 54,
+    "char_end": 61,
+    "start": 6.88,
+    "end": 7.72,
+    "conf": 0.9996649164419907
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 62,
+    "char_end": 66,
+    "start": 7.72,
+    "end": 8.12,
+    "conf": 0.9988280609250069
+   },
+   {
+    "w": "ಸಾವಿ",
+    "char_start": 67,
+    "char_end": 71,
+    "start": 8.12,
+    "end": 8.5,
+    "conf": 0.9426801726222038
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 72,
+    "char_end": 75,
+    "start": 8.5,
+    "end": 9.44,
+    "conf": 0.9990719556808472
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 76,
+    "char_end": 79,
+    "start": 9.44,
+    "end": 9.68,
+    "conf": 0.9996753434340159
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 80,
+    "char_end": 92,
+    "start": 9.68,
+    "end": 10.52,
+    "conf": 0.9950999332510907
+   },
+   {
+    "w": "ಊಟದ",
+    "char_start": 93,
+    "char_end": 96,
+    "start": 10.52,
+    "end": 12.3,
+    "conf": 0.98948934674263
+   },
+   {
+    "w": "ನಂತರ",
+    "char_start": 97,
+    "char_end": 101,
+    "start": 12.3,
+    "end": 12.8,
+    "conf": 0.9997555017471313
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಬೇಕು",
+    "char_start": 102,
+    "char_end": 117,
+    "start": 12.8,
+    "end": 14.36,
+    "conf": 0.9960665661713173
+   },
+   {
+    "w": "ಆಲೂ",
+    "char_start": 118,
+    "char_end": 121,
+    "start": 14.36,
+    "end": 15.24,
+    "conf": 0.7693687677383423
+   },
+   {
+    "w": "ಹೂವು",
+    "char_start": 122,
+    "char_end": 126,
+    "start": 15.24,
+    "end": 16.2,
+    "conf": 0.9360333234071732
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 127,
+    "char_end": 130,
+    "start": 16.2,
+    "end": 16.28,
+    "conf": 0.8385363121827444
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 131,
+    "char_end": 134,
+    "start": 16.28,
+    "end": 16.3,
+    "conf": 0.8404067059357961
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 135,
+    "char_end": 138,
+    "start": 16.3,
+    "end": 16.3,
+    "conf": 0.8951046864191691
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 139,
+    "char_end": 142,
+    "start": 16.3,
+    "end": 16.3,
+    "conf": 0.9108989834785461
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 143,
+    "char_end": 146,
+    "start": 16.3,
+    "end": 16.38,
+    "conf": 0.9325956602891287
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 147,
+    "char_end": 150,
+    "start": 16.38,
+    "end": 16.38,
+    "conf": 0.9267250994841257
+   }
+  ],
+  "latency_ms": 10061.4,
+  "audio_duration_s": 16.412,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:14:18Z"
+ },
+ "reference_text": "ಈ ಮಾತ್ರೆಗೆ ತುಂಬಾ ಬೇಡಿಕೆ ಇದೆ.\nMetronidazole ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.\nಊಟದ ನಂತರ ತೆಗೆದುಕೊಳ್ಳಬೇಕು, ಅಲ್ವ?\nಹೌದು.",
+ "metrics": {
+  "ref_chars": 132,
+  "char_edits": 51,
+  "cer": 0.38636363636363635,
+  "ref_graphemes": 90,
+  "grapheme_edits": 36,
+  "gcer": 0.4,
+  "ref_words": 19,
+  "word_edits": 17,
+  "wer": 0.8947368421052632,
+  "ref_chars_nopunct": 127,
+  "cer_nopunct": 0.3779527559055118,
+  "word_edits_nopunct": 15,
+  "ref_words_nopunct": 19,
+  "wer_nopunct": 0.7894736842105263
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-i3-003__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-i3-003__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [
+   {
+    "text": "take after food",
+    "negated": false,
+    "evidence": {
+     "span_text": "ಊಟದ ನಂತರ",
+     "char_start": 93,
+     "char_end": 101,
+     "audio_start": 10.52,
+     "audio_end": 12.8
+    },
+    "speaker": "unknown"
+   }
+  ],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-i3-003__v7audio__white_snr10",
+  "source_transcript_id": "m1-i3-003__v7audio__white_snr10",
+  "events": [
+   {
+    "rule": "phrase",
+    "pattern": "ADV-AFTER-FOOD",
+    "negated": false
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: metronidazole",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

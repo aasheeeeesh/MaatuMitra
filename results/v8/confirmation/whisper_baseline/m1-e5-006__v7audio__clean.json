@@ -1,0 +1,311 @@
+{
+ "input": {
+  "id": "m1-e5-006__v7audio__clean",
+  "conversation": "m1-e5-006",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-e5-006.wav",
+  "audio_sha256": "c9d86b02dbfd752a185fb5102b1e2cff9ee309174ec1b28c83afe7b001967710",
+  "reference_file": "data/transcripts/gold/m1-e5-006__gold.json",
+  "reference_sha256": "2b1db5cf9c919d0bcd9bbab40b1237e022e2bcf78c02f6aa087f7a50bb5c0fe7"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e5-006__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಪ್ರೆಡ್ನಿಸೋಲನ್ನು ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಇದು ಲೇವೋಪ್ಲಾಕ್ಸಾ ಸಿನ್ಮಾತೇನಾ ಇದು ಲೇವೋಪ್ಲಾಕ್ಸಾ ಸಿನ್ನಾನು ಹೇಳಿದ ಮಾತ್ರೆ ಬೇಯೇ",
+  "words": [
+   {
+    "w": "ಪ್ರೆಡ್ನಿಸೋಲನ್ನು",
+    "char_start": 0,
+    "char_end": 15,
+    "start": 0.0,
+    "end": 1.32,
+    "conf": 0.8991611588884283
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 16,
+    "char_end": 20,
+    "start": 1.32,
+    "end": 1.74,
+    "conf": 0.9976198747754097
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 21,
+    "char_end": 27,
+    "start": 1.74,
+    "end": 2.26,
+    "conf": 0.9780249866572294
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 28,
+    "char_end": 35,
+    "start": 2.26,
+    "end": 3.14,
+    "conf": 0.9795139890450698
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 36,
+    "char_end": 40,
+    "start": 3.14,
+    "end": 3.98,
+    "conf": 0.9984138533473015
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 41,
+    "char_end": 45,
+    "start": 3.98,
+    "end": 4.42,
+    "conf": 0.9949431195855141
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 46,
+    "char_end": 49,
+    "start": 4.42,
+    "end": 5.04,
+    "conf": 0.9643713633219401
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 50,
+    "char_end": 53,
+    "start": 5.04,
+    "end": 5.22,
+    "conf": 0.995015819867452
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 54,
+    "char_end": 66,
+    "start": 5.22,
+    "end": 5.98,
+    "conf": 0.9791537782420283
+   },
+   {
+    "w": "ಇದು",
+    "char_start": 67,
+    "char_end": 70,
+    "start": 5.98,
+    "end": 7.64,
+    "conf": 0.9961500763893127
+   },
+   {
+    "w": "ಲೇವೋಪ್ಲಾಕ್ಸಾ",
+    "char_start": 71,
+    "char_end": 83,
+    "start": 7.64,
+    "end": 9.04,
+    "conf": 0.913574371825565
+   },
+   {
+    "w": "ಸಿನ್ಮಾತೇನಾ",
+    "char_start": 84,
+    "char_end": 94,
+    "start": 9.04,
+    "end": 10.06,
+    "conf": 0.8916956923509899
+   },
+   {
+    "w": "ಇದು",
+    "char_start": 95,
+    "char_end": 98,
+    "start": 10.06,
+    "end": 11.74,
+    "conf": 0.9959929088751475
+   },
+   {
+    "w": "ಲೇವೋಪ್ಲಾಕ್ಸಾ",
+    "char_start": 99,
+    "char_end": 111,
+    "start": 11.74,
+    "end": 12.96,
+    "conf": 0.9932663603262468
+   },
+   {
+    "w": "ಸಿನ್ನಾನು",
+    "char_start": 112,
+    "char_end": 120,
+    "start": 12.96,
+    "end": 13.54,
+    "conf": 0.9840732018152872
+   },
+   {
+    "w": "ಹೇಳಿದ",
+    "char_start": 121,
+    "char_end": 126,
+    "start": 13.54,
+    "end": 13.94,
+    "conf": 0.995564991235733
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 127,
+    "char_end": 133,
+    "start": 13.94,
+    "end": 14.8,
+    "conf": 0.964007789438421
+   },
+   {
+    "w": "ಬೇಯೇ",
+    "char_start": 134,
+    "char_end": 138,
+    "start": 14.8,
+    "end": 15.38,
+    "conf": 0.8690618500113487
+   }
+  ],
+  "latency_ms": 9062.3,
+  "audio_duration_s": 15.736,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:08:37Z"
+ },
+ "reference_text": "ಪ್ರೆಡ್ನಿಸೋಲನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.\nಇದು ಲೇವೋಫ್ಲಾಕ್ಸಾಸಿನ್ ಮಾತ್ರೆನಾ?\nಇದು ಲೇವೋಫ್ಲಾಕ್ಸಾಸಿನ್, ನಾನು ಹೇಳಿದ ಮಾತ್ರೆ ಬೇರೆ.",
+ "metrics": {
+  "ref_chars": 142,
+  "char_edits": 17,
+  "cer": 0.11971830985915492,
+  "ref_graphemes": 85,
+  "grapheme_edits": 14,
+  "gcer": 0.16470588235294117,
+  "ref_words": 18,
+  "word_edits": 7,
+  "wer": 0.3888888888888889,
+  "ref_chars_nopunct": 138,
+  "cer_nopunct": 0.09420289855072464,
+  "word_edits_nopunct": 6,
+  "ref_words_nopunct": 18,
+  "wer_nopunct": 0.3333333333333333
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e5-006__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e5-006__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e5-006__v7audio__clean",
+  "source_transcript_id": "m1-e5-006__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "levofloxacin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.status",
+   "reference": "unknown",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: levofloxacin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: prednisolone",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "prednisolone.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "prednisolone.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "prednisolone.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "prednisolone.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "prednisolone.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "prednisolone.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}
