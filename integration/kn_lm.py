@@ -55,11 +55,11 @@ def build(out: Path = ARPA) -> Path:
     tri, bi = Counter(), Counter()
     for ws in sentences():
         seq = ["<s>"] + [w if w in vocab else "<unk>" for w in ws] + ["</s>"]
-        bi.update(zip(seq, seq[1:]))
-        tri.update(zip(seq, seq[1:], seq[2:]))
+        bi.update(zip(seq, seq[1:], strict=False))  # noqa: RUF007
+        tri.update(zip(seq, seq[1:], seq[2:], strict=False))
     # continuation counts, from ALL trigrams (before pruning)
     n1_bi_left = Counter()  # N1+(. v w) for bigram (v,w)
-    for u, v, w in tri:
+    for _u, v, w in tri:
         n1_bi_left[(v, w)] += 1
     tri = Counter({k: c for k, c in tri.items() if c >= 2 and "<unk>" not in k[1:]})
     for v, w in bi:  # bigrams that start a sentence have no left context in trigrams
@@ -71,7 +71,7 @@ def build(out: Path = ARPA) -> Path:
     p1 = {w: max(n1_uni_left[w], 1) / total_uni for w in words}
 
     ctx2_total, ctx2_types = Counter(), Counter()
-    for (v, w), c in n1_bi_left.items():
+    for (v, _w), c in n1_bi_left.items():
         ctx2_total[v] += c
         ctx2_types[v] += 1
     p2, bow1 = {}, {}
@@ -93,7 +93,7 @@ def build(out: Path = ARPA) -> Path:
         denom = bi[(u, v)]
         gamma = D * ctx3_types[(u, v)] / denom
         p3[(u, v, w)] = max(c - D, 0) / denom + gamma * p2[(v, w)]
-    for (u, v) in ctx3_types:
+    for u, v in ctx3_types:
         bow2[(u, v)] = D * ctx3_types[(u, v)] / bi[(u, v)]
 
     def lg(x: float) -> str:

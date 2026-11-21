@@ -79,7 +79,7 @@ DOSE_UNITS = {"mg", "ml", "mcg", "ಎಂ"}  # after W; "ಎಂ" starts "ಎಂ �
 def _number_table() -> dict[tuple[str, ...], str]:
     table = {}
     for n in list(range(1, 10000)) + [float(h) for h in data.HALVES]:
-        key = str(n) if isinstance(n, int) else str(n)
+        key = str(n)
         try:
             table[tuple(data.number_words(key).split())] = key
         except KeyError:
@@ -223,7 +223,9 @@ class Engine:
         else:
             if lm not in self._lm:
                 a, b = LM_GRID[lm]
-                self._lm = {lm: build_ctcdecoder(labels, kenlm_model_path=str(ARPA), alpha=a, beta=b)}
+                self._lm = {
+                    lm: build_ctcdecoder(labels, kenlm_model_path=str(ARPA), alpha=a, beta=b)
+                }
             d = self._lm[lm]
         if d.n_columns != len(labels) or labels[d.blank_id] != "":
             raise ValueError("Decoder vocabulary does not line up with the model columns")
@@ -249,7 +251,9 @@ class Engine:
         if lp is None:
             return ""
         return v5.fix_a(
-            self.decoder(None).decode(lp, **v4.BEAM, hotwords=self.vocab, hotword_weight=self.weight)
+            self.decoder(None).decode(
+                lp, **v4.BEAM, hotwords=self.vocab, hotword_weight=self.weight
+            )
         )
 
 
@@ -374,7 +378,7 @@ def confirm() -> Path:
     from m7_eval.stats import paired_bootstrap, wilson
 
     frozen = read_json(OUT / "frozen.json")["config"]
-    method, lm, rep, wf = CONFIGS[frozen]
+    method, lm, rep, _wf = CONFIGS[frozen]
     no_w = next((n for n, c in CONFIGS.items() if c == (method, lm, rep, False)), frozen)
     expected = {e["id"] for e in entries("confirmation")}
     names = ["v6_text", frozen, no_w, "whisper_baseline"]
@@ -387,7 +391,9 @@ def confirm() -> Path:
     def paired(a: str, b: str, edits: str, total: str) -> dict:
         x, y = _conv_rate(rows[a], edits, total), _conv_rate(rows[b], edits, total)
         keys = sorted(x)
-        return paired_bootstrap([x[k] for k in keys], [y[k] for k in keys], SEED, n_resamples=10_000)
+        return paired_bootstrap(
+            [x[k] for k in keys], [y[k] for k in keys], SEED, n_resamples=10_000
+        )
 
     wer_f = paired(frozen, "v6_text", "word_edits_nopunct", "ref_words_nopunct")
     wer_nw = paired(no_w, "v6_text", "word_edits_nopunct", "ref_words_nopunct")

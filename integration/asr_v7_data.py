@@ -109,7 +109,7 @@ def make_plan() -> dict:
     index = (ROOT / "data/audio_index/tts_index.jsonl").read_text(encoding="utf-8").splitlines()
     ever_recognized = {json.loads(line)["conv_id"] for line in index if '"dev"' in line}
     fresh = [c for c in _dev() if c not in ever_recognized and c not in used]
-    rng = random.Random(SEED)
+    rng = random.Random(SEED)  # noqa: S311 (reproducible sampling, not security)
     by_cat: dict[str, list[str]] = {}
     for c in fresh:
         by_cat.setdefault(c.split("-")[1][0], []).append(c)
