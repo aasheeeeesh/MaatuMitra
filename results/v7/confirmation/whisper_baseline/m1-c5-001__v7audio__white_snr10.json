@@ -1,0 +1,415 @@
+{
+ "input": {
+  "id": "m1-c5-001__v7audio__white_snr10",
+  "conversation": "m1-c5-001",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-c5-001.wav",
+  "audio_sha256": "ecd7a2fdaa624aff7aeb6318fa5edba83d2e148b51f94b58305259351d562dc1",
+  "reference_file": "data/transcripts/gold/m1-c5-001__gold.json",
+  "reference_sha256": "b701715d4283dff43701688f8b2cc01379967b13c6a410d9b5063500bc072d37"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-c5-001__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ನನಗೆ ಜ್ವರ ಇದೆ ಮನೆಯಲ್ಲಿ ಇದ್ದ ಕೊತ್ತರೈಮಾಕ್ ಸುಚೂನ್ ತೆಗೆದುಕೊಳ್ಳಬಹುದಾ ಇಲಾರ್ ಸ್ವಯನ್ ಕೋಶದಿ ಮಾಡದೆ ವೈದ್ಯರನ್ನು ಸಂಪತಿಸಿ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ನನಗೆ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": 0.0,
+    "end": 0.88,
+    "conf": 0.9966996982693672
+   },
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 5,
+    "char_end": 9,
+    "start": 0.88,
+    "end": 1.36,
+    "conf": 0.9746954015323094
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 10,
+    "char_end": 13,
+    "start": 1.36,
+    "end": 1.86,
+    "conf": 0.9715039531389872
+   },
+   {
+    "w": "ಮನೆಯಲ್ಲಿ",
+    "char_start": 14,
+    "char_end": 22,
+    "start": 1.86,
+    "end": 2.94,
+    "conf": 0.9867136359214783
+   },
+   {
+    "w": "ಇದ್ದ",
+    "char_start": 23,
+    "char_end": 27,
+    "start": 2.94,
+    "end": 3.34,
+    "conf": 0.9957294719559806
+   },
+   {
+    "w": "ಕೊತ್ತರೈಮಾಕ್",
+    "char_start": 28,
+    "char_end": 39,
+    "start": 3.34,
+    "end": 4.42,
+    "conf": 0.9210878819227218
+   },
+   {
+    "w": "ಸುಚೂನ್",
+    "char_start": 40,
+    "char_end": 46,
+    "start": 4.42,
+    "end": 4.82,
+    "conf": 0.7596012841571461
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಬಹುದಾ",
+    "char_start": 47,
+    "char_end": 63,
+    "start": 4.82,
+    "end": 6.42,
+    "conf": 0.9711353278929188
+   },
+   {
+    "w": "ಇಲಾರ್",
+    "char_start": 64,
+    "char_end": 69,
+    "start": 6.42,
+    "end": 8.86,
+    "conf": 0.8757619063059489
+   },
+   {
+    "w": "ಸ್ವಯನ್",
+    "char_start": 70,
+    "char_end": 76,
+    "start": 8.86,
+    "end": 9.82,
+    "conf": 0.961233276128769
+   },
+   {
+    "w": "ಕೋಶದಿ",
+    "char_start": 77,
+    "char_end": 82,
+    "start": 9.82,
+    "end": 10.4,
+    "conf": 0.9716399908065796
+   },
+   {
+    "w": "ಮಾಡದೆ",
+    "char_start": 83,
+    "char_end": 88,
+    "start": 10.4,
+    "end": 11.18,
+    "conf": 0.9669683814048767
+   },
+   {
+    "w": "ವೈದ್ಯರನ್ನು",
+    "char_start": 89,
+    "char_end": 99,
+    "start": 11.18,
+    "end": 12.22,
+    "conf": 0.9966804683208466
+   },
+   {
+    "w": "ಸಂಪತಿಸಿ",
+    "char_start": 100,
+    "char_end": 107,
+    "start": 12.22,
+    "end": 13.16,
+    "conf": 0.9347003102302551
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 108,
+    "char_end": 111,
+    "start": 13.3,
+    "end": 13.38,
+    "conf": 0.8385750750700632
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 112,
+    "char_end": 115,
+    "start": 13.38,
+    "end": 13.42,
+    "conf": 0.8437308271725973
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 116,
+    "char_end": 119,
+    "start": 13.42,
+    "end": 13.42,
+    "conf": 0.9057361086209615
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 120,
+    "char_end": 123,
+    "start": 13.42,
+    "end": 13.44,
+    "conf": 0.9160457253456116
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 124,
+    "char_end": 127,
+    "start": 13.44,
+    "end": 13.44,
+    "conf": 0.933342824379603
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 128,
+    "char_end": 131,
+    "start": 13.44,
+    "end": 13.48,
+    "conf": 0.9320684770743052
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 132,
+    "char_end": 135,
+    "start": 13.48,
+    "end": 13.48,
+    "conf": 0.952703058719635
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 136,
+    "char_end": 139,
+    "start": 13.48,
+    "end": 13.48,
+    "conf": 0.9499511222044627
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 140,
+    "char_end": 143,
+    "start": 13.48,
+    "end": 13.48,
+    "conf": 0.9560764531294504
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 144,
+    "char_end": 147,
+    "start": 13.48,
+    "end": 13.48,
+    "conf": 0.9664095838864645
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 148,
+    "char_end": 151,
+    "start": 13.48,
+    "end": 13.48,
+    "conf": 0.9586184720198313
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 152,
+    "char_end": 155,
+    "start": 13.48,
+    "end": 13.48,
+    "conf": 0.8308251897493998
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 156,
+    "char_end": 159,
+    "start": 13.48,
+    "end": 13.48,
+    "conf": 0.864816427230835
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 160,
+    "char_end": 163,
+    "start": 13.48,
+    "end": 13.5,
+    "conf": 0.9123413364092509
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 164,
+    "char_end": 167,
+    "start": 13.5,
+    "end": 13.5,
+    "conf": 0.9046749770641327
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 168,
+    "char_end": 171,
+    "start": 13.5,
+    "end": 13.5,
+    "conf": 0.9231437047322592
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 172,
+    "char_end": 175,
+    "start": 13.5,
+    "end": 13.5,
+    "conf": 0.9156885246435801
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 176,
+    "char_end": 179,
+    "start": 13.5,
+    "end": 13.5,
+    "conf": 0.9343000849088033
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 180,
+    "char_end": 183,
+    "start": 13.5,
+    "end": 13.5,
+    "conf": 0.9392114480336508
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 184,
+    "char_end": 187,
+    "start": 13.5,
+    "end": 13.5,
+    "conf": 0.9388905167579651
+   }
+  ],
+  "latency_ms": 20142.8,
+  "audio_duration_s": 13.528,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:10:17Z"
+ },
+ "reference_text": "ನನಗೆ ಜ್ವರ ಇದೆ, ಮನೆಯಲ್ಲಿ ಇದ್ದ ಕೊಟ್ರೈಮಾಕ್ಸಜೋಲ್ ತೆಗೆದುಕೊಳ್ಳಬಹುದಾ?\nಇಲ್ಲಾ.\nಸ್ವಯಂ ಔಷಧಿ ಮಾಡದೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+ "metrics": {
+  "ref_chars": 108,
+  "char_edits": 102,
+  "cer": 0.9444444444444444,
+  "ref_graphemes": 72,
+  "grapheme_edits": 57,
+  "gcer": 0.7916666666666666,
+  "ref_words": 13,
+  "word_edits": 28,
+  "wer": 2.1538461538461537,
+  "ref_chars_nopunct": 104,
+  "cer_nopunct": 0.9519230769230769,
+  "word_edits_nopunct": 26,
+  "ref_words_nopunct": 13,
+  "wer_nopunct": 2.0
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-c5-001__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-c5-001__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "fever",
+    "present": false,
+    "evidence": {
+     "span_text": "ಜ್ವರ ಇದೆ ಮನೆಯಲ್ಲಿ ಇದ್ದ ಕೊತ್ತರೈಮಾಕ್ ಸುಚೂನ್ ತೆಗೆದುಕೊಳ್ಳಬಹುದಾ ಇಲಾರ್ ಸ್ವಯನ್ ಕೋಶದಿ ಮಾಡದೆ",
+     "char_start": 5,
+     "char_end": 88,
+     "audio_start": 0.88,
+     "audio_end": 11.18
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-c5-001__v7audio__white_snr10",
+  "source_transcript_id": "m1-c5-001__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cotrimoxazole.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cotrimoxazole.status",
+   "reference": "advised_against",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cotrimoxazole",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ]
+}

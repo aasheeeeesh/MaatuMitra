@@ -1,0 +1,412 @@
+{
+ "input": {
+  "id": "m1-g5-014__v7audio__white_snr10",
+  "conversation": "m1-g5-014",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-g5-014.wav",
+  "audio_sha256": "547675f62213a21f7949334dd00d14013b765c4cadeb3b1cba6532b91de8bada",
+  "reference_file": "data/transcripts/gold/m1-g5-014__gold.json",
+  "reference_sha256": "9e03f72a7f6411288317c895481d7c3448f6a8804befcf9008fc7945569d194c"
+ },
+ "config": "lm_a03_b10_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "lm",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.3,
+  "beta": 1.0,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g5-014__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "tablet ಏರಿ ಮೆಡಿಸಿನ್ ಒಂದು ಮಾತ್ರ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಹರಿದು ಪ್ಯಾರಸಿಟಮಾಲ್ ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಮಾತ್ರ fever ಇದ್ದರೆ ಮಾತ್ರಾ",
+  "words": [
+   {
+    "w": "tablet",
+    "char_start": 0,
+    "char_end": 6,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಏರಿ",
+    "char_start": 7,
+    "char_end": 10,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೆಡಿಸಿನ್",
+    "char_start": 11,
+    "char_end": 19,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 20,
+    "char_end": 24,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 25,
+    "char_end": 30,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 31,
+    "char_end": 38,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 39,
+    "char_end": 45,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 46,
+    "char_end": 50,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಹರಿದು",
+    "char_start": 51,
+    "char_end": 56,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಪ್ಯಾರಸಿಟಮಾಲ್",
+    "char_start": 57,
+    "char_end": 69,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 70,
+    "char_end": 74,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 75,
+    "char_end": 81,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 82,
+    "char_end": 89,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 90,
+    "char_end": 96,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 97,
+    "char_end": 101,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 102,
+    "char_end": 107,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "fever",
+    "char_start": 108,
+    "char_end": 113,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದ್ದರೆ",
+    "char_start": 114,
+    "char_end": 120,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರಾ",
+    "char_start": 121,
+    "char_end": 127,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 3855.4,
+  "audio_duration_s": 14.68,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:11:53Z"
+ },
+ "reference_text": "Tablet erythromycin ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಐದು ದಿನ.\nParacetamol ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಮಾತ್ರ, fever ಇದ್ದರೆ ಮಾತ್ರ.\nಸರಿ.",
+ "metrics": {
+  "ref_chars": 136,
+  "char_edits": 39,
+  "cer": 0.2867647058823529,
+  "ref_graphemes": 102,
+  "grapheme_edits": 37,
+  "gcer": 0.3627450980392157,
+  "ref_words": 20,
+  "word_edits": 9,
+  "wer": 0.45,
+  "ref_chars_nopunct": 132,
+  "cer_nopunct": 0.26515151515151514,
+  "word_edits_nopunct": 8,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 0.4
+ },
+ "critical": {
+  "drug": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 4,
+   "reference_mentions": 5,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g5-014__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g5-014__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [
+   {
+    "drug": "paracetamol",
+    "dose_value": 2,
+    "dose_unit": "tablet",
+    "frequency_per_day": 4,
+    "duration_days": null,
+    "negated": false,
+    "evidence": {
+     "span_text": "ಪ್ಯಾರಸಿಟಮಾಲ್ ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ",
+     "char_start": 57,
+     "char_end": 101,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "route": "oral",
+    "strength_value": null,
+    "strength_unit": null,
+    "formulation": "tablet",
+    "as_needed": null,
+    "food_timing": null,
+    "status": "unknown",
+    "speaker": "unknown",
+    "field_evidence": {
+     "route": {
+      "span_text": "ಮಾತ್ರೆ",
+      "char_start": 75,
+      "char_end": 81,
+      "audio_start": null,
+      "audio_end": null
+     },
+     "formulation": {
+      "span_text": "ಮಾತ್ರೆ",
+      "char_start": 75,
+      "char_end": 81,
+      "audio_start": null,
+      "audio_end": null
+     }
+    }
+   }
+  ],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g5-014__v7audio__white_snr10",
+  "source_transcript_id": "m1-g5-014__v7audio__white_snr10",
+  "events": [
+   {
+    "rule": "drug_match",
+    "drug": "paracetamol",
+    "match_type": "exact",
+    "form": "ಪ್ಯಾರಸಿಟಮಾಲ್",
+    "char_start": 57
+   },
+   {
+    "rule": "symptom_skipped_conditional",
+    "item": "fever",
+    "char_start": 108
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "erythromycin.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: erythromycin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": "entry exists",
+   "comparison": "match"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": "tablet",
+   "comparison": "match"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 2,
+   "output": 2,
+   "comparison": "match"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 4,
+   "output": 4,
+   "comparison": "match"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": "unknown",
+   "comparison": "different"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "zinc",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 51,
+    "end": 56,
+    "text": "ಹರಿದು"
+   },
+   "biased_text": "ಅರಿದ ಜಿಂಕ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 1,
+  "correct": 0,
+  "wrong": 1,
+  "wrong_drugs": [
+   "zinc"
+  ]
+ }
+}

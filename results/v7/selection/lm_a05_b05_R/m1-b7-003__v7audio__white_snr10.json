@@ -1,0 +1,262 @@
+{
+ "input": {
+  "id": "m1-b7-003__v7audio__white_snr10",
+  "conversation": "m1-b7-003",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-b7-003.wav",
+  "audio_sha256": "8dfd908e8da01edabb35af6c6f2bc5a64c9a3b7c7dd567565f729bcb434fa9ee",
+  "reference_file": "data/transcripts/gold/m1-b7-003__gold.json",
+  "reference_sha256": "90f4e5d43cdd484e0a663ab4150927647c39452a1ad4408dbed00526d56f2fad"
+ },
+ "config": "lm_a05_b05_R",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "lm",
+  "fix_a": true,
+  "repair": true,
+  "written_form": false,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.5,
+  "beta": 0.5,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b7-003__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಮಗು ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆ ಮೆಟ್ರೊನ ಜೋನ್ ಮಾತ್ರ ಮಗು ತಿನ್ನುವುದಿಲ್ಲ ವೈದ್ಯರನ್ನು ಕೇಳಿ ಚಿರ ತೆಗೆದುಕೊಳ್ಳಿ",
+  "words": [
+   {
+    "w": "ಮಗು",
+    "char_start": 0,
+    "char_end": 3,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 4,
+    "char_end": 9,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆ",
+    "char_start": 10,
+    "char_end": 28,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೆಟ್ರೊನ",
+    "char_start": 29,
+    "char_end": 36,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಜೋನ್",
+    "char_start": 37,
+    "char_end": 41,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 42,
+    "char_end": 47,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಗು",
+    "char_start": 48,
+    "char_end": 51,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತಿನ್ನುವುದಿಲ್ಲ",
+    "char_start": 52,
+    "char_end": 65,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವೈದ್ಯರನ್ನು",
+    "char_start": 66,
+    "char_end": 76,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೇಳಿ",
+    "char_start": 77,
+    "char_end": 81,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಚಿರ",
+    "char_start": 82,
+    "char_end": 85,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 86,
+    "char_end": 98,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 905.2,
+  "audio_duration_s": 12.072,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:34:01Z"
+ },
+ "reference_text": "ಮಗು ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯಾ?\nಮೆಟ್ರೋನಿಡಜೋಲ್ ಮಾತ್ರೆ ಮಗು ತಿನ್ನುವುದಿಲ್ಲ.\nವೈದ್ಯರನ್ನು ಕೇಳಿ ಸಿರಪ್ ತೆಗೆದುಕೊಳ್ಳಿ.",
+ "metrics": {
+  "ref_chars": 108,
+  "char_edits": 14,
+  "cer": 0.12962962962962962,
+  "ref_graphemes": 64,
+  "grapheme_edits": 12,
+  "gcer": 0.1875,
+  "ref_words": 11,
+  "word_edits": 8,
+  "wer": 0.7272727272727273,
+  "ref_chars_nopunct": 105,
+  "cer_nopunct": 0.10476190476190476,
+  "word_edits_nopunct": 6,
+  "ref_words_nopunct": 11,
+  "wer_nopunct": 0.5454545454545454
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b7-003__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b7-003__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗು",
+    "char_start": 0,
+    "char_end": 3,
+    "audio_start": null,
+    "audio_end": null
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b7-003__v7audio__white_snr10",
+  "source_transcript_id": "m1-b7-003__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: metronidazole",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.status",
+   "reference": "not_taken",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "metronidazole",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 4,
+    "end": 47,
+    "text": "ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆ ಮೆಟ್ರೊನ ಜೋನ್ ಮಾತ್ರ"
+   },
+   "biased_text": "ಮಾತ್ರರೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯೇ ಮೆಟ್ರೋನಿಡಜೋಲ್ ಮಾತ್ರೆ"
+  },
+  {
+   "drug": "zinc",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 82,
+    "end": 85,
+    "text": "ಚಿರ"
+   },
+   "biased_text": "ಜಿಂಕ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 2,
+  "correct": 1,
+  "wrong": 1,
+  "wrong_drugs": [
+   "zinc"
+  ]
+ }
+}

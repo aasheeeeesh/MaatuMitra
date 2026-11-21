@@ -1,0 +1,268 @@
+{
+ "input": {
+  "id": "m1-h5-005__v7audio__clean",
+  "conversation": "m1-h5-005",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-h5-005.wav",
+  "audio_sha256": "36cfa927a4cb6f3499072c60d1dd520ece1db2835c2e40714e462385ac7a5f39",
+  "reference_file": "data/transcripts/gold/m1-h5-005__gold.json",
+  "reference_sha256": "799825f7481a8885d3a2b46410fd575248609ccbca57c4184656ecacf3fcffd3"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-h5-005__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ವಾಂತಿ ಮತ್ತು ಅತಿಸಾರ ಇದೆ ಓರಲಿ ಹೈಟ್ರೇಷನ್ ಸಾರತಸ್ ಆಗಾಗ ಕುಡಿಯಿ ವಾಂತಿ ನಿಲ್ಲದಿದ್ದರೆ ತಕ್ಷಣ ಬನ್ನೆ",
+  "words": [
+   {
+    "w": "ವಾಂತಿ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": 0.0,
+    "end": 0.98,
+    "conf": 0.9300148904323577
+   },
+   {
+    "w": "ಮತ್ತು",
+    "char_start": 6,
+    "char_end": 11,
+    "start": 0.98,
+    "end": 1.48,
+    "conf": 0.9979413350423177
+   },
+   {
+    "w": "ಅತಿಸಾರ",
+    "char_start": 12,
+    "char_end": 18,
+    "start": 1.48,
+    "end": 2.1,
+    "conf": 0.9863786945740382
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 19,
+    "char_end": 22,
+    "start": 2.1,
+    "end": 2.48,
+    "conf": 0.910842219988505
+   },
+   {
+    "w": "ಓರಲಿ",
+    "char_start": 23,
+    "char_end": 27,
+    "start": 2.48,
+    "end": 4.24,
+    "conf": 0.9300963059067726
+   },
+   {
+    "w": "ಹೈಟ್ರೇಷನ್",
+    "char_start": 28,
+    "char_end": 37,
+    "start": 4.24,
+    "end": 5.18,
+    "conf": 0.9024681635200977
+   },
+   {
+    "w": "ಸಾರತಸ್",
+    "char_start": 38,
+    "char_end": 44,
+    "start": 5.18,
+    "end": 6.0,
+    "conf": 0.8665868233550679
+   },
+   {
+    "w": "ಆಗಾಗ",
+    "char_start": 45,
+    "char_end": 49,
+    "start": 6.0,
+    "end": 6.5,
+    "conf": 0.9874245002865791
+   },
+   {
+    "w": "ಕುಡಿಯಿ",
+    "char_start": 50,
+    "char_end": 56,
+    "start": 6.5,
+    "end": 8.02,
+    "conf": 0.9109011292457581
+   },
+   {
+    "w": "ವಾಂತಿ",
+    "char_start": 57,
+    "char_end": 62,
+    "start": 8.02,
+    "end": 9.56,
+    "conf": 0.9986587762832642
+   },
+   {
+    "w": "ನಿಲ್ಲದಿದ್ದರೆ",
+    "char_start": 63,
+    "char_end": 75,
+    "start": 9.56,
+    "end": 10.76,
+    "conf": 0.9920588867230848
+   },
+   {
+    "w": "ತಕ್ಷಣ",
+    "char_start": 76,
+    "char_end": 81,
+    "start": 10.76,
+    "end": 11.52,
+    "conf": 0.9991693960295783
+   },
+   {
+    "w": "ಬನ್ನೆ",
+    "char_start": 82,
+    "char_end": 87,
+    "start": 11.52,
+    "end": 11.94,
+    "conf": 0.9397369888093736
+   }
+  ],
+  "latency_ms": 6074.4,
+  "audio_duration_s": 12.392,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:21:20Z"
+ },
+ "reference_text": "ವಾಂತಿ ಮತ್ತು ಅತಿಸಾರ ಇದೆ.\noral rehydration salts ಆಗಾಗ ಕುಡಿಯಿರಿ.\nವಾಂತಿ ನಿಲ್ಲದಿದ್ದರೆ ತಕ್ಷಣ ಬನ್ನಿ.",
+ "metrics": {
+  "ref_chars": 93,
+  "char_edits": 27,
+  "cer": 0.2903225806451613,
+  "ref_graphemes": 69,
+  "grapheme_edits": 25,
+  "gcer": 0.36231884057971014,
+  "ref_words": 13,
+  "word_edits": 6,
+  "wer": 0.46153846153846156,
+  "ref_chars_nopunct": 90,
+  "cer_nopunct": 0.26666666666666666,
+  "word_edits_nopunct": 5,
+  "ref_words_nopunct": 13,
+  "wer_nopunct": 0.38461538461538464
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-h5-005__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-h5-005__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "vomiting",
+    "present": true,
+    "evidence": {
+     "span_text": "ವಾಂತಿ",
+     "char_start": 0,
+     "char_end": 5,
+     "audio_start": 0.0,
+     "audio_end": 0.98
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-h5-005__v7audio__clean",
+  "source_transcript_id": "m1-h5-005__v7audio__clean",
+  "events": [
+   {
+    "rule": "coordination",
+    "item": "vomiting"
+   },
+   {
+    "rule": "symptom_skipped_conditional",
+    "item": "diarrhoea",
+    "char_start": 12
+   },
+   {
+    "rule": "symptom_skipped_conditional",
+    "item": "vomiting",
+    "char_start": 57
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: ors",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ors.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ors.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: diarrhoea",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: vomiting",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  }
+ ]
+}

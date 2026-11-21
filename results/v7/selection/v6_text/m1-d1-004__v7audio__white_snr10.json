@@ -1,0 +1,368 @@
+{
+ "input": {
+  "id": "m1-d1-004__v7audio__white_snr10",
+  "conversation": "m1-d1-004",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-d1-004.wav",
+  "audio_sha256": "a4a1cfe2f6a97313318c446b6bc5790047e3b63d650fdf3f27032a5729ff904e",
+  "reference_file": "data/transcripts/gold/m1-d1-004__gold.json",
+  "reference_sha256": "5a031417a9677dcff8875f31169dc5357765854a9e3558b1d070bd5d48237fe9"
+ },
+ "config": "v6_text",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "greedy",
+  "fix_a": true,
+  "repair": false,
+  "written_form": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-d1-004__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ನೆಗಡಿ ಮತ್ತು ಕೆಂಬು ನಾಲ್ಕು ದಿನದಿಂದ ಇೇ ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಆಂಟಿಬಯಾಟಿಕ್ ತೆಗೆದುಕೊಳ್ಳಬಾರದು ಯಾರಸಟಮಾರ್ ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ",
+  "words": [
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮತ್ತು",
+    "char_start": 6,
+    "char_end": 11,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೆಂಬು",
+    "char_start": 12,
+    "char_end": 17,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 18,
+    "char_end": 24,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 25,
+    "char_end": 32,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇೇ",
+    "char_start": 33,
+    "char_end": 35,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆಂಟಿಬಯಾಟಿಕ್",
+    "char_start": 36,
+    "char_end": 47,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡಿ",
+    "char_start": 48,
+    "char_end": 52,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನೆಗಡಿಗೆ",
+    "char_start": 53,
+    "char_end": 60,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆಂಟಿಬಯಾಟಿಕ್",
+    "char_start": 61,
+    "char_end": 72,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಬಾರದು",
+    "char_start": 73,
+    "char_end": 89,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಯಾರಸಟಮಾರ್",
+    "char_start": 90,
+    "char_end": 99,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 100,
+    "char_end": 104,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 105,
+    "char_end": 111,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 112,
+    "char_end": 119,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 120,
+    "char_end": 124,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 125,
+    "char_end": 129,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 130,
+    "char_end": 134,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿವಸ",
+    "char_start": 135,
+    "char_end": 139,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 140,
+    "char_end": 152,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 1330.2,
+  "audio_duration_s": 19.528,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:02:18Z"
+ },
+ "reference_text": "ನೆಗಡಿ ಮತ್ತು ಕೆಮ್ಮು ನಾಲ್ಕು ದಿನದಿಂದ ಇದೆ, ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ.\nನೆಗಡಿಗೆ ಆಂಟಿಬಯಾಟಿಕ್ ತೆಗೆದುಕೊಳ್ಳಬಾರದು.\nparacetamol ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ.",
+ "metrics": {
+  "ref_chars": 160,
+  "char_edits": 20,
+  "cer": 0.125,
+  "ref_graphemes": 104,
+  "grapheme_edits": 20,
+  "gcer": 0.19230769230769232,
+  "ref_words": 20,
+  "word_edits": 6,
+  "wer": 0.3,
+  "ref_chars_nopunct": 156,
+  "cer_nopunct": 0.10256410256410256,
+  "word_edits_nopunct": 3,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 0.15
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 4,
+   "reference_mentions": 4,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-d1-004__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-d1-004__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cold",
+    "present": false,
+    "evidence": {
+     "span_text": "ನೆಗಡಿ ಮತ್ತು ಕೆಂಬು ನಾಲ್ಕು ದಿನದಿಂದ ಇೇ ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಆಂಟಿಬಯಾಟಿಕ್ ತೆಗೆದುಕೊಳ್ಳಬಾರದು",
+     "char_start": 0,
+     "char_end": 89,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [
+   {
+    "text": "do not take antibiotics for a cold",
+    "negated": true,
+    "evidence": {
+     "span_text": "ನೆಗಡಿಗೆ ಆಂಟಿಬಯಾಟಿಕ್ ತೆಗೆದುಕೊಳ್ಳಬಾರದು ಯಾರಸಟಮಾರ್ ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ",
+     "char_start": 53,
+     "char_end": 152,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "speaker": "unknown"
+   }
+  ],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-d1-004__v7audio__white_snr10",
+  "source_transcript_id": "m1-d1-004__v7audio__white_snr10",
+  "events": [
+   {
+    "rule": "coordination",
+    "item": "cold"
+   },
+   {
+    "rule": "phrase",
+    "pattern": "ADV-NO-ANTIBIOTIC-COLD",
+    "negated": true
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.duration_days",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cold",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  },
+  {
+   "field": "symptom: cough",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "paracetamol",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 90,
+    "end": 99,
+    "text": "ಯಾರಸಟಮಾರ್"
+   },
+   "biased_text": "ಪ್ಯಾರಸಿಟಮಾಲ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 1,
+  "correct": 1,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

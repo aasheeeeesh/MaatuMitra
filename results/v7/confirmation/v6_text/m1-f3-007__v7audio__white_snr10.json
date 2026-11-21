@@ -1,0 +1,188 @@
+{
+ "input": {
+  "id": "m1-f3-007__v7audio__white_snr10",
+  "conversation": "m1-f3-007",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-f3-007.wav",
+  "audio_sha256": "eae2a069806d6f2b7cb3b5d71cbecf295457c3d5ae5c0c1f0646e837559e77cc",
+  "reference_file": "data/transcripts/gold/m1-f3-007__gold.json",
+  "reference_sha256": "471a1ddbc0a2fd203f953ff45dba280e7164598adb68b18b33386297d0951e09"
+ },
+ "config": "v6_text",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "greedy",
+  "fix_a": true,
+  "repair": false,
+  "written_form": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-f3-007__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಈಗ ಹೇಗಿದೆ ವಾಂತಿ ಇಿಲ್ಲ ಹಾಗೂ ಕೆಮ್ಮ ಇಿದೆ",
+  "words": [
+   {
+    "w": "ಈಗ",
+    "char_start": 0,
+    "char_end": 2,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಹೇಗಿದೆ",
+    "char_start": 3,
+    "char_end": 9,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವಾಂತಿ",
+    "char_start": 10,
+    "char_end": 15,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಿಲ್ಲ",
+    "char_start": 16,
+    "char_end": 21,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಹಾಗೂ",
+    "char_start": 22,
+    "char_end": 26,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೆಮ್ಮ",
+    "char_start": 27,
+    "char_end": 32,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಿದೆ",
+    "char_start": 33,
+    "char_end": 37,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 136.5,
+  "audio_duration_s": 5.188,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:49:30Z"
+ },
+ "reference_text": "ಈಗ ಹೇಗಿದೆ?\nವಾಂತಿ ಇಲ್ಲಾ ಹಾಗೂ ಕೆಮ್ಮು ಇದೆ.",
+ "metrics": {
+  "ref_chars": 39,
+  "char_edits": 6,
+  "cer": 0.15384615384615385,
+  "ref_graphemes": 25,
+  "grapheme_edits": 6,
+  "gcer": 0.24,
+  "ref_words": 7,
+  "word_edits": 4,
+  "wer": 0.5714285714285714,
+  "ref_chars_nopunct": 37,
+  "cer_nopunct": 0.10810810810810811,
+  "word_edits_nopunct": 3,
+  "ref_words_nopunct": 7,
+  "wer_nopunct": 0.42857142857142855
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-f3-007__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-f3-007__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "vomiting",
+    "present": false,
+    "evidence": {
+     "span_text": "ವಾಂತಿ ಇಿಲ್ಲ",
+     "char_start": 10,
+     "char_end": 21,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-f3-007__v7audio__white_snr10",
+  "source_transcript_id": "m1-f3-007__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: cough",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: vomiting",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 0,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

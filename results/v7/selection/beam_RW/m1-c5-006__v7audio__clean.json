@@ -1,0 +1,252 @@
+{
+ "input": {
+  "id": "m1-c5-006__v7audio__clean",
+  "conversation": "m1-c5-006",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-c5-006.wav",
+  "audio_sha256": "2271a02155396f4f38d1d16e3068f0d55b3f99c6ac5f180acbc734f8e756edc2",
+  "reference_file": "data/transcripts/gold/m1-c5-006__gold.json",
+  "reference_sha256": "67a77fa8701f3d8d2af2b5b8debfa94d9a1c10ffc66119f2738e843f028beb79"
+ },
+ "config": "beam_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-c5-006__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ನನಗೆ ಜ್ವರ ಇದೆ ಮನೆಯಲ್ಲಿ ಇದ್ದ ಸಕಿ್ರಾಸಿಂ ತೆಗೆದುಕೊಳ್ಳಬಹುದ ಇ ಸ್ವಯಂ ಕೌಷದಿಂ ಮಾಡದೆ ವೈದ್ಯರನ್ನ ಸಂಪರ್ಕಿಸಿ",
+  "words": [
+   {
+    "w": "ನನಗೆ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 5,
+    "char_end": 9,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 10,
+    "char_end": 13,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮನೆಯಲ್ಲಿ",
+    "char_start": 14,
+    "char_end": 22,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದ್ದ",
+    "char_start": 23,
+    "char_end": 27,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಕಿ್ರಾಸಿಂ",
+    "char_start": 28,
+    "char_end": 37,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಬಹುದ",
+    "char_start": 38,
+    "char_end": 53,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇ",
+    "char_start": 54,
+    "char_end": 55,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸ್ವಯಂ",
+    "char_start": 56,
+    "char_end": 61,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೌಷದಿಂ",
+    "char_start": 62,
+    "char_end": 68,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾಡದೆ",
+    "char_start": 69,
+    "char_end": 74,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವೈದ್ಯರನ್ನ",
+    "char_start": 75,
+    "char_end": 84,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಂಪರ್ಕಿಸಿ",
+    "char_start": 85,
+    "char_end": 94,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 1105.7,
+  "audio_duration_s": 12.952,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:19:55Z"
+ },
+ "reference_text": "ನನಗೆ ಜ್ವರ ಇದೆ, ಮನೆಯಲ್ಲಿ ಇದ್ದ ಸೆಫ್ಯುರಾಕ್ಸಿಮ್ ತೆಗೆದುಕೊಳ್ಳಬಹುದಾ?\nಇಲ್ಲ.\nಸ್ವಯಂ ಔಷಧಿ ಮಾಡದೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+ "metrics": {
+  "ref_chars": 106,
+  "char_edits": 21,
+  "cer": 0.19811320754716982,
+  "ref_graphemes": 71,
+  "grapheme_edits": 16,
+  "gcer": 0.22535211267605634,
+  "ref_words": 13,
+  "word_edits": 7,
+  "wer": 0.5384615384615384,
+  "ref_chars_nopunct": 102,
+  "cer_nopunct": 0.16666666666666666,
+  "word_edits_nopunct": 5,
+  "ref_words_nopunct": 13,
+  "wer_nopunct": 0.38461538461538464
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-c5-006__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-c5-006__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "fever",
+    "present": false,
+    "evidence": {
+     "span_text": "ಜ್ವರ ಇದೆ ಮನೆಯಲ್ಲಿ ಇದ್ದ ಸಕಿ್ರಾಸಿಂ ತೆಗೆದುಕೊಳ್ಳಬಹುದ ಇ ಸ್ವಯಂ ಕೌಷದಿಂ ಮಾಡದೆ",
+     "char_start": 5,
+     "char_end": 74,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-c5-006__v7audio__clean",
+  "source_transcript_id": "m1-c5-006__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cefuroxime.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.status",
+   "reference": "advised_against",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefuroxime",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "input": {
+  "id": "m1-b7-003__v7audio__white_snr10",
+  "conversation": "m1-b7-003",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-b7-003.wav",
+  "audio_sha256": "8dfd908e8da01edabb35af6c6f2bc5a64c9a3b7c7dd567565f729bcb434fa9ee",
+  "reference_file": "data/transcripts/gold/m1-b7-003__gold.json",
+  "reference_sha256": "90f4e5d43cdd484e0a663ab4150927647c39452a1ad4408dbed00526d56f2fad"
+ },
+ "config": "lm_a03_b10_R",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "lm",
+  "fix_a": true,
+  "repair": true,
+  "written_form": false,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.3,
+  "beta": 1.0,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b7-003__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಮಗು ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆ ಮೆಟ್ರೋ ನೀಡಿದ ಜೋನ್ ಮಾತ್ರ ಮಗು ತಿನ್ನುವುದಿಲ್ಲ ವೈದ್ಯರನ್ನು ಕೇಳಿ ಸ್ಥಿರ ತೆಗೆದುಕೊಳ್ಳಿ",
+  "words": [
+   {
+    "w": "ಮಗು",
+    "char_start": 0,
+    "char_end": 3,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 4,
+    "char_end": 9,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆ",
+    "char_start": 10,
+    "char_end": 28,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೆಟ್ರೋ",
+    "char_start": 29,
+    "char_end": 35,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನೀಡಿದ",
+    "char_start": 36,
+    "char_end": 41,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಜೋನ್",
+    "char_start": 42,
+    "char_end": 46,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 47,
+    "char_end": 52,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಗು",
+    "char_start": 53,
+    "char_end": 56,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತಿನ್ನುವುದಿಲ್ಲ",
+    "char_start": 57,
+    "char_end": 70,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವೈದ್ಯರನ್ನು",
+    "char_start": 71,
+    "char_end": 81,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೇಳಿ",
+    "char_start": 82,
+    "char_end": 86,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸ್ಥಿರ",
+    "char_start": 87,
+    "char_end": 92,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 93,
+    "char_end": 105,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 1249.9,
+  "audio_duration_s": 12.072,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:05:26Z"
+ },
+ "reference_text": "ಮಗು ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯಾ?\nಮೆಟ್ರೋನಿಡಜೋಲ್ ಮಾತ್ರೆ ಮಗು ತಿನ್ನುವುದಿಲ್ಲ.\nವೈದ್ಯರನ್ನು ಕೇಳಿ ಸಿರಪ್ ತೆಗೆದುಕೊಳ್ಳಿ.",
+ "metrics": {
+  "ref_chars": 108,
+  "char_edits": 17,
+  "cer": 0.1574074074074074,
+  "ref_graphemes": 64,
+  "grapheme_edits": 15,
+  "gcer": 0.234375,
+  "ref_words": 11,
+  "word_edits": 9,
+  "wer": 0.8181818181818182,
+  "ref_chars_nopunct": 105,
+  "cer_nopunct": 0.13333333333333333,
+  "word_edits_nopunct": 7,
+  "ref_words_nopunct": 11,
+  "wer_nopunct": 0.6363636363636364
+ },
+ "critical": {
+  "drug": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b7-003__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b7-003__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [
+   {
+    "drug": "metronidazole",
+    "dose_value": null,
+    "dose_unit": null,
+    "frequency_per_day": null,
+    "duration_days": null,
+    "negated": true,
+    "evidence": {
+     "span_text": "ಮೆಟ್ರೋ ನೀಡಿದ ಜೋನ್ ಮಾತ್ರ ಮಗು ತಿನ್ನುವುದಿಲ್ಲ",
+     "char_start": 29,
+     "char_end": 70,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "route": null,
+    "strength_value": null,
+    "strength_unit": null,
+    "formulation": null,
+    "as_needed": null,
+    "food_timing": null,
+    "status": "not_taken",
+    "speaker": "unknown",
+    "field_evidence": {
+     "status": {
+      "span_text": "ತಿನ್ನುವುದಿಲ್ಲ",
+      "char_start": 57,
+      "char_end": 70,
+      "audio_start": null,
+      "audio_end": null
+     }
+    }
+   }
+  ],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗು",
+    "char_start": 0,
+    "char_end": 3,
+    "audio_start": null,
+    "audio_end": null
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b7-003__v7audio__white_snr10",
+  "source_transcript_id": "m1-b7-003__v7audio__white_snr10",
+  "events": [
+   {
+    "rule": "drug_match",
+    "drug": "metronidazole",
+    "match_type": "variant",
+    "form": "ಮೆಟ್ರೋ",
+    "char_start": 29
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: metronidazole",
+   "reference": "entry exists",
+   "output": "entry exists",
+   "comparison": "match"
+  },
+  {
+   "field": "metronidazole.negated",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  },
+  {
+   "field": "metronidazole.status",
+   "reference": "not_taken",
+   "output": "not_taken",
+   "comparison": "match"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "zinc",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 87,
+    "end": 92,
+    "text": "ಸ್ಥಿರ"
+   },
+   "biased_text": "ಜಿಂಕ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 0,
+  "suggestions": 1,
+  "correct": 0,
+  "wrong": 1,
+  "wrong_drugs": [
+   "zinc"
+  ]
+ }
+}

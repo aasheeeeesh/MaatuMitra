@@ -1,0 +1,367 @@
+{
+ "input": {
+  "id": "m1-c5-007__v7audio__white_snr10",
+  "conversation": "m1-c5-007",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-c5-007.wav",
+  "audio_sha256": "ec5b55bd96f4b9b5839d29c05fa62b8c6c3c8b75baf5cbe85492cf7f07c52af4",
+  "reference_file": "data/transcripts/gold/m1-c5-007__gold.json",
+  "reference_sha256": "a2e4aed5b37fd173be4f9a89f0e76ac7942b77beb8dad5de4183396e029c1dde"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-c5-007__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ನನಗೆ ಜ್ವರ ಇದೆ ಮನೆಯಲ್ಲಿ ಇದ್ದ ದಾಕ್ಷಿಸ ಕ್ಲಿಂತೆಗೆದುಕೊಳ್ಳಬಹುದಾ ಹ್ಞೂ ಸ್ಪಯನ್ ಪೋರ್ಷದಿ ಮಾಡದೆ ವೈದ್ಯರನ್ನು ಸಂಪತ್ತಿಸಿ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ನನಗೆ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": 0.0,
+    "end": 0.9,
+    "conf": 0.9970431923866272
+   },
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 5,
+    "char_end": 9,
+    "start": 0.9,
+    "end": 1.24,
+    "conf": 0.9991344383784703
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 10,
+    "char_end": 13,
+    "start": 1.24,
+    "end": 1.74,
+    "conf": 0.7804612467686335
+   },
+   {
+    "w": "ಮನೆಯಲ್ಲಿ",
+    "char_start": 14,
+    "char_end": 22,
+    "start": 1.74,
+    "end": 2.64,
+    "conf": 0.9990108172098796
+   },
+   {
+    "w": "ಇದ್ದ",
+    "char_start": 23,
+    "char_end": 27,
+    "start": 2.64,
+    "end": 2.96,
+    "conf": 0.9936738014221191
+   },
+   {
+    "w": "ದಾಕ್ಷಿಸ",
+    "char_start": 28,
+    "char_end": 35,
+    "start": 2.96,
+    "end": 3.6,
+    "conf": 0.8978482897465045
+   },
+   {
+    "w": "ಕ್ಲಿಂತೆಗೆದುಕೊಳ್ಳಬಹುದಾ",
+    "char_start": 36,
+    "char_end": 57,
+    "start": 3.6,
+    "end": 5.42,
+    "conf": 0.9615001253783703
+   },
+   {
+    "w": "ಹ್ಞೂ",
+    "char_start": 58,
+    "char_end": 62,
+    "start": 5.42,
+    "end": 7.46,
+    "conf": 0.813596601997103
+   },
+   {
+    "w": "ಸ್ಪಯನ್",
+    "char_start": 63,
+    "char_end": 69,
+    "start": 7.46,
+    "end": 8.88,
+    "conf": 0.943599259853363
+   },
+   {
+    "w": "ಪೋರ್ಷದಿ",
+    "char_start": 70,
+    "char_end": 77,
+    "start": 8.88,
+    "end": 9.42,
+    "conf": 0.966040524152609
+   },
+   {
+    "w": "ಮಾಡದೆ",
+    "char_start": 78,
+    "char_end": 83,
+    "start": 9.42,
+    "end": 9.96,
+    "conf": 0.9643918514251709
+   },
+   {
+    "w": "ವೈದ್ಯರನ್ನು",
+    "char_start": 84,
+    "char_end": 94,
+    "start": 9.96,
+    "end": 11.22,
+    "conf": 0.9959783487849765
+   },
+   {
+    "w": "ಸಂಪತ್ತಿಸಿ",
+    "char_start": 95,
+    "char_end": 104,
+    "start": 11.22,
+    "end": 12.12,
+    "conf": 0.9480834550717298
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 105,
+    "char_end": 108,
+    "start": 12.24,
+    "end": 12.32,
+    "conf": 0.8391592105229696
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 109,
+    "char_end": 112,
+    "start": 12.32,
+    "end": 12.36,
+    "conf": 0.8325798958539963
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 113,
+    "char_end": 116,
+    "start": 12.36,
+    "end": 12.38,
+    "conf": 0.8959834476312002
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 117,
+    "char_end": 120,
+    "start": 12.38,
+    "end": 12.38,
+    "conf": 0.9135906298955282
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 121,
+    "char_end": 124,
+    "start": 12.38,
+    "end": 12.38,
+    "conf": 0.9207719167073568
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 125,
+    "char_end": 128,
+    "start": 12.38,
+    "end": 12.38,
+    "conf": 0.9255760610103607
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 129,
+    "char_end": 132,
+    "start": 12.38,
+    "end": 12.38,
+    "conf": 0.9477670888106028
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 133,
+    "char_end": 136,
+    "start": 12.38,
+    "end": 12.4,
+    "conf": 0.8464164535204569
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 137,
+    "char_end": 140,
+    "start": 12.4,
+    "end": 12.42,
+    "conf": 0.8696795006593069
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 141,
+    "char_end": 144,
+    "start": 12.42,
+    "end": 12.42,
+    "conf": 0.8871195514996847
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 145,
+    "char_end": 148,
+    "start": 12.42,
+    "end": 12.42,
+    "conf": 0.8994237383206686
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 149,
+    "char_end": 152,
+    "start": 12.42,
+    "end": 12.42,
+    "conf": 0.9226776758829752
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 153,
+    "char_end": 156,
+    "start": 12.42,
+    "end": 12.42,
+    "conf": 0.9117291271686554
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 157,
+    "char_end": 160,
+    "start": 12.42,
+    "end": 12.42,
+    "conf": 0.9274977346261343
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 161,
+    "char_end": 164,
+    "start": 12.42,
+    "end": 12.42,
+    "conf": 0.9426457981268564
+   }
+  ],
+  "latency_ms": 23235.6,
+  "audio_duration_s": 12.44,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:11:33Z"
+ },
+ "reference_text": "ನನಗೆ ಜ್ವರ ಇದೆ, ಮನೆಯಲ್ಲಿ ಇದ್ದ doxycycline ತೆಗೆದುಕೊಳ್ಳಬಹುದಾ?\nಹೌದು.\nಸ್ವಯಂ ಔಷಧಿ ಮಾಡದೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+ "metrics": {
+  "ref_chars": 103,
+  "char_edits": 89,
+  "cer": 0.8640776699029126,
+  "ref_graphemes": 74,
+  "grapheme_edits": 55,
+  "gcer": 0.7432432432432432,
+  "ref_words": 13,
+  "word_edits": 22,
+  "wer": 1.6923076923076923,
+  "ref_chars_nopunct": 99,
+  "cer_nopunct": 0.8686868686868687,
+  "word_edits_nopunct": 21,
+  "ref_words_nopunct": 13,
+  "wer_nopunct": 1.6153846153846154
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-c5-007__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-c5-007__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "fever",
+    "present": false,
+    "evidence": {
+     "span_text": "ಜ್ವರ ಇದೆ ಮನೆಯಲ್ಲಿ ಇದ್ದ ದಾಕ್ಷಿಸ ಕ್ಲಿಂತೆಗೆದುಕೊಳ್ಳಬಹುದಾ ಹ್ಞೂ ಸ್ಪಯನ್ ಪೋರ್ಷದಿ ಮಾಡದೆ",
+     "char_start": 5,
+     "char_end": 83,
+     "audio_start": 0.9,
+     "audio_end": 9.96
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-c5-007__v7audio__white_snr10",
+  "source_transcript_id": "m1-c5-007__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "doxycycline.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "doxycycline.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: doxycycline",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "input": {
+  "id": "m1-b3-007__v7audio__clean",
+  "conversation": "m1-b3-007",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-b3-007.wav",
+  "audio_sha256": "745c8a78b1681d9c5ca21846f7664c48be0b5c0c3c0a9b3727918c1b51691811",
+  "reference_file": "data/transcripts/gold/m1-b3-007__gold.json",
+  "reference_sha256": "c4b19fafe3ba414fcb135b3fe6fbc09dfd89dde47ad42da44481d7dc5c7f96c5"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b3-007__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಈ ವಾರ ನೈತ್ರೋ ತ್ಯುರಾಂಡ್ದೋ ಇನ್ ತೆಗೆದುಕೊಂಡಿದ್ದೀಯಾ ಇಲ್ಲಾರು ತಲೆನೋವು ಇದೆಯಾ ಇಲ್ಲಾರು",
+  "words": [
+   {
+    "w": "ಈ",
+    "char_start": 0,
+    "char_end": 1,
+    "start": 0.0,
+    "end": 0.58,
+    "conf": 0.9930313527584076
+   },
+   {
+    "w": "ವಾರ",
+    "char_start": 2,
+    "char_end": 5,
+    "start": 0.58,
+    "end": 0.96,
+    "conf": 0.9991576870282491
+   },
+   {
+    "w": "ನೈತ್ರೋ",
+    "char_start": 6,
+    "char_end": 12,
+    "start": 0.96,
+    "end": 2.12,
+    "conf": 0.9395534125241366
+   },
+   {
+    "w": "ತ್ಯುರಾಂಡ್ದೋ",
+    "char_start": 13,
+    "char_end": 24,
+    "start": 2.12,
+    "end": 2.92,
+    "conf": 0.8695358902215957
+   },
+   {
+    "w": "ಇನ್",
+    "char_start": 25,
+    "char_end": 28,
+    "start": 2.92,
+    "end": 3.16,
+    "conf": 0.8501111268997192
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಂಡಿದ್ದೀಯಾ",
+    "char_start": 29,
+    "char_end": 46,
+    "start": 3.16,
+    "end": 4.54,
+    "conf": 0.9365785094824705
+   },
+   {
+    "w": "ಇಲ್ಲಾರು",
+    "char_start": 47,
+    "char_end": 54,
+    "start": 4.54,
+    "end": 6.3,
+    "conf": 0.9075975876588088
+   },
+   {
+    "w": "ತಲೆನೋವು",
+    "char_start": 55,
+    "char_end": 62,
+    "start": 6.3,
+    "end": 8.04,
+    "conf": 0.9713479152747563
+   },
+   {
+    "w": "ಇದೆಯಾ",
+    "char_start": 63,
+    "char_end": 68,
+    "start": 8.04,
+    "end": 8.84,
+    "conf": 0.9925671815872192
+   },
+   {
+    "w": "ಇಲ್ಲಾರು",
+    "char_start": 69,
+    "char_end": 76,
+    "start": 8.84,
+    "end": 10.34,
+    "conf": 0.994972261098715
+   }
+  ],
+  "latency_ms": 7521.8,
+  "audio_duration_s": 10.492,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:07:07Z"
+ },
+ "reference_text": "ಈ ವಾರ ನೈಟ್ರೋಫ್ಯುರಾಂಟೋಯಿನ್ ತೆಗೆದುಕೊಂಡಿದ್ದೀರಾ?\nಇಲ್ಲಾ.\nತಲೆನೋವು ಇದೆಯಾ?\nಇಲ್ಲಾ.",
+ "metrics": {
+  "ref_chars": 73,
+  "char_edits": 15,
+  "cer": 0.2054794520547945,
+  "ref_graphemes": 44,
+  "grapheme_edits": 12,
+  "gcer": 0.2727272727272727,
+  "ref_words": 8,
+  "word_edits": 7,
+  "wer": 0.875,
+  "ref_chars_nopunct": 69,
+  "cer_nopunct": 0.18840579710144928,
+  "word_edits_nopunct": 6,
+  "ref_words_nopunct": 8,
+  "wer_nopunct": 0.75
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b3-007__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b3-007__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "headache",
+    "present": true,
+    "evidence": {
+     "span_text": "ತಲೆನೋವು",
+     "char_start": 55,
+     "char_end": 62,
+     "audio_start": 6.3,
+     "audio_end": 8.04
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b3-007__v7audio__clean",
+  "source_transcript_id": "m1-b3-007__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: nitrofurantoin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.status",
+   "reference": "not_taken",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: headache",
+   "reference": false,
+   "output": true,
+   "comparison": "different"
+  }
+ ]
+}

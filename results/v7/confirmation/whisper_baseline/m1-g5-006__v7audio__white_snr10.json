@@ -1,0 +1,481 @@
+{
+ "input": {
+  "id": "m1-g5-006__v7audio__white_snr10",
+  "conversation": "m1-g5-006",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-g5-006.wav",
+  "audio_sha256": "e93db63f9370b10b1a61e3ec2472c0934c07d9ab92aa5d0a3e276171b0836a49",
+  "reference_file": "data/transcripts/gold/m1-g5-006__gold.json",
+  "reference_sha256": "bbd68b2abbb73dba420498b80ae90a9958a58c9b4a79c3ace7715ffc9d2290ab"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g5-006__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಕ್ಯಾಬ್ಲೆಕ್ಟ್ ಸೆಪಿಕ್ಸಿನ್ ನಾನ್ನೂರು ಮಿಲಿಗ್ರಾಂನ್ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದದ್ದೇ ಐದು ಪ್ರೋಫೈನ್ ಇನ್ನೂರು ಮಿಲಿಗ್ರಾಂನ್ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮಾತ್ರ ತೀವಸ್ ಇದ್ದರ� ಹ್ಞೂಂ ಹ್ಞೂಂ ಹ್ಞೂಂ ಹ್ಞೂಂ ಹ್ಞೂಂ ಹ್ಞೂಂ ಹ್ಞೂಂ ಹ್ಞೂಂ ಹ್ಞೂಂ ಹ್ಞೂಂ ಹ್ಞೂಂ ಹ್ಞೂಂ ಹ್ಞೂಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಕ್ಯಾಬ್ಲೆಕ್ಟ್",
+    "char_start": 0,
+    "char_end": 12,
+    "start": 0.0,
+    "end": 0.86,
+    "conf": 0.9252736046910286
+   },
+   {
+    "w": "ಸೆಪಿಕ್ಸಿನ್",
+    "char_start": 13,
+    "char_end": 23,
+    "start": 0.86,
+    "end": 1.52,
+    "conf": 0.9156513843271468
+   },
+   {
+    "w": "ನಾನ್ನೂರು",
+    "char_start": 24,
+    "char_end": 32,
+    "start": 1.52,
+    "end": 2.4,
+    "conf": 0.9800841172536214
+   },
+   {
+    "w": "ಮಿಲಿಗ್ರಾಂನ್",
+    "char_start": 33,
+    "char_end": 44,
+    "start": 2.4,
+    "end": 3.02,
+    "conf": 0.9356052875518799
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 45,
+    "char_end": 52,
+    "start": 3.02,
+    "end": 3.5,
+    "conf": 0.9988778829574585
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 53,
+    "char_end": 57,
+    "start": 3.5,
+    "end": 3.96,
+    "conf": 0.9985387623310089
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 58,
+    "char_end": 62,
+    "start": 3.96,
+    "end": 4.54,
+    "conf": 0.9981732815504074
+   },
+   {
+    "w": "ಐದದ್ದೇ",
+    "char_start": 63,
+    "char_end": 69,
+    "start": 4.54,
+    "end": 6.32,
+    "conf": 0.8979188664392992
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 70,
+    "char_end": 73,
+    "start": 6.32,
+    "end": 7.08,
+    "conf": 0.9931340217590332
+   },
+   {
+    "w": "ಪ್ರೋಫೈನ್",
+    "char_start": 74,
+    "char_end": 82,
+    "start": 7.08,
+    "end": 7.7,
+    "conf": 0.9144595456974847
+   },
+   {
+    "w": "ಇನ್ನೂರು",
+    "char_start": 83,
+    "char_end": 90,
+    "start": 7.7,
+    "end": 8.3,
+    "conf": 0.9990319838890662
+   },
+   {
+    "w": "ಮಿಲಿಗ್ರಾಂನ್",
+    "char_start": 91,
+    "char_end": 102,
+    "start": 8.3,
+    "end": 9.06,
+    "conf": 0.9934809982776642
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 103,
+    "char_end": 110,
+    "start": 9.06,
+    "end": 10.24,
+    "conf": 0.9995913184606112
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 111,
+    "char_end": 115,
+    "start": 10.24,
+    "end": 10.8,
+    "conf": 0.9986833408474922
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 116,
+    "char_end": 120,
+    "start": 10.8,
+    "end": 11.2,
+    "conf": 0.9995674565434456
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 121,
+    "char_end": 126,
+    "start": 11.2,
+    "end": 11.98,
+    "conf": 0.958664615948995
+   },
+   {
+    "w": "ತೀವಸ್",
+    "char_start": 127,
+    "char_end": 132,
+    "start": 11.98,
+    "end": 13.28,
+    "conf": 0.8706813388400607
+   },
+   {
+    "w": "ಇದ್ದರ�",
+    "char_start": 133,
+    "char_end": 139,
+    "start": 13.28,
+    "end": 15.76,
+    "conf": 0.9842714071273804
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 140,
+    "char_end": 145,
+    "start": 15.88,
+    "end": 16.0,
+    "conf": 0.8767089181476169
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 146,
+    "char_end": 151,
+    "start": 16.0,
+    "end": 16.08,
+    "conf": 0.8547073271539476
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 152,
+    "char_end": 157,
+    "start": 16.08,
+    "end": 16.1,
+    "conf": 0.9198673566182455
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 158,
+    "char_end": 163,
+    "start": 16.1,
+    "end": 16.14,
+    "conf": 0.9113060765796237
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 164,
+    "char_end": 169,
+    "start": 16.14,
+    "end": 16.14,
+    "conf": 0.930361357000139
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 170,
+    "char_end": 175,
+    "start": 16.14,
+    "end": 16.14,
+    "conf": 0.9468448162078857
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 176,
+    "char_end": 181,
+    "start": 16.14,
+    "end": 16.14,
+    "conf": 0.9451739125781589
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 182,
+    "char_end": 187,
+    "start": 16.14,
+    "end": 16.14,
+    "conf": 0.9538261294364929
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 188,
+    "char_end": 193,
+    "start": 16.14,
+    "end": 16.14,
+    "conf": 0.9669591519567702
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 194,
+    "char_end": 199,
+    "start": 16.14,
+    "end": 16.14,
+    "conf": 0.9735074043273926
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 200,
+    "char_end": 205,
+    "start": 16.14,
+    "end": 16.14,
+    "conf": 0.9637219376034207
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 206,
+    "char_end": 211,
+    "start": 16.14,
+    "end": 16.14,
+    "conf": 0.9671738810009427
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 212,
+    "char_end": 217,
+    "start": 16.14,
+    "end": 16.14,
+    "conf": 0.9668956200281779
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 218,
+    "char_end": 221,
+    "start": 16.14,
+    "end": 16.16,
+    "conf": 0.8600897292296091
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 222,
+    "char_end": 225,
+    "start": 16.16,
+    "end": 16.18,
+    "conf": 0.8700093428293864
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 226,
+    "char_end": 229,
+    "start": 16.18,
+    "end": 16.18,
+    "conf": 0.90085302790006
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 230,
+    "char_end": 233,
+    "start": 16.18,
+    "end": 16.18,
+    "conf": 0.9210814634958903
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 234,
+    "char_end": 237,
+    "start": 16.18,
+    "end": 16.18,
+    "conf": 0.9124014675617218
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 238,
+    "char_end": 241,
+    "start": 16.18,
+    "end": 16.18,
+    "conf": 0.9192881385485331
+   }
+  ],
+  "latency_ms": 23502.1,
+  "audio_duration_s": 16.2,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:18:40Z"
+ },
+ "reference_text": "Tablet Cefixime 400 mg ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿನ.\nIbuprofen ೨೦೦ mg ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮಾತ್ರ, fever ಇದ್ದರೆ ಮಾತ್ರ.\nಸರಿ.",
+ "metrics": {
+  "ref_chars": 116,
+  "char_edits": 180,
+  "cer": 1.5517241379310345,
+  "ref_graphemes": 94,
+  "grapheme_edits": 100,
+  "gcer": 1.0638297872340425,
+  "ref_words": 20,
+  "word_edits": 31,
+  "wer": 1.55,
+  "ref_chars_nopunct": 112,
+  "cer_nopunct": 1.5892857142857142,
+  "word_edits_nopunct": 30,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 1.5
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 5,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g5-006__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g5-006__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g5-006__v7audio__white_snr10",
+  "source_transcript_id": "m1-g5-006__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cefixime.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.dose_value",
+   "reference": 400,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.dose_value",
+   "reference": 200,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefixime",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ibuprofen",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

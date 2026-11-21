@@ -1,0 +1,398 @@
+{
+ "input": {
+  "id": "m1-b7-006__v7audio__white_snr10",
+  "conversation": "m1-b7-006",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-b7-006.wav",
+  "audio_sha256": "933c726ca92c2b7c329e15ea7337f973c177dacd4f65809986efa8c95523a3c1",
+  "reference_file": "data/transcripts/gold/m1-b7-006__gold.json",
+  "reference_sha256": "2147deb6b8caa85c633979a4b95ec82aa531bac66f32bfe4da2785033f8be06c"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b7-006__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಮಗು ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯ ನೈಟು ಕ್ಯೂರಾನ್ ತವಿಯಿಂದು ಮಾತ್ರೆ ಮಗು ತಿನ್ನಲ್ಲ ವೈದ್ಯರನ್ನು ಕೇಳಿ ತಿರಕ್ ತೆಗೆದುಕೊಳ್ಳಿ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಮಗು",
+    "char_start": 0,
+    "char_end": 3,
+    "start": 0.0,
+    "end": 0.8,
+    "conf": 0.9998764991760254
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 4,
+    "char_end": 10,
+    "start": 0.8,
+    "end": 1.54,
+    "conf": 0.9960148605433378
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯ",
+    "char_start": 11,
+    "char_end": 30,
+    "start": 1.54,
+    "end": 2.94,
+    "conf": 0.9915785921944512
+   },
+   {
+    "w": "ನೈಟು",
+    "char_start": 31,
+    "char_end": 35,
+    "start": 2.94,
+    "end": 4.9,
+    "conf": 0.7605617512017488
+   },
+   {
+    "w": "ಕ್ಯೂರಾನ್",
+    "char_start": 36,
+    "char_end": 44,
+    "start": 4.9,
+    "end": 5.48,
+    "conf": 0.8829514916454043
+   },
+   {
+    "w": "ತವಿಯಿಂದು",
+    "char_start": 45,
+    "char_end": 53,
+    "start": 5.48,
+    "end": 5.96,
+    "conf": 0.8621982457116246
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 54,
+    "char_end": 60,
+    "start": 5.96,
+    "end": 6.44,
+    "conf": 0.9990942911668257
+   },
+   {
+    "w": "ಮಗು",
+    "char_start": 61,
+    "char_end": 64,
+    "start": 6.44,
+    "end": 6.8,
+    "conf": 0.9989891548951467
+   },
+   {
+    "w": "ತಿನ್ನಲ್ಲ",
+    "char_start": 65,
+    "char_end": 73,
+    "start": 6.8,
+    "end": 7.78,
+    "conf": 0.9980005749634334
+   },
+   {
+    "w": "ವೈದ್ಯರನ್ನು",
+    "char_start": 74,
+    "char_end": 84,
+    "start": 7.78,
+    "end": 9.48,
+    "conf": 0.997443738910887
+   },
+   {
+    "w": "ಕೇಳಿ",
+    "char_start": 85,
+    "char_end": 89,
+    "start": 9.48,
+    "end": 9.84,
+    "conf": 0.9957541301846504
+   },
+   {
+    "w": "ತಿರಕ್",
+    "char_start": 90,
+    "char_end": 95,
+    "start": 9.84,
+    "end": 10.54,
+    "conf": 0.8423365884357028
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 96,
+    "char_end": 108,
+    "start": 10.54,
+    "end": 11.24,
+    "conf": 0.9714428445567256
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 109,
+    "char_end": 112,
+    "start": 11.24,
+    "end": 11.24,
+    "conf": 0.8208008209864298
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 113,
+    "char_end": 116,
+    "start": 11.24,
+    "end": 11.24,
+    "conf": 0.8718343327442805
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 117,
+    "char_end": 120,
+    "start": 11.24,
+    "end": 11.28,
+    "conf": 0.92174032330513
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 121,
+    "char_end": 124,
+    "start": 11.28,
+    "end": 11.28,
+    "conf": 0.9246023694674174
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 125,
+    "char_end": 128,
+    "start": 11.28,
+    "end": 11.34,
+    "conf": 0.9395616153875986
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 129,
+    "char_end": 132,
+    "start": 11.34,
+    "end": 11.34,
+    "conf": 0.9461691677570343
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 133,
+    "char_end": 136,
+    "start": 11.34,
+    "end": 11.44,
+    "conf": 0.9554585913817087
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 137,
+    "char_end": 140,
+    "start": 11.44,
+    "end": 11.64,
+    "conf": 0.9540084302425385
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 141,
+    "char_end": 144,
+    "start": 11.64,
+    "end": 11.64,
+    "conf": 0.9430010716120402
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 145,
+    "char_end": 148,
+    "start": 11.64,
+    "end": 11.64,
+    "conf": 0.9529590408007304
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 149,
+    "char_end": 152,
+    "start": 11.64,
+    "end": 11.64,
+    "conf": 0.8295712868372599
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 153,
+    "char_end": 156,
+    "start": 11.64,
+    "end": 11.64,
+    "conf": 0.8648204108079275
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 157,
+    "char_end": 160,
+    "start": 11.64,
+    "end": 11.66,
+    "conf": 0.90828076004982
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 161,
+    "char_end": 164,
+    "start": 11.66,
+    "end": 11.66,
+    "conf": 0.9177412986755371
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 165,
+    "char_end": 168,
+    "start": 11.66,
+    "end": 11.66,
+    "conf": 0.936473548412323
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 169,
+    "char_end": 172,
+    "start": 11.66,
+    "end": 11.66,
+    "conf": 0.9352633853753408
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 173,
+    "char_end": 176,
+    "start": 11.66,
+    "end": 11.66,
+    "conf": 0.9507271746794382
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 177,
+    "char_end": 180,
+    "start": 11.66,
+    "end": 11.66,
+    "conf": 0.9478488167126974
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 181,
+    "char_end": 184,
+    "start": 11.66,
+    "end": 11.66,
+    "conf": 0.951628198226293
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 185,
+    "char_end": 188,
+    "start": 11.66,
+    "end": 11.66,
+    "conf": 0.966559112071991
+   }
+  ],
+  "latency_ms": 25405.4,
+  "audio_duration_s": 11.688,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:08:24Z"
+ },
+ "reference_text": "ಮಗು ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯಾ?\nNitrofurantoin ಮಾತ್ರೆ ಮಗು ತಿನ್ನಲ್ಲ.\nವೈದ್ಯರನ್ನು ಕೇಳಿ ಸಿರಪ್ ತೆಗೆದುಕೊಳ್ಳಿ.",
+ "metrics": {
+  "ref_chars": 104,
+  "char_edits": 105,
+  "cer": 1.0096153846153846,
+  "ref_graphemes": 69,
+  "grapheme_edits": 59,
+  "gcer": 0.855072463768116,
+  "ref_words": 11,
+  "word_edits": 27,
+  "wer": 2.4545454545454546,
+  "ref_chars_nopunct": 101,
+  "cer_nopunct": 1.0297029702970297,
+  "word_edits_nopunct": 25,
+  "ref_words_nopunct": 11,
+  "wer_nopunct": 2.272727272727273
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b7-006__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b7-006__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗು",
+    "char_start": 0,
+    "char_end": 3,
+    "audio_start": 0.0,
+    "audio_end": 0.8
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b7-006__v7audio__white_snr10",
+  "source_transcript_id": "m1-b7-006__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: nitrofurantoin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.status",
+   "reference": "not_taken",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

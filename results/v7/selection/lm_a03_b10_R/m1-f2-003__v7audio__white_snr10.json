@@ -1,0 +1,207 @@
+{
+ "input": {
+  "id": "m1-f2-003__v7audio__white_snr10",
+  "conversation": "m1-f2-003",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-f2-003.wav",
+  "audio_sha256": "26e282ee156caef0cc972bb2127b780e3d72cd02c04b5383c7b5b474fc111265",
+  "reference_file": "data/transcripts/gold/m1-f2-003__gold.json",
+  "reference_sha256": "325b9a37016cd4d017bc23e134a1afb6a311657a40fefe9994342bc8afa5eb56"
+ },
+ "config": "lm_a03_b10_R",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "lm",
+  "fix_a": true,
+  "repair": true,
+  "written_form": false,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.3,
+  "beta": 1.0,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-f2-003__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಏನು ತೊಂದರೆ ಅತಿಸಾರ ಇಲ್ಲ ಮತ್ತು ಜ್ವರ ಇದೆ",
+  "words": [
+   {
+    "w": "ಏನು",
+    "char_start": 0,
+    "char_end": 3,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೊಂದರೆ",
+    "char_start": 4,
+    "char_end": 10,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಅತಿಸಾರ",
+    "char_start": 11,
+    "char_end": 17,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 18,
+    "char_end": 22,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮತ್ತು",
+    "char_start": 23,
+    "char_end": 28,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 29,
+    "char_end": 33,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 34,
+    "char_end": 37,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 236.4,
+  "audio_duration_s": 5.652,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:07:26Z"
+ },
+ "reference_text": "ಏನು ತೊಂದರೆ?\nಅತಿಸಾರ ಇಲ್ಲ ಮತ್ತು ಜ್ವರ ಇದೆ.",
+ "metrics": {
+  "ref_chars": 39,
+  "char_edits": 2,
+  "cer": 0.05128205128205128,
+  "ref_graphemes": 28,
+  "grapheme_edits": 2,
+  "gcer": 0.07142857142857142,
+  "ref_words": 7,
+  "word_edits": 2,
+  "wer": 0.2857142857142857,
+  "ref_chars_nopunct": 37,
+  "cer_nopunct": 0.0,
+  "word_edits_nopunct": 0,
+  "ref_words_nopunct": 7,
+  "wer_nopunct": 0.0
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-f2-003__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-f2-003__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "diarrhoea",
+    "present": false,
+    "evidence": {
+     "span_text": "ಅತಿಸಾರ ಇಲ್ಲ",
+     "char_start": 11,
+     "char_end": 22,
+     "audio_start": null,
+     "audio_end": null
+    }
+   },
+   {
+    "name": "fever",
+    "present": true,
+    "evidence": {
+     "span_text": "ಜ್ವರ ಇದೆ",
+     "char_start": 29,
+     "char_end": 37,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-f2-003__v7audio__white_snr10",
+  "source_transcript_id": "m1-f2-003__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: diarrhoea",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 0,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

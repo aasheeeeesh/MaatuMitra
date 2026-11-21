@@ -1,0 +1,283 @@
+{
+ "input": {
+  "id": "m1-f1-001__v7audio__white_snr10",
+  "conversation": "m1-f1-001",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-f1-001.wav",
+  "audio_sha256": "3c1dd26dff7cb9f336e4af6abbd7b214c525973bd50b67beec22d5d42c0736eb",
+  "reference_file": "data/transcripts/gold/m1-f1-001__gold.json",
+  "reference_sha256": "0448568b1ac924acdbed49b224611ca730db7f4b8370a594d0584a596f965973"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-f1-001__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ತಲೆನೋವು ಇದೆಯಾ ವಾಂತಿ ಆಗುತ್ತಿದೆಯಾ ತಲೆನೋವು ಇದೆ ಆದರೆ ವಾಂತಿ ಆಗಿಲ್ಲ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ತಲೆನೋವು",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 1.26,
+    "conf": 0.9866039369787488
+   },
+   {
+    "w": "ಇದೆಯಾ",
+    "char_start": 8,
+    "char_end": 13,
+    "start": 1.26,
+    "end": 1.82,
+    "conf": 0.9863382339477539
+   },
+   {
+    "w": "ವಾಂತಿ",
+    "char_start": 14,
+    "char_end": 19,
+    "start": 1.82,
+    "end": 2.4,
+    "conf": 0.9991571843624115
+   },
+   {
+    "w": "ಆಗುತ್ತಿದೆಯಾ",
+    "char_start": 20,
+    "char_end": 31,
+    "start": 2.4,
+    "end": 3.56,
+    "conf": 0.9940706605002994
+   },
+   {
+    "w": "ತಲೆನೋವು",
+    "char_start": 32,
+    "char_end": 39,
+    "start": 3.56,
+    "end": 5.32,
+    "conf": 0.9967694239956992
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 40,
+    "char_end": 43,
+    "start": 5.32,
+    "end": 5.88,
+    "conf": 0.9995130697886149
+   },
+   {
+    "w": "ಆದರೆ",
+    "char_start": 44,
+    "char_end": 48,
+    "start": 5.88,
+    "end": 6.48,
+    "conf": 0.9993974566459656
+   },
+   {
+    "w": "ವಾಂತಿ",
+    "char_start": 49,
+    "char_end": 54,
+    "start": 6.48,
+    "end": 7.16,
+    "conf": 0.9998555243015289
+   },
+   {
+    "w": "ಆಗಿಲ್ಲ",
+    "char_start": 55,
+    "char_end": 61,
+    "start": 7.16,
+    "end": 7.64,
+    "conf": 0.9993913282047618
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 62,
+    "char_end": 65,
+    "start": 7.64,
+    "end": 7.8,
+    "conf": 0.8669195572535197
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 66,
+    "char_end": 69,
+    "start": 7.8,
+    "end": 7.84,
+    "conf": 0.8742926518122355
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 70,
+    "char_end": 73,
+    "start": 7.84,
+    "end": 8.0,
+    "conf": 0.9133656919002533
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 74,
+    "char_end": 77,
+    "start": 8.0,
+    "end": 8.0,
+    "conf": 0.9300145308176676
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 78,
+    "char_end": 81,
+    "start": 8.0,
+    "end": 8.0,
+    "conf": 0.9355010390281677
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 82,
+    "char_end": 85,
+    "start": 8.0,
+    "end": 8.0,
+    "conf": 0.9384757081667582
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 86,
+    "char_end": 89,
+    "start": 8.0,
+    "end": 8.0,
+    "conf": 0.9484175244967142
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 90,
+    "char_end": 93,
+    "start": 8.0,
+    "end": 8.0,
+    "conf": 0.9512153069178263
+   }
+  ],
+  "latency_ms": 13522.8,
+  "audio_duration_s": 8.02,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:17:16Z"
+ },
+ "reference_text": "ತಲೆನೋವು ಇದೆಯಾ? ವಾಂತಿ ಆಗುತ್ತಿದೆಯಾ?\nತಲೆನೋವು ಇದೆ, ಆದರೆ ವಾಂತಿ ಆಗಿಲ್ಲ.",
+ "metrics": {
+  "ref_chars": 65,
+  "char_edits": 35,
+  "cer": 0.5384615384615384,
+  "ref_graphemes": 42,
+  "grapheme_edits": 19,
+  "gcer": 0.4523809523809524,
+  "ref_words": 9,
+  "word_edits": 12,
+  "wer": 1.3333333333333333,
+  "ref_chars_nopunct": 61,
+  "cer_nopunct": 0.5245901639344263,
+  "word_edits_nopunct": 8,
+  "ref_words_nopunct": 9,
+  "wer_nopunct": 0.8888888888888888
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-f1-001__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-f1-001__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "headache",
+    "present": true,
+    "evidence": {
+     "span_text": "ತಲೆನೋವು ಇದೆ",
+     "char_start": 32,
+     "char_end": 43,
+     "audio_start": 3.56,
+     "audio_end": 5.88
+    }
+   },
+   {
+    "name": "vomiting",
+    "present": false,
+    "evidence": {
+     "span_text": "ವಾಂತಿ ಆಗಿಲ್ಲ",
+     "char_start": 49,
+     "char_end": 61,
+     "audio_start": 6.48,
+     "audio_end": 7.64
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-f1-001__v7audio__white_snr10",
+  "source_transcript_id": "m1-f1-001__v7audio__white_snr10",
+  "events": [
+   {
+    "rule": "polarity_conflict",
+    "item": "vomiting"
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: headache",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: vomiting",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  }
+ ]
+}

@@ -1,0 +1,407 @@
+{
+ "input": {
+  "id": "m1-e5-015__v7audio__white_snr10",
+  "conversation": "m1-e5-015",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-e5-015.wav",
+  "audio_sha256": "93dd7117f042e62bd7dce5fb87db296795d6814f750f86132141c2493e4ad201",
+  "reference_file": "data/transcripts/gold/m1-e5-015__gold.json",
+  "reference_sha256": "580a76f34c8386165138680190330bcb559791e06198d408faf5fd8e8378c4e9"
+ },
+ "config": "lm_a05_b05_R",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "lm",
+  "fix_a": true,
+  "repair": true,
+  "written_form": false,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.5,
+  "beta": 0.5,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e5-015__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಅರ್ಧ ಮಿಲಿಗ್ರಾಂ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ ಇದು ಜಿಂಕ್ ಮಾತನ್ನು ಇದು ಜಿಂಕ್ ಅಲ್ಲ ನಾನು ಹೇಳಿದ ಮಾತ್ರ ಬೇ",
+  "words": [
+   {
+    "w": "ಅರ್ಧ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಿಲಿಗ್ರಾಂ",
+    "char_start": 5,
+    "char_end": 14,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 15,
+    "char_end": 21,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 22,
+    "char_end": 29,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 30,
+    "char_end": 34,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 35,
+    "char_end": 39,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 40,
+    "char_end": 43,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿವಸ",
+    "char_start": 44,
+    "char_end": 48,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 49,
+    "char_end": 61,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದು",
+    "char_start": 62,
+    "char_end": 65,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಜಿಂಕ್",
+    "char_start": 66,
+    "char_end": 71,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತನ್ನು",
+    "char_start": 72,
+    "char_end": 79,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದು",
+    "char_start": 80,
+    "char_end": 83,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಜಿಂಕ್",
+    "char_start": 84,
+    "char_end": 89,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಅಲ್ಲ",
+    "char_start": 90,
+    "char_end": 94,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನಾನು",
+    "char_start": 95,
+    "char_end": 99,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಹೇಳಿದ",
+    "char_start": 100,
+    "char_end": 105,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 106,
+    "char_end": 111,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬೇ",
+    "char_start": 112,
+    "char_end": 114,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 933.7,
+  "audio_duration_s": 15.032,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:34:52Z"
+ },
+ "reference_text": "ಡೆಕ್ಸಾ 0.5 mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ.\nಇದು ಜಿಂಕ್ ಮಾತ್ರೆನಾ?\nಇದು ಜಿಂಕ್ ಅಲ್ಲ, ನಾನು ಹೇಳಿದ ಮಾತ್ರೆ ಬೇರೆ.",
+ "metrics": {
+  "ref_chars": 121,
+  "char_edits": 25,
+  "cer": 0.2066115702479339,
+  "ref_graphemes": 78,
+  "grapheme_edits": 18,
+  "gcer": 0.23076923076923078,
+  "ref_words": 20,
+  "word_edits": 8,
+  "wer": 0.4,
+  "ref_chars_nopunct": 117,
+  "cer_nopunct": 0.1794871794871795,
+  "word_edits_nopunct": 7,
+  "ref_words_nopunct": 21,
+  "wer_nopunct": 0.3333333333333333
+ },
+ "critical": {
+  "drug": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "number": {
+   "hits": 2,
+   "reference_mentions": 4,
+   "extra": 1
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 3,
+   "extra": 1
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e5-015__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e5-015__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [
+   {
+    "drug": "zinc",
+    "dose_value": 0.5,
+    "dose_unit": "mg",
+    "frequency_per_day": 1,
+    "duration_days": 5,
+    "negated": true,
+    "evidence": {
+     "span_text": "ಅರ್ಧ ಮಿಲಿಗ್ರಾಂ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ ಇದು ಜಿಂಕ್ ಮಾತನ್ನು ಇದು ಜಿಂಕ್ ಅಲ್ಲ",
+     "char_start": 0,
+     "char_end": 94,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "route": "oral",
+    "strength_value": null,
+    "strength_unit": null,
+    "formulation": "tablet",
+    "as_needed": null,
+    "food_timing": null,
+    "status": "unknown",
+    "speaker": "unknown",
+    "field_evidence": {
+     "route": {
+      "span_text": "ಮಾತ್ರೆ",
+      "char_start": 15,
+      "char_end": 21,
+      "audio_start": null,
+      "audio_end": null
+     },
+     "formulation": {
+      "span_text": "ಮಾತ್ರೆ",
+      "char_start": 15,
+      "char_end": 21,
+      "audio_start": null,
+      "audio_end": null
+     }
+    }
+   }
+  ],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e5-015__v7audio__white_snr10",
+  "source_transcript_id": "m1-e5-015__v7audio__white_snr10",
+  "events": [
+   {
+    "rule": "drug_match",
+    "drug": "zinc",
+    "match_type": "exact",
+    "form": "ಜಿಂಕ್",
+    "char_start": 66
+   },
+   {
+    "rule": "drug_match",
+    "drug": "zinc",
+    "match_type": "exact",
+    "form": "ಜಿಂಕ್",
+    "char_start": 84
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "dexamethasone.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "dexamethasone.dose_value",
+   "reference": 0.5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "dexamethasone.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "dexamethasone.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "dexamethasone.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "dexamethasone.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: dexamethasone",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: zinc",
+   "reference": "entry exists",
+   "output": "entry exists",
+   "comparison": "match"
+  },
+  {
+   "field": "zinc.dose_unit",
+   "reference": null,
+   "output": "mg",
+   "comparison": "extra"
+  },
+  {
+   "field": "zinc.dose_value",
+   "reference": null,
+   "output": 0.5,
+   "comparison": "extra"
+  },
+  {
+   "field": "zinc.duration_days",
+   "reference": null,
+   "output": 5,
+   "comparison": "extra"
+  },
+  {
+   "field": "zinc.frequency_per_day",
+   "reference": null,
+   "output": 1,
+   "comparison": "extra"
+  },
+  {
+   "field": "zinc.negated",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  },
+  {
+   "field": "zinc.status",
+   "reference": "unknown",
+   "output": "unknown",
+   "comparison": "match"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

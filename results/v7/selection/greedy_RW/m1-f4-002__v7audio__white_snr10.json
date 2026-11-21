@@ -1,0 +1,245 @@
+{
+ "input": {
+  "id": "m1-f4-002__v7audio__white_snr10",
+  "conversation": "m1-f4-002",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-f4-002.wav",
+  "audio_sha256": "1602bfc7ad52c708e79df9c152cf5e15d6e419beb9aebd46188d86db5f2fa5eb",
+  "reference_file": "data/transcripts/gold/m1-f4-002__gold.json",
+  "reference_sha256": "f6216d820a7c1b42e08cf4e9afddb821a9747488ab6ffd9ac866a732efea5496"
+ },
+ "config": "greedy_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "greedy",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-f4-002__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ನೆಗಡಿ ತಲೆನೋವು ಸುತು ಇದೆಯಾ ಯಾವುದೇ ನೆಗಡಿ ಇಲ್ಲ ಯಾವುದೇ ತಲೆನೋವು ಇಲ್ಲ ಸುತು ಇದೆ",
+  "words": [
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತಲೆನೋವು",
+    "char_start": 6,
+    "char_end": 13,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸುತು",
+    "char_start": 14,
+    "char_end": 18,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೆಯಾ",
+    "char_start": 19,
+    "char_end": 24,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಯಾವುದೇ",
+    "char_start": 25,
+    "char_end": 31,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 32,
+    "char_end": 37,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 38,
+    "char_end": 42,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಯಾವುದೇ",
+    "char_start": 43,
+    "char_end": 49,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತಲೆನೋವು",
+    "char_start": 50,
+    "char_end": 57,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 58,
+    "char_end": 62,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸುತು",
+    "char_start": 63,
+    "char_end": 67,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 68,
+    "char_end": 71,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 259.3,
+  "audio_duration_s": 11.3,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:01:02Z"
+ },
+ "reference_text": "ನೆಗಡಿ, ತಲೆನೋವು, ಸುಸ್ತು ಇದೆಯಾ?\nಯಾವುದೇ ನೆಗಡಿ ಇಲ್ಲ, ಯಾವುದೇ ತಲೆನೋವು ಇಲ್ಲ, ಸುಸ್ತು ಇದೆ.",
+ "metrics": {
+  "ref_chars": 81,
+  "char_edits": 10,
+  "cer": 0.12345679012345678,
+  "ref_graphemes": 54,
+  "grapheme_edits": 8,
+  "gcer": 0.14814814814814814,
+  "ref_words": 12,
+  "word_edits": 8,
+  "wer": 0.6666666666666666,
+  "ref_chars_nopunct": 75,
+  "cer_nopunct": 0.05333333333333334,
+  "word_edits_nopunct": 2,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 0.16666666666666666
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 2,
+   "reference_mentions": 2,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-f4-002__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-f4-002__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cold",
+    "present": false,
+    "evidence": {
+     "span_text": "ನೆಗಡಿ ಇಲ್ಲ ಯಾವುದೇ ತಲೆನೋವು ಇಲ್ಲ",
+     "char_start": 32,
+     "char_end": 62,
+     "audio_start": null,
+     "audio_end": null
+    }
+   },
+   {
+    "name": "headache",
+    "present": false,
+    "evidence": {
+     "span_text": "ಇಲ್ಲ ಯಾವುದೇ ತಲೆನೋವು ಇಲ್ಲ",
+     "char_start": 38,
+     "char_end": 62,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-f4-002__v7audio__white_snr10",
+  "source_transcript_id": "m1-f4-002__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: cold",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: headache",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: tiredness",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 0,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

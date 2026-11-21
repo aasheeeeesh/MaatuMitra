@@ -1,0 +1,319 @@
+{
+ "input": {
+  "id": "m1-h4-001__v7audio__white_snr10",
+  "conversation": "m1-h4-001",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-h4-001.wav",
+  "audio_sha256": "254a77b39a77f518365f375b9a6824ec8f7b9174daa7a4cee125052fa929c353",
+  "reference_file": "data/transcripts/gold/m1-h4-001__gold.json",
+  "reference_sha256": "c8ca17dfe7fd0165638c01b1317feb520a7f346d361c95f6294402c6d5e9c00c"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-h4-001__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಕೆಮ್ಮು ಇದೆಯಾ ಹ್ಮ್ ಸಕ್ಯುರಾಕ್ಸಿನ್ ಐನೂರು ಎಲ್ಲಿ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಏಳು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಎರಡು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ",
+  "words": [
+   {
+    "w": "ಕೆಮ್ಮು",
+    "char_start": 0,
+    "char_end": 6,
+    "start": 0.0,
+    "end": 0.88,
+    "conf": 0.9991888999938965
+   },
+   {
+    "w": "ಇದೆಯಾ",
+    "char_start": 7,
+    "char_end": 12,
+    "start": 0.88,
+    "end": 1.62,
+    "conf": 0.9924861252307892
+   },
+   {
+    "w": "ಹ್ಮ್",
+    "char_start": 13,
+    "char_end": 17,
+    "start": 1.62,
+    "end": 2.7,
+    "conf": 0.7875007142623266
+   },
+   {
+    "w": "ಸಕ್ಯುರಾಕ್ಸಿನ್",
+    "char_start": 18,
+    "char_end": 31,
+    "start": 2.7,
+    "end": 4.92,
+    "conf": 0.9476496953031291
+   },
+   {
+    "w": "ಐನೂರು",
+    "char_start": 32,
+    "char_end": 37,
+    "start": 4.92,
+    "end": 5.68,
+    "conf": 0.953110647201538
+   },
+   {
+    "w": "ಎಲ್ಲಿ",
+    "char_start": 38,
+    "char_end": 43,
+    "start": 5.68,
+    "end": 6.12,
+    "conf": 0.9466678831312392
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 44,
+    "char_end": 50,
+    "start": 6.12,
+    "end": 6.68,
+    "conf": 0.9970960021018982
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 51,
+    "char_end": 58,
+    "start": 6.68,
+    "end": 7.64,
+    "conf": 0.9995629879144522
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 59,
+    "char_end": 63,
+    "start": 7.64,
+    "end": 8.12,
+    "conf": 0.9991468340158463
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 64,
+    "char_end": 68,
+    "start": 8.12,
+    "end": 8.8,
+    "conf": 0.9989028945565224
+   },
+   {
+    "w": "ಏಳು",
+    "char_start": 69,
+    "char_end": 72,
+    "start": 8.8,
+    "end": 9.4,
+    "conf": 0.9995446999867758
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 73,
+    "char_end": 76,
+    "start": 9.4,
+    "end": 9.58,
+    "conf": 0.9997034668922424
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 77,
+    "char_end": 89,
+    "start": 9.58,
+    "end": 10.4,
+    "conf": 0.9988583481830099
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 90,
+    "char_end": 94,
+    "start": 10.4,
+    "end": 12.08,
+    "conf": 0.998654417693615
+   },
+   {
+    "w": "ದಿನದಲ್ಲಿ",
+    "char_start": 95,
+    "char_end": 103,
+    "start": 12.08,
+    "end": 12.74,
+    "conf": 0.9994542161623637
+   },
+   {
+    "w": "ಸುಧಾರಿಸದಿದ್ದರೆ",
+    "char_start": 104,
+    "char_end": 118,
+    "start": 12.74,
+    "end": 14.4,
+    "conf": 0.9981920961980466
+   },
+   {
+    "w": "ಮತ್ತೆ",
+    "char_start": 119,
+    "char_end": 124,
+    "start": 14.4,
+    "end": 15.14,
+    "conf": 0.99796062707901
+   },
+   {
+    "w": "ಬನ್ನಿ",
+    "char_start": 125,
+    "char_end": 130,
+    "start": 15.14,
+    "end": 15.52,
+    "conf": 0.9991062415970696
+   }
+  ],
+  "latency_ms": 12049.9,
+  "audio_duration_s": 15.948,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:20:54Z"
+ },
+ "reference_text": "ಕೆಮ್ಮು ಇದೆಯಾ?\nಹೌದು.\nಸೆಫ್ಯುರಾಕ್ಸಿಮ್ 500 ಎಂ.ಜಿ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಏಳು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.\nಎರಡು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ.",
+ "metrics": {
+  "ref_chars": 133,
+  "char_edits": 18,
+  "cer": 0.13533834586466165,
+  "ref_graphemes": 86,
+  "grapheme_edits": 15,
+  "gcer": 0.1744186046511628,
+  "ref_words": 18,
+  "word_edits": 7,
+  "wer": 0.3888888888888889,
+  "ref_chars_nopunct": 129,
+  "cer_nopunct": 0.10852713178294573,
+  "word_edits_nopunct": 5,
+  "ref_words_nopunct": 19,
+  "wer_nopunct": 0.2631578947368421
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 4,
+   "extra": 1
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-h4-001__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-h4-001__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": {
+   "text": "if you do not improve in two days, come back",
+   "evidence": {
+    "span_text": "ಎರಡು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ",
+    "char_start": 90,
+    "char_end": 130,
+    "audio_start": 10.4,
+    "audio_end": 15.52
+   }
+  },
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-h4-001__v7audio__white_snr10",
+  "source_transcript_id": "m1-h4-001__v7audio__white_snr10",
+  "events": [
+   {
+    "rule": "symptom_skipped_conditional",
+    "item": "cough",
+    "char_start": 0
+   },
+   {
+    "rule": "phrase",
+    "pattern": "FU-IMPROVE-N-DAYS",
+    "negated": false
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "cefuroxime.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.dose_value",
+   "reference": 500,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefuroxime",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cough",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}
