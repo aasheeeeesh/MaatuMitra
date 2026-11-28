@@ -1,0 +1,244 @@
+{
+ "lang": "hi",
+ "name": "हिन्दी Hindi",
+ "bcp47": "hi-IN",
+ "speech": "browser",
+ "drugs": [
+  {
+   "id": "paracetamol",
+   "antibiotic": false,
+   "names": [
+    "paracetamol",
+    "पैरासिटामोल"
+   ]
+  },
+  {
+   "id": "amoxicillin",
+   "antibiotic": true,
+   "names": [
+    "amoxicillin",
+    "एमोक्सिसिलिन"
+   ]
+  },
+  {
+   "id": "azithromycin",
+   "antibiotic": true,
+   "names": [
+    "azithromycin",
+    "एज़िथ्रोमाइसिन"
+   ]
+  },
+  {
+   "id": "cefixime",
+   "antibiotic": true,
+   "names": [
+    "cefixime",
+    "सेफिक्साइम"
+   ]
+  },
+  {
+   "id": "ciprofloxacin",
+   "antibiotic": true,
+   "names": [
+    "ciprofloxacin",
+    "सिप्रोफ्लोक्सासिन"
+   ]
+  },
+  {
+   "id": "metronidazole",
+   "antibiotic": true,
+   "names": [
+    "metronidazole",
+    "मेट्रोनिडाज़ोल"
+   ]
+  },
+  {
+   "id": "doxycycline",
+   "antibiotic": true,
+   "names": [
+    "doxycycline",
+    "डॉक्सीसाइक्लिन"
+   ]
+  },
+  {
+   "id": "ibuprofen",
+   "antibiotic": false,
+   "names": [
+    "ibuprofen",
+    "आइबुप्रोफेन"
+   ]
+  },
+  {
+   "id": "cetirizine",
+   "antibiotic": false,
+   "names": [
+    "cetirizine",
+    "सेटिरिज़िन"
+   ]
+  },
+  {
+   "id": "ors",
+   "antibiotic": false,
+   "names": [
+    "ors",
+    "ओआरएस"
+   ]
+  },
+  {
+   "id": "zinc",
+   "antibiotic": false,
+   "names": [
+    "zinc",
+    "जिंक"
+   ]
+  }
+ ],
+ "symptoms": [
+  {
+   "id": "fever",
+   "names": [
+    "बुखार",
+    "fever"
+   ]
+  },
+  {
+   "id": "cough",
+   "names": [
+    "खांसी",
+    "खाँसी"
+   ]
+  },
+  {
+   "id": "cold",
+   "names": [
+    "जुकाम",
+    "सर्दी"
+   ]
+  },
+  {
+   "id": "diarrhoea",
+   "names": [
+    "दस्त"
+   ]
+  },
+  {
+   "id": "vomiting",
+   "names": [
+    "उल्टी"
+   ]
+  },
+  {
+   "id": "headache",
+   "names": [
+    "सिरदर्द",
+    "सर दर्द"
+   ]
+  }
+ ],
+ "negation_words": [
+  "नहीं",
+  "नही",
+  "ना",
+  "न",
+  "मत"
+ ],
+ "negation_suffixes": [],
+ "not_negation": [],
+ "yes": [
+  "हाँ",
+  "हां",
+  "हा",
+  "जी",
+  "सही",
+  "ठीक",
+  "yes",
+  "ok"
+ ],
+ "no": [
+  "नहीं",
+  "नही",
+  "ना",
+  "गलत",
+  "no"
+ ],
+ "units": {
+  "mg": [
+   "mg",
+   "मिलीग्राम",
+   "एमजी"
+  ],
+  "ml": [
+   "ml",
+   "मिलीलीटर",
+   "एमएल"
+  ],
+  "tablet": [
+   "गोली",
+   "tablet",
+   "टैबलेट"
+  ]
+ },
+ "loanwords": {
+  "मिलीग्राम": "mg",
+  "एमजी": "mg",
+  "मिलीलीटर": "ml",
+  "एमएल": "ml"
+ },
+ "dose_units": [
+  "mg",
+  "ml",
+  "mcg"
+ ],
+ "number_words": {
+  "एक": "1",
+  "दो": "2",
+  "तीन": "3",
+  "चार": "4",
+  "पाँच": "5",
+  "पांच": "5",
+  "छह": "6",
+  "सात": "7",
+  "आठ": "8",
+  "नौ": "9",
+  "दस": "10",
+  "बीस": "20",
+  "पचास": "50",
+  "सौ": "100",
+  "आधा": "0.5",
+  "डेढ़": "1.5",
+  "ढाई": "2.5",
+  "दो सौ": "200",
+  "ढाई सौ": "250",
+  "चार सौ": "400",
+  "पाँच सौ": "500",
+  "पांच सौ": "500",
+  "एक हज़ार": "1000",
+  "हज़ार": "1000"
+ },
+ "days_words": [
+  "दिन",
+  "दिनों"
+ ],
+ "words": {
+  "taken": "दी गई या ली",
+  "not_taken": "नहीं लिया",
+  "present": "है",
+  "absent": "नहीं है",
+  "days": "दिन"
+ },
+ "prompts": {
+  "which_patient": "नमस्ते। मरीज़ का नाम बोलिए।",
+  "confirm_patient": "{name}, उम्र {age}, {village}. विज़िट शुरू करें?",
+  "patient_not_found": "इस नाम का मरीज़ नहीं मिला। फिर से बोलिए।",
+  "recording": "रिकॉर्ड हो रहा है। सामान्य रूप से बोलिए। खत्म होने पर रोकें दबाइए।",
+  "didnt_hear": "कोई बोलता हुआ सुनाई नहीं दिया। फिर से कोशिश कीजिए।",
+  "noisy": "यहाँ बहुत शोर है। पास आइए या शांत जगह पर जाइए।",
+  "confirm_item": "{item}. सही है? हाँ या नहीं बोलिए।",
+  "yes_or_no": "सिर्फ़ हाँ या नहीं बोलिए।",
+  "say_again": "कृपया इसे फिर से बोलिए।",
+  "keypad": "कृपया हाथ से लिखिए।",
+  "nothing_found": "कोई दवा या लक्षण नहीं मिला। फिर से रिकॉर्ड कीजिए।",
+  "all_confirmed": "सब पुष्टि हो गई। डॉक्टर को भेजें दबाइए।",
+  "sent": "डॉक्टर को भेजा गया। डॉक्टर की मंज़ूरी तक कुछ सेव नहीं हुआ।"
+ }
+}
