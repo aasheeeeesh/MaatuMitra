@@ -2,6 +2,7 @@
 
 import importlib.util
 import json
+import os
 from pathlib import Path
 
 import pytest
@@ -10,6 +11,7 @@ from fastapi.testclient import TestClient
 from integration.live_app import attach_audio_pipeline, speech_adapter
 from integration.pipeline import write_json
 from integration.verifier_adapter import verify_record
+from m2_asr.asr.models import MODELS
 from m5_backend.app.auth import issue_token
 from m5_backend.app.config import load_settings, read_env_file
 from m5_backend.app.main import create_app
@@ -19,27 +21,49 @@ ROOT = Path(__file__).resolve().parents[2]
 pytestmark = [pytest.mark.needs_db, pytest.mark.needs_model]
 
 
-def test_real_audio_to_draft_review_and_database_save(tmp_path):
+@pytest.fixture(autouse=True)
+def clear_recognizer_cache():
+    speech_adapter.cache_clear()
+    yield
+    speech_adapter.cache_clear()
+
+
+@pytest.mark.parametrize(
+    "model_name,package,directory",
+    [
+        ("whisper-small-vaani-kannada", "faster_whisper", "vaani-ct2"),
+        ("indicconformer-kannada-int8", "sherpa_onnx", "indicconformer-kannada-int8"),
+        ("vaani-fastconformer-kannada-int8", "onnx_asr", "vaani-fastconformer-kannada-int8"),
+        ("v8", None, None),
+    ],
+)
+def test_real_audio_to_draft_review_and_database_save(
+    tmp_path, monkeypatch, model_name, package, directory
+):
     settings = load_settings()
     ready, reason = probe(settings)
     if not ready:
         pytest.skip(reason)
-    import os
-
-    engine = os.environ.get("MAATUMITRA_ASR_ENGINE") or read_env_file().get(
-        "MAATUMITRA_ASR_ENGINE", "v8"
-    )
-    if engine in ("v6", "v8"):
+    if model_name == "v8":  # the app's default recognizer
+        monkeypatch.setenv("MAATUMITRA_ASR_ENGINE", "v8")
+        speech_adapter.cache_clear()
         try:
             speech_adapter()
         except Exception as exc:  # weights, onnx runtime, decoder or language model missing
-            pytest.skip(f"round-{engine} recognizer unavailable: {exc}")
-    else:
-        model_dir = read_env_file().get("MAATUMITRA_ASR_MODEL_DIR", "")
-        if not (Path(model_dir) / "model.bin").is_file() or not importlib.util.find_spec(
-            "faster_whisper"
+            pytest.skip(f"round-v8 recognizer unavailable: {exc}")
+    else:  # any checkpoint through m2_asr.asr.factory
+        base = os.environ.get("MAATUMITRA_ASR_CANDIDATE_DIR") or read_env_file().get(
+            "MAATUMITRA_ASR_CANDIDATE_DIR", ""
+        )
+        model_dir = (Path(base) if base else ROOT.parent / "runtime/models") / directory
+        if not (model_dir / MODELS[model_name].get("weights", "model.bin")).is_file() or not (
+            importlib.util.find_spec(package)
         ):
             pytest.skip("local Kannada model/ASR extra unavailable")
+        monkeypatch.setenv("MAATUMITRA_ASR_ENGINE", "model")
+        monkeypatch.setenv("MAATUMITRA_ASR_MODEL", model_name)
+        monkeypatch.setenv("MAATUMITRA_ASR_MODEL_DIR", str(model_dir))
+        speech_adapter.cache_clear()
     wav = ROOT / "data/audio/tts/dev/mms_kan_base/clean/m1-c4-001.wav"
     if not wav.is_file():
         pytest.skip("synthetic DEV smoke WAV unavailable")
@@ -72,9 +96,9 @@ def test_real_audio_to_draft_review_and_database_save(tmp_path):
             item for key in ("symptoms", "medications", "advice") for item in stored["json"][key]
         ]
         assert items, "The live workflow test must exercise actual extracted evidence"
-        if engine in ("v6", "v8"):
+        if model_name == "v8":
             assert out["transcript"]["model"]["name"] == "indicconformer-kannada-int8"
-            # The v6/v8 recognizers gives no word timings: snippets say "no timing available".
+            # The v8 recognizer gives no word timings: snippets say "no timing available".
             assert all(item["evidence"]["audio_start"] is None for item in items)
             sugg_path = f"/records/{rid}/drug-suggestions"
             got = client.get(sugg_path, headers=headers("P1"))
@@ -90,8 +114,11 @@ def test_real_audio_to_draft_review_and_database_save(tmp_path):
             }
             assert record_drugs == in_text
         else:
-            assert out["transcript"]["model"]["name"] == "whisper-small-vaani-kannada"
-            assert any(item["evidence"]["audio_start"] is not None for item in items)
+            assert out["transcript"]["model"]["name"] == model_name
+            if model_name == "whisper-small-vaani-kannada":
+                assert any(item["evidence"]["audio_start"] is not None for item in items)
+            else:
+                assert all(item["evidence"]["audio_start"] is None for item in items)
         transcript = client.get(f"/records/{rid}/transcript", headers=headers("P1"))
         assert transcript.status_code == 200 and transcript.json() == out["transcript"]
         # Reference scoring uses this exact protected transcript and cannot approve it.
@@ -167,7 +194,7 @@ def test_real_audio_to_draft_review_and_database_save(tmp_path):
         print(json.dumps(summary))
         write_json(summary, tmp_path / "live_audio_summary.json")
         # Optional explicit artifact destination; ordinary tests do not touch tracked outputs.
-        import os
-
         if os.environ.get("LIVE_AUDIO_REPORT"):
-            write_json(summary, Path(os.environ["LIVE_AUDIO_REPORT"]))
+            destination = Path(os.environ["LIVE_AUDIO_REPORT"])
+            write_json(summary, destination.with_stem(destination.stem + "-" + model_name))
+    speech_adapter.cache_clear()

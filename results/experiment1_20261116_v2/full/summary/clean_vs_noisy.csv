@@ -1,0 +1,13 @@
+first,second,variant,reference,metric,conversations,mean_difference,ci_lower,ci_upper
+vaani_whisper_small,vaani_whisper_small,noisy_minus_clean,original,wer,80,0.3409196552021908,0.19332445128635223,0.501426874262328
+vaani_whisper_small,vaani_whisper_small,noisy_minus_clean,original,cer,80,0.18968596614772607,0.09905719125357357,0.28995828257339773
+vaani_whisper_small,vaani_whisper_small,noisy_minus_clean,tts,wer,80,0.338691302061274,0.19100061327341028,0.4994959681424884
+vaani_whisper_small,vaani_whisper_small,noisy_minus_clean,tts,cer,80,0.19475734278978038,0.10575150129379873,0.2931744746815503
+indicconformer_ctc_int8,indicconformer_ctc_int8,noisy_minus_clean,original,wer,80,-0.018676359482811097,-0.03364333828763482,-0.003986991515080362
+indicconformer_ctc_int8,indicconformer_ctc_int8,noisy_minus_clean,original,cer,80,-0.0011697319866990138,-0.00854556562257295,0.007289556866516236
+indicconformer_ctc_int8,indicconformer_ctc_int8,noisy_minus_clean,tts,wer,80,-0.016007508676359482,-0.030911501837709843,-0.0012484468368497478
+indicconformer_ctc_int8,indicconformer_ctc_int8,noisy_minus_clean,tts,cer,80,0.01021459363467576,0.0013690769716710924,0.01927504692371338
+vaani_fastconformer_tdt_int8,vaani_fastconformer_tdt_int8,noisy_minus_clean,original,wer,80,-0.012480286534020758,-0.038294353544004005,0.012977179174664507
+vaani_fastconformer_tdt_int8,vaani_fastconformer_tdt_int8,noisy_minus_clean,original,cer,80,-0.015528855880789182,-0.03411129362296699,0.0007888273769657569
+vaani_fastconformer_tdt_int8,vaani_fastconformer_tdt_int8,noisy_minus_clean,tts,wer,80,-0.009546284212417632,-0.036756095127843995,0.016918574830943955
+vaani_fastconformer_tdt_int8,vaani_fastconformer_tdt_int8,noisy_minus_clean,tts,cer,80,-0.016400522261228363,-0.03783160502768865,0.0022077560410188354

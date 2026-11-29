@@ -1,0 +1,17 @@
+{
+  "sravaani_1_0": {
+    "status": "unavailable",
+    "smoke_passed": false,
+    "reason": "No local checkpoint or adapter. Official primary checkpoint is gated; access conditions have not been accepted. Official ONNX export compatibility remains unverified.",
+    "source": "https://huggingface.co/ARTPARK-IISc/SraVaani-1.0",
+    "impact": "Published FP16 checkpoint approximately 900 MB; additional runtime and peak memory must be checked before installation."
+  },
+  "whisper_large_v3_q5_0_metal": {
+    "status": "unavailable",
+    "smoke_passed": false,
+    "binary_on_path": null,
+    "reason": "No qualified whisper.cpp build or local Large-v3 Q5_0 checkpoint. Metal execution has not been demonstrated.",
+    "source": "https://github.com/ggml-org/whisper.cpp",
+    "impact": "Published Q5_0 weight is approximately 1.08 GB, plus build storage and runtime buffers. Requires isolated Metal smoke test."
+  }
+}

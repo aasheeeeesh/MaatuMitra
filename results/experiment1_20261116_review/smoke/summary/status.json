@@ -1,0 +1,11 @@
+{
+  "phase": "smoke",
+  "models_passed": {
+    "vaani_whisper_small": true,
+    "indicconformer_ctc_int8": true,
+    "vaani_fastconformer_tdt_int8": true
+  },
+  "common_conversations": 2,
+  "completed_predictions": 12,
+  "failed_predictions": 0
+}

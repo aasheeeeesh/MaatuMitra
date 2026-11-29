@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "models": {
+    "vaani_whisper_small": "whisper-small-vaani-kannada",
+    "indicconformer_ctc_int8": "indicconformer-kannada-int8",
+    "vaani_fastconformer_tdt_int8": "vaani-fastconformer-kannada-int8"
+  },
+  "batch_size": 1,
+  "sequential": true,
+  "vocabulary_bias": false,
+  "excluded_models": [
+    "SraVaani-1.0",
+    "Whisper Large-v3"
+  ]
+}

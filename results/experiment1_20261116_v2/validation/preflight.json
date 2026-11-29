@@ -1,0 +1,71 @@
+{
+  "ready_for_three_model_launch": true,
+  "full_started": false,
+  "regression": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "1537",
+    "time": "171.979",
+    "timestamp": "2026-11-16T14:38:48.374969+05:30",
+    "hostname": "Vipulkhokhars-MacBook-Air.local"
+  },
+  "smoke": {
+    "phase": "smoke",
+    "models_passed": {
+      "vaani_whisper_small": true,
+      "indicconformer_ctc_int8": true,
+      "vaani_fastconformer_tdt_int8": true
+    },
+    "common_conversations": 2,
+    "completed_predictions": 12,
+    "failed_recordings": 0,
+    "missing_predictions": 0,
+    "startup_failures": 0,
+    "worker_failures_after_startup": 0,
+    "per_model": [
+      {
+        "model": "vaani_whisper_small",
+        "expected": 4,
+        "completed": 4,
+        "failed_recordings": 0,
+        "missing_predictions": 0,
+        "startup_failures": 0,
+        "worker_failures_after_startup": 0,
+        "exit_code": 0
+      },
+      {
+        "model": "indicconformer_ctc_int8",
+        "expected": 4,
+        "completed": 4,
+        "failed_recordings": 0,
+        "missing_predictions": 0,
+        "startup_failures": 0,
+        "worker_failures_after_startup": 0,
+        "exit_code": 0
+      },
+      {
+        "model": "vaani_fastconformer_tdt_int8",
+        "expected": 4,
+        "completed": 4,
+        "failed_recordings": 0,
+        "missing_predictions": 0,
+        "startup_failures": 0,
+        "worker_failures_after_startup": 0,
+        "exit_code": 0
+      }
+    ]
+  },
+  "frozen_manifest_identical_to_review": true,
+  "conversations": 80,
+  "recordings": 160,
+  "families": 12,
+  "strict_dictionary_and_matching_frozen": true,
+  "protected_files_verified": 10031,
+  "protected_changes": [],
+  "runner_sha256": "9ce90a0572fc7238ea4fc480d20be7f1c92805458ee3ca101e0bfc4ebe7320e5",
+  "test_module_sha256": "70d68531a53cb0284b60d7d0b58d30a0636609d72665847d7daa22d0934a4e8b",
+  "three_model_metadata_matches": true,
+  "new_version": "experiment1_20261116_v2"
+}

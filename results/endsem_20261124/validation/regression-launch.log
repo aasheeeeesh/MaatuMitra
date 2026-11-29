@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/Users/vipulkhokhar/Documents/Codex/2026-11-14/maatumitra-your-kannada-speech-friend-for/work/MaatuMitra/../runtime/run_endsem_regression.py", line 9, in <module>
+    state=prepare_test_database(load_settings(),name,folder/'audio')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vipulkhokhar/Documents/Codex/2026-11-14/maatumitra-your-kannada-speech-friend-for/work/MaatuMitra/m5_backend/scripts/dbtool.py", line 153, in prepare_test_database
+    bootstrap_roles(s)
+  File "/Users/vipulkhokhar/Documents/Codex/2026-11-14/maatumitra-your-kannada-speech-friend-for/work/MaatuMitra/m5_backend/scripts/dbtool.py", line 45, in bootstrap_roles
+    with psycopg.connect(s.conninfo("bootstrap", "postgres"), autocommit=True) as c:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vipulkhokhar/Documents/Codex/2026-11-14/maatumitra-your-kannada-speech-friend-for/work/MaatuMitra/.venv/lib/python3.11/site-packages/psycopg/connection.py", line 126, in connect
+    raise last_ex.with_traceback(None)
+psycopg.OperationalError: connection is bad: connection to server at "127.0.0.1", port 54329 failed: Operation not permitted
+	Is the server running on that host and accepting TCP/IP connections?

@@ -1,0 +1,33 @@
+{
+  "provenance": {
+    "source_revision": "d1be6fde11ac6e0407606b4e42fe72d34add8037",
+    "source_sha256": "645445da884df6dbd52b30f82d7be7c01d1767c938714e477e786b88d529e9f4",
+    "checkpoint_revision": "5359861c739e955e79d9a303bcbc70fb988958b1",
+    "checkpoint": {
+      "rfilename": "ggml-large-v3-q5_0.bin",
+      "blobId": "14150f8463725bde9626c0656683ad5735e01ac2",
+      "size": 1081140203,
+      "lfs": {
+        "sha256": "d75795ecff3f83b5faa89d1900604ad8c780abd5739fae406de19f23ecd98ad1",
+        "size": 1081140203,
+        "pointerSize": 135
+      }
+    },
+    "cmake_version": "4.4.5",
+    "cmake_sha256": "e07a5716b4233dc9c69d6ca6993f4405eefc7687e718d9f6eebbb6cc1be304ef"
+  },
+  "binary_sha256": "9a32636c6f0973be85eb402a6aebdbba4294e71831ff25c4b1eed4921e5abce6",
+  "build_cache_sha256": "dda68005c2da031abedd37078a1266bc160005c51eb9850747ceceda0123735e",
+  "runner_sha256": "84334076fa3417e62eff5d96c3f54325c93dab2983c464156663a78d75fa72df",
+  "scorer_sha256": "9ce90a0572fc7238ea4fc480d20be7f1c92805458ee3ca101e0bfc4ebe7320e5",
+  "language": "kn",
+  "threads": 2,
+  "beam_size": 3,
+  "vocabulary_bias": false,
+  "batch_size": 1,
+  "temperature": 0,
+  "fallback": false,
+  "text_context": 0,
+  "non_speech_guard": true,
+  "timing_includes_model_loading": true
+}

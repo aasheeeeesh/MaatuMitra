@@ -1,5 +1,6 @@
 """Real live UI + backend permission views. Only synthetic seeded data is used."""
 
+import os
 import uuid
 from pathlib import Path
 
@@ -12,18 +13,19 @@ from m5_backend.app.config import load_settings
 from m5_backend.app.directory import load_directory
 
 ROOT = Path(__file__).resolve().parents[2]
+BASE = os.environ.get("M6_TEST_API_URL", "http://127.0.0.1:8000")
 
 
 @pytest.fixture
 def live_ui(monkeypatch):
     try:
-        ready = httpx.get("http://127.0.0.1:8000/auth/token", timeout=2).status_code == 405
+        ready = httpx.get(BASE + "/auth/token", timeout=2).status_code == 405
     except httpx.HTTPError:
         ready = False
     if not ready:
         pytest.skip("live API unavailable")
     monkeypatch.setenv("MODE", "live")
-    monkeypatch.setenv("API_URL", "http://127.0.0.1:8000")
+    monkeypatch.setenv("API_URL", BASE)
 
     def login(key):
         app = AppTest.from_file(str(ROOT / "m6_ui/app.py"), default_timeout=90).run()
