@@ -58,7 +58,8 @@ def test_mixed_language_hindi():
 
 @pytest.mark.parametrize(
     ("lang", "text", "answer"),
-    [("kn", "ಹೌದು ಸರಿ", "yes"), ("kn", "ಇಲ್ಲ ತಪ್ಪು", "no"), ("kn", "ಗೊತ್ತಿಲ್ಲ", "unclear"),
+    [("kn", "ಹೌದು ಸರಿ", "yes"), ("kn", "ಇಲ್ಲ ತಪ್ಪು", "no"), ("kn", "ಹ", "unclear"), ("kn", "ಹವು", "yes"), ("kn", "ಹೌದು ಹವು", "yes"), ("kn", "ಹಾ", "yes"),
+     ("kn", "ಶುರು ಮಾಡಿ", "yes"), ("kn", "ಇಲ್ಲದಾ", "no"), ("kn", "ಇಲ್ಲ ಇಲ್ಲ", "no"), ("kn", "ಹಾಗಿಲ್ಲ", "unclear"),
      ("hi", "हाँ", "yes"), ("ta", "இல்லை", "no")],
 )  # fmt: skip
 def test_yes_no(lang, text, answer):
@@ -112,7 +113,8 @@ def client(tmp_path_factory):
 
 
 def test_main_screen_and_status_without_keys(client):
-    assert "MaatuMitra Voice" in client.get("/").text
+    assert "Start recording a visit" in client.get("/").text  # homepage
+    assert 'id="mic"' in client.get("/app").text  # the voice app
     st = client.get("/api/status").json()
     assert st["speech"]["status"] == "error" and len(st["languages"]) == 3
 

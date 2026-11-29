@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MaatuMitra Voice</title>
+  <link rel="stylesheet" href="/static/style.css?v=5">
+  <style>
+    .hero { background: var(--teal); color: #fff; padding: 48px 16px 40px; }
+    .hero-inner, .section { max-width: 960px; margin: 0 auto; }
+    .hero h1 { font-size: 2.4rem; margin: 0 0 8px; }
+    .hero .tag { font-size: 1.25rem; margin: 0 0 6px; opacity: .95; }
+    .hero .kn { font-size: 1.1rem; margin: 0 0 24px; opacity: .9; }
+    .cta { display: inline-block; background: #fff; color: var(--teal); font-weight: 700; font-size: 1.15rem;
+      padding: 14px 26px; border-radius: 12px; text-decoration: none; margin-right: 12px; }
+    .cta.ghost { background: transparent; color: #fff; border: 2px solid #fff; }
+    .live { margin-top: 18px; font-size: .95rem; }
+    .section { padding: 28px 16px 8px; }
+    .section h2 { margin: 0 0 14px; font-size: 1.5rem; }
+    .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+    .box { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+    .box h3 { margin: 0 0 6px; font-size: 1.05rem; color: var(--teal); }
+    .box p { margin: 0; color: var(--ink); font-size: .98rem; }
+    .num { display: inline-block; width: 30px; height: 30px; border-radius: 50%; background: var(--teal); color: #fff;
+      text-align: center; line-height: 30px; font-weight: 700; margin-bottom: 8px; }
+    .say-list { margin: 0; padding-left: 20px; }
+    .say-list li { margin: 4px 0; }
+    .kbd { background: var(--teal-soft); border-radius: 6px; padding: 1px 6px; }
+    .patients { columns: 2 220px; margin: 0; padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <div class="hero-inner">
+      <h1>🗣️ MaatuMitra Voice</h1>
+      <p class="tag">Speak the visit. Get a checked health record.</p>
+      <p class="kn">ಭೇಟಿಯನ್ನು ಮಾತನಾಡಿ — ವೈದ್ಯರು ಪರಿಶೀಲಿಸಿದ ದಾಖಲೆ ಪಡೆಯಿರಿ</p>
+      <a class="cta" href="/app">▶ Start recording a visit</a>
+      <a class="cta ghost" href="/app#doctor">Doctor review</a>
+      <div class="live" id="live">Checking the speech engine…</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Who it is for</h2>
+    <div class="grid">
+      <div class="box"><h3>ASHA workers and nurses</h3><p>Record a home visit by talking normally, in Kannada mixed with English drug names. No typing.</p></div>
+      <div class="box"><h3>Doctors</h3><p>Review a ready draft, listen to the exact words behind each item, and approve before anything is saved.</p></div>
+      <div class="box"><h3>Families</h3><p>Records based on what was actually said, for example whether an antibiotic course was finished.</p></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>How it works</h2>
+    <div class="grid">
+      <div class="box"><span class="num">1</span><h3>Say the patient</h3><p>“ರೋಗಿಯ ಹೆಸರು ರಮೇಶ್” → “Ramesh, 45, Malur. Start the visit?”</p></div>
+      <div class="box"><span class="num">2</span><h3>Record the visit</h3><p>Tap the mic, talk, tap again. The app shows one card per medicine or symptom.</p></div>
+      <div class="box"><span class="num">3</span><h3>Confirm by voice</h3><p>Every drug, dose, number or “not” is read back: answer “ಹೌದು ಹೌದು” or “ಇಲ್ಲ ಇಲ್ಲ”.</p></div>
+      <div class="box"><span class="num">4</span><h3>Doctor approves</h3><p>Nothing is saved until a doctor has checked every item. Every change is logged.</p></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Safety built in</h2>
+    <div class="grid">
+      <div class="box"><h3>Unsure drug names</h3><p>Shown only as “Possible drug: …? (unconfirmed)”, never written into the record.</p></div>
+      <div class="box"><h3>Unusual doses</h3><p>A dose outside the usual range is flagged and read back for checking.</p></div>
+      <div class="box"><h3>Noise and silence</h3><p>Silence never fills a record; noisy recordings and unclear words are marked “Needs check”.</p></div>
+      <div class="box"><h3>Private by design</h3><p>Kannada speech is recognized on this computer. No cloud, no API keys.</p></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Try it in 2 minutes</h2>
+    <div class="grid">
+      <div class="box">
+        <h3>What to say (Kannada)</h3>
+        <ul class="say-list">
+          <li>Patient: <span class="kbd">ರೋಗಿಯ ಹೆಸರು ರಮೇಶ್</span></li>
+          <li>Yes: <span class="kbd">ಹೌದು ಹೌದು</span> or <span class="kbd">ಶುರು ಮಾಡಿ</span></li>
+          <li>No: <span class="kbd">ಇಲ್ಲ ಇಲ್ಲ</span></li>
+          <li>Visit: <span class="kbd">ಜ್ವರ ಮೂರು ದಿನದಿಂದ ಇದೆ. ಸೆಫಾಜೋಲಿನ್ ಸಾವಿರ ಮಿಲಿಗ್ರಾಂ ಇಂಜೆಕ್ಷನ್ ಐದು ದಿನ</span></li>
+        </ul>
+        <p style="margin-top:8px">No microphone? Every step has sample recordings you can play instead.</p>
+      </div>
+      <div class="box">
+        <h3>Demo patients (synthetic)</h3>
+        <ul class="patients" id="patients"></ul>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    Prototype with synthetic demo patients only; not for clinical use. Kannada speech: IndicConformer
+    (open model, runs offline). Hindi and Tamil use the browser's speech service.
+  </footer>
+  <script>
+    fetch("/api/status").then((r) => r.json()).then((s) => {
+      const sp = s.speech, el = document.getElementById("live");
+      el.textContent = sp.status === "ready" ? "✓ Speech engine ready (Kannada, offline)"
+        : sp.status === "loading" ? "⏳ Preparing speech engine: " + sp.detail + " (first start only)"
+        : "Speech engine unavailable: " + sp.detail;
+    }).catch(() => {});
+    fetch("/api/patients").then((r) => r.json()).then((ps) => {
+      document.getElementById("patients").innerHTML = ps.map((p) =>
+        `<li>${p.names.kn} – ${p.names.en}, ${p.age}, ${p.village}</li>`).join("");
+    }).catch(() => {});
+  </script>
+</body>
+</html>

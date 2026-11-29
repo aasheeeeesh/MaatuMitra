@@ -220,10 +220,17 @@ def approve(vid: str, body: ApproveIn, x_demo_role: str | None = Header(None)):
     return v
 
 
+NO_CACHE = {"Cache-Control": "no-cache"}  # always load the current page after an update
+
+
 @app.get("/")
-def index():
-    # no-cache: a browser that saw an older version still loads the current page and script
-    return FileResponse(HERE / "static" / "index.html", headers={"Cache-Control": "no-cache"})
+def home():
+    return FileResponse(HERE / "static" / "home.html", headers=NO_CACHE)
+
+
+@app.get("/app")
+def voice_app():
+    return FileResponse(HERE / "static" / "index.html", headers=NO_CACHE)
 
 
 app.mount("/static", StaticFiles(directory=HERE / "static"), name="static")

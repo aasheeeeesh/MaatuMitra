@@ -5,13 +5,13 @@
 const $ = (id) => document.getElementById(id);
 const EN = {
   which_patient: "Hello. Say the patient's name.",
-  confirm_patient: "{name}, age {age}, {village}. Start the visit?",
+  confirm_patient: "{name}, age {age}, {village}. Start the visit? Say \"haudu haudu\" (yes) or \"illa illa\" (no).",
   patient_not_found: "I could not find that patient. Please say the name again.",
   recording: "Recording. Speak normally. Tap the mic again when you finish.",
   didnt_hear: "I didn't hear anyone speaking. Please try again.",
   noisy: "It's noisy here. Move closer or go somewhere quieter.",
-  confirm_item: "{item}. Correct? Say yes or no.",
-  yes_or_no: "Please say only yes or no.",
+  confirm_item: "{item}. Correct? Say \"haudu haudu\" (yes) or \"illa illa\" (no).",
+  yes_or_no: "Say \"haudu haudu\" (yes) or \"illa illa\" (no), or tap the buttons below.",
   say_again: "Please say that item again.",
   keypad: "Please type it instead.",
   nothing_found: "I found no medicine or symptom. Please record again.",
@@ -198,9 +198,17 @@ async function onPatient(res) {
 }
 async function onPatientAnswer(res) {
   const a = await answer(res.text);
+  if (a === "unclear") return unclearAnswer(res.text);
+  decidePatient(a);
+}
+function decidePatient(a) {
+  banner("");
   if (a === "yes") { S.step = "record"; setSamples(); say("recording"); }
   else if (a === "no") { S.patient = null; S.step = "patient"; setSamples(); say("which_patient"); }
-  else say("yes_or_no");
+}
+function unclearAnswer(text) {
+  banner(`I heard “${text}”, which is not a clear yes or no. Say “ಹೌದು ಹೌದು” (yes) or “ಇಲ್ಲ ಇಲ್ಲ” (no), or tap ✓ Yes / ✗ No.`);
+  say("yes_or_no");
 }
 async function onVisit(res) {
   const out = await api("/api/extract", { method: "POST", json: { text: res.text, lang: S.lang, words: res.words } });
@@ -223,15 +231,20 @@ function nextItem(delay = 0) {
 const field = (id) => S.fields.find((f) => f.id === id);
 async function answer(text) { return (await api("/api/yesno", { method: "POST", json: { text, lang: S.lang } })).answer; }
 
-async function onItemAnswer(res) { await decide(await answer(res.text)); }
+async function onItemAnswer(res) {
+  const a = await answer(res.text);
+  if (a === "unclear") return unclearAnswer(res.text);
+  await decide(a);
+}
 async function decide(a) {
+  banner("");
   const f = field(S.queue[S.current]);
   if (a === "yes") { f.check = f.check === "needs_check" ? "needs_check" : "worker_ok"; f.worker_confirmed = true; S.current++; nextItem(); }
   else if (a === "no") {
     S.tries[f.id] = (S.tries[f.id] || 0) + 1;
     if (S.tries[f.id] >= 2) return openKeypad(f);
     S.step = "repeat"; setSamples(); say("say_again");
-  } else say("yes_or_no");
+  }
 }
 async function onItemRepeat(res) {
   const f = field(S.queue[S.current]);
@@ -344,8 +357,8 @@ function setSamples() {
   }
   render();
 }
-$("tap-yes").onclick = () => (S.step === "confirm_patient" ? onPatientAnswer({ text: S.pack.yes[0] }) : decide("yes"));
-$("tap-no").onclick = () => (S.step === "confirm_patient" ? onPatientAnswer({ text: S.pack.no[0] }) : decide("no"));
+$("tap-yes").onclick = () => (S.step === "confirm_patient" ? decidePatient("yes") : decide("yes"));
+$("tap-no").onclick = () => (S.step === "confirm_patient" ? decidePatient("no") : decide("no"));
 $("mic").onclick = micPressed;
 
 // ------------------------------------------------------------------ doctor view
@@ -417,5 +430,6 @@ async function pollStatus() {
   $("lang").onchange = async (e) => { await setLang(e.target.value); pollStatus(); };
   S.patients = await api("/api/patients");
   await setLang("kn"); pollStatus();
+  if (location.hash === "#doctor") setRole("doctor");
   if ("speechSynthesis" in window) speechSynthesis.onvoiceschanged = () => {};
 })();

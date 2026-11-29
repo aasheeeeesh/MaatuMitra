@@ -284,10 +284,19 @@ def item_sentence(field: dict, lang: str) -> str:
 
 
 def yes_no(text: str, lang: str) -> str:
-    """'yes', 'no' or 'unclear' for a short spoken answer."""
+    """'yes', 'no' or 'unclear' for a short spoken answer. Short answers are often clipped by
+    the recognizer ("ಹೌದು" heard as "ಹವು", "ಹಾಂ" as "ಹಾ"), so a word also counts when it starts
+    like a yes/no word from the language pack. Both or neither -> 'unclear' (ask again)."""
     p = pack(lang)
-    words = set(norm(text).split())
-    yes, no = bool(words & set(map(norm, p["yes"]))), bool(words & set(map(norm, p["no"])))
+    words = norm(text).split()
+    yes_words, no_words = set(map(norm, p["yes"])), set(map(norm, p["no"]))
+    yes_pre, no_pre = tuple(p.get("yes_prefixes", [])), tuple(p.get("no_prefixes", []))
+    no_in = p.get("no_contains", [])
+    yes = any(w in yes_words or (yes_pre and w.startswith(yes_pre)) for w in words)
+    no = any(
+        w in no_words or (no_pre and w.startswith(no_pre)) or any(c in w for c in no_in)
+        for w in words
+    )
     return "yes" if yes and not no else "no" if no and not yes else "unclear"
 
 

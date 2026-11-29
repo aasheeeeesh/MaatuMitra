@@ -15,7 +15,9 @@ Theme: **Healthcare access**. Prototype with synthetic demo patients only; not f
 docker compose up --build
 ```
 
-Open **http://localhost:3000**. The main screen appears immediately. On the first start the
+Open **http://localhost:3000** for the homepage (what it does, what to say, demo patients),
+then press **Start recording a visit** (the voice app is at http://localhost:3000/app). The main
+screen appears immediately. On the first start the
 app downloads the open Kannada speech model (about 660 MB, MIT licence, checksum-verified)
 into a Docker volume; the yellow bar shows progress. Later starts reuse it. No API key,
 account or `.env` file is needed (`.env.example` lists the optional settings).
@@ -30,7 +32,10 @@ Without Docker: `pip install -r server/requirements.txt`, then from `server/`:
    ಪದ್ಮಾ Padma, ಲಕ್ಷ್ಮಿ Lakshmi). The app says (and shows)
    "ನಮಸ್ಕಾರ. ರೋಗಿಯ ಹೆಸರು ಹೇಳಿ" – *Hello. Say the patient's name.*
 2. Tap the mic and say the name (or press the sample **"ರೋಗಿಯ ಹೆಸರು ಲಕ್ಷ್ಮಿ"**). The app
-   replies "Lakshmi, age 34, Hosahalli. Start the visit?" – answer **ಹೌದು ಸರಿ** (yes).
+   replies "Lakshmi, age 34, Hosahalli. Start the visit?" – answer **ಹೌದು ಹೌದು** (yes) or
+   **ಇಲ್ಲ ಇಲ್ಲ** (no), or tap ✓ Yes / ✗ No. Repeating the word helps: a single short "ಹೌದು" is
+   often clipped by the recognizer, so the app also accepts clipped forms such as "ಹವು" and shows
+   what it heard when an answer is unclear.
 3. Tap the mic and talk through the visit, then tap again to stop (or play
    **"Visit: cefazolin"**). The app shows what it heard and one card per medicine or symptom:
    *cefazolin – 1000 mg – 5 days – antibiotic*, with the exact words it came from.
@@ -60,7 +65,7 @@ to the browser maker's servers; the page says so. Kannada runs fully offline in 
 | Dose outside the usual range (misheard or mistaken number) | Spoken warning and **Needs check**, e.g. "much higher than the usual 1000 mg strength"; checked against each drug's usual adult dose and daily maximum |
 | Mixed languages | English words inside Kannada/Hindi/Tamil are expected; doses are written as digits ("1000 mg") |
 | Spelling or accent variants | Language packs list variants (e.g. ಇಲ್ಲ / ಇಲ್ಲಾ); dialect words are never "corrected" |
-| Yes/no not clear | "Please say only yes or no"; big ✓ / ✗ buttons as a fallback |
+| Yes/no not clear | Shows what it heard ("I heard “ಹ”…"), asks again, big ✓ / ✗ buttons as a fallback |
 | Speech model still downloading or unavailable | Clear status bar; samples wait; Hindi/Tamil still work |
 
 ## How it works
@@ -78,7 +83,8 @@ SQLite (visits, audio) ◄── /api/visits … /approve (doctor only, every it
 - `server/extract.py` – language-pack rules: written form, drugs, symptoms, doses, days,
   negation, conflicts, dose safety check, suggestions, yes/no, patient matching, and the
   time span of the words behind each card.
-- `server/main.py` – API; `server/store.py` – SQLite; `server/static/` – the voice UI.
+- `server/main.py` – API; `server/store.py` – SQLite; `server/static/` – homepage (`home.html`)
+  and the voice UI (`index.html`, `app.js`).
 - `server/packs/{kn,hi,ta}.json` – language packs (Kannada built from the research project's
   34-drug lexicon and negation table; Hindi and Tamil are small, unverified starter packs).
 
@@ -92,7 +98,7 @@ conversations no recognizer had seen, this configuration had a punctuation-free 
 pip install pytest httpx && cd server && pytest -q
 ```
 
-33 tests: extraction rules, negation, suggestions never entering the record, conflicts, dose
+40 tests: extraction rules, negation, suggestions never entering the record, conflicts, dose
 safety check, word timings behind each card, yes/no, patient matching, silence/noise detection,
 API roles and the doctor approval gate.
 
