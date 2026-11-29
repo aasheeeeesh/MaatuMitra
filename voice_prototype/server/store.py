@@ -20,6 +20,20 @@ PATIENTS = [  # synthetic demo people only
      "names": {"en": "Suresh", "kn": "ಸುರೇಶ್", "hi": "सुरेश", "ta": "சுரேஷ்"}},
     {"id": "p5", "age": 27, "village": "Chikkahalli",
      "names": {"en": "Meena", "kn": "ಮೀನಾ", "hi": "मीना", "ta": "மீனா"}},
+    {"id": "p6", "age": 45, "village": "Malur",
+     "names": {"en": "Ramesh", "kn": "ರಮೇಶ್", "hi": "रमेश", "ta": "ரமேஷ்"}},
+    {"id": "p7", "age": 8, "village": "Kolar",
+     "names": {"en": "Ganesh", "kn": "ಗಣೇಶ್", "hi": "गणेश", "ta": "கணேஷ்"}},
+    {"id": "p8", "age": 60, "village": "Hubballi",
+     "names": {"en": "Basavaraj", "kn": "ಬಸವರಾಜ್", "hi": "बसवराज", "ta": "பசவராஜ்"}},
+    {"id": "p9", "age": 38, "village": "Tumakuru",
+     "names": {"en": "Prakash", "kn": "ಪ್ರಕಾಶ್", "hi": "प्रकाश", "ta": "பிரகாஷ்"}},
+    {"id": "p10", "age": 55, "village": "Mandya",
+     "names": {"en": "Nagaraj", "kn": "ನಾಗರಾಜ್", "hi": "नागराज", "ta": "நாகராஜ்"}},
+    {"id": "p11", "age": 29, "village": "Chikkaballapur",
+     "names": {"en": "Venkatesh", "kn": "ವೆಂಕಟೇಶ್", "hi": "वेंकटेश", "ta": "வெங்கடேஷ்"}},
+    {"id": "p12", "age": 47, "village": "Hassan",
+     "names": {"en": "Padma", "kn": "ಪದ್ಮಾ", "hi": "पद्मा", "ta": "பத்மா"}},
 ]  # fmt: skip
 
 

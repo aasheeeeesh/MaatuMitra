@@ -25,7 +25,9 @@ Without Docker: `pip install -r server/requirements.txt`, then from `server/`:
 
 ## Try the voice flow
 
-1. **Health worker** role, language **ಕನ್ನಡ Kannada**. The app says (and shows)
+1. **Health worker** role, language **ಕನ್ನಡ Kannada**. The screen lists the 12 synthetic demo
+   patients (for example ರಮೇಶ್ Ramesh, ಗಣೇಶ್ Ganesh, ಬಸವರಾಜ್ Basavaraj, ಪ್ರಕಾಶ್ Prakash,
+   ಪದ್ಮಾ Padma, ಲಕ್ಷ್ಮಿ Lakshmi). The app says (and shows)
    "ನಮಸ್ಕಾರ. ರೋಗಿಯ ಹೆಸರು ಹೇಳಿ" – *Hello. Say the patient's name.*
 2. Tap the mic and say the name (or press the sample **"ರೋಗಿಯ ಹೆಸರು ಲಕ್ಷ್ಮಿ"**). The app
    replies "Lakshmi, age 34, Hosahalli. Start the visit?" – answer **ಹೌದು ಸರಿ** (yes).
@@ -90,7 +92,7 @@ conversations no recognizer had seen, this configuration had a punctuation-free 
 pip install pytest httpx && cd server && pytest -q
 ```
 
-25 tests: extraction rules, negation, suggestions never entering the record, conflicts, dose
+33 tests: extraction rules, negation, suggestions never entering the record, conflicts, dose
 safety check, word timings behind each card, yes/no, patient matching, silence/noise detection,
 API roles and the doctor approval gate.
 

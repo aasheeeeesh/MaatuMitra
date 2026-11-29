@@ -198,3 +198,23 @@ def test_joined_words_keep_the_whole_span():
     raw = [speech.Word("ಮಾತ್ರ", 0.9, 1.0, 1.4), speech.Word("ೆ", 0.7, 1.4, 1.6)]
     (w,) = speech.clean_words(raw)
     assert (w.text, w.start, w.end, w.confidence) == ("ಮಾತ್ರೆ", 1.0, 1.6, 0.7)
+
+
+@pytest.mark.parametrize(
+    ("heard", "name"),
+    [
+        ("ರೋಗಿಯ ಹೆಸರು ರಮೇಶ್", "Ramesh"),
+        ("ರೋಗಿಯ ಹೆಸರು ಗಣೇಶ್", "Ganesh"),
+        ("ರೋಗಿಯ ಹೆಸರು ಬಸವರಾಜ್", "Basavaraj"),
+        ("ರೋಗಿಯ ಹೆಸರೂ ಪ್ರಕಾಶ್", "Prakash"),
+        ("ರೋಗಿಯ ಹೆಸರು ನಾಗಲಾಜ್", "Nagaraj"),  # as the recognizer sometimes hears it
+        ("ರೋಗಿಯ ಹೆಸರೂ ವೆಂಕಟೇಶ್", "Venkatesh"),
+        ("ಲೋಗಿಯ ಹೆಸರು ಪದ್ಮ", "Padma"),
+        ("ಸುರೇಶ್", "Suresh"),
+    ],
+)
+def test_demo_patients_are_found_by_name(heard, name):
+    from store import PATIENTS
+
+    assert len(PATIENTS) == 12
+    assert ex.match_patient(heard, PATIENTS, "kn")["names"]["en"] == name

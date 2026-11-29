@@ -30,6 +30,7 @@ const SAMPLES = {
   ],
 };
 const S = {
+  patients: [],
   role: "worker", lang: "kn", pack: null, status: null, step: "patient",
   patient: null, transcript: "", fields: [], suggestions: [], noisy: false, engine: "",
   queue: [], current: -1, tries: {}, audio: null, keypadField: null,
@@ -323,7 +324,17 @@ function reset() {
   $("heard-box").classList.add("hidden"); $("keypad").classList.add("hidden"); $("send").disabled = true;
   banner(""); render(); setSamples(); say("which_patient");
 }
+function showPatientList() {
+  const el = $("patient-list"), show = S.step === "patient" && S.patients.length;
+  el.classList.toggle("hidden", !show);
+  if (show) el.textContent = "Demo patients – say: " + S.patients.map((p) => `${p.names[S.lang] || p.names.en} (${p.names.en})`).join(", ");
+}
+function patientName(id) {
+  const p = S.patients.find((x) => x.id === id);
+  return p ? `${p.names.en}, ${p.age}, ${p.village}` : id;
+}
 function setSamples() {
+  showPatientList();
   const key = S.step === "patient" ? "patient" : ["confirm", "confirm_patient"].includes(S.step) ? "yesno" : ["record", "repeat"].includes(S.step) ? "record" : null;
   const list = S.lang === "kn" && key ? SAMPLES[key] : [];
   $("samples").innerHTML = list.length ? '<span class="note">Or play a sample recording:</span>' : "";
@@ -342,7 +353,7 @@ async function loadQueue() {
   $("queue").innerHTML = visits.length ? "" : '<p class="note">No visits yet. Record one as the health worker first.</p>';
   for (const v of visits) {
     const d = document.createElement("div"); d.className = "card queue-item";
-    d.innerHTML = `<div><b>${esc(v.patient_id)}</b> · ${new Date(v.created * 1000).toLocaleString()} · ${v.fields.length} items ${v.noisy ? '<span class="chip check">noisy audio</span>' : ""}</div>
+    d.innerHTML = `<div><b>${esc(patientName(v.patient_id))}</b> · ${new Date(v.created * 1000).toLocaleString()} · ${v.fields.length} items ${v.noisy ? '<span class="chip check">noisy audio</span>' : ""}</div>
       <div>${v.status === "approved" ? `<span class="chip ok">Saved by ${esc(v.approved_by)}</span>` : '<button class="primary">Review</button>'}</div>`;
     const btn = d.querySelector("button"); if (btn) btn.onclick = () => review(v.id);
     $("queue").appendChild(d);
@@ -403,6 +414,7 @@ async function pollStatus() {
   const st = await api("/api/status");
   $("lang").innerHTML = st.languages.map((l) => `<option value="${l.lang}">${esc(l.name)}${l.speech === "browser" ? " (browser speech)" : ""}</option>`).join("");
   $("lang").onchange = async (e) => { await setLang(e.target.value); pollStatus(); };
+  S.patients = await api("/api/patients");
   await setLang("kn"); pollStatus();
   if ("speechSynthesis" in window) speechSynthesis.onvoiceschanged = () => {};
 })();

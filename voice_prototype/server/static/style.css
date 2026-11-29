@@ -69,3 +69,4 @@ main { max-width: 760px; margin: 0 auto; padding: 16px; }
 #keypad-fields input, #keypad-fields select, #review input, #review select { font-size: 1rem; padding: 6px; }
 footer { max-width: 760px; margin: 24px auto; padding: 0 16px; font-size: .85rem; color: var(--muted); }
 audio { width: 100%; margin: 8px 0; }
+.patient-list { max-width: 620px; margin: 10px auto 0; font-size: .95rem; }
