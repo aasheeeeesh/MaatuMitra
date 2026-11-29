@@ -49,6 +49,9 @@ Without Docker: `pip install -r server/requirements.txt`, then from `server/`:
 6. Switch to **Doctor**: play the recording or just the words behind any card, edit any card,
    mark each item checked;
    **Approve and save** stays locked until every item is checked. Every change is logged.
+   On first start the doctor screen already holds 5 **demo records** (4 drafts, 1 approved),
+   made from the bundled sample recordings and the recognizer's real output on them, so you can
+   see a review before recording anything. Turn this off with `MAATUMITRA_DEMO_VISITS=off`.
 
 Hindi and Tamil work through the browser's own speech recognition (Chrome), which sends audio
 to the browser maker's servers; the page says so. Kannada runs fully offline in the container.

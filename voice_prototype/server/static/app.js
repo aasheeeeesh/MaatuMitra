@@ -7,7 +7,9 @@ const EN = {
   which_patient: "Hello. Say the patient's name.",
   confirm_patient: "{name}, age {age}, {village}. Start the visit? Say \"haudu haudu\" (yes) or \"illa illa\" (no).",
   patient_not_found: "I could not find that patient. Please say the name again.",
+  start_visit: "Tap the mic 🎤 and tell me about the visit. Tap it again when you finish.",
   recording: "Recording. Speak normally. Tap the mic again when you finish.",
+  mic_silent: "No sound came from the microphone. Check that the microphone is on.",
   didnt_hear: "I didn't hear anyone speaking. Please try again.",
   noisy: "It's noisy here. Move closer or go somewhere quieter.",
   confirm_item: "{item}. Correct? Say \"haudu haudu\" (yes) or \"illa illa\" (no).",
@@ -48,14 +50,15 @@ async function api(path, opts = {}) {
   return data;
 }
 
-function say(key, vars, en = vars) {
+function say(key, vars, en = vars, quiet = false) {
   const local = fmt(S.pack.prompts[key], vars);
   const english = fmt(EN[key], en);
   $("prompt").textContent = local;
   $("prompt-en").textContent = S.lang === "en" ? "" : english;
   $("replay").onclick = () => speak(local, english);
-  speak(local, english);
+  if (!quiet) speak(local, english);
 }
+const show = (key) => say(key, null, null, true); // text only: never talk while the mic is open
 function speak(local, english) {
   if (!("speechSynthesis" in window)) return;
   speechSynthesis.cancel();
@@ -79,13 +82,15 @@ class Recorder {
   async start(onLevel) {
     this.stream = await navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1, echoCancellation: true, noiseSuppression: false } });
     this.ctx = new AudioContext();
+    if (this.ctx.state === "suspended") await this.ctx.resume();
+    this.peak = 0;
     const src = this.ctx.createMediaStreamSource(this.stream);
     this.node = this.ctx.createScriptProcessor(4096, 1, 1);
     this.chunks = [];
     this.node.onaudioprocess = (e) => {
       const d = e.inputBuffer.getChannelData(0);
       this.chunks.push(new Float32Array(d));
-      let s = 0; for (const x of d) s += x * x;
+      let s = 0; for (const x of d) { s += x * x; const a = Math.abs(x); if (a > this.peak) this.peak = a; }
       onLevel(Math.min(1, Math.sqrt(s / d.length) * 6));
     };
     src.connect(this.node); this.node.connect(this.ctx.destination);
@@ -93,6 +98,7 @@ class Recorder {
   async stop() {
     this.node.disconnect(); this.stream.getTracks().forEach((t) => t.stop());
     const rate = this.ctx.sampleRate; await this.ctx.close();
+    this.silent = this.peak < 0.003; // the microphone sent (almost) nothing: muted or wrong device
     const n = this.chunks.reduce((a, c) => a + c.length, 0), all = new Float32Array(n);
     let o = 0; for (const c of this.chunks) { all.set(c, o); o += c.length; }
     return wav16k(all, rate);
@@ -130,6 +136,7 @@ let rec = null, timerId = null;
 async function micPressed() {
   if (S.lang !== "kn") return listenBrowser();
   if (rec) return finishRecording();
+  if ("speechSynthesis" in window) speechSynthesis.cancel(); // stop talking before listening
   if (S.status.speech.status !== "ready") { banner("The local Kannada speech model is not ready yet (" + S.status.speech.detail + "). Please wait a moment.", true); return; }
   rec = new Recorder();
   try { await rec.start((l) => ($("level").style.width = l * 100 + "%")); }
@@ -141,13 +148,17 @@ async function micPressed() {
     $("timer").textContent = "Recording " + s + " s – tap again to stop";
     if (s >= (S.step === "record" ? 180 : 8)) finishRecording();
   }, 250);
-  if (S.step === "record") say("recording");
+  if (S.step === "record") show("recording");
 }
 async function finishRecording() {
   clearInterval(timerId); $("mic").classList.remove("recording"); $("level").style.width = "0";
   const r = rec; rec = null;
   const blob = await r.stop();
   $("timer").textContent = "Listening done";
+  if (r.silent) {
+    banner("No sound came from the microphone. Check it is not muted, and that Chrome uses the right microphone (click the 🎤 or 🔒 icon in the address bar). You can also play a sample below.", true);
+    say("mic_silent"); $("timer").textContent = "Tap the mic and speak"; return;
+  }
   await handleAudio(blob);
 }
 async function useSample(file) {
@@ -165,8 +176,9 @@ async function handleAudio(blob) {
   finally { $("mic").disabled = false; $("timer").textContent = "Tap the mic and speak"; }
 }
 async function listenBrowser() {
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
   $("mic").classList.add("recording"); $("timer").textContent = "Listening (browser speech)…";
-  if (S.step === "record") say("recording");
+  if (S.step === "record") show("recording");
   try { await heard(await browserListen()); }
   catch (e) { banner(e.message, true); }
   finally { $("mic").classList.remove("recording"); $("timer").textContent = "Tap the mic and speak"; }
@@ -203,7 +215,7 @@ async function onPatientAnswer(res) {
 }
 function decidePatient(a) {
   banner("");
-  if (a === "yes") { S.step = "record"; setSamples(); say("recording"); }
+  if (a === "yes") { S.step = "record"; setSamples(); say("start_visit"); }
   else if (a === "no") { S.patient = null; S.step = "patient"; setSamples(); say("which_patient"); }
 }
 function unclearAnswer(text) {
@@ -367,8 +379,8 @@ async function loadQueue() {
   $("queue").innerHTML = visits.length ? "" : '<p class="note">No visits yet. Record one as the health worker first.</p>';
   for (const v of visits) {
     const d = document.createElement("div"); d.className = "card queue-item";
-    d.innerHTML = `<div><b>${esc(patientName(v.patient_id))}</b> · ${new Date(v.created * 1000).toLocaleString()} · ${v.fields.length} items ${v.noisy ? '<span class="chip check">noisy audio</span>' : ""}</div>
-      <div>${v.status === "approved" ? `<span class="chip ok">Saved by ${esc(v.approved_by)}</span>` : '<button class="primary">Review</button>'}</div>`;
+    d.innerHTML = `<div><b>${esc(patientName(v.patient_id))}</b> · ${new Date(v.created * 1000).toLocaleString()} · ${v.fields.length} items ${v.noisy ? '<span class="chip check">noisy audio</span>' : ""}${v.fields.some((f) => f.dose_warning) ? '<span class="chip no">⚠ dose</span>' : ""}${v.demo ? '<span class="chip check">demo record</span>' : ""}</div>
+      <div>${v.status === "approved" ? `<span class="chip ok">Saved by ${esc(v.approved_by)}</span> <button class="secondary">View</button>` : '<button class="primary">Review</button>'}</div>`;
     const btn = d.querySelector("button"); if (btn) btn.onclick = () => review(v.id);
     $("queue").appendChild(d);
   }
@@ -376,6 +388,14 @@ async function loadQueue() {
 async function review(id) {
   const v = await api("/api/visits/" + id);
   const box = $("review"); box.classList.remove("hidden");
+  if (v.status === "approved") {
+    const src = v.has_audio ? `/api/visits/${id}/audio?role=doctor` : null;
+    box.innerHTML = `<h3>Approved record</h3><p><span class="chip ok">Saved by ${esc(v.approved_by)} at ${new Date(v.approved_at * 1000).toLocaleString()}</span></p>
+      ${src ? `<audio controls src="${src}"></audio>` : ""}<p><b>Transcript:</b> ${esc(v.transcript)}</p>
+      <div class="cards">${v.fields.map((f) => cardHtml(f, false, src)).join("")}</div>
+      <p class="note">${v.audit.length} change(s) logged by the doctor.</p>`;
+    box.scrollIntoView({ behavior: "smooth" }); return;
+  }
   const draw = () => {
     const ready = v.fields.every((f) => f.check === "confirmed");
     box.innerHTML = `<h3>Review draft</h3>${v.has_audio ? `<audio controls src="/api/visits/${id}/audio?role=doctor"></audio>` : '<p class="note">No audio (browser speech).</p>'}

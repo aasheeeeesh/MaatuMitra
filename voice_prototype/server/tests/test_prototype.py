@@ -151,6 +151,24 @@ def test_visit_needs_roles_and_doctor_checks(client):
     assert saved["audit"][0]["old"] == "500 mg" and saved["audit"][0]["new"] == "250 mg"
 
 
+def test_doctor_screen_starts_with_demo_records(client):
+    visits = client.get("/api/visits", headers={"X-Demo-Role": "doctor"}).json()
+    demo = [v for v in visits if v.get("demo")]
+    assert len(demo) == 5 and all(v["has_audio"] and v["fields"] for v in demo)
+    assert sum(v["status"] == "approved" for v in demo) == 1
+    assert any(f["dose_warning"] for v in demo for f in v["fields"])  # the 5000 mg visit
+    assert all(f["sentence_en"] for v in demo for f in v["fields"])
+    vid = demo[0]["id"]
+    audio = client.get(f"/api/visits/{vid}/audio?role=doctor")
+    assert audio.status_code == 200 and audio.content.startswith(b"RIFF")
+
+
+def test_every_language_has_the_new_prompts():
+    for lang in ex.LANGS:
+        prompts = ex.pack(lang)["prompts"]
+        assert prompts["start_visit"] and prompts["mic_silent"]
+
+
 # ------------------------------------------------------------------ dose safety check
 @pytest.mark.parametrize(
     ("text", "warned"),

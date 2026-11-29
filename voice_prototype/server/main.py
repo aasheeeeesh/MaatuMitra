@@ -38,6 +38,33 @@ else:
     )
 
 
+def seed_demo_visits() -> None:
+    """First start only: a few demo drafts so the doctor screen is not empty.
+    Each comes from a bundled sample recording and the recognizer's real output on it."""
+    if any(v.get("demo") for v in store.visits()) or os.environ.get("MAATUMITRA_DEMO_VISITS", "on") == "off":
+        return
+    import json
+    import shutil
+
+    demos = json.loads((HERE / "demo_visits.json").read_text(encoding="utf-8"))
+    for i, d in enumerate(reversed(demos)):  # oldest first, so the list shows the first one on top
+        for f in d["fields"]:
+            f["sentence"] = ex.item_sentence(f, d["lang"])
+            f["sentence_en"] = ex.item_sentence(f, "en")
+        body = {k: d[k] for k in ("patient_id", "lang", "transcript", "fields", "suggestions", "noisy", "engine")}
+        body["demo"] = True
+        v = store.create_visit(body)
+        v["created"] = time.time() - 3600 * (len(demos) - i)
+        shutil.copyfile(HERE / "static" / "samples" / d["audio"], store.audio_path(v["id"]))
+        v["has_audio"] = True
+        if d["status"] == "approved":
+            v.update(status="approved", approved_by="Dr. Rao (demo)", approved_at=v["created"] + 600)
+        store.save(v)
+
+
+seed_demo_visits()
+
+
 class TextIn(BaseModel):
     text: str
     lang: str = "kn"
