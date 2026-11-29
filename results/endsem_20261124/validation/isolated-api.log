@@ -1,0 +1,50 @@
+INFO:     Started server process [98472]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18329 (Press CTRL+C to quit)
+INFO:     127.0.0.1:63078 - "GET /auth/token HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:63079 - "GET /auth/token HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:63157 - "POST /auth/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63158 - "POST /auth/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63157 - "GET /patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63158 - "GET /patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63159 - "POST /auth/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63160 - "GET /patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63160 - "POST /encounters HTTP/1.1" 201 Created
+INFO:     127.0.0.1:63160 - "POST /records HTTP/1.1" 201 Created
+INFO:     127.0.0.1:63161 - "POST /auth/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63161 - "GET /records/55510299-1d79-4529-9a16-f363505c1deb HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63161 - "POST /records/55510299-1d79-4529-9a16-f363505c1deb/verify HTTP/1.1" 201 Created
+INFO:     127.0.0.1:63159 - "POST /records/55510299-1d79-4529-9a16-f363505c1deb/save HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:63161 - "POST /records/55510299-1d79-4529-9a16-f363505c1deb/save HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:63161 - "POST /records/55510299-1d79-4529-9a16-f363505c1deb/save HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63161 - "POST /records/55510299-1d79-4529-9a16-f363505c1deb/save HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63162 - "POST /auth/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63163 - "GET /patients HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63163 - "POST /encounters HTTP/1.1" 201 Created
+INFO:     127.0.0.1:63163 - "POST /records HTTP/1.1" 201 Created
+INFO:     127.0.0.1:63164 - "POST /auth/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63164 - "GET /records/de49249b-6e56-4a3b-8ad5-2b0a3e85e3d6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63164 - "POST /records/de49249b-6e56-4a3b-8ad5-2b0a3e85e3d6/verify HTTP/1.1" 201 Created
+INFO:     127.0.0.1:63165 - "POST /auth/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63165 - "GET /records/de49249b-6e56-4a3b-8ad5-2b0a3e85e3d6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63165 - "POST /records/de49249b-6e56-4a3b-8ad5-2b0a3e85e3d6/verify HTTP/1.1" 201 Created
+INFO:     127.0.0.1:63164 - "POST /records/de49249b-6e56-4a3b-8ad5-2b0a3e85e3d6/save HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63166 - "POST /auth/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63166 - "GET /records/de49249b-6e56-4a3b-8ad5-2b0a3e85e3d6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63166 - "GET /records/de49249b-6e56-4a3b-8ad5-2b0a3e85e3d6/review HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63167 - "POST /auth/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63167 - "GET /records/de49249b-6e56-4a3b-8ad5-2b0a3e85e3d6 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63184 - "GET /auth/token HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:63185 - "POST /auth/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63185 - "GET /research/encounters HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63186 - "GET /auth/token HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:63189 - "POST /auth/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63189 - "POST /pharmacist/active-patient HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63189 - "GET /pharmacist/orders HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63189 - "GET /pharmacist/orders HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63189 - "POST /pharmacist/active-patient HTTP/1.1" 404 Not Found
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [98472]

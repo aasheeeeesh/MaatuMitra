@@ -1,0 +1,17 @@
+model,variant,reference,smoke_expected,common_completed,word_edits,ref_words,char_edits,ref_chars,pooled_wer,pooled_cer,medicine_hits,medicine_missing,medicine_extra,medicine_reference_mentions,medicine_predicted_mentions,medicine_recall,medicine_precision,negation_exact_recordings,dose_hits,dose_supported,unit_hits,unit_supported
+indicconformer_ctc_int8,clean,original,2,1,8,8,10,64,1.0,0.15625,0,1,0,1,0,0.0,,1,0,0,0,0
+indicconformer_ctc_int8,clean,tts,2,1,8,8,10,64,1.0,0.15625,0,1,0,1,0,0.0,,1,0,0,0,0
+indicconformer_ctc_int8,white_snr10,original,2,1,8,8,11,64,1.0,0.171875,0,1,0,1,0,0.0,,1,0,0,0,0
+indicconformer_ctc_int8,white_snr10,tts,2,1,8,8,11,64,1.0,0.171875,0,1,0,1,0,0.0,,1,0,0,0,0
+vaani_fastconformer_tdt_int8,clean,original,2,1,6,8,9,64,0.75,0.140625,0,1,0,1,0,0.0,,1,0,0,0,0
+vaani_fastconformer_tdt_int8,clean,tts,2,1,6,8,9,64,0.75,0.140625,0,1,0,1,0,0.0,,1,0,0,0,0
+vaani_fastconformer_tdt_int8,white_snr10,original,2,1,6,8,11,64,0.75,0.171875,0,1,0,1,0,0.0,,1,0,0,0,0
+vaani_fastconformer_tdt_int8,white_snr10,tts,2,1,6,8,11,64,0.75,0.171875,0,1,0,1,0,0.0,,1,0,0,0,0
+vaani_whisper_small,clean,original,2,1,6,8,9,64,0.75,0.140625,0,1,0,1,0,0.0,,0,0,0,0,0
+vaani_whisper_small,clean,tts,2,1,6,8,9,64,0.75,0.140625,0,1,0,1,0,0.0,,0,0,0,0,0
+vaani_whisper_small,white_snr10,original,2,1,9,8,14,64,1.125,0.21875,0,1,0,1,0,0.0,,1,0,0,0,0
+vaani_whisper_small,white_snr10,tts,2,1,9,8,14,64,1.125,0.21875,0,1,0,1,0,0.0,,1,0,0,0,0
+whisper_large_v3_q5_0_cpu,clean,original,2,1,7,8,14,64,0.875,0.21875,0,1,0,1,0,0.0,,0,0,0,0,0
+whisper_large_v3_q5_0_cpu,clean,tts,2,1,7,8,14,64,0.875,0.21875,0,1,0,1,0,0.0,,0,0,0,0,0
+whisper_large_v3_q5_0_cpu,white_snr10,original,2,1,10,8,21,64,1.25,0.328125,0,1,0,1,0,0.0,,0,0,0,0,0
+whisper_large_v3_q5_0_cpu,white_snr10,tts,2,1,10,8,21,64,1.25,0.328125,0,1,0,1,0,0.0,,0,0,0,0,0

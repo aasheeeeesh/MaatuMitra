@@ -1,0 +1,90 @@
+........................................................................ [  4%]
+........................................................................ [  9%]
+........................................................................ [ 13%]
+........................................................................ [ 18%]
+........................................................................ [ 23%]
+........................................................................ [ 27%]
+........................................................................ [ 32%]
+........................................................................ [ 37%]
+........................................................................ [ 41%]
+........................................................................ [ 46%]
+........................................................................ [ 51%]
+........................................................................ [ 55%]
+........................................................................ [ 60%]
+........................................................................ [ 65%]
+........................................................................ [ 69%]
+........................................................................ [ 74%]
+........................................................................ [ 79%]
+........................................................................ [ 83%]
+.......FFF.............................................................. [ 88%]
+........................................................................ [ 93%]
+....................................................................ss.. [ 97%]
+...................................                                      [100%]
+=================================== FAILURES ===================================
+_____ test_role_comes_from_the_real_token_and_asha_sees_only_her_patients ______
+
+    def test_role_comes_from_the_real_token_and_asha_sees_only_her_patients():
+>       a1, a3 = _gate("A1"), _gate("A3")
+                 ^^^^^^^^^^^
+
+m6_ui/tests/test_live_m5.py:75: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+key = 'A1'
+
+    def _gate(key: str) -> gate.HttpGate:
+        g = gate.HttpGate(BASE)
+        res = g.login(_users()[key], _password())
+>       assert res.ok, res
+E       AssertionError: GateResult(ok=False, status=404, code='refused_auth', message='login refused')
+E       assert False
+E        +  where False = GateResult(ok=False, status=404, code='refused_auth', message='login refused').ok
+
+m6_ui/tests/test_live_m5.py:54: AssertionError
+_____________________ test_full_gated_save_flow_against_m5 _____________________
+
+    def test_full_gated_save_flow_against_m5():
+>       nurse = _gate("N1")  # m5 limits logins to 5 per minute per user: log in once each
+                ^^^^^^^^^^^
+
+m6_ui/tests/test_live_m5.py:84: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+key = 'N1'
+
+    def _gate(key: str) -> gate.HttpGate:
+        g = gate.HttpGate(BASE)
+        res = g.login(_users()[key], _password())
+>       assert res.ok, res
+E       AssertionError: GateResult(ok=False, status=404, code='refused_auth', message='login refused')
+E       assert False
+E        +  where False = GateResult(ok=False, status=404, code='refused_auth', message='login refused').ok
+
+m6_ui/tests/test_live_m5.py:54: AssertionError
+________ test_saved_record_reopens_read_only_from_the_real_review_route ________
+
+    def test_saved_record_reopens_read_only_from_the_real_review_route():
+>       nurse = _gate("N1")
+                ^^^^^^^^^^^
+
+m6_ui/tests/test_live_m5.py:107: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+key = 'N1'
+
+    def _gate(key: str) -> gate.HttpGate:
+        g = gate.HttpGate(BASE)
+        res = g.login(_users()[key], _password())
+>       assert res.ok, res
+E       AssertionError: GateResult(ok=False, status=404, code='refused_auth', message='login refused')
+E       assert False
+E        +  where False = GateResult(ok=False, status=404, code='refused_auth', message='login refused').ok
+
+m6_ui/tests/test_live_m5.py:54: AssertionError
+=========================== short test summary info ============================
+SKIPPED [1] integration/tests/test_role_workspaces.py:41: live API unavailable
+SKIPPED [1] integration/tests/test_role_workspaces.py:51: live API unavailable
+FAILED m6_ui/tests/test_live_m5.py::test_role_comes_from_the_real_token_and_asha_sees_only_her_patients
+FAILED m6_ui/tests/test_live_m5.py::test_full_gated_save_flow_against_m5 - As...
+FAILED m6_ui/tests/test_live_m5.py::test_saved_record_reopens_read_only_from_the_real_review_route
+3 failed, 1542 passed, 2 skipped, 3 deselected in 343.06s (0:05:43)

@@ -1,0 +1,9 @@
+{
+  "completed_predictions": 480,
+  "conversations_per_model": 80,
+  "recordings_per_model": 160,
+  "manifest_still_matches": true,
+  "all_checkpoint_metadata_matches": true,
+  "protected_files_verified": 10031,
+  "protected_changes": []
+}

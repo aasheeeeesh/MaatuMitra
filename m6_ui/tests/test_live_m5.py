@@ -38,7 +38,7 @@ def _users() -> dict[str, str]:
 
 def _up() -> bool:
     try:
-        return httpx.get(BASE + "/auth/token", timeout=2).status_code in (404, 405, 422)
+        return httpx.get(BASE + "/auth/token", timeout=2).status_code == 405
     except httpx.HTTPError:
         return False
 

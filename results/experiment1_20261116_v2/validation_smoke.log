@@ -1,0 +1,3 @@
+vaani_whisper_small worker exit 0
+indicconformer_ctc_int8 worker exit 0
+vaani_fastconformer_tdt_int8 worker exit 0

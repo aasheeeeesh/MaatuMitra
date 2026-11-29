@@ -1,0 +1,13 @@
+model,audio_id,variant,wer_tts_minus_original,cer_tts_minus_original
+vaani_whisper_small,m1-b3-000__mms_kan_base__clean,clean,0.0,0.0
+vaani_whisper_small,m1-b3-000__mms_kan_base__white_snr10,white_snr10,0.0,0.0
+vaani_whisper_small,m1-e5-008__mms_kan_base__clean,clean,0.0,-0.027994555353901995
+vaani_whisper_small,m1-e5-008__mms_kan_base__white_snr10,white_snr10,0.0,-0.03443738656987294
+indicconformer_ctc_int8,m1-b3-000__mms_kan_base__clean,clean,0.0,0.0
+indicconformer_ctc_int8,m1-b3-000__mms_kan_base__white_snr10,white_snr10,0.0,0.0
+indicconformer_ctc_int8,m1-e5-008__mms_kan_base__clean,clean,-0.050000000000000044,-0.06810344827586207
+indicconformer_ctc_int8,m1-e5-008__mms_kan_base__white_snr10,white_snr10,0.0,0.010843920145190561
+vaani_fastconformer_tdt_int8,m1-b3-000__mms_kan_base__clean,clean,0.0,0.0
+vaani_fastconformer_tdt_int8,m1-b3-000__mms_kan_base__white_snr10,white_snr10,0.0,0.0
+vaani_fastconformer_tdt_int8,m1-e5-008__mms_kan_base__clean,clean,0.0,-0.06152450090744102
+vaani_fastconformer_tdt_int8,m1-e5-008__mms_kan_base__white_snr10,white_snr10,0.0,-0.022368421052631593

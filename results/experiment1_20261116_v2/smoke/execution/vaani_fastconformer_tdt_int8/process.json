@@ -1,0 +1,25 @@
+{
+  "model": "vaani_fastconformer_tdt_int8",
+  "command": [
+    "/Users/vipulkhokhar/Documents/Codex/2026-11-14/maatumitra-your-kannada-speech-friend-for/work/MaatuMitra/.venv/bin/python",
+    "-B",
+    "-m",
+    "integration.experiment1",
+    "worker",
+    "--out",
+    "/Users/vipulkhokhar/Documents/Codex/2026-11-14/maatumitra-your-kannada-speech-friend-for/work/MaatuMitra/results/experiment1_20261116_v2",
+    "--phase",
+    "smoke",
+    "--model",
+    "vaani_fastconformer_tdt_int8"
+  ],
+  "exit_code": 0,
+  "startup_ready": true,
+  "startup_failed": false,
+  "worker_failed_after_startup": false,
+  "elapsed_s": 7.448363249997783,
+  "stdout_file": "smoke/execution/vaani_fastconformer_tdt_int8/stdout.log",
+  "stderr_file": "smoke/execution/vaani_fastconformer_tdt_int8/stderr.log",
+  "stderr": "2026-11-16 14:43:20.304 python[11021:1480694] 2026-11-16 14:43:20.304610 [W:onnxruntime:Default, telemetry_1ds.cc:600 operator()] Failed to persist telemetry device ID; using an in-memory identifier\n",
+  "launch_traceback": null
+}

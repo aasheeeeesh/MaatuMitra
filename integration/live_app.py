@@ -61,10 +61,10 @@ def speech_adapter():
     """The app's recognizer. Default since round v8: IndicConformer beam text with a protected
     Wikipedia language model + unconfirmed drug suggestions (integration/speech_v8.py).
     MAATUMITRA_ASR_ENGINE=v6 restores the round-v6 text; =whisper the earlier
-    whisper-small-vaani-kannada recognizer."""
-    engine = os.environ.get("MAATUMITRA_ASR_ENGINE") or read_env_file().get(
-        "MAATUMITRA_ASR_ENGINE", "v8"
-    )
+    whisper-small-vaani-kannada recognizer; =model any checkpoint supported by
+    m2_asr.asr.factory, named in MAATUMITRA_ASR_MODEL (teammate handoff, 29 Nov)."""
+    config = read_env_file()
+    engine = os.environ.get("MAATUMITRA_ASR_ENGINE") or config.get("MAATUMITRA_ASR_ENGINE", "v8")
     if engine == "v8":
         from integration.speech_v8 import ProtectedLmRecognizer
 
@@ -73,26 +73,19 @@ def speech_adapter():
         from integration.speech_v6 import SuggestingRecognizer
 
         return SuggestingRecognizer()
-    if engine != "whisper":
-        raise RuntimeError("MAATUMITRA_ASR_ENGINE must be 'v8', 'v6' or 'whisper'")
-    from m2_asr.asr.models import MODELS
-    from m2_asr.asr.whisper_ct2 import FasterWhisperAdapter
+    if engine not in ("whisper", "model"):
+        raise RuntimeError("MAATUMITRA_ASR_ENGINE must be 'v8', 'v6', 'whisper' or 'model'")
+    from m2_asr.asr.factory import create_adapter
 
-    model_dir = os.environ.get("MAATUMITRA_ASR_MODEL_DIR") or read_env_file().get(
+    name = "whisper-small-vaani-kannada"
+    if engine == "model":
+        name = os.environ.get("MAATUMITRA_ASR_MODEL") or config.get("MAATUMITRA_ASR_MODEL", name)
+    model_dir = os.environ.get("MAATUMITRA_ASR_MODEL_DIR") or config.get(
         "MAATUMITRA_ASR_MODEL_DIR", ""
     )
-    if not model_dir or not (Path(model_dir) / "model.bin").is_file():
+    if not model_dir:
         raise RuntimeError("Run integration.prepare_model and set MAATUMITRA_ASR_MODEL_DIR")
-    name = "whisper-small-vaani-kannada"
-    return FasterWhisperAdapter(
-        model_dir,
-        name,
-        MODELS[name]["revision"] + "+ct2-int8",
-        beam_size=3,
-        cpu_threads=2,
-        word_timestamps=True,
-        non_speech_guard=True,
-    )
+    return create_adapter(name, model_dir)
 
 
 def check_wav(raw: bytes) -> float:

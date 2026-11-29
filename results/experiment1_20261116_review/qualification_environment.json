@@ -1,0 +1,10 @@
+{
+  "whisper_cli_on_path": false,
+  "cmake_on_path": false,
+  "clang": "/usr/bin/clang",
+  "metal_compiler_probe": "xcrun --find metal returned unable to find utility metal",
+  "xcode_metal_path_exists": false,
+  "free_disk_report": "5.3 GiB available",
+  "optional_model_smoke_tests_run": false,
+  "qualification_outcome": "Both optional candidates remain unavailable/unverified and excluded. Reassess after a separate runtime/checkpoint setup and isolated smoke test."
+}

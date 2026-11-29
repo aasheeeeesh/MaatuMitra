@@ -1,0 +1,4 @@
+model,expected,completed,failed_recordings,missing_predictions,startup_failures,worker_failures_after_startup,exit_code
+vaani_whisper_small,160,160,0,0,0,0,0
+indicconformer_ctc_int8,160,160,0,0,0,0,0
+vaani_fastconformer_tdt_int8,160,160,0,0,0,0,0

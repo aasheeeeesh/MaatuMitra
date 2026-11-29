@@ -1,0 +1,46 @@
+{
+  "phase": "smoke",
+  "models_passed": {
+    "vaani_whisper_small": true,
+    "indicconformer_ctc_int8": true,
+    "vaani_fastconformer_tdt_int8": true
+  },
+  "common_conversations": 2,
+  "completed_predictions": 12,
+  "failed_recordings": 0,
+  "missing_predictions": 0,
+  "startup_failures": 0,
+  "worker_failures_after_startup": 0,
+  "per_model": [
+    {
+      "model": "vaani_whisper_small",
+      "expected": 4,
+      "completed": 4,
+      "failed_recordings": 0,
+      "missing_predictions": 0,
+      "startup_failures": 0,
+      "worker_failures_after_startup": 0,
+      "exit_code": 0
+    },
+    {
+      "model": "indicconformer_ctc_int8",
+      "expected": 4,
+      "completed": 4,
+      "failed_recordings": 0,
+      "missing_predictions": 0,
+      "startup_failures": 0,
+      "worker_failures_after_startup": 0,
+      "exit_code": 0
+    },
+    {
+      "model": "vaani_fastconformer_tdt_int8",
+      "expected": 4,
+      "completed": 4,
+      "failed_recordings": 0,
+      "missing_predictions": 0,
+      "startup_failures": 0,
+      "worker_failures_after_startup": 0,
+      "exit_code": 0
+    }
+  ]
+}

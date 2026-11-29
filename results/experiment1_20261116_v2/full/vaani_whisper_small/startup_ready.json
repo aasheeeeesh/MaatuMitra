@@ -1,0 +1,17 @@
+{
+  "model": "vaani_whisper_small",
+  "settings": {
+    "language": "kn",
+    "beam_size": 3,
+    "temperature": 0.0,
+    "condition_on_previous_text": false,
+    "vad_filter": false,
+    "task": "transcribe",
+    "compute_type": "int8",
+    "cpu_threads": 2,
+    "word_timestamps": true,
+    "initial_prompt": null,
+    "non_speech_guard": true,
+    "hotwords": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "model": "vaani_fastconformer_tdt_int8",
+  "command": [
+    "/Users/vipulkhokhar/Documents/Codex/2026-11-14/maatumitra-your-kannada-speech-friend-for/work/MaatuMitra/.venv/bin/python",
+    "-B",
+    "-m",
+    "integration.experiment1",
+    "worker",
+    "--out",
+    "/Users/vipulkhokhar/Documents/Codex/2026-11-14/maatumitra-your-kannada-speech-friend-for/work/MaatuMitra/results/experiment1_20261116_v2",
+    "--phase",
+    "full",
+    "--model",
+    "vaani_fastconformer_tdt_int8"
+  ],
+  "exit_code": 0,
+  "startup_ready": true,
+  "startup_failed": false,
+  "worker_failed_after_startup": false,
+  "elapsed_s": 143.36981241600006,
+  "stdout_file": "full/execution/vaani_fastconformer_tdt_int8/stdout.log",
+  "stderr_file": "full/execution/vaani_fastconformer_tdt_int8/stderr.log",
+  "stderr": "2026-11-16 16:05:03.239 python[24557:1549149] 2026-11-16 16:05:03.239116 [W:onnxruntime:Default, telemetry_1ds.cc:600 operator()] Failed to persist telemetry device ID; using an in-memory identifier\n2026-11-16 16:05:12.345 python[24557:1549161] NetworkStorageDB:_openDBReadConnections: failed to open read connection to DB @ /Users/vipulkhokhar/Library/Caches/python/Cache.db.  Error=14. Cause=unable to open database file\n2026-11-16 16:05:12.345 python[24557:1549161] The read-connection to the DB=/Users/vipulkhokhar/Library/Caches/python/Cache.db is NOT valid.  Unable to determine schema version.\n2026-11-16 16:05:12.345 python[24557:1549161] NetworkStorageDB:_openDBWriteConnections: failed to open write connection to DB @ /Users/vipulkhokhar/Library/Caches/python/Cache.db.  Error=14. Cause=unable to open database file\n2026-11-16 16:05:12.346 python[24557:1549161] DEBUG: there is no SQL cache DB located at /Users/vipulkhokhar/Library/Caches/python/Cache.db.\n2026-11-16 16:05:12.346 python[24557:1549161] DEBUG: there is no SQL cache DB located at /Users/vipulkhokhar/Library/Caches/python/Cache.db-shm.\n2026-11-16 16:05:12.346 python[24557:1549161] DEBUG: there is no SQL cache DB located at /Users/vipulkhokhar/Library/Caches/python/Cache.db-wal.\n",
+  "launch_traceback": null
+}

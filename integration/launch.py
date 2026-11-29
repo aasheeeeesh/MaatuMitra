@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 import os
 import subprocess
 import sys
@@ -16,6 +17,14 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def main():
+    parser = argparse.ArgumentParser(__doc__)
+    parser.add_argument("--api-port", type=int, default=8000)
+    parser.add_argument("--ui-port", type=int, default=8501)
+    args = parser.parse_args()
+    if not all(1 <= port <= 65535 for port in (args.api_port, args.ui_port)):
+        parser.error("Ports must be between 1 and 65535")
+    if args.api_port == args.ui_port:
+        parser.error("API and UI must use different ports")
     ready, reason = db_up()
     if not ready:
         raise SystemExit(f"Start project PostgreSQL first: {reason}")
@@ -23,7 +32,8 @@ def main():
     env = {
         **os.environ,
         "MODE": "live",
-        "API_URL": "http://127.0.0.1:8000",
+        "API_URL": f"http://127.0.0.1:{args.api_port}",
+        "API_PORT": str(args.api_port),
         "PYTHONPATH": str(ROOT),
     }
     try:
@@ -40,7 +50,7 @@ def main():
             time.sleep(0.5)
         else:
             raise RuntimeError("API did not become ready")
-        ui = subprocess.Popen(
+        ui = subprocess.Popen(  # noqa: S603 — fixed module and validated integer port
             [
                 sys.executable,
                 "-m",
@@ -50,7 +60,7 @@ def main():
                 "--server.address",
                 "127.0.0.1",
                 "--server.port",
-                "8501",
+                str(args.ui_port),
                 "--server.headless",
                 "true",
             ],
@@ -58,7 +68,7 @@ def main():
             env=env,
         )
         processes.append(ui)
-        print("Open http://127.0.0.1:8501 — Ctrl-C stops API and UI.", flush=True)
+        print(f"Open http://127.0.0.1:{args.ui_port} — Ctrl-C stops API and UI.", flush=True)
         while all(p.poll() is None for p in processes):
             time.sleep(0.5)
     except KeyboardInterrupt:

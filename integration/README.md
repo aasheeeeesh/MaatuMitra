@@ -18,3 +18,7 @@ Boundary and end-to-end checks (integration-qa, Phase C1). Only this folder may 
 Preparation: `uv sync --locked --extra asr --extra tts`, then `python -m integration.prepare_model --out <local-model-directory>` and set `MAATUMITRA_ASR_MODEL_DIR`, `M5_AUDIO_DIR`, and `M5_TRANSCRIPT_DIR` in the ignored `.env`. Start PostgreSQL and initialise the sandbox DB first. `python -m integration.launch` starts both API and UI; open http://127.0.0.1:8501. Login uses a synthetic user UUID from `m5_backend/seed/synthetic_users.json` and the local `MOCK_LOGIN_PASSWORD` from `.env`.
 
 Verified here: actual model inference on one synthetic DEV WAV; upload orchestration and failure tests; UI tests. Full upload-to-database/save remains pending until PostgreSQL starts outside the Codex sandbox. These unit tests are not an independent access-control evaluation.
+
+## End-sem local model selection
+
+Set `MAATUMITRA_ASR_MODEL` together with `MAATUMITRA_ASR_MODEL_DIR` to choose a supported pinned adapter. The default model name remains `whisper-small-vaani-kannada` for existing directory-only configurations. See `docs/ENDSEM_EXECUTION.md` for the selected local model, qualification results and the independent listening-review packet.

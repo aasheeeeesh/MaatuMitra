@@ -1,0 +1,12 @@
+2026-11-24 17:07:46.971 python[69814:4738606] 2026-11-24 17:07:46.970693 [W:onnxruntime:Default, telemetry_1ds.cc:600 operator()] Failed to persist telemetry device ID; using an in-memory identifier
+2026-11-24 17:07:48.019 python[69814:4738692] NetworkStorageDB:_openDBReadConnections: failed to open read connection to DB @ /Users/vipulkhokhar/Library/Caches/python/Cache.db.  Error=14. Cause=unable to open database file
+2026-11-24 17:07:48.019 python[69814:4738692] The read-connection to the DB=/Users/vipulkhokhar/Library/Caches/python/Cache.db is NOT valid.  Unable to determine schema version.
+2026-11-24 17:07:48.019 python[69814:4738692] NetworkStorageDB:_openDBWriteConnections: failed to open write connection to DB @ /Users/vipulkhokhar/Library/Caches/python/Cache.db.  Error=14. Cause=unable to open database file
+2026-11-24 17:07:48.021 python[69814:4738692] DEBUG: there is no SQL cache DB located at /Users/vipulkhokhar/Library/Caches/python/Cache.db.
+2026-11-24 17:07:48.021 python[69814:4738692] DEBUG: there is no SQL cache DB located at /Users/vipulkhokhar/Library/Caches/python/Cache.db-shm.
+2026-11-24 17:07:48.022 python[69814:4738692] DEBUG: there is no SQL cache DB located at /Users/vipulkhokhar/Library/Caches/python/Cache.db-wal.
+{"source": "data/audio/tts/dev/mms_kan_base/clean/m1-c4-001.wav", "actual_asr": true, "model": {"name": "indicconformer-kannada-int8", "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"}, "latency_ms": 2422.2, "draft_before_approval": true, "n_flags": 1, "saved_after_simulated_explicit_review": true, "unauthenticated_upload_denied": true, "unauthorized_role_upload_denied": true, "other_facility_audio_and_transcript_denied": true, "label": "automated software workflow test; no human/clinical validation"}
+.2026-11-24 17:07:52.134 python[69814:4738712] writeDBwithCachedResponse-ERROR: (_dbWriteConnection=0x7e3479c00) insert SQL stmnt. is nil for storage: /Users/vipulkhokhar/Library/Caches/python
+{"source": "data/audio/tts/dev/mms_kan_base/clean/m1-c4-001.wav", "actual_asr": true, "model": {"name": "vaani-fastconformer-kannada-int8", "revision": "0f0f0080ea1e3da6e18eb6fbbbf1a4d0340b29b2"}, "latency_ms": 1204.5, "draft_before_approval": true, "n_flags": 2, "saved_after_simulated_explicit_review": true, "unauthenticated_upload_denied": true, "unauthorized_role_upload_denied": true, "other_facility_audio_and_transcript_denied": true, "label": "automated software workflow test; no human/clinical validation"}
+.
+2 passed, 1 deselected in 12.16s
