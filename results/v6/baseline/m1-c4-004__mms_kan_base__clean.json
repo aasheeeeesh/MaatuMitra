@@ -1,0 +1,295 @@
+{
+ "input": {
+  "id": "m1-c4-004__mms_kan_base__clean",
+  "conversation": "m1-c4-004",
+  "phase": "evaluation",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-c4-004.wav",
+  "audio_sha256": "77b860786cea01c637fd813240b0706dae97905eb646417d2bc220796ec34cca",
+  "reference_file": "data/transcripts/gold/m1-c4-004__gold.json",
+  "reference_sha256": "76e71669e6fed50d13729297c165f93ccb2159d8c545aad54ea9aa74f1be3715",
+  "original_audio_sha256": "77b860786cea01c637fd813240b0706dae97905eb646417d2bc220796ec34cca"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-c4-004__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಜ್ವರ ಕಡಿಮೆ ಆದ ನೇಲೆ ಏನು ಮಾಡಿದಿರಿ ಲೆವೋದೋಕ್ಸಾಸಿನ್ ಸಲಾ ಮೆಲಿಗಾ ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ ಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳಕೂಡವು",
+  "words": [
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": 0.0,
+    "end": 0.82,
+    "conf": 0.995809623173305
+   },
+   {
+    "w": "ಕಡಿಮೆ",
+    "char_start": 5,
+    "char_end": 10,
+    "start": 0.82,
+    "end": 1.36,
+    "conf": 0.9967699587345124
+   },
+   {
+    "w": "ಆದ",
+    "char_start": 11,
+    "char_end": 13,
+    "start": 1.36,
+    "end": 1.8,
+    "conf": 0.9656406790018082
+   },
+   {
+    "w": "ನೇಲೆ",
+    "char_start": 14,
+    "char_end": 18,
+    "start": 1.8,
+    "end": 2.36,
+    "conf": 0.8978145718574524
+   },
+   {
+    "w": "ಏನು",
+    "char_start": 19,
+    "char_end": 22,
+    "start": 2.36,
+    "end": 2.8,
+    "conf": 0.9792428612709045
+   },
+   {
+    "w": "ಮಾಡಿದಿರಿ",
+    "char_start": 23,
+    "char_end": 31,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಲೆವೋದೋಕ್ಸಾಸಿನ್",
+    "char_start": 32,
+    "char_end": 46,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಲಾ",
+    "char_start": 47,
+    "char_end": 50,
+    "start": 6.3,
+    "end": 7.04,
+    "conf": 0.7032372752825419
+   },
+   {
+    "w": "ಮೆಲಿಗಾ",
+    "char_start": 51,
+    "char_end": 57,
+    "start": 7.04,
+    "end": 7.96,
+    "conf": 0.8344417735934258
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 58,
+    "char_end": 64,
+    "start": 7.96,
+    "end": 8.5,
+    "conf": 0.9613923809745095
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳದೆ",
+    "char_start": 65,
+    "char_end": 78,
+    "start": 8.5,
+    "end": 9.36,
+    "conf": 0.9760334110260009
+   },
+   {
+    "w": "ಬಿಟ್ಟೆ",
+    "char_start": 79,
+    "char_end": 85,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಉಳಿದ",
+    "char_start": 86,
+    "char_end": 90,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 91,
+    "char_end": 97,
+    "start": 11.28,
+    "end": 12.12,
+    "conf": 0.984539573842829
+   },
+   {
+    "w": "ಹಂಚಿಕೊಳ್ಳಕೂಡವು",
+    "char_start": 98,
+    "char_end": 112,
+    "start": 12.12,
+    "end": 13.42,
+    "conf": 0.9554150236977471
+   }
+  ],
+  "latency_ms": 4953.7,
+  "audio_duration_s": 13.784,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:37:00Z"
+ },
+ "reference_text": "ಜ್ವರ ಕಡಿಮೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದಿರಿ?\nಲೆವೊಫ್ಲೋಕ್ಸಾಸಿನ್ 500 mg ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ.\nಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳಕೂಡದು.",
+ "metrics": {
+  "ref_chars": 113,
+  "char_edits": 18,
+  "cer": 0.1592920353982301,
+  "ref_graphemes": 73,
+  "grapheme_edits": 14,
+  "gcer": 0.1917808219178082,
+  "ref_words": 15,
+  "word_edits": 7,
+  "wer": 0.4666666666666667,
+  "ref_chars_nopunct": 110,
+  "cer_nopunct": 0.13636363636363635,
+  "word_edits_nopunct": 5,
+  "ref_words_nopunct": 15,
+  "wer_nopunct": 0.3333333333333333
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-c4-004__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-c4-004__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "fever",
+    "present": false,
+    "evidence": {
+     "span_text": "ಜ್ವರ ಕಡಿಮೆ ಆದ ನೇಲೆ ಏನು ಮಾಡಿದಿರಿ ಲೆವೋದೋಕ್ಸಾಸಿನ್ ಸಲಾ ಮೆಲಿಗಾ ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳದೆ",
+     "char_start": 0,
+     "char_end": 78,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [
+   {
+    "text": "do not share leftover tablets",
+    "negated": true,
+    "evidence": {
+     "span_text": "ಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳಕೂಡವು",
+     "char_start": 86,
+     "char_end": 112,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "speaker": "unknown"
+   }
+  ],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-c4-004__mms_kan_base__clean",
+  "source_transcript_id": "m1-c4-004__mms_kan_base__clean",
+  "events": [
+   {
+    "rule": "phrase",
+    "pattern": "ADV-LEFTOVER-SHARE",
+    "negated": true
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "levofloxacin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.dose_value",
+   "reference": 500,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.status",
+   "reference": "stopped_early",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: levofloxacin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": null,
+   "output": false,
+   "comparison": "extra"
+  }
+ ]
+}

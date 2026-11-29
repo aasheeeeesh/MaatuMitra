@@ -1,0 +1,490 @@
+{
+ "input": {
+  "id": "m1-g5-014__mms_kan_base__white_snr10",
+  "conversation": "m1-g5-014",
+  "phase": "evaluation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-g5-014.wav",
+  "audio_sha256": "acc3ec18dfb68c6c7c30c63437853098a04fd6b678635402151ccb39bc6b7428",
+  "reference_file": "data/transcripts/gold/m1-g5-014__gold.json",
+  "reference_sha256": "9e03f72a7f6411288317c895481d7c3448f6a8804befcf9008fc7945569d194c",
+  "original_audio_sha256": "acc3ec18dfb68c6c7c30c63437853098a04fd6b678635402151ccb39bc6b7428"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g5-014__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಕ್ಯಾಬ್ಲೆಟ್ ಎರಿತ್ರೋಮೈಸಿನ್ ಒಂದು ಮಾತ್ರ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಅರಿದುದೆ ಕ್ಯಾರಕ್ಟಮಾಲ್ ಎರಡು ಮಾತ್ರ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಮಾತ್ರ ತೀವರ್ ಇದ್ದರೆ ಮಾತ್ರ ಮೇಯ್ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಕ್ಯಾಬ್ಲೆಟ್",
+    "char_start": 0,
+    "char_end": 10,
+    "start": 0.0,
+    "end": 0.74,
+    "conf": 0.939913718139424
+   },
+   {
+    "w": "ಎರಿತ್ರೋಮೈಸಿನ್",
+    "char_start": 11,
+    "char_end": 24,
+    "start": 0.74,
+    "end": 1.86,
+    "conf": 0.9182248537739118
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 25,
+    "char_end": 29,
+    "start": 1.86,
+    "end": 2.32,
+    "conf": 0.9986383765935898
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 30,
+    "char_end": 35,
+    "start": 2.32,
+    "end": 2.62,
+    "conf": 0.9877035154236687
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 36,
+    "char_end": 43,
+    "start": 2.62,
+    "end": 3.2,
+    "conf": 0.9838977731191195
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 44,
+    "char_end": 50,
+    "start": 3.2,
+    "end": 3.64,
+    "conf": 0.9933901645920493
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 51,
+    "char_end": 55,
+    "start": 3.64,
+    "end": 4.4,
+    "conf": 0.9870777130126953
+   },
+   {
+    "w": "ಅರಿದುದೆ",
+    "char_start": 56,
+    "char_end": 63,
+    "start": 4.4,
+    "end": 5.92,
+    "conf": 0.8646443954535893
+   },
+   {
+    "w": "ಕ್ಯಾರಕ್ಟಮಾಲ್",
+    "char_start": 64,
+    "char_end": 76,
+    "start": 5.92,
+    "end": 7.2,
+    "conf": 0.8497444873764401
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 77,
+    "char_end": 81,
+    "start": 7.2,
+    "end": 7.56,
+    "conf": 0.960785984992981
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 82,
+    "char_end": 87,
+    "start": 7.56,
+    "end": 7.92,
+    "conf": 0.999250570933024
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 88,
+    "char_end": 95,
+    "start": 7.92,
+    "end": 9.26,
+    "conf": 0.9856005081763635
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 96,
+    "char_end": 102,
+    "start": 9.26,
+    "end": 9.98,
+    "conf": 0.9971843090924349
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 103,
+    "char_end": 107,
+    "start": 9.98,
+    "end": 10.38,
+    "conf": 0.9984682872891426
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 108,
+    "char_end": 113,
+    "start": 10.38,
+    "end": 10.88,
+    "conf": 0.9481068319744534
+   },
+   {
+    "w": "ತೀವರ್",
+    "char_start": 114,
+    "char_end": 119,
+    "start": 10.88,
+    "end": 11.78,
+    "conf": 0.8775474230448405
+   },
+   {
+    "w": "ಇದ್ದರೆ",
+    "char_start": 120,
+    "char_end": 126,
+    "start": 11.78,
+    "end": 12.3,
+    "conf": 0.9743792956525629
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 127,
+    "char_end": 132,
+    "start": 12.3,
+    "end": 13.28,
+    "conf": 0.9984523322847154
+   },
+   {
+    "w": "ಮೇಯ್",
+    "char_start": 133,
+    "char_end": 137,
+    "start": 13.28,
+    "end": 14.42,
+    "conf": 0.924128498349871
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 138,
+    "char_end": 141,
+    "start": 14.42,
+    "end": 14.44,
+    "conf": 0.8316203852494558
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 142,
+    "char_end": 145,
+    "start": 14.44,
+    "end": 14.46,
+    "conf": 0.850253293911616
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 146,
+    "char_end": 149,
+    "start": 14.46,
+    "end": 14.46,
+    "conf": 0.8990064958731333
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 150,
+    "char_end": 153,
+    "start": 14.46,
+    "end": 14.46,
+    "conf": 0.9055326084295908
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 154,
+    "char_end": 157,
+    "start": 14.46,
+    "end": 14.46,
+    "conf": 0.9295145670572916
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 158,
+    "char_end": 161,
+    "start": 14.46,
+    "end": 14.46,
+    "conf": 0.9325529436270396
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 162,
+    "char_end": 165,
+    "start": 14.46,
+    "end": 14.5,
+    "conf": 0.9473779797554016
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 166,
+    "char_end": 169,
+    "start": 14.5,
+    "end": 14.5,
+    "conf": 0.9492937525113424
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 170,
+    "char_end": 173,
+    "start": 14.5,
+    "end": 14.5,
+    "conf": 0.9556473990281423
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 174,
+    "char_end": 177,
+    "start": 14.5,
+    "end": 14.6,
+    "conf": 0.9525409837563833
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 178,
+    "char_end": 181,
+    "start": 14.6,
+    "end": 14.62,
+    "conf": 0.8473127683003744
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 182,
+    "char_end": 185,
+    "start": 14.62,
+    "end": 14.64,
+    "conf": 0.8611551821231842
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 186,
+    "char_end": 189,
+    "start": 14.64,
+    "end": 14.64,
+    "conf": 0.8998223145802816
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 190,
+    "char_end": 193,
+    "start": 14.64,
+    "end": 14.64,
+    "conf": 0.9227234522501627
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 194,
+    "char_end": 197,
+    "start": 14.64,
+    "end": 14.64,
+    "conf": 0.9371265868345896
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 198,
+    "char_end": 201,
+    "start": 14.64,
+    "end": 14.64,
+    "conf": 0.9425366620222727
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 202,
+    "char_end": 205,
+    "start": 14.64,
+    "end": 14.64,
+    "conf": 0.9427077571551005
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 206,
+    "char_end": 209,
+    "start": 14.64,
+    "end": 14.64,
+    "conf": 0.9572359124819437
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 210,
+    "char_end": 213,
+    "start": 14.64,
+    "end": 14.66,
+    "conf": 0.9520513216654459
+   }
+  ],
+  "latency_ms": 13369.8,
+  "audio_duration_s": 14.68,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:41:05Z"
+ },
+ "reference_text": "Tablet erythromycin ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಐದು ದಿನ.\nParacetamol ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಮಾತ್ರ, fever ಇದ್ದರೆ ಮಾತ್ರ.\nಸರಿ.",
+ "metrics": {
+  "ref_chars": 136,
+  "char_edits": 130,
+  "cer": 0.9558823529411765,
+  "ref_graphemes": 102,
+  "grapheme_edits": 83,
+  "gcer": 0.8137254901960784,
+  "ref_words": 20,
+  "word_edits": 30,
+  "wer": 1.5,
+  "ref_chars_nopunct": 132,
+  "cer_nopunct": 0.9696969696969697,
+  "word_edits_nopunct": 28,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 1.4
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 4,
+   "reference_mentions": 5,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g5-014__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g5-014__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g5-014__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-g5-014__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "erythromycin.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: erythromycin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

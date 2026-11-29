@@ -1,0 +1,344 @@
+{
+ "input": {
+  "id": "m1-e5-003__mms_kan_base__white_snr10",
+  "conversation": "m1-e5-003",
+  "phase": "evaluation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-e5-003.wav",
+  "audio_sha256": "261a7162b0cde9bc5756db105b2818610829a36708cfd6da6e3cd98e26099f6c",
+  "reference_file": "data/transcripts/gold/m1-e5-003__gold.json",
+  "reference_sha256": "02d9860f94d2ffef8bee70b480d529b959238eb8bef3e84f6b4d6c2bad7d7639",
+  "original_audio_sha256": "261a7162b0cde9bc5756db105b2818610829a36708cfd6da6e3cd98e26099f6c"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e5-003__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಸಾಲ್ವಿದ್ಯುಕವಾರ್ ಮಿಲಿಗ್ರಾಂ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿವಸ ಸರಿದುಕೊಳ್ಳಿ ಇದು ಮೆಟ್ ಫಾರ್ಮಿಂದಾನು ಹೇಳಿದ ಮಾತ್ರೆ ಬೇಯೆ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಸಾಲ್ವಿದ್ಯುಕವಾರ್",
+    "char_start": 0,
+    "char_end": 15,
+    "start": 0.0,
+    "end": 2.08,
+    "conf": 0.8571478095319536
+   },
+   {
+    "w": "ಮಿಲಿಗ್ರಾಂ",
+    "char_start": 16,
+    "char_end": 25,
+    "start": 2.08,
+    "end": 2.78,
+    "conf": 0.9519692133454716
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 26,
+    "char_end": 32,
+    "start": 2.78,
+    "end": 3.42,
+    "conf": 0.9968990575183522
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 33,
+    "char_end": 40,
+    "start": 3.42,
+    "end": 4.64,
+    "conf": 0.9990509519210229
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 41,
+    "char_end": 45,
+    "start": 4.64,
+    "end": 5.06,
+    "conf": 0.9721414893865585
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 46,
+    "char_end": 50,
+    "start": 5.06,
+    "end": 5.66,
+    "conf": 0.9915682151913643
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 51,
+    "char_end": 54,
+    "start": 5.66,
+    "end": 6.56,
+    "conf": 0.9988413453102112
+   },
+   {
+    "w": "ದಿವಸ",
+    "char_start": 55,
+    "char_end": 59,
+    "start": 6.56,
+    "end": 6.9,
+    "conf": 0.9991671368479729
+   },
+   {
+    "w": "ಸರಿದುಕೊಳ್ಳಿ",
+    "char_start": 60,
+    "char_end": 71,
+    "start": 6.9,
+    "end": 7.74,
+    "conf": 0.9863504398436773
+   },
+   {
+    "w": "ಇದು",
+    "char_start": 72,
+    "char_end": 75,
+    "start": 7.74,
+    "end": 9.36,
+    "conf": 0.9991893470287323
+   },
+   {
+    "w": "ಮೆಟ್",
+    "char_start": 76,
+    "char_end": 80,
+    "start": 9.36,
+    "end": 9.72,
+    "conf": 0.9588041475840977
+   },
+   {
+    "w": "ಫಾರ್ಮಿಂದಾನು",
+    "char_start": 81,
+    "char_end": 92,
+    "start": 9.72,
+    "end": 13.7,
+    "conf": 0.9028305013974508
+   },
+   {
+    "w": "ಹೇಳಿದ",
+    "char_start": 93,
+    "char_end": 98,
+    "start": 13.7,
+    "end": 14.12,
+    "conf": 0.9976178646087647
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 99,
+    "char_end": 105,
+    "start": 14.12,
+    "end": 14.88,
+    "conf": 0.9658285704526034
+   },
+   {
+    "w": "ಬೇಯೆ",
+    "char_start": 106,
+    "char_end": 110,
+    "start": 14.88,
+    "end": 15.46,
+    "conf": 0.7894331552088261
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 111,
+    "char_end": 114,
+    "start": 15.46,
+    "end": 15.56,
+    "conf": 0.826680193344752
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 115,
+    "char_end": 118,
+    "start": 15.56,
+    "end": 15.72,
+    "conf": 0.8544956346352895
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 119,
+    "char_end": 122,
+    "start": 15.72,
+    "end": 15.72,
+    "conf": 0.9015830556551615
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 123,
+    "char_end": 126,
+    "start": 15.72,
+    "end": 15.72,
+    "conf": 0.9154430528481802
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 127,
+    "char_end": 130,
+    "start": 15.72,
+    "end": 15.72,
+    "conf": 0.9152113199234009
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 131,
+    "char_end": 134,
+    "start": 15.72,
+    "end": 15.72,
+    "conf": 0.9302690227826437
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 135,
+    "char_end": 138,
+    "start": 15.72,
+    "end": 15.72,
+    "conf": 0.9468049903710684
+   }
+  ],
+  "latency_ms": 12728.8,
+  "audio_duration_s": 15.752,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:38:10Z"
+ },
+ "reference_text": "ಸಾಲ್ಬ್ಯುಟಮಾಲ್ 4 mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ.\nಇದು ಮೆಟ್ಫಾರ್ಮಿನ್ ಮಾತ್ರೆನಾ?\nಇದು ಮೆಟ್ಫಾರ್ಮಿನ್, ನಾನು ಹೇಳಿದ ಮಾತ್ರೆ ಬೇರೆ.",
+ "metrics": {
+  "ref_chars": 135,
+  "char_edits": 67,
+  "cer": 0.4962962962962963,
+  "ref_graphemes": 84,
+  "grapheme_edits": 42,
+  "gcer": 0.5,
+  "ref_words": 19,
+  "word_edits": 16,
+  "wer": 0.8421052631578947,
+  "ref_chars_nopunct": 131,
+  "cer_nopunct": 0.48091603053435117,
+  "word_edits_nopunct": 16,
+  "ref_words_nopunct": 19,
+  "wer_nopunct": 0.8421052631578947
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "number": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 1
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e5-003__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e5-003__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e5-003__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-e5-003__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: metformin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: salbutamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metformin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metformin.status",
+   "reference": "unknown",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.dose_value",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

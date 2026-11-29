@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import asyncio
 import io
+import json
 import os
 import uuid
 import wave
@@ -57,6 +58,18 @@ ROLE_ENCOUNTER = {
 
 @lru_cache(maxsize=1)
 def speech_adapter():
+    """The app's recognizer. Default since round v6: IndicConformer plain text + unconfirmed
+    drug suggestions (integration/speech_v6.py). MAATUMITRA_ASR_ENGINE=whisper restores the
+    earlier whisper-small-vaani-kannada recognizer."""
+    engine = os.environ.get("MAATUMITRA_ASR_ENGINE") or read_env_file().get(
+        "MAATUMITRA_ASR_ENGINE", "v6"
+    )
+    if engine == "v6":
+        from integration.speech_v6 import SuggestingRecognizer
+
+        return SuggestingRecognizer()
+    if engine != "whisper":
+        raise RuntimeError("MAATUMITRA_ASR_ENGINE must be 'v6' or 'whisper'")
     from m2_asr.asr.models import MODELS
     from m2_asr.asr.whisper_ct2 import FasterWhisperAdapter
 
@@ -135,6 +148,42 @@ def attach_audio_pipeline(app, settings, adapter_factory=speech_adapter):
             "metrics": metrics,
         }
 
+    @app.get("/records/{record_id}/drug-suggestions")
+    async def drug_suggestions(record_id: uuid.UUID, request: Request, p: Auth):
+        """Unconfirmed drug-name suggestions for a record's transcript. Access goes through the
+        protected transcript route (RLS); pharmacist/researcher roles are refused. A suggestion
+        is returned only if its span still matches the stored transcript text."""
+        if p.role not in ROLE_ENCOUNTER:
+            raise ApiError(403)
+        headers = {"Authorization": request.headers["authorization"]}
+        async with httpx.AsyncClient(
+            transport=httpx.ASGITransport(app=app), base_url="http://local", headers=headers
+        ) as client:
+            response = await client.get(f"/records/{record_id}/transcript")
+        if response.status_code != 200:
+            raise ApiError(response.status_code)
+        transcript = response.json()
+        try:
+            audio_id = str(uuid.UUID(transcript["audio_id"]))
+        except (KeyError, ValueError):
+            return {"record_id": str(record_id), "available": False, "suggestions": []}
+        stored = transcript_root / f"{audio_id}.suggestions.json"
+        if not stored.is_file():
+            return {"record_id": str(record_id), "available": False, "suggestions": []}
+        data = json.loads(stored.read_text(encoding="utf-8"))
+        text = transcript["text"]
+        kept = [
+            s
+            for s in data.get("suggestions", [])
+            if text[s["plain_span"]["start"] : s["plain_span"]["end"]] == s["plain_span"]["text"]
+        ]
+        return {
+            "record_id": str(record_id),
+            "available": True,
+            "status": "unconfirmed suggestions; not part of the record",
+            "suggestions": kept,
+        }
+
     @app.post("/helper/ask")
     def ask_counselling(body: CounsellingQuestion, p: Auth):
         if p.role not in ROLE_ENCOUNTER:
@@ -189,7 +238,13 @@ def attach_audio_pipeline(app, settings, adapter_factory=speech_adapter):
                 transcript_root.mkdir(parents=True, exist_ok=True)
                 path = audio_root / f"{eid}.wav"
                 path.write_bytes(raw)
-                transcript = await run_in_threadpool(adapter.transcribe, path, eid, "tts")
+                if hasattr(adapter, "transcribe_with_suggestions"):
+                    transcript, suggestions = await run_in_threadpool(
+                        adapter.transcribe_with_suggestions, path, eid, "tts"
+                    )
+                else:
+                    transcript = await run_in_threadpool(adapter.transcribe, path, eid, "tts")
+                    suggestions = []
                 if validate_doc("transcript.v1", transcript) or not transcript["text"].strip():
                     raise ApiError(422, "No valid transcript; no record created.")
                 record, _ = extract(
@@ -201,6 +256,15 @@ def attach_audio_pipeline(app, settings, adapter_factory=speech_adapter):
                 from integration.pipeline import write_json
 
                 write_json(transcript, transcript_root / f"{eid}.json")
+                # Suggestions are stored apart from the transcript and never enter the record.
+                write_json(
+                    {
+                        "audio_id": eid,
+                        "status": "unconfirmed suggestions; not part of the record",
+                        "suggestions": suggestions,
+                    },
+                    transcript_root / f"{eid}.suggestions.json",
+                )
                 created = await call("POST", "/records", {"encounter_id": eid, "record": record})
                 verdict = await call("POST", f"/records/{created['id']}/verify", {})
                 return {
@@ -209,6 +273,7 @@ def attach_audio_pipeline(app, settings, adapter_factory=speech_adapter):
                     "status": "draft",
                     "requires_human_review": True,
                     "transcript": transcript,
+                    "drug_suggestions": suggestions,
                     "verdict": verdict,
                 }
 

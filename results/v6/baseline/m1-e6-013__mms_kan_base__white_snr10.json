@@ -1,0 +1,434 @@
+{
+ "input": {
+  "id": "m1-e6-013__mms_kan_base__white_snr10",
+  "conversation": "m1-e6-013",
+  "phase": "evaluation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-e6-013.wav",
+  "audio_sha256": "b5434107df6d11999b4f7d0404caf47006bfbb54b9b06e2587c0b203e07b800a",
+  "reference_file": "data/transcripts/gold/m1-e6-013__gold.json",
+  "reference_sha256": "bdf93830e2e927faf64b7973e96bf830f52edf519ac2cf8b167af4d1238486cb",
+  "original_audio_sha256": "b5434107df6d11999b4f7d0404caf47006bfbb54b9b06e2587c0b203e07b800a"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e6-013__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಡೈಚಿಲೋ ಸೆನಾ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳಿ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಅಲ್ಬಾ ಹೌದು ಪ್ರಾರಿತ್ರೋಮೈಸಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಒಂದು ವಾರ ಕೂಡ ತೆಗೆದುಕೊಳ್ಳಿ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಡೈಚಿಲೋ",
+    "char_start": 0,
+    "char_end": 6,
+    "start": 0.0,
+    "end": 0.98,
+    "conf": 0.8487862274050713
+   },
+   {
+    "w": "ಸೆನಾ",
+    "char_start": 7,
+    "char_end": 11,
+    "start": 0.98,
+    "end": 1.42,
+    "conf": 0.84309221804142
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 12,
+    "char_end": 16,
+    "start": 1.42,
+    "end": 2.1,
+    "conf": 0.9991545379161835
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 17,
+    "char_end": 23,
+    "start": 2.1,
+    "end": 2.6,
+    "conf": 0.994672027501193
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 24,
+    "char_end": 31,
+    "start": 2.6,
+    "end": 3.42,
+    "conf": 0.9985230794319739
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 32,
+    "char_end": 36,
+    "start": 3.42,
+    "end": 3.88,
+    "conf": 0.9913849830627441
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 37,
+    "char_end": 41,
+    "start": 3.88,
+    "end": 4.4,
+    "conf": 0.9987684935331345
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 42,
+    "char_end": 47,
+    "start": 4.4,
+    "end": 5.02,
+    "conf": 0.9995294279522366
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 48,
+    "char_end": 60,
+    "start": 5.02,
+    "end": 6.0,
+    "conf": 0.997451118800951
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 61,
+    "char_end": 68,
+    "start": 6.0,
+    "end": 7.78,
+    "conf": 0.9516591865282792
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 69,
+    "char_end": 73,
+    "start": 7.78,
+    "end": 8.34,
+    "conf": 0.9903406277298927
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 74,
+    "char_end": 78,
+    "start": 8.34,
+    "end": 8.84,
+    "conf": 0.9961084052920341
+   },
+   {
+    "w": "ಅಲ್ಬಾ",
+    "char_start": 79,
+    "char_end": 84,
+    "start": 8.84,
+    "end": 9.5,
+    "conf": 0.9124222762054868
+   },
+   {
+    "w": "ಹೌದು",
+    "char_start": 85,
+    "char_end": 89,
+    "start": 9.5,
+    "end": 11.38,
+    "conf": 0.9930815696716309
+   },
+   {
+    "w": "ಪ್ರಾರಿತ್ರೋಮೈಸಿನ್",
+    "char_start": 90,
+    "char_end": 106,
+    "start": 11.38,
+    "end": 13.24,
+    "conf": 0.9118969204096958
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 107,
+    "char_end": 111,
+    "start": 13.24,
+    "end": 13.68,
+    "conf": 0.9976710230112076
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 112,
+    "char_end": 118,
+    "start": 13.68,
+    "end": 14.2,
+    "conf": 0.9686288454315879
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 119,
+    "char_end": 126,
+    "start": 14.2,
+    "end": 14.86,
+    "conf": 0.9991376170745263
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 127,
+    "char_end": 131,
+    "start": 14.86,
+    "end": 15.16,
+    "conf": 0.9981826618313789
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 132,
+    "char_end": 136,
+    "start": 15.16,
+    "end": 15.62,
+    "conf": 0.9983836337924004
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 137,
+    "char_end": 141,
+    "start": 15.62,
+    "end": 16.56,
+    "conf": 0.9991281107068062
+   },
+   {
+    "w": "ವಾರ",
+    "char_start": 142,
+    "char_end": 145,
+    "start": 16.56,
+    "end": 16.8,
+    "conf": 0.9992372592290243
+   },
+   {
+    "w": "ಕೂಡ",
+    "char_start": 146,
+    "char_end": 149,
+    "start": 16.8,
+    "end": 17.08,
+    "conf": 0.9612469772497813
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 150,
+    "char_end": 162,
+    "start": 17.08,
+    "end": 17.92,
+    "conf": 0.9900846144427424
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 163,
+    "char_end": 166,
+    "start": 17.92,
+    "end": 18.16,
+    "conf": 0.8400194942951202
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 167,
+    "char_end": 170,
+    "start": 18.16,
+    "end": 18.2,
+    "conf": 0.8591720461845398
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 171,
+    "char_end": 174,
+    "start": 18.2,
+    "end": 18.22,
+    "conf": 0.8977245092391968
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 175,
+    "char_end": 178,
+    "start": 18.22,
+    "end": 18.3,
+    "conf": 0.9180810650189718
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 179,
+    "char_end": 182,
+    "start": 18.3,
+    "end": 18.3,
+    "conf": 0.9337192475795746
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 183,
+    "char_end": 186,
+    "start": 18.3,
+    "end": 18.3,
+    "conf": 0.9378062585989634
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 187,
+    "char_end": 190,
+    "start": 18.3,
+    "end": 18.3,
+    "conf": 0.9391844669977824
+   }
+  ],
+  "latency_ms": 14369.9,
+  "audio_duration_s": 18.328,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:39:19Z"
+ },
+ "reference_text": "ಡೈಕ್ಲೋಫೆನಾಕ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳಿ.\nದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ, ಅಲ್ವಾ?\nಹೌದು. ಕ್ಲಾರಿಥ್ರೋಮೈಸಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಒಂದು ವಾರ ಕೂಡ ತೆಗೆದುಕೊಳ್ಳಿ.",
+ "metrics": {
+  "ref_chars": 168,
+  "char_edits": 42,
+  "cer": 0.25,
+  "ref_graphemes": 104,
+  "grapheme_edits": 26,
+  "gcer": 0.25,
+  "ref_words": 23,
+  "word_edits": 15,
+  "wer": 0.6521739130434783,
+  "ref_chars_nopunct": 163,
+  "cer_nopunct": 0.2331288343558282,
+  "word_edits_nopunct": 11,
+  "ref_words_nopunct": 23,
+  "wer_nopunct": 0.4782608695652174
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 6,
+   "reference_mentions": 6,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e6-013__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e6-013__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e6-013__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-e6-013__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "clarithromycin.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clarithromycin.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clarithromycin.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clarithromycin.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clarithromycin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clarithromycin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: clarithromycin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: diclofenac",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

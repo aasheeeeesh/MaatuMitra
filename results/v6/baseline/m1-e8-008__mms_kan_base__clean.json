@@ -1,0 +1,415 @@
+{
+ "input": {
+  "id": "m1-e8-008__mms_kan_base__clean",
+  "conversation": "m1-e8-008",
+  "phase": "evaluation",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-e8-008.wav",
+  "audio_sha256": "b152847cd5443c230285cde07fe8b9e88e8bf8126c492993fae192560185e499",
+  "reference_file": "data/transcripts/gold/m1-e8-008__gold.json",
+  "reference_sha256": "d033613dd52453ebe0e50a69137f76433912d4dda9c28f9a7555f8b7d43580f6",
+  "original_audio_sha256": "b152847cd5443c230285cde07fe8b9e88e8bf8126c492993fae192560185e499"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e8-008__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಮಗುವಿಗೆ ವಾಂತಿ ಮತ್ತು ಜ್ವರ ಇನ್ನೇ ಓಗರ್ ಎಸ್ ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಕುಡಿಸಿ ತ್ಯಾರಸಿ ತಮೂಲ್ ಸೀರಕ್ಕ ಮಿಲಿ ಲೀಟರ್ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಮೂರು ದಿನ ಕೊಡಿ ಫ್ಲೇ ಹ್ಞೂ",
+  "words": [
+   {
+    "w": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 1.12,
+    "conf": 0.9975402482918331
+   },
+   {
+    "w": "ವಾಂತಿ",
+    "char_start": 8,
+    "char_end": 13,
+    "start": 1.12,
+    "end": 1.72,
+    "conf": 0.9956343948841095
+   },
+   {
+    "w": "ಮತ್ತು",
+    "char_start": 14,
+    "char_end": 19,
+    "start": 1.72,
+    "end": 2.24,
+    "conf": 0.9968299402130975
+   },
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 20,
+    "char_end": 24,
+    "start": 2.24,
+    "end": 2.56,
+    "conf": 0.9986557194164821
+   },
+   {
+    "w": "ಇನ್ನೇ",
+    "char_start": 25,
+    "char_end": 30,
+    "start": 2.56,
+    "end": 3.02,
+    "conf": 0.9765541156133016
+   },
+   {
+    "w": "ಓಗರ್",
+    "char_start": 31,
+    "char_end": 35,
+    "start": 3.02,
+    "end": 4.8,
+    "conf": 0.8293084842818124
+   },
+   {
+    "w": "ಎಸ್",
+    "char_start": 36,
+    "char_end": 39,
+    "start": 4.8,
+    "end": 5.08,
+    "conf": 0.9628006100654602
+   },
+   {
+    "w": "ಸ್ವಲ್ಪ",
+    "char_start": 40,
+    "char_end": 46,
+    "start": 5.08,
+    "end": 5.54,
+    "conf": 0.9985690534114837
+   },
+   {
+    "w": "ಸ್ವಲ್ಪ",
+    "char_start": 47,
+    "char_end": 53,
+    "start": 5.54,
+    "end": 6.08,
+    "conf": 0.9984700381755829
+   },
+   {
+    "w": "ಕುಡಿಸಿ",
+    "char_start": 54,
+    "char_end": 60,
+    "start": 6.08,
+    "end": 7.2,
+    "conf": 0.9948727140824
+   },
+   {
+    "w": "ತ್ಯಾರಸಿ",
+    "char_start": 61,
+    "char_end": 68,
+    "start": 7.2,
+    "end": 8.56,
+    "conf": 0.956157583456773
+   },
+   {
+    "w": "ತಮೂಲ್",
+    "char_start": 69,
+    "char_end": 74,
+    "start": 8.56,
+    "end": 9.06,
+    "conf": 0.907940685749054
+   },
+   {
+    "w": "ಸೀರಕ್ಕ",
+    "char_start": 75,
+    "char_end": 81,
+    "start": 9.06,
+    "end": 9.96,
+    "conf": 0.8359445956620303
+   },
+   {
+    "w": "ಮಿಲಿ",
+    "char_start": 82,
+    "char_end": 86,
+    "start": 9.96,
+    "end": 10.86,
+    "conf": 0.9267724081873894
+   },
+   {
+    "w": "ಲೀಟರ್",
+    "char_start": 87,
+    "char_end": 92,
+    "start": 10.86,
+    "end": 11.32,
+    "conf": 0.9767652617560493
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 93,
+    "char_end": 100,
+    "start": 11.32,
+    "end": 12.0,
+    "conf": 0.989801824092865
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 101,
+    "char_end": 107,
+    "start": 12.0,
+    "end": 12.74,
+    "conf": 0.9856687133962457
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 108,
+    "char_end": 112,
+    "start": 12.74,
+    "end": 13.46,
+    "conf": 0.9942573979496956
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 113,
+    "char_end": 117,
+    "start": 13.46,
+    "end": 14.3,
+    "conf": 0.9947550818324089
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 118,
+    "char_end": 121,
+    "start": 14.3,
+    "end": 14.58,
+    "conf": 0.9986562430858612
+   },
+   {
+    "w": "ಕೊಡಿ",
+    "char_start": 122,
+    "char_end": 126,
+    "start": 14.58,
+    "end": 15.5,
+    "conf": 0.9704853370785713
+   },
+   {
+    "w": "ಫ್ಲೇ",
+    "char_start": 127,
+    "char_end": 131,
+    "start": 15.5,
+    "end": 16.22,
+    "conf": 0.7254968477146966
+   },
+   {
+    "w": "ಹ್ಞೂ",
+    "char_start": 132,
+    "char_end": 136,
+    "start": 16.22,
+    "end": 16.36,
+    "conf": 0.9412962964602879
+   }
+  ],
+  "latency_ms": 7353.5,
+  "audio_duration_s": 16.62,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:40:14Z"
+ },
+ "reference_text": "ಮಗುವಿಗೆ ವಾಂತಿ ಮತ್ತು ಜ್ವರ ಇದೆ.\nOrs ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಕುಡಿಸಿ.\nಪ್ಯಾರಸಿಟಮೋಲ್ ಸಿರಪ್ 10 ml ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಮೂರು ದಿನ ಕೊಡಿ.\nಸರಿ.",
+ "metrics": {
+  "ref_chars": 120,
+  "char_edits": 38,
+  "cer": 0.31666666666666665,
+  "ref_graphemes": 82,
+  "grapheme_edits": 27,
+  "gcer": 0.32926829268292684,
+  "ref_words": 20,
+  "word_edits": 12,
+  "wer": 0.6,
+  "ref_chars_nopunct": 116,
+  "cer_nopunct": 0.31896551724137934,
+  "word_edits_nopunct": 10,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 0.5
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e8-008__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e8-008__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "vomiting",
+    "present": true,
+    "evidence": {
+     "span_text": "ವಾಂತಿ",
+     "char_start": 8,
+     "char_end": 13,
+     "audio_start": 1.12,
+     "audio_end": 1.72
+    }
+   },
+   {
+    "name": "fever",
+    "present": true,
+    "evidence": {
+     "span_text": "ಜ್ವರ",
+     "char_start": 20,
+     "char_end": 24,
+     "audio_start": 2.24,
+     "audio_end": 2.56
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [
+   {
+    "text": "give it to drink little by little",
+    "negated": false,
+    "evidence": {
+     "span_text": "ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಕುಡಿಸಿ",
+     "char_start": 40,
+     "char_end": 60,
+     "audio_start": 5.08,
+     "audio_end": 7.2
+    },
+    "speaker": "unknown"
+   }
+  ],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "audio_start": 0.0,
+    "audio_end": 1.12
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e8-008__mms_kan_base__clean",
+  "source_transcript_id": "m1-e8-008__mms_kan_base__clean",
+  "events": [
+   {
+    "rule": "phrase",
+    "pattern": "ADV-LITTLE",
+    "negated": false
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: ors",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ors.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ors.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "ml",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 10,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.duration_days",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: vomiting",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  }
+ ]
+}

@@ -24,11 +24,22 @@ def test_real_audio_to_draft_review_and_database_save(tmp_path):
     ready, reason = probe(settings)
     if not ready:
         pytest.skip(reason)
-    model_dir = read_env_file().get("MAATUMITRA_ASR_MODEL_DIR", "")
-    if not (Path(model_dir) / "model.bin").is_file() or not importlib.util.find_spec(
-        "faster_whisper"
-    ):
-        pytest.skip("local Kannada model/ASR extra unavailable")
+    import os
+
+    engine = os.environ.get("MAATUMITRA_ASR_ENGINE") or read_env_file().get(
+        "MAATUMITRA_ASR_ENGINE", "v6"
+    )
+    if engine == "v6":
+        try:
+            speech_adapter()
+        except Exception as exc:  # weights, onnx runtime or decoder missing
+            pytest.skip(f"round-v6 recognizer unavailable: {exc}")
+    else:
+        model_dir = read_env_file().get("MAATUMITRA_ASR_MODEL_DIR", "")
+        if not (Path(model_dir) / "model.bin").is_file() or not importlib.util.find_spec(
+            "faster_whisper"
+        ):
+            pytest.skip("local Kannada model/ASR extra unavailable")
     wav = ROOT / "data/audio/tts/dev/mms_kan_base/clean/m1-c4-001.wav"
     if not wav.is_file():
         pytest.skip("synthetic DEV smoke WAV unavailable")
@@ -54,7 +65,6 @@ def test_real_audio_to_draft_review_and_database_save(tmp_path):
         assert uploaded.status_code == 201, uploaded.text
         out = uploaded.json()
         assert out["requires_human_review"] and out["status"] == "draft"
-        assert out["transcript"]["model"]["name"] == "whisper-small-vaani-kannada"
         rid = out["record_id"]
         stored = client.get(f"/records/{rid}", headers=headers("P1")).json()
         assert stored["status"] == "draft" and stored["approved_by"] is None
@@ -62,7 +72,26 @@ def test_real_audio_to_draft_review_and_database_save(tmp_path):
             item for key in ("symptoms", "medications", "advice") for item in stored["json"][key]
         ]
         assert items, "The live workflow test must exercise actual extracted evidence"
-        assert any(item["evidence"]["audio_start"] is not None for item in items)
+        if engine == "v6":
+            assert out["transcript"]["model"]["name"] == "indicconformer-kannada-int8"
+            # The v6 recognizer gives no word timings: snippets say "no timing available".
+            assert all(item["evidence"]["audio_start"] is None for item in items)
+            sugg_path = f"/records/{rid}/drug-suggestions"
+            got = client.get(sugg_path, headers=headers("P1"))
+            assert got.status_code == 200 and got.json()["suggestions"] == out["drug_suggestions"]
+            assert client.get(sugg_path).status_code == 401
+            assert client.get(sugg_path, headers=headers("P3")).status_code == 404
+            for key in ("R1", "Ph1"):
+                assert client.get(sugg_path, headers=headers(key)).status_code == 403
+            # A suggestion never becomes a medication row by itself.
+            record_drugs = {m["drug"] for m in stored["json"]["medications"]}
+            in_text = {
+                m["drug"] for m in stored["json"]["medications"] if m["evidence"]["span_text"]
+            }
+            assert record_drugs == in_text
+        else:
+            assert out["transcript"]["model"]["name"] == "whisper-small-vaani-kannada"
+            assert any(item["evidence"]["audio_start"] is not None for item in items)
         transcript = client.get(f"/records/{rid}/transcript", headers=headers("P1"))
         assert transcript.status_code == 200 and transcript.json() == out["transcript"]
         # Reference scoring uses this exact protected transcript and cannot approve it.

@@ -263,5 +263,9 @@
   "compare.metrics_note": "Scores normalize Unicode, spacing, case and Kannada digits. Punctuation counts. Lower error is better; these scores do not measure clinical correctness. Check medicine names, doses and no/not separately.",
   "compare.diff": "Word differences in the original text",
   "compare.diff_legend": "− marks words missing or changed from your reference. + marks words added or changed by recognition. Unmarked words match.",
-  "compare.download": "Download comparison JSON"
+  "compare.download": "Download comparison JSON",
+  "suggest.title": "Possible drug names (unconfirmed)",
+  "suggest.note": "The speech recognizer may have misheard a medicine name. These are guesses, not part of the transcript or the record. Listen to the recording; if a guess is right, correct the medicine field yourself.",
+  "suggest.item": "Possible: {drug} — near “{text}”. Check the audio.",
+  "suggest.no_span": "(no matching words)"
 }

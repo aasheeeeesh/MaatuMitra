@@ -1,0 +1,532 @@
+{
+ "input": {
+  "id": "m1-g6-012__mms_kan_base__clean",
+  "conversation": "m1-g6-012",
+  "phase": "evaluation",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-g6-012.wav",
+  "audio_sha256": "5f677ee4e0f19d96ae5621a4217ae381d2a374db03bba285ba6374ec0e06334c",
+  "reference_file": "data/transcripts/gold/m1-g6-012__gold.json",
+  "reference_sha256": "f439b22ef2d276f8beca1ad6c31008840f2f213741d32d201b000bea382f664a",
+  "original_audio_sha256": "5f677ee4e0f19d96ae5621a4217ae381d2a374db03bba285ba6374ec0e06334c"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g6-012__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಹೆಮ್ಮು ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ ನಾಲ್ಕು ದಿನದಿಂದ ವಾಂತಿಯಾಗಿದೆ ಉಕ್ಕೆ ಸಕ್ಕಿಗೆ ಸಿಂಪಿ ತಾದು ಮಿಲಿ ಗಾರ್ದಿನಕ್ಕೆ ಎರಡು ಸಾರಿ ಏಳು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ತಯಾರ ಸಿಕ್ಕಮಾ ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿವಸ ಹೊ ಹ್ಞೂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಹೆಮ್ಮು",
+    "char_start": 0,
+    "char_end": 6,
+    "start": 0.0,
+    "end": 0.84,
+    "conf": 0.9684594652869485
+   },
+   {
+    "w": "ಎಷ್ಟು",
+    "char_start": 7,
+    "char_end": 12,
+    "start": 0.84,
+    "end": 1.34,
+    "conf": 0.9812095959981283
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 13,
+    "char_end": 20,
+    "start": 1.34,
+    "end": 1.88,
+    "conf": 0.9859826351915087
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 21,
+    "char_end": 24,
+    "start": 1.88,
+    "end": 2.5,
+    "conf": 0.9878055353959402
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 25,
+    "char_end": 31,
+    "start": 2.5,
+    "end": 4.24,
+    "conf": 0.9322913939302618
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 32,
+    "char_end": 39,
+    "start": 4.24,
+    "end": 4.94,
+    "conf": 0.9955801367759705
+   },
+   {
+    "w": "ವಾಂತಿಯಾಗಿದೆ",
+    "char_start": 40,
+    "char_end": 51,
+    "start": 4.94,
+    "end": 5.88,
+    "conf": 0.8841970942237161
+   },
+   {
+    "w": "ಉಕ್ಕೆ",
+    "char_start": 52,
+    "char_end": 57,
+    "start": 5.88,
+    "end": 7.42,
+    "conf": 0.8753979835245345
+   },
+   {
+    "w": "ಸಕ್ಕಿಗೆ",
+    "char_start": 58,
+    "char_end": 65,
+    "start": 7.42,
+    "end": 7.8,
+    "conf": 0.8607305792661814
+   },
+   {
+    "w": "ಸಿಂಪಿ",
+    "char_start": 66,
+    "char_end": 71,
+    "start": 7.8,
+    "end": 8.24,
+    "conf": 0.8829073488712311
+   },
+   {
+    "w": "ತಾದು",
+    "char_start": 72,
+    "char_end": 76,
+    "start": 8.24,
+    "end": 8.6,
+    "conf": 0.7820084355771542
+   },
+   {
+    "w": "ಮಿಲಿ",
+    "char_start": 77,
+    "char_end": 81,
+    "start": 8.6,
+    "end": 9.26,
+    "conf": 0.9653056114912033
+   },
+   {
+    "w": "ಗಾರ್ದಿನಕ್ಕೆ",
+    "char_start": 82,
+    "char_end": 93,
+    "start": 9.26,
+    "end": 9.94,
+    "conf": 0.9421461224555969
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 94,
+    "char_end": 98,
+    "start": 9.94,
+    "end": 10.5,
+    "conf": 0.9788870438933372
+   },
+   {
+    "w": "ಸಾರಿ",
+    "char_start": 99,
+    "char_end": 103,
+    "start": 10.5,
+    "end": 11.12,
+    "conf": 0.9904197230935097
+   },
+   {
+    "w": "ಏಳು",
+    "char_start": 104,
+    "char_end": 107,
+    "start": 11.12,
+    "end": 12.18,
+    "conf": 0.9959853887557983
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 108,
+    "char_end": 111,
+    "start": 12.18,
+    "end": 12.36,
+    "conf": 0.9969258705774943
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 112,
+    "char_end": 124,
+    "start": 12.36,
+    "end": 13.18,
+    "conf": 0.9904428798219432
+   },
+   {
+    "w": "ತಯಾರ",
+    "char_start": 125,
+    "char_end": 129,
+    "start": 13.18,
+    "end": 13.66,
+    "conf": 0.9331654086709023
+   },
+   {
+    "w": "ಸಿಕ್ಕಮಾ",
+    "char_start": 130,
+    "char_end": 137,
+    "start": 13.66,
+    "end": 14.24,
+    "conf": 0.9162910924508021
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 138,
+    "char_end": 142,
+    "start": 14.24,
+    "end": 14.72,
+    "conf": 0.9764896482229233
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 143,
+    "char_end": 149,
+    "start": 14.72,
+    "end": 15.22,
+    "conf": 0.9611989747394215
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 150,
+    "char_end": 157,
+    "start": 15.22,
+    "end": 15.78,
+    "conf": 0.9959783370678241
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 158,
+    "char_end": 162,
+    "start": 15.78,
+    "end": 16.76,
+    "conf": 0.9778472185134888
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 163,
+    "char_end": 167,
+    "start": 16.76,
+    "end": 17.64,
+    "conf": 0.98808404058218
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 168,
+    "char_end": 172,
+    "start": 17.64,
+    "end": 18.26,
+    "conf": 0.9793891683220863
+   },
+   {
+    "w": "ದಿವಸ",
+    "char_start": 173,
+    "char_end": 177,
+    "start": 18.26,
+    "end": 18.66,
+    "conf": 0.9925003051757812
+   },
+   {
+    "w": "ಹೊ",
+    "char_start": 178,
+    "char_end": 180,
+    "start": 18.66,
+    "end": 19.18,
+    "conf": 0.5503997132182121
+   },
+   {
+    "w": "ಹ್ಞೂ",
+    "char_start": 181,
+    "char_end": 185,
+    "start": 19.18,
+    "end": 19.26,
+    "conf": 0.8514932181153979
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 186,
+    "char_end": 189,
+    "start": 19.26,
+    "end": 19.48,
+    "conf": 0.6552374412616094
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 190,
+    "char_end": 193,
+    "start": 19.48,
+    "end": 19.54,
+    "conf": 0.8746490180492401
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 194,
+    "char_end": 197,
+    "start": 19.54,
+    "end": 19.56,
+    "conf": 0.9419856568177541
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 198,
+    "char_end": 201,
+    "start": 19.56,
+    "end": 19.6,
+    "conf": 0.9387803077697754
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 202,
+    "char_end": 205,
+    "start": 19.6,
+    "end": 19.6,
+    "conf": 0.9390059113502502
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 206,
+    "char_end": 209,
+    "start": 19.6,
+    "end": 19.6,
+    "conf": 0.9476349155108134
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 210,
+    "char_end": 213,
+    "start": 19.6,
+    "end": 19.6,
+    "conf": 0.9483772218227386
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 214,
+    "char_end": 217,
+    "start": 19.6,
+    "end": 19.6,
+    "conf": 0.9473075469334921
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 218,
+    "char_end": 221,
+    "start": 19.6,
+    "end": 19.6,
+    "conf": 0.9539902210235596
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 222,
+    "char_end": 225,
+    "start": 19.6,
+    "end": 19.6,
+    "conf": 0.954368899265925
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 226,
+    "char_end": 229,
+    "start": 19.6,
+    "end": 19.6,
+    "conf": 0.9336294829845428
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 230,
+    "char_end": 233,
+    "start": 19.6,
+    "end": 19.6,
+    "conf": 0.9486791491508484
+   }
+  ],
+  "latency_ms": 16044.5,
+  "audio_duration_s": 19.624,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:41:46Z"
+ },
+ "reference_text": "ಕೆಮ್ಮು ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ?\nನಾಲ್ಕು ದಿನದಿಂದ, ವಾಂತಿ ಇದೆ.\nOK. Cefixime 400 mg ದಿನಕ್ಕೆ ಎರಡು ಸಾರಿ ಏಳು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ. paracetamol ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿವಸ ಕೂಡ.",
+ "metrics": {
+  "ref_chars": 169,
+  "char_edits": 105,
+  "cer": 0.621301775147929,
+  "ref_graphemes": 121,
+  "grapheme_edits": 64,
+  "gcer": 0.5289256198347108,
+  "ref_words": 27,
+  "word_edits": 27,
+  "wer": 1.0,
+  "ref_chars_nopunct": 163,
+  "cer_nopunct": 0.6196319018404908,
+  "word_edits_nopunct": 24,
+  "ref_words_nopunct": 27,
+  "wer_nopunct": 0.8888888888888888
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 6,
+   "reference_mentions": 7,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g6-012__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g6-012__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g6-012__mms_kan_base__clean",
+  "source_transcript_id": "m1-g6-012__mms_kan_base__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cefixime.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.dose_value",
+   "reference": 400,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefixime",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.duration_days",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cough",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: vomiting",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

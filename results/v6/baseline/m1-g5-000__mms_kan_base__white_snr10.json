@@ -1,0 +1,362 @@
+{
+ "input": {
+  "id": "m1-g5-000__mms_kan_base__white_snr10",
+  "conversation": "m1-g5-000",
+  "phase": "evaluation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-g5-000.wav",
+  "audio_sha256": "3d331a58845813030c579e4301e204ac96214700511cd5af2dfd4e8a2d6e42e2",
+  "reference_file": "data/transcripts/gold/m1-g5-000__gold.json",
+  "reference_sha256": "23f836427a85de8cbbf6c3991a85172708a28de28208e5c626b58a04758533c4",
+  "original_audio_sha256": "3d331a58845813030c579e4301e204ac96214700511cd5af2dfd4e8a2d6e42e2"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g5-000__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಕಛ್ಯಾಪ್ಲೆಟ್ನೆ ಓಟ್ಲಾಕ್ಷಾ ಸಿದ್ದ್ ಸಾಲಾ ಮಿಲಿಗ್ರಾಂದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಏಳು ದೇವಕ್ಕೆ ಯಾರ ಸಿಟಮಾಲ್ ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಮಾತ್ರ ಪಿವರ್ ಇದ್ದರೆ ಮ ಮತ್ತು ಹೇಳಿ",
+  "words": [
+   {
+    "w": "ಕಛ್ಯಾಪ್ಲೆಟ್ನೆ",
+    "char_start": 0,
+    "char_end": 13,
+    "start": 0.0,
+    "end": 1.26,
+    "conf": 0.8941520841225333
+   },
+   {
+    "w": "ಓಟ್ಲಾಕ್ಷಾ",
+    "char_start": 14,
+    "char_end": 23,
+    "start": 1.26,
+    "end": 1.98,
+    "conf": 0.8332491349428892
+   },
+   {
+    "w": "ಸಿದ್ದ್",
+    "char_start": 24,
+    "char_end": 30,
+    "start": 1.98,
+    "end": 2.38,
+    "conf": 0.7828468933701516
+   },
+   {
+    "w": "ಸಾಲಾ",
+    "char_start": 31,
+    "char_end": 35,
+    "start": 2.38,
+    "end": 3.06,
+    "conf": 0.9086617529392242
+   },
+   {
+    "w": "ಮಿಲಿಗ್ರಾಂದಿನಕ್ಕೆ",
+    "char_start": 36,
+    "char_end": 52,
+    "start": 3.06,
+    "end": 4.82,
+    "conf": 0.9272051354249319
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 53,
+    "char_end": 57,
+    "start": 4.82,
+    "end": 5.3,
+    "conf": 0.9931344836950302
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 58,
+    "char_end": 62,
+    "start": 5.3,
+    "end": 5.92,
+    "conf": 0.9933418408036232
+   },
+   {
+    "w": "ಏಳು",
+    "char_start": 63,
+    "char_end": 66,
+    "start": 5.92,
+    "end": 6.6,
+    "conf": 0.9822598695755005
+   },
+   {
+    "w": "ದೇವಕ್ಕೆ",
+    "char_start": 67,
+    "char_end": 74,
+    "start": 6.6,
+    "end": 8.02,
+    "conf": 0.8632572591304779
+   },
+   {
+    "w": "ಯಾರ",
+    "char_start": 75,
+    "char_end": 78,
+    "start": 8.02,
+    "end": 8.46,
+    "conf": 0.9429880678653717
+   },
+   {
+    "w": "ಸಿಟಮಾಲ್",
+    "char_start": 79,
+    "char_end": 86,
+    "start": 8.46,
+    "end": 9.14,
+    "conf": 0.8964653244385352
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 87,
+    "char_end": 91,
+    "start": 9.14,
+    "end": 9.62,
+    "conf": 0.9812481701374054
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 92,
+    "char_end": 98,
+    "start": 9.62,
+    "end": 10.16,
+    "conf": 0.9885114323009144
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 99,
+    "char_end": 106,
+    "start": 10.16,
+    "end": 10.98,
+    "conf": 0.9985344822590168
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 107,
+    "char_end": 113,
+    "start": 10.98,
+    "end": 11.86,
+    "conf": 0.9834132194519043
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 114,
+    "char_end": 118,
+    "start": 11.86,
+    "end": 12.28,
+    "conf": 0.99852254986763
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 119,
+    "char_end": 124,
+    "start": 12.28,
+    "end": 12.68,
+    "conf": 0.9994291398260329
+   },
+   {
+    "w": "ಪಿವರ್",
+    "char_start": 125,
+    "char_end": 130,
+    "start": 12.68,
+    "end": 13.36,
+    "conf": 0.8782755500740476
+   },
+   {
+    "w": "ಇದ್ದರೆ",
+    "char_start": 131,
+    "char_end": 137,
+    "start": 13.36,
+    "end": 13.84,
+    "conf": 0.9938634904948148
+   },
+   {
+    "w": "ಮ",
+    "char_start": 138,
+    "char_end": 139,
+    "start": 13.84,
+    "end": 13.98,
+    "conf": 0.9988186061382294
+   },
+   {
+    "w": "ಮತ್ತು",
+    "char_start": 140,
+    "char_end": 145,
+    "start": 13.98,
+    "end": 15.34,
+    "conf": 0.8611841102441152
+   },
+   {
+    "w": "ಹೇಳಿ",
+    "char_start": 146,
+    "char_end": 150,
+    "start": 15.34,
+    "end": 16.1,
+    "conf": 0.8604212924838066
+   }
+  ],
+  "latency_ms": 7740.0,
+  "audio_duration_s": 16.2,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:40:44Z"
+ },
+ "reference_text": "Tablet Levofloxacin 500 mg ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಏಳು ದಿವಸ.\nparacetamol ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಮಾತ್ರ, fever ಇದ್ದರೆ ಮಾತ್ರ.\nಸರಿ.",
+ "metrics": {
+  "ref_chars": 130,
+  "char_edits": 72,
+  "cer": 0.5538461538461539,
+  "ref_graphemes": 102,
+  "grapheme_edits": 54,
+  "gcer": 0.5294117647058824,
+  "ref_words": 20,
+  "word_edits": 13,
+  "wer": 0.65,
+  "ref_chars_nopunct": 126,
+  "cer_nopunct": 0.5555555555555556,
+  "word_edits_nopunct": 12,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 0.6
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 4,
+   "reference_mentions": 5,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g5-000__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g5-000__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g5-000__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-g5-000__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "levofloxacin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.dose_value",
+   "reference": 500,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: levofloxacin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

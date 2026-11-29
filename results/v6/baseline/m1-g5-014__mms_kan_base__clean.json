@@ -1,0 +1,354 @@
+{
+ "input": {
+  "id": "m1-g5-014__mms_kan_base__clean",
+  "conversation": "m1-g5-014",
+  "phase": "evaluation",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-g5-014.wav",
+  "audio_sha256": "c590fe64480f9900419c555acd148a9f56a521d0138498f28b782868eca6ddd5",
+  "reference_file": "data/transcripts/gold/m1-g5-014__gold.json",
+  "reference_sha256": "9e03f72a7f6411288317c895481d7c3448f6a8804befcf9008fc7945569d194c",
+  "original_audio_sha256": "c590fe64480f9900419c555acd148a9f56a521d0138498f28b782868eca6ddd5"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g5-014__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಕಟ್ ಟ್ಯಾಬ್ಲೆಟ್ ಎರಿತ್ರೋಮೈಸಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಅರಿದುದೇ ಟ್ಯಾರಸಿಟಮ್ ಅಲ್ಲಿ ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಮಾತ್ರ ಸೀವ್ ಇದ್ದರೆ ಮಾತ್ ಅಲ್ಲಿ",
+  "words": [
+   {
+    "w": "ಕಟ್",
+    "char_start": 0,
+    "char_end": 3,
+    "start": 0.0,
+    "end": 0.22,
+    "conf": 0.9109926462173462
+   },
+   {
+    "w": "ಟ್ಯಾಬ್ಲೆಟ್",
+    "char_start": 4,
+    "char_end": 14,
+    "start": 0.22,
+    "end": 0.76,
+    "conf": 0.9455702655455646
+   },
+   {
+    "w": "ಎರಿತ್ರೋಮೈಸಿನ್",
+    "char_start": 15,
+    "char_end": 28,
+    "start": 0.76,
+    "end": 1.88,
+    "conf": 0.938033401966095
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 29,
+    "char_end": 33,
+    "start": 1.88,
+    "end": 2.32,
+    "conf": 0.9949577525258064
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 34,
+    "char_end": 40,
+    "start": 2.32,
+    "end": 2.7,
+    "conf": 0.9427463845773176
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 41,
+    "char_end": 48,
+    "start": 2.7,
+    "end": 3.2,
+    "conf": 0.9964878559112549
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 49,
+    "char_end": 55,
+    "start": 3.2,
+    "end": 3.64,
+    "conf": 0.9914611577987671
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 56,
+    "char_end": 60,
+    "start": 3.64,
+    "end": 4.22,
+    "conf": 0.9818797931075096
+   },
+   {
+    "w": "ಅರಿದುದೇ",
+    "char_start": 61,
+    "char_end": 68,
+    "start": 4.22,
+    "end": 5.94,
+    "conf": 0.933350961123194
+   },
+   {
+    "w": "ಟ್ಯಾರಸಿಟಮ್",
+    "char_start": 69,
+    "char_end": 79,
+    "start": 5.94,
+    "end": 7.1,
+    "conf": 0.8862526251210107
+   },
+   {
+    "w": "ಅಲ್ಲಿ",
+    "char_start": 80,
+    "char_end": 85,
+    "start": 7.1,
+    "end": 7.26,
+    "conf": 0.8860780199368795
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 86,
+    "char_end": 90,
+    "start": 7.26,
+    "end": 7.56,
+    "conf": 0.9866606146097183
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 91,
+    "char_end": 97,
+    "start": 7.56,
+    "end": 8.04,
+    "conf": 0.995583485473286
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 98,
+    "char_end": 105,
+    "start": 8.04,
+    "end": 9.1,
+    "conf": 0.9955852536054758
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 106,
+    "char_end": 112,
+    "start": 9.1,
+    "end": 9.96,
+    "conf": 0.996269242330031
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 113,
+    "char_end": 117,
+    "start": 9.96,
+    "end": 10.38,
+    "conf": 0.9979376941919327
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 118,
+    "char_end": 123,
+    "start": 10.38,
+    "end": 10.86,
+    "conf": 0.9121160838339064
+   },
+   {
+    "w": "ಸೀವ್",
+    "char_start": 124,
+    "char_end": 128,
+    "start": 10.86,
+    "end": 11.76,
+    "conf": 0.7587358781269619
+   },
+   {
+    "w": "ಇದ್ದರೆ",
+    "char_start": 129,
+    "char_end": 135,
+    "start": 11.76,
+    "end": 12.28,
+    "conf": 0.9907789880579169
+   },
+   {
+    "w": "ಮಾತ್",
+    "char_start": 136,
+    "char_end": 140,
+    "start": 12.28,
+    "end": 14.12,
+    "conf": 0.9979820251464844
+   },
+   {
+    "w": "ಅಲ್ಲಿ",
+    "char_start": 141,
+    "char_end": 146,
+    "start": 14.12,
+    "end": 14.3,
+    "conf": 0.8387842443254259
+   }
+  ],
+  "latency_ms": 7786.3,
+  "audio_duration_s": 14.68,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:40:51Z"
+ },
+ "reference_text": "Tablet erythromycin ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಐದು ದಿನ.\nParacetamol ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಮಾತ್ರ, fever ಇದ್ದರೆ ಮಾತ್ರ.\nಸರಿ.",
+ "metrics": {
+  "ref_chars": 136,
+  "char_edits": 60,
+  "cer": 0.4411764705882353,
+  "ref_graphemes": 102,
+  "grapheme_edits": 47,
+  "gcer": 0.46078431372549017,
+  "ref_words": 20,
+  "word_edits": 10,
+  "wer": 0.5,
+  "ref_chars_nopunct": 132,
+  "cer_nopunct": 0.4393939393939394,
+  "word_edits_nopunct": 9,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 0.45
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 4,
+   "reference_mentions": 5,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g5-014__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g5-014__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g5-014__mms_kan_base__clean",
+  "source_transcript_id": "m1-g5-014__mms_kan_base__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "erythromycin.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: erythromycin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

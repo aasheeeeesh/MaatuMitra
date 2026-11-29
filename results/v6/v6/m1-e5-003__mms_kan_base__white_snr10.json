@@ -1,0 +1,399 @@
+{
+ "input": {
+  "id": "m1-e5-003__mms_kan_base__white_snr10",
+  "conversation": "m1-e5-003",
+  "phase": "evaluation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-e5-003.wav",
+  "audio_sha256": "261a7162b0cde9bc5756db105b2818610829a36708cfd6da6e3cd98e26099f6c",
+  "reference_file": "data/transcripts/gold/m1-e5-003__gold.json",
+  "reference_sha256": "02d9860f94d2ffef8bee70b480d529b959238eb8bef3e84f6b4d6c2bad7d7639",
+  "original_audio_sha256": "261a7162b0cde9bc5756db105b2818610829a36708cfd6da6e3cd98e26099f6c"
+ },
+ "config": "v6",
+ "settings": {
+  "text": {
+   "language": "kn",
+   "features": "onnx_asr 0.12.0 NemoPreprocessorNumpy('nemo80')",
+   "decoder": "greedy",
+   "vocabulary": null,
+   "hotword_weight": null,
+   "fix_a_rejoin_before_vowel_sign": true,
+   "fix_b_min_grapheme_clusters": null,
+   "non_speech_guard": true,
+   "vad_trimming": false
+  },
+  "suggestions_from": {
+   "language": "kn",
+   "features": "onnx_asr 0.12.0 NemoPreprocessorNumpy('nemo80')",
+   "decoder": "beam",
+   "ctc_beam_decoder": "0.2.0",
+   "beam_width": 128,
+   "token_min_logp": -12.0,
+   "beam_prune_logp": -15.0,
+   "vocabulary": "v34",
+   "hotword_weight": 20.0,
+   "fix_a_rejoin_before_vowel_sign": true,
+   "fix_b_min_grapheme_clusters": null,
+   "non_speech_guard": true,
+   "vad_trimming": false
+  },
+  "suggestion_rule": "difflib word alignment; drug names in the biased decode absent from the aligned plain words; never written into text or record"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e5-003__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಸಾಲುದಿತವಾಗಿ ಇಳಿದ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿವಸ ತರೆದುಕೊಳ್ಳಿ ಇದು ಮೆಟ್ಫಾರ್ಮಿನ್ ಮಾತ್ರರೆನಾ ಇದು ಮೆಟ್ಫಾರ್ಮ್ನ್ಾನು ಹೇಳಿದ ಮಾತ್ರೆ ಬೇ",
+  "words": [
+   {
+    "w": "ಸಾಲುದಿತವಾಗಿ",
+    "char_start": 0,
+    "char_end": 11,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಳಿದ",
+    "char_start": 12,
+    "char_end": 16,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 17,
+    "char_end": 23,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 24,
+    "char_end": 31,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 32,
+    "char_end": 36,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 37,
+    "char_end": 41,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 42,
+    "char_end": 45,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿವಸ",
+    "char_start": 46,
+    "char_end": 50,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತರೆದುಕೊಳ್ಳಿ",
+    "char_start": 51,
+    "char_end": 62,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದು",
+    "char_start": 63,
+    "char_end": 66,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೆಟ್ಫಾರ್ಮಿನ್",
+    "char_start": 67,
+    "char_end": 79,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರರೆನಾ",
+    "char_start": 80,
+    "char_end": 89,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದು",
+    "char_start": 90,
+    "char_end": 93,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೆಟ್ಫಾರ್ಮ್ನ್ಾನು",
+    "char_start": 94,
+    "char_end": 109,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಹೇಳಿದ",
+    "char_start": 110,
+    "char_end": 115,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 116,
+    "char_end": 122,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬೇ",
+    "char_start": 123,
+    "char_end": 125,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 3569.1,
+  "audio_duration_s": 15.752,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-16T14:44:47Z"
+ },
+ "reference_text": "ಸಾಲ್ಬ್ಯುಟಮಾಲ್ 4 mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ.\nಇದು ಮೆಟ್ಫಾರ್ಮಿನ್ ಮಾತ್ರೆನಾ?\nಇದು ಮೆಟ್ಫಾರ್ಮಿನ್, ನಾನು ಹೇಳಿದ ಮಾತ್ರೆ ಬೇರೆ.",
+ "metrics": {
+  "ref_chars": 135,
+  "char_edits": 25,
+  "cer": 0.18518518518518517,
+  "ref_graphemes": 84,
+  "grapheme_edits": 22,
+  "gcer": 0.2619047619047619,
+  "ref_words": 19,
+  "word_edits": 8,
+  "wer": 0.42105263157894735,
+  "ref_chars_nopunct": 131,
+  "cer_nopunct": 0.16030534351145037,
+  "word_edits_nopunct": 8,
+  "ref_words_nopunct": 19,
+  "wer_nopunct": 0.42105263157894735
+ },
+ "critical": {
+  "drug": {
+   "hits": 1,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "number": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e5-003__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e5-003__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [
+   {
+    "drug": "metformin",
+    "dose_value": null,
+    "dose_unit": null,
+    "frequency_per_day": 3,
+    "duration_days": 5,
+    "negated": false,
+    "evidence": {
+     "span_text": "ಸಾಲುದಿತವಾಗಿ ಇಳಿದ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿವಸ ತರೆದುಕೊಳ್ಳಿ ಇದು ಮೆಟ್ಫಾರ್ಮಿನ್",
+     "char_start": 0,
+     "char_end": 79,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "route": "oral",
+    "strength_value": null,
+    "strength_unit": null,
+    "formulation": "tablet",
+    "as_needed": null,
+    "food_timing": null,
+    "status": "unknown",
+    "speaker": "unknown",
+    "field_evidence": {
+     "route": {
+      "span_text": "ಮಾತ್ರೆ",
+      "char_start": 116,
+      "char_end": 122,
+      "audio_start": null,
+      "audio_end": null
+     },
+     "formulation": {
+      "span_text": "ಮಾತ್ರೆ",
+      "char_start": 116,
+      "char_end": 122,
+      "audio_start": null,
+      "audio_end": null
+     }
+    }
+   }
+  ],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e5-003__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-e5-003__mms_kan_base__white_snr10",
+  "events": [
+   {
+    "rule": "drug_match",
+    "drug": "metformin",
+    "match_type": "exact",
+    "form": "ಮೆಟ್ಫಾರ್ಮಿನ್",
+    "char_start": 67
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: metformin",
+   "reference": "entry exists",
+   "output": "entry exists",
+   "comparison": "match"
+  },
+  {
+   "field": "medication entry: salbutamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metformin.duration_days",
+   "reference": null,
+   "output": 5,
+   "comparison": "extra"
+  },
+  {
+   "field": "metformin.frequency_per_day",
+   "reference": null,
+   "output": 3,
+   "comparison": "extra"
+  },
+  {
+   "field": "metformin.negated",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  },
+  {
+   "field": "metformin.status",
+   "reference": "unknown",
+   "output": "unknown",
+   "comparison": "match"
+  },
+  {
+   "field": "salbutamol.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.dose_value",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "biased_text_not_used_in_record": "ಸಾಲುದಿತವಾಗಿ ಇಳಿದ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿವಸ ತರೆದುಕೊಳ್ಳಿ ಇದು ಮೆಟ್ಫಾರ್ಮಿನ್ ಮಾತ್ರರೆನಾ ಇದು ಮೆಟ್ಫಾರ್ಮಿನ್ ನಾನು ಹೇಳಿದ ಮಾತ್ರೆ ಬೇ",
+ "suggestions": [
+  {
+   "drug": "metformin",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 94,
+    "end": 109,
+    "text": "ಮೆಟ್ಫಾರ್ಮ್ನ್ಾನು"
+   },
+   "biased_text": "ಮೆಟ್ಫಾರ್ಮಿನ್ ನಾನು"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 2,
+  "suggestions": 1,
+  "correct": 1,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

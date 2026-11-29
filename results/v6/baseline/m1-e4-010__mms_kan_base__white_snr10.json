@@ -1,0 +1,402 @@
+{
+ "input": {
+  "id": "m1-e4-010__mms_kan_base__white_snr10",
+  "conversation": "m1-e4-010",
+  "phase": "evaluation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-e4-010.wav",
+  "audio_sha256": "8bf1bdad0b4905ba125a9fd32ba855ae59966129717ec83b73f9ba73ecb5289f",
+  "reference_file": "data/transcripts/gold/m1-e4-010__gold.json",
+  "reference_sha256": "cffca4d661a4ec2eca2cd0be04aebdb9fc4f4edb59a9519678933a89651896eb",
+  "original_audio_sha256": "8bf1bdad0b4905ba125a9fd32ba855ae59966129717ec83b73f9ba73ecb5289f"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e4-010__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ರಿದಾಸ್ತರ್ ಖೀಟಿ ಇಲ್ಲಿದೆ ಯಾರ ಶಿಟಮಾಲ್ ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರುದೇ ನೈಟ್ ರೋಕ್ಯೂರ್ ಆಂಟಿಂಗ್ ಹಗ ಮಿಲಿಗ್ರಾ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಏಳುದೇ�",
+  "words": [
+   {
+    "w": "ರಿದಾಸ್ತರ್",
+    "char_start": 0,
+    "char_end": 9,
+    "start": 0.0,
+    "end": 1.04,
+    "conf": 0.8572745583951473
+   },
+   {
+    "w": "ಖೀಟಿ",
+    "char_start": 10,
+    "char_end": 14,
+    "start": 1.04,
+    "end": 1.42,
+    "conf": 0.9359465092420578
+   },
+   {
+    "w": "ಇಲ್ಲಿದೆ",
+    "char_start": 15,
+    "char_end": 22,
+    "start": 1.42,
+    "end": 1.98,
+    "conf": 0.9409784170297476
+   },
+   {
+    "w": "ಯಾರ",
+    "char_start": 23,
+    "char_end": 26,
+    "start": 1.98,
+    "end": 3.72,
+    "conf": 0.9789002041021982
+   },
+   {
+    "w": "ಶಿಟಮಾಲ್",
+    "char_start": 27,
+    "char_end": 34,
+    "start": 3.72,
+    "end": 4.4,
+    "conf": 0.9086499076623183
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 35,
+    "char_end": 39,
+    "start": 4.4,
+    "end": 4.84,
+    "conf": 0.9956080913543701
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 40,
+    "char_end": 46,
+    "start": 4.84,
+    "end": 5.32,
+    "conf": 0.9979090419682589
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 47,
+    "char_end": 54,
+    "start": 5.32,
+    "end": 5.84,
+    "conf": 0.9993565082550049
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 55,
+    "char_end": 59,
+    "start": 5.84,
+    "end": 6.3,
+    "conf": 0.9887622222304344
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 60,
+    "char_end": 64,
+    "start": 6.3,
+    "end": 6.74,
+    "conf": 0.9895532354712486
+   },
+   {
+    "w": "ಮೂರುದೇ",
+    "char_start": 65,
+    "char_end": 71,
+    "start": 6.74,
+    "end": 7.36,
+    "conf": 0.947724923491478
+   },
+   {
+    "w": "ನೈಟ್",
+    "char_start": 72,
+    "char_end": 76,
+    "start": 7.36,
+    "end": 9.18,
+    "conf": 0.9372722165925162
+   },
+   {
+    "w": "ರೋಕ್ಯೂರ್",
+    "char_start": 77,
+    "char_end": 85,
+    "start": 9.18,
+    "end": 9.68,
+    "conf": 0.8749588557652065
+   },
+   {
+    "w": "ಆಂಟಿಂಗ್",
+    "char_start": 86,
+    "char_end": 93,
+    "start": 9.68,
+    "end": 10.4,
+    "conf": 0.8579131571146158
+   },
+   {
+    "w": "ಹಗ",
+    "char_start": 94,
+    "char_end": 96,
+    "start": 10.4,
+    "end": 10.6,
+    "conf": 0.852886825799942
+   },
+   {
+    "w": "ಮಿಲಿಗ್ರಾ",
+    "char_start": 97,
+    "char_end": 105,
+    "start": 10.6,
+    "end": 11.5,
+    "conf": 0.9588722546895345
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 106,
+    "char_end": 112,
+    "start": 11.5,
+    "end": 12.04,
+    "conf": 0.9827843091704629
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 113,
+    "char_end": 120,
+    "start": 12.04,
+    "end": 12.88,
+    "conf": 0.9949527933047368
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 121,
+    "char_end": 127,
+    "start": 12.88,
+    "end": 13.88,
+    "conf": 0.9973349246111783
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 128,
+    "char_end": 132,
+    "start": 13.88,
+    "end": 14.32,
+    "conf": 0.9991028010845184
+   },
+   {
+    "w": "ಏಳುದೇ�",
+    "char_start": 133,
+    "char_end": 139,
+    "start": 14.32,
+    "end": 24.3,
+    "conf": 0.9729217832738702
+   }
+  ],
+  "latency_ms": 7918.3,
+  "audio_duration_s": 24.332,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:37:28Z"
+ },
+ "reference_text": "ಡಾಕ್ಟರ್ ಚೀಟಿ ಇಲ್ಲಿ ಇದೆ.\nಪ್ಯಾರಸಿಟಮಾಲ್ ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿನ.\nನೈಟ್ರೋಫ್ಯುರಾಂಟಿನ್ 100 mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಏಳು ದಿನ.\nಸಿಪ್ರೋಫ್ಲಾಕ್ಸಾಸಿನ್ 250 ಎಂ.ಜಿ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಸಾರಿ ಐದು ದಿನ, ಊಟದ ನಂತರ.",
+ "metrics": {
+  "ref_chars": 210,
+  "char_edits": 109,
+  "cer": 0.5190476190476191,
+  "ref_graphemes": 138,
+  "grapheme_edits": 83,
+  "gcer": 0.6014492753623188,
+  "ref_words": 32,
+  "word_edits": 24,
+  "wer": 0.75,
+  "ref_chars_nopunct": 205,
+  "cer_nopunct": 0.5073170731707317,
+  "word_edits_nopunct": 25,
+  "ref_words_nopunct": 33,
+  "wer_nopunct": 0.7575757575757576
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 9,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 5,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e4-010__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e4-010__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e4-010__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-e4-010__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "ciprofloxacin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.dose_value",
+   "reference": 250,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ciprofloxacin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: nitrofurantoin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.dose_value",
+   "reference": 100,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.duration_days",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

@@ -356,6 +356,20 @@ class HttpGate:
             return Loaded(False, result=self._refusal(r))
         return Loaded(True, data=r.json())
 
+    def drug_suggestions(self, record_id: str) -> list[dict]:
+        """Unconfirmed drug-name suggestions (never part of the record). Empty on any error."""
+        r, err = self._call("GET", f"/records/{record_id}/drug-suggestions")
+        if err or r.status_code != 200:
+            return []
+        items = r.json().get("suggestions", [])
+        return [
+            s
+            for s in items
+            if isinstance(s, dict)
+            and isinstance(s.get("drug"), str)
+            and isinstance(s.get("plain_span"), dict)
+        ]
+
     def record_audio(self, record_id: str) -> bytes | None:
         r, err = self._call("GET", f"/records/{record_id}")
         if err or r.status_code != 200:
