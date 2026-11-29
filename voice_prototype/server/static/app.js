@@ -326,6 +326,7 @@ function reset() {
 }
 function showPatientList() {
   const el = $("patient-list"), show = S.step === "patient" && S.patients.length;
+  if (!el) return;
   el.classList.toggle("hidden", !show);
   if (show) el.textContent = "Demo patients – say: " + S.patients.map((p) => `${p.names[S.lang] || p.names.en} (${p.names.en})`).join(", ");
 }

@@ -222,7 +222,8 @@ def approve(vid: str, body: ApproveIn, x_demo_role: str | None = Header(None)):
 
 @app.get("/")
 def index():
-    return FileResponse(HERE / "static" / "index.html")
+    # no-cache: a browser that saw an older version still loads the current page and script
+    return FileResponse(HERE / "static" / "index.html", headers={"Cache-Control": "no-cache"})
 
 
 app.mount("/static", StaticFiles(directory=HERE / "static"), name="static")
