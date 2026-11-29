@@ -1,0 +1,18 @@
+# One command:  docker compose up --build      then open http://localhost:3000
+# No keys or .env needed. On first start the app downloads the open Kannada speech model
+# (~660 MB, checksum-verified) into the "maatumitra-data" volume; the page opens at once and
+# shows the download progress.
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      MAATUMITRA_SPEECH: ${MAATUMITRA_SPEECH:-on}
+      MAATUMITRA_THREADS: ${MAATUMITRA_THREADS:-2}
+    volumes:
+      - maatumitra-data:/data
+    restart: unless-stopped
+
+volumes:
+  maatumitra-data:

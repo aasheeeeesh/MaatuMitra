@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MaatuMitra Voice</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="logo" aria-hidden="true">🗣️</span> MaatuMitra Voice</div>
+    <div class="controls">
+      <div class="roles" role="group" aria-label="Role (demo)">
+        <button id="role-worker" class="role active">Health worker</button>
+        <button id="role-doctor" class="role">Doctor</button>
+      </div>
+      <label class="lang">Language
+        <select id="lang"></select>
+      </label>
+    </div>
+  </header>
+  <div id="speech-status" class="status" role="status">Checking speech…</div>
+
+  <main id="worker">
+    <section class="say" aria-live="polite">
+      <div class="label">MaatuMitra says</div>
+      <p id="prompt" class="prompt">…</p>
+      <p id="prompt-en" class="prompt-en"></p>
+      <button id="replay" class="small">🔊 Say again</button>
+    </section>
+
+    <section class="mic-area">
+      <button id="mic" class="mic" aria-label="Start speaking">🎤</button>
+      <div class="meter" aria-hidden="true"><div id="level"></div></div>
+      <div id="timer" class="timer">Tap the mic and speak</div>
+      <div id="samples" class="samples"></div>
+      <div id="tap-answers" class="tap-answers hidden">
+        <button id="tap-yes" class="answer yes">✓ Yes</button>
+        <button id="tap-no" class="answer no">✗ No</button>
+      </div>
+    </section>
+
+    <div id="banner" class="banner hidden" role="alert"></div>
+
+    <section id="heard-box" class="card hidden">
+      <div class="label">What I heard</div>
+      <p id="heard" class="heard"></p>
+    </section>
+
+    <section id="cards-box" class="hidden">
+      <div class="label" id="patient-line"></div>
+      <div id="cards" class="cards"></div>
+      <div id="suggest" class="suggest hidden"></div>
+      <div class="row">
+        <button id="restart" class="secondary">Record again</button>
+        <button id="send" class="primary" disabled>Send to doctor</button>
+      </div>
+    </section>
+
+    <section id="keypad" class="card hidden">
+      <div class="label">Type it instead</div>
+      <div id="keypad-fields"></div>
+      <button id="keypad-save" class="primary">Save this item</button>
+    </section>
+  </main>
+
+  <main id="doctor" class="hidden">
+    <h2>Drafts waiting for review</h2>
+    <p class="note">Nothing is saved as a record until you check every item and approve.</p>
+    <div id="queue"></div>
+    <section id="review" class="card hidden"></section>
+  </main>
+
+  <footer>
+    Prototype with synthetic demo patients only. Kannada speech runs on this computer;
+    Hindi and Tamil use the browser's speech service. Not for clinical use.
+  </footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>
