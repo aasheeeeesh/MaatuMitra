@@ -1,0 +1,255 @@
+{
+ "input": {
+  "id": "m1-d2-007__v7audio__clean",
+  "conversation": "m1-d2-007",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-d2-007.wav",
+  "audio_sha256": "e3fe00289c0d316aed81627540ac3d73c69b25d0e4953f6e412b0329c24ba032",
+  "reference_file": "data/transcripts/gold/m1-d2-007__gold.json",
+  "reference_sha256": "b1931762db15e9b4fc2a33ffa05b4ef9a8fa836750ec2b6c1c7e11efe90487c9"
+ },
+ "config": "beam_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-d2-007__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ನೆಗಡಿ ಇದೇ ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಸೆಪಾಡ್ರಾಸೇರಿದೆ ವೈದ್ಯ ರ ಶೀತಿ ಇಲ್ಲದೆ ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ",
+  "words": [
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೇ",
+    "char_start": 6,
+    "char_end": 9,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆಂಟಿಬಯಾಟಿಕ್",
+    "char_start": 10,
+    "char_end": 21,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡಿ",
+    "char_start": 22,
+    "char_end": 26,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನೆಗಡಿಗೆ",
+    "char_start": 27,
+    "char_end": 34,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸೆಪಾಡ್ರಾಸೇರಿದೆ",
+    "char_start": 35,
+    "char_end": 49,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವೈದ್ಯ",
+    "char_start": 50,
+    "char_end": 55,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ರ",
+    "char_start": 56,
+    "char_end": 57,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಶೀತಿ",
+    "char_start": 58,
+    "char_end": 62,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲದೆ",
+    "char_start": 63,
+    "char_end": 69,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆಂಟಿಬಯಾಟಿಕ್",
+    "char_start": 70,
+    "char_end": 81,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡುವಂತಿಲ್ಲ",
+    "char_start": 82,
+    "char_end": 93,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 2381.5,
+  "audio_duration_s": 13.096,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:27:22Z"
+ },
+ "reference_text": "ನೆಗಡಿ ಇದೆ, ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ.\nನೆಗಡಿಗೆ ಸೆಫಾಡ್ರಾಕ್ಸಿಲ್ ಬೇಡ.\nವೈದ್ಯರ ಚೀಟಿ ಇಲ್ಲದೆ ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ.",
+ "metrics": {
+  "ref_chars": 100,
+  "char_edits": 18,
+  "cer": 0.18,
+  "ref_graphemes": 63,
+  "grapheme_edits": 15,
+  "gcer": 0.23809523809523808,
+  "ref_words": 12,
+  "word_edits": 7,
+  "wer": 0.5833333333333334,
+  "ref_chars_nopunct": 96,
+  "cer_nopunct": 0.14583333333333334,
+  "word_edits_nopunct": 5,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 0.4166666666666667
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-d2-007__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-d2-007__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cold",
+    "present": false,
+    "evidence": {
+     "span_text": "ನೆಗಡಿ ಇದೇ ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಸೆಪಾಡ್ರಾಸೇರಿದೆ ವೈದ್ಯ ರ ಶೀತಿ ಇಲ್ಲದೆ ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ",
+     "char_start": 0,
+     "char_end": 93,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-d2-007__v7audio__clean",
+  "source_transcript_id": "m1-d2-007__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cefadroxil.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.status",
+   "reference": "advised_against",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefadroxil",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cold",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "cefadroxil",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 35,
+    "end": 49,
+    "text": "ಸೆಪಾಡ್ರಾಸೇರಿದೆ"
+   },
+   "biased_text": "ಸೆಫಾಡ್ರಾಕ್ಸಿಲ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 1,
+  "correct": 1,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

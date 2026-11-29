@@ -1,0 +1,248 @@
+{
+ "input": {
+  "id": "m1-i1-006__v7audio__clean",
+  "conversation": "m1-i1-006",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-i1-006.wav",
+  "audio_sha256": "b0566bd57770f2b81396c2917f01b232167745e3721ae06ec933bd735f27c4d4",
+  "reference_file": "data/transcripts/gold/m1-i1-006__gold.json",
+  "reference_sha256": "381346050dcae98dfda5f1d208a7ec17442b864f0bf5b9f4efdb808f1abbe51f"
+ },
+ "config": "protected_lm_a08_b10_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam, regions replaced by LM-fused beam unless critical (negation/number/unit)",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.8,
+  "beta": 1.0,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-i1-006__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಲೆವೊಕ್ಲೊಕ್ಸಾಸಿನ್ 500 mg ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳಿ ಎಲ್ಲಾ ಮಾತ್ರೆ ಇಲ್ಲಿಗಿವೆ ಅಲ್ವಾ",
+  "words": [
+   {
+    "w": "ಲೆವೊಕ್ಲೊಕ್ಸಾಸಿನ್",
+    "char_start": 0,
+    "char_end": 16,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "500",
+    "char_start": 17,
+    "char_end": 20,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "mg",
+    "char_start": 21,
+    "char_end": 23,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 24,
+    "char_end": 31,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 32,
+    "char_end": 36,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 37,
+    "char_end": 41,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 42,
+    "char_end": 47,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 48,
+    "char_end": 60,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎಲ್ಲಾ",
+    "char_start": 61,
+    "char_end": 66,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 67,
+    "char_end": 73,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲಿಗಿವೆ",
+    "char_start": 74,
+    "char_end": 83,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಅಲ್ವಾ",
+    "char_start": 84,
+    "char_end": 89,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 491.5,
+  "audio_duration_s": 9.828,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:24:47Z"
+ },
+ "reference_text": "ಲೆವೊಫ್ಲೋಕ್ಸಾಸಿನ್ ೫೦೦ mg ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳಿ.\nಎಲ್ಲಾ ಮಾತ್ರೆ ಇಲ್ಲಿ ಇವೆ, ಅಲ್ವಾ?",
+ "metrics": {
+  "ref_chars": 92,
+  "char_edits": 7,
+  "cer": 0.07608695652173914,
+  "ref_graphemes": 59,
+  "grapheme_edits": 7,
+  "gcer": 0.11864406779661017,
+  "ref_words": 13,
+  "word_edits": 5,
+  "wer": 0.38461538461538464,
+  "ref_chars_nopunct": 89,
+  "cer_nopunct": 0.0449438202247191,
+  "word_edits_nopunct": 3,
+  "ref_words_nopunct": 13,
+  "wer_nopunct": 0.23076923076923078
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 2,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-i1-006__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-i1-006__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-i1-006__v7audio__clean",
+  "source_transcript_id": "m1-i1-006__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "levofloxacin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.dose_value",
+   "reference": 500,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: levofloxacin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "input": {
+  "id": "m1-b3-004__v7audio__white_snr10",
+  "conversation": "m1-b3-004",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-b3-004.wav",
+  "audio_sha256": "597de3efa1807df6647d0af7b2e38e1103a25276065ec1c94ada53b3fb2d61a3",
+  "reference_file": "data/transcripts/gold/m1-b3-004__gold.json",
+  "reference_sha256": "cd278cb85c00e717c74e6540ec47fc6b34cd9dc9ce83dd13178e3803d9bed60f"
+ },
+ "config": "v6_text",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "greedy",
+  "fix_a": true,
+  "repair": false,
+  "written_form": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b3-004__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಈ ವಾರ ದಾರಿ್ರೋಮೈಸಿನ್ ತೆರೆದುಕೊಂಡಿದ್ದೀರಾ ಇಲ್ಲ ಆತಿಿಸಾರ ಇದೆಯೇ ಇರಾ",
+  "words": [
+   {
+    "w": "ಈ",
+    "char_start": 0,
+    "char_end": 1,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವಾರ",
+    "char_start": 2,
+    "char_end": 5,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಾರಿ್ರೋಮೈಸಿನ್",
+    "char_start": 6,
+    "char_end": 19,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆರೆದುಕೊಂಡಿದ್ದೀರಾ",
+    "char_start": 20,
+    "char_end": 37,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 38,
+    "char_end": 42,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆತಿಿಸಾರ",
+    "char_start": 43,
+    "char_end": 50,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೆಯೇ",
+    "char_start": 51,
+    "char_end": 56,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇರಾ",
+    "char_start": 57,
+    "char_end": 60,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 404.5,
+  "audio_duration_s": 9.98,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:56:53Z"
+ },
+ "reference_text": "ಈ ವಾರ ಕ್ಲಾರಿಥ್ರೋಮೈಸಿನ್ ತೆಗೆದುಕೊಂಡಿದ್ದೀರಾ?\nಇಲ್ಲ.\nಅತಿಸಾರ ಇದೆಯಾ?\nಇಲ್ಲ.",
+ "metrics": {
+  "ref_chars": 67,
+  "char_edits": 15,
+  "cer": 0.22388059701492538,
+  "ref_graphemes": 43,
+  "grapheme_edits": 14,
+  "gcer": 0.32558139534883723,
+  "ref_words": 8,
+  "word_edits": 6,
+  "wer": 0.75,
+  "ref_chars_nopunct": 63,
+  "cer_nopunct": 0.1746031746031746,
+  "word_edits_nopunct": 5,
+  "ref_words_nopunct": 8,
+  "wer_nopunct": 0.625
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b3-004__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b3-004__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b3-004__v7audio__white_snr10",
+  "source_transcript_id": "m1-b3-004__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "clarithromycin.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clarithromycin.status",
+   "reference": "not_taken",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: clarithromycin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: diarrhoea",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

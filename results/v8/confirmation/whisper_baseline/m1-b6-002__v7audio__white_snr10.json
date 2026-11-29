@@ -1,0 +1,366 @@
+{
+ "input": {
+  "id": "m1-b6-002__v7audio__white_snr10",
+  "conversation": "m1-b6-002",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-b6-002.wav",
+  "audio_sha256": "87a130302d6d2b623565898fa56708d68b39834b2fff71f0bca62e5ac44b90b2",
+  "reference_file": "data/transcripts/gold/m1-b6-002__gold.json",
+  "reference_sha256": "909567c3e017fe63b2ca22e6001965fd99c8d9b01d019217184250d118cafc5e"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b6-002__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಮಗುವಿಗೆ ಕೋಶದಿ ಕೊಡುತ್ತಿದ್ದೇವೆ ಕೊಡುತ್ತೇವೆ ಆದರೆ ಮಗು ಅಮಾಸಿಸಿಲಿಂತೆಯ ಕುಡಿಯುವುದಿಲ್ಲ ಸ್ವಲ್ಪ ಸ್ವಂತ ಕೊಡಿಸಿ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 1.24,
+    "conf": 0.9993208561624799
+   },
+   {
+    "w": "ಕೋಶದಿ",
+    "char_start": 8,
+    "char_end": 13,
+    "start": 1.24,
+    "end": 2.02,
+    "conf": 0.8388385653495789
+   },
+   {
+    "w": "ಕೊಡುತ್ತಿದ್ದೇವೆ",
+    "char_start": 14,
+    "char_end": 28,
+    "start": 2.02,
+    "end": 3.26,
+    "conf": 0.9976113622005169
+   },
+   {
+    "w": "ಕೊಡುತ್ತೇವೆ",
+    "char_start": 29,
+    "char_end": 39,
+    "start": 3.26,
+    "end": 4.96,
+    "conf": 0.9993971680340014
+   },
+   {
+    "w": "ಆದರೆ",
+    "char_start": 40,
+    "char_end": 44,
+    "start": 4.96,
+    "end": 6.26,
+    "conf": 0.9987757280468941
+   },
+   {
+    "w": "ಮಗು",
+    "char_start": 45,
+    "char_end": 48,
+    "start": 6.26,
+    "end": 6.76,
+    "conf": 0.99956876039505
+   },
+   {
+    "w": "ಅಮಾಸಿಸಿಲಿಂತೆಯ",
+    "char_start": 49,
+    "char_end": 62,
+    "start": 6.76,
+    "end": 8.04,
+    "conf": 0.9280711962626531
+   },
+   {
+    "w": "ಕುಡಿಯುವುದಿಲ್ಲ",
+    "char_start": 63,
+    "char_end": 76,
+    "start": 8.04,
+    "end": 10.12,
+    "conf": 0.9872763299942017
+   },
+   {
+    "w": "ಸ್ವಲ್ಪ",
+    "char_start": 77,
+    "char_end": 83,
+    "start": 10.12,
+    "end": 10.66,
+    "conf": 0.9747138381004333
+   },
+   {
+    "w": "ಸ್ವಂತ",
+    "char_start": 84,
+    "char_end": 89,
+    "start": 10.66,
+    "end": 11.08,
+    "conf": 0.9418753286202749
+   },
+   {
+    "w": "ಕೊಡಿಸಿ",
+    "char_start": 90,
+    "char_end": 96,
+    "start": 11.08,
+    "end": 11.78,
+    "conf": 0.993677611152331
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 97,
+    "char_end": 100,
+    "start": 11.78,
+    "end": 11.8,
+    "conf": 0.8319059908390045
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 101,
+    "char_end": 104,
+    "start": 11.8,
+    "end": 11.8,
+    "conf": 0.8557258894046148
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 105,
+    "char_end": 108,
+    "start": 11.8,
+    "end": 11.8,
+    "conf": 0.8979830940564474
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 109,
+    "char_end": 112,
+    "start": 11.8,
+    "end": 11.88,
+    "conf": 0.9129196306069692
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 113,
+    "char_end": 116,
+    "start": 11.88,
+    "end": 11.88,
+    "conf": 0.9379745622475942
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 117,
+    "char_end": 120,
+    "start": 11.88,
+    "end": 11.88,
+    "conf": 0.9311325152715048
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 121,
+    "char_end": 124,
+    "start": 11.88,
+    "end": 11.88,
+    "conf": 0.9453753232955933
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 125,
+    "char_end": 128,
+    "start": 11.88,
+    "end": 11.88,
+    "conf": 0.9398640394210815
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 129,
+    "char_end": 132,
+    "start": 11.88,
+    "end": 11.88,
+    "conf": 0.9569624364376068
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 133,
+    "char_end": 136,
+    "start": 11.88,
+    "end": 11.88,
+    "conf": 0.9525382816791534
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 137,
+    "char_end": 140,
+    "start": 11.88,
+    "end": 11.88,
+    "conf": 0.9547224243481954
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 141,
+    "char_end": 144,
+    "start": 11.88,
+    "end": 11.96,
+    "conf": 0.9667073488235474
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 145,
+    "char_end": 148,
+    "start": 11.96,
+    "end": 11.96,
+    "conf": 0.8447644114494324
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 149,
+    "char_end": 152,
+    "start": 11.96,
+    "end": 11.96,
+    "conf": 0.838839148481687
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 153,
+    "char_end": 156,
+    "start": 11.96,
+    "end": 11.96,
+    "conf": 0.8924998243649801
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 157,
+    "char_end": 160,
+    "start": 11.96,
+    "end": 11.98,
+    "conf": 0.8859487970670065
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 161,
+    "char_end": 164,
+    "start": 11.98,
+    "end": 12.0,
+    "conf": 0.9310256242752075
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 165,
+    "char_end": 168,
+    "start": 12.0,
+    "end": 12.04,
+    "conf": 0.9238106111685435
+   }
+  ],
+  "latency_ms": 12192.3,
+  "audio_duration_s": 12.072,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:04:45Z"
+ },
+ "reference_text": "ಮಗುವಿಗೆ ಔಷಧಿ ಕೊಡುತ್ತಿದ್ದೀರಾ?\nಕೊಡುತ್ತೇವೆ, ಆದರೆ ಮಗು amox ಸಿರಪ್ ಕುಡಿಯುವುದಿಲ್ಲ.\nಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಕುಡಿಸಿ.",
+ "metrics": {
+  "ref_chars": 97,
+  "char_edits": 97,
+  "cer": 1.0,
+  "ref_graphemes": 64,
+  "grapheme_edits": 56,
+  "gcer": 0.875,
+  "ref_words": 12,
+  "word_edits": 26,
+  "wer": 2.1666666666666665,
+  "ref_chars_nopunct": 93,
+  "cer_nopunct": 1.010752688172043,
+  "word_edits_nopunct": 24,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 2.0
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b6-002__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b6-002__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "audio_start": 0.0,
+    "audio_end": 1.24
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b6-002__v7audio__white_snr10",
+  "source_transcript_id": "m1-b6-002__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "amoxicillin.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "amoxicillin.status",
+   "reference": "not_taken",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: amoxicillin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

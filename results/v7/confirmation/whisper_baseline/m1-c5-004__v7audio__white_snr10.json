@@ -1,0 +1,427 @@
+{
+ "input": {
+  "id": "m1-c5-004__v7audio__white_snr10",
+  "conversation": "m1-c5-004",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-c5-004.wav",
+  "audio_sha256": "4c033422b2cf55c86cb0f6f74312a82f55699eeda2c5713561bb03ec0e30f935",
+  "reference_file": "data/transcripts/gold/m1-c5-004__gold.json",
+  "reference_sha256": "bfb7ad55090cde3c0dba21701db2a354a52cbbd1ab5362657ff0dafe260e04e7"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-c5-004__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ನನಗೆ ದ್ವರ ಇದೆ ಮನೆಯಲ್ಲಿ ಇದ್ದ ಲೇವೋ ಸ್ಪ್ರಾಕ್ಷಾ ತೆಗೆದುಕೊಳ್ಳಬಹುದಾದ್ರೆ ಇಲ್ಲ ಸ್ವಯನಿಕಾಶದಿ ಮಾಡದೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ನನಗೆ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": 0.0,
+    "end": 0.9,
+    "conf": 0.9965924844145775
+   },
+   {
+    "w": "ದ್ವರ",
+    "char_start": 5,
+    "char_end": 9,
+    "start": 0.9,
+    "end": 1.42,
+    "conf": 0.9505495684487479
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 10,
+    "char_end": 13,
+    "start": 1.42,
+    "end": 2.16,
+    "conf": 0.9875199993451437
+   },
+   {
+    "w": "ಮನೆಯಲ್ಲಿ",
+    "char_start": 14,
+    "char_end": 22,
+    "start": 2.16,
+    "end": 3.28,
+    "conf": 0.9992077032725016
+   },
+   {
+    "w": "ಇದ್ದ",
+    "char_start": 23,
+    "char_end": 27,
+    "start": 3.28,
+    "end": 3.62,
+    "conf": 0.9973054272787911
+   },
+   {
+    "w": "ಲೇವೋ",
+    "char_start": 28,
+    "char_end": 32,
+    "start": 3.62,
+    "end": 4.2,
+    "conf": 0.9457483813166618
+   },
+   {
+    "w": "ಸ್ಪ್ರಾಕ್ಷಾ",
+    "char_start": 33,
+    "char_end": 43,
+    "start": 4.2,
+    "end": 4.8,
+    "conf": 0.9063987837118261
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಬಹುದಾದ್ರೆ",
+    "char_start": 44,
+    "char_end": 64,
+    "start": 4.8,
+    "end": 7.4,
+    "conf": 0.9028581929834265
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 65,
+    "char_end": 69,
+    "start": 7.4,
+    "end": 7.68,
+    "conf": 0.9633934412683759
+   },
+   {
+    "w": "ಸ್ವಯನಿಕಾಶದಿ",
+    "char_start": 70,
+    "char_end": 81,
+    "start": 7.68,
+    "end": 10.28,
+    "conf": 0.9235752622286478
+   },
+   {
+    "w": "ಮಾಡದೆ",
+    "char_start": 82,
+    "char_end": 87,
+    "start": 10.28,
+    "end": 10.86,
+    "conf": 0.9541405081748963
+   },
+   {
+    "w": "ವೈದ್ಯರನ್ನು",
+    "char_start": 88,
+    "char_end": 98,
+    "start": 10.86,
+    "end": 12.1,
+    "conf": 0.9987901747226715
+   },
+   {
+    "w": "ಸಂಪರ್ಕಿಸಿ",
+    "char_start": 99,
+    "char_end": 108,
+    "start": 12.1,
+    "end": 13.06,
+    "conf": 0.9994399442392237
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 109,
+    "char_end": 112,
+    "start": 13.06,
+    "end": 13.24,
+    "conf": 0.8399129832784334
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 113,
+    "char_end": 116,
+    "start": 13.24,
+    "end": 13.36,
+    "conf": 0.90372234582901
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 117,
+    "char_end": 120,
+    "start": 13.36,
+    "end": 13.4,
+    "conf": 0.9434929192066193
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 121,
+    "char_end": 124,
+    "start": 13.4,
+    "end": 13.4,
+    "conf": 0.9439324537913004
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 125,
+    "char_end": 128,
+    "start": 13.4,
+    "end": 13.4,
+    "conf": 0.9393217166264852
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 129,
+    "char_end": 132,
+    "start": 13.4,
+    "end": 13.4,
+    "conf": 0.9580893417199453
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 133,
+    "char_end": 136,
+    "start": 13.4,
+    "end": 13.4,
+    "conf": 0.9571057856082916
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 137,
+    "char_end": 140,
+    "start": 13.4,
+    "end": 13.4,
+    "conf": 0.9523187478383383
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 141,
+    "char_end": 144,
+    "start": 13.4,
+    "end": 13.4,
+    "conf": 0.9482945799827576
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 145,
+    "char_end": 148,
+    "start": 13.4,
+    "end": 13.4,
+    "conf": 0.9612054725488027
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 149,
+    "char_end": 152,
+    "start": 13.4,
+    "end": 13.4,
+    "conf": 0.9581377804279327
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 153,
+    "char_end": 156,
+    "start": 13.4,
+    "end": 13.4,
+    "conf": 0.9573180576165518
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 157,
+    "char_end": 160,
+    "start": 13.4,
+    "end": 13.4,
+    "conf": 0.9563164015611013
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 161,
+    "char_end": 164,
+    "start": 13.4,
+    "end": 13.4,
+    "conf": 0.9743765791257223
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 165,
+    "char_end": 168,
+    "start": 13.4,
+    "end": 13.4,
+    "conf": 0.9623560309410095
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 169,
+    "char_end": 172,
+    "start": 13.4,
+    "end": 13.4,
+    "conf": 0.9761258860429128
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 173,
+    "char_end": 176,
+    "start": 13.4,
+    "end": 13.4,
+    "conf": 0.9680110216140747
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 177,
+    "char_end": 180,
+    "start": 13.4,
+    "end": 13.42,
+    "conf": 0.8381921450297037
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 181,
+    "char_end": 184,
+    "start": 13.42,
+    "end": 13.44,
+    "conf": 0.8670678436756134
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 185,
+    "char_end": 188,
+    "start": 13.44,
+    "end": 13.44,
+    "conf": 0.9075592160224915
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 189,
+    "char_end": 192,
+    "start": 13.44,
+    "end": 13.44,
+    "conf": 0.9092299143473307
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 193,
+    "char_end": 196,
+    "start": 13.44,
+    "end": 13.44,
+    "conf": 0.898283580938975
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 197,
+    "char_end": 200,
+    "start": 13.44,
+    "end": 13.44,
+    "conf": 0.9161375264326731
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 201,
+    "char_end": 204,
+    "start": 13.44,
+    "end": 13.44,
+    "conf": 0.9490109582742056
+   }
+  ],
+  "latency_ms": 20392.6,
+  "audio_duration_s": 13.464,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:10:54Z"
+ },
+ "reference_text": "ನನಗೆ ಜ್ವರ ಇದೆ, ಮನೆಯಲ್ಲಿ ಇದ್ದ ಲೇವೋಫ್ಲಾಕ್ಸಾಸಿನ್ ತೆಗೆದುಕೊಳ್ಳಬಹುದಾ?\nಇಲ್ಲ.\nಸ್ವಯಂ ಔಷಧಿ ಮಾಡದೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+ "metrics": {
+  "ref_chars": 108,
+  "char_edits": 119,
+  "cer": 1.1018518518518519,
+  "ref_graphemes": 72,
+  "grapheme_edits": 64,
+  "gcer": 0.8888888888888888,
+  "ref_words": 13,
+  "word_edits": 32,
+  "wer": 2.4615384615384617,
+  "ref_chars_nopunct": 104,
+  "cer_nopunct": 1.125,
+  "word_edits_nopunct": 30,
+  "ref_words_nopunct": 13,
+  "wer_nopunct": 2.3076923076923075
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-c5-004__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-c5-004__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-c5-004__v7audio__white_snr10",
+  "source_transcript_id": "m1-c5-004__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "levofloxacin.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.status",
+   "reference": "advised_against",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: levofloxacin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

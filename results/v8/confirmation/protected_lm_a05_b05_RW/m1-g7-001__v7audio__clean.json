@@ -1,0 +1,362 @@
+{
+ "input": {
+  "id": "m1-g7-001__v7audio__clean",
+  "conversation": "m1-g7-001",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-g7-001.wav",
+  "audio_sha256": "99647a9e6a507793ee6cc0824a8e6640a593f1b81df134b1f28a20ae6f9585b2",
+  "reference_file": "data/transcripts/gold/m1-g7-001__gold.json",
+  "reference_sha256": "6dcddbb6a37c74f499eeb42fc5b5f40336d67de82f6f12afd95d88c6d6874273"
+ },
+ "config": "protected_lm_a05_b05_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam, regions replaced by LM-fused beam unless critical (negation/number/unit)",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.5,
+  "beta": 0.5,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g7-001__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಸೆಕ್ಟರ್ ಕ್ರೈಯಾಕ್ಸೋನ್ 2000 mg injection ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿನ ಕೊಡುತ್ತೇವೆ ಯಾರ ಸಿಟ್ಟಾ ಒಂದು ಮಾತ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಸಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ ಸರಿ ಡಾ",
+  "words": [
+   {
+    "w": "ಸೆಕ್ಟರ್",
+    "char_start": 0,
+    "char_end": 7,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕ್ರೈಯಾಕ್ಸೋನ್",
+    "char_start": 8,
+    "char_end": 20,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "2000",
+    "char_start": 21,
+    "char_end": 25,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "mg",
+    "char_start": 26,
+    "char_end": 28,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "injection",
+    "char_start": 29,
+    "char_end": 38,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 39,
+    "char_end": 46,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 47,
+    "char_end": 51,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 52,
+    "char_end": 56,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 57,
+    "char_end": 60,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 61,
+    "char_end": 64,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡುತ್ತೇವೆ",
+    "char_start": 65,
+    "char_end": 75,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಯಾರ",
+    "char_start": 76,
+    "char_end": 79,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಿಟ್ಟಾ",
+    "char_start": 80,
+    "char_end": 86,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 87,
+    "char_end": 91,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ",
+    "char_start": 92,
+    "char_end": 95,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 96,
+    "char_end": 103,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 104,
+    "char_end": 110,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಾರಿ",
+    "char_start": 111,
+    "char_end": 115,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 116,
+    "char_end": 128,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸರಿ",
+    "char_start": 129,
+    "char_end": 132,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಡಾ",
+    "char_start": 133,
+    "char_end": 135,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 845.4,
+  "audio_duration_s": 16.824,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:31:52Z"
+ },
+ "reference_text": "Ceftriaxone 2000 mg injection ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿನ ಕೊಡುತ್ತೇವೆ.\nParacetamol ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಸಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ.\nಸರಿ ಡಾಕ್ಟರ್.",
+ "metrics": {
+  "ref_chars": 138,
+  "char_edits": 42,
+  "cer": 0.30434782608695654,
+  "ref_graphemes": 101,
+  "grapheme_edits": 30,
+  "gcer": 0.297029702970297,
+  "ref_words": 19,
+  "word_edits": 8,
+  "wer": 0.42105263157894735,
+  "ref_chars_nopunct": 135,
+  "cer_nopunct": 0.28888888888888886,
+  "word_edits_nopunct": 6,
+  "ref_words_nopunct": 19,
+  "wer_nopunct": 0.3157894736842105
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 5,
+   "reference_mentions": 5,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g7-001__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g7-001__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g7-001__v7audio__clean",
+  "source_transcript_id": "m1-g7-001__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "ceftriaxone.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ceftriaxone.dose_value",
+   "reference": 2000,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ceftriaxone.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ceftriaxone.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ceftriaxone.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ceftriaxone.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ceftriaxone",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 2,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

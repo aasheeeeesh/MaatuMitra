@@ -1,0 +1,357 @@
+{
+ "input": {
+  "id": "m1-g5-015__v7audio__clean",
+  "conversation": "m1-g5-015",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-g5-015.wav",
+  "audio_sha256": "736ad2191e79c0351c4b90149e70a6b63779cec034cc384b9c1a832b5797210f",
+  "reference_file": "data/transcripts/gold/m1-g5-015__gold.json",
+  "reference_sha256": "2d6de820e5947b1f811eee876dbd3141de8820e0590b0592783bfb0d2a90fe5d"
+ },
+ "config": "protected_lm_a05_b05_R",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam, regions replaced by LM-fused beam unless critical (negation/number/unit)",
+  "fix_a": true,
+  "repair": true,
+  "written_form": false,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.5,
+  "beta": 0.5,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g5-015__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಟ್ಯಾಬ್ಲೆಟ್ ಸೆಫಡ್ರಾಸಿಲ್ ಐನೂರು ಮಿಲಿಗ್ರಾಂ್ ದಿನಕ್ಕೆ ಒಂದು ಸಾರಿ ಐದುಯೋರಸಿ ತಮ್ಮಾ ಒಂದು ಮಾತೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮಾತ್ರ ತವ ಇದ್ದರೆ ಮಾತಾರ ಅಲ್ಲರೆ",
+  "words": [
+   {
+    "w": "ಟ್ಯಾಬ್ಲೆಟ್",
+    "char_start": 0,
+    "char_end": 10,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸೆಫಡ್ರಾಸಿಲ್",
+    "char_start": 11,
+    "char_end": 22,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐನೂರು",
+    "char_start": 23,
+    "char_end": 28,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಿಲಿಗ್ರಾಂ್",
+    "char_start": 29,
+    "char_end": 39,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 40,
+    "char_end": 47,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 48,
+    "char_end": 52,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಾರಿ",
+    "char_start": 53,
+    "char_end": 57,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐದುಯೋರಸಿ",
+    "char_start": 58,
+    "char_end": 66,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತಮ್ಮಾ",
+    "char_start": 67,
+    "char_end": 72,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 73,
+    "char_end": 77,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತೆ",
+    "char_start": 78,
+    "char_end": 82,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 83,
+    "char_end": 90,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 91,
+    "char_end": 95,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 96,
+    "char_end": 100,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 101,
+    "char_end": 106,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತವ",
+    "char_start": 107,
+    "char_end": 109,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದ್ದರೆ",
+    "char_start": 110,
+    "char_end": 116,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತಾರ",
+    "char_start": 117,
+    "char_end": 122,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಅಲ್ಲರೆ",
+    "char_start": 123,
+    "char_end": 129,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 1472.1,
+  "audio_duration_s": 15.624,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:01:26Z"
+ },
+ "reference_text": "Tablet cefadroxil ೫೦೦ mg ದಿನಕ್ಕೆ ಒಂದು ಸಾರಿ ಐದು ದಿವಸ.\nparacetamol ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮಾತ್ರ, fever ಇದ್ದರೆ ಮಾತ್ರ.\nಸರಿ.",
+ "metrics": {
+  "ref_chars": 126,
+  "char_edits": 68,
+  "cer": 0.5396825396825397,
+  "ref_graphemes": 98,
+  "grapheme_edits": 52,
+  "gcer": 0.5306122448979592,
+  "ref_words": 20,
+  "word_edits": 12,
+  "wer": 0.6,
+  "ref_chars_nopunct": 122,
+  "cer_nopunct": 0.5327868852459017,
+  "word_edits_nopunct": 11,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 0.55
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 5,
+   "extra": 1
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g5-015__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g5-015__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g5-015__v7audio__clean",
+  "source_transcript_id": "m1-g5-015__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cefadroxil.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.dose_value",
+   "reference": 500,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefadroxil",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "cefadroxil",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 11,
+    "end": 22,
+    "text": "ಸೆಫಡ್ರಾಸಿಲ್"
+   },
+   "biased_text": "ಸೆಫಾಡ್ರಾಕ್ಸಿಲ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 2,
+  "suggestions": 1,
+  "correct": 1,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

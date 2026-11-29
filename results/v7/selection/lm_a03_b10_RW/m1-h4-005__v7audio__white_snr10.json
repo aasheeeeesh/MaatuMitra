@@ -1,0 +1,327 @@
+{
+ "input": {
+  "id": "m1-h4-005__v7audio__white_snr10",
+  "conversation": "m1-h4-005",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-h4-005.wav",
+  "audio_sha256": "15034b8a858e40cec4c159ab5d2b2ecb31d2396455bd0ece8c7c54c461b564e0",
+  "reference_file": "data/transcripts/gold/m1-h4-005__gold.json",
+  "reference_sha256": "0a9582409a8fcb85d70ea8f490fef0b1b0196773003ef7d2acf81bfa58c5a6bb"
+ },
+ "config": "lm_a03_b10_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "lm",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.3,
+  "beta": 1.0,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-h4-005__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಅಲೆ ನೋವು ಇದೆಯಾ ಅಮಾಕ್ಸ 250 mg ಕ್ಯಾಪ್ಸೂಲ್ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಮೂರು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದರೆ ಮತ್ತೆ ಬನ್ನಿ",
+  "words": [
+   {
+    "w": "ಅಲೆ",
+    "char_start": 0,
+    "char_end": 3,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನೋವು",
+    "char_start": 4,
+    "char_end": 8,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೆಯಾ",
+    "char_start": 9,
+    "char_end": 14,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಅಮಾಕ್ಸ",
+    "char_start": 15,
+    "char_end": 21,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "250",
+    "char_start": 22,
+    "char_end": 25,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "mg",
+    "char_start": 26,
+    "char_end": 28,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕ್ಯಾಪ್ಸೂಲ್",
+    "char_start": 29,
+    "char_end": 39,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 40,
+    "char_end": 47,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 48,
+    "char_end": 52,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 53,
+    "char_end": 57,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 58,
+    "char_end": 61,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 62,
+    "char_end": 65,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 66,
+    "char_end": 78,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 79,
+    "char_end": 83,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನದಲ್ಲಿ",
+    "char_start": 84,
+    "char_end": 92,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸುಧಾರಿಸದರೆ",
+    "char_start": 93,
+    "char_end": 103,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮತ್ತೆ",
+    "char_start": 104,
+    "char_end": 109,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬನ್ನಿ",
+    "char_start": 110,
+    "char_end": 115,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 1703.8,
+  "audio_duration_s": 17.212,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:12:30Z"
+ },
+ "reference_text": "ತಲೆನೋವು ಇದೆಯಾ?\nಹೌದು.\nಅಮಾಕ್ಸಿ 250 mg ಕ್ಯಾಪ್ಸೂಲ್ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.\nಮೂರು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ.",
+ "metrics": {
+  "ref_chars": 128,
+  "char_edits": 16,
+  "cer": 0.125,
+  "ref_graphemes": 84,
+  "grapheme_edits": 12,
+  "gcer": 0.14285714285714285,
+  "ref_words": 18,
+  "word_edits": 7,
+  "wer": 0.3888888888888889,
+  "ref_chars_nopunct": 124,
+  "cer_nopunct": 0.0967741935483871,
+  "word_edits_nopunct": 5,
+  "ref_words_nopunct": 18,
+  "wer_nopunct": 0.2777777777777778
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 4,
+   "reference_mentions": 4,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-h4-005__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-h4-005__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": {
+   "text": "[untranslated] ಅಲೆ ನೋವು ಇದೆಯಾ ಅಮಾಕ್ಸ 250 mg ಕ್ಯಾಪ್ಸೂಲ್ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಮೂರು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದರೆ ಮತ್ತೆ ಬನ್ನಿ",
+   "evidence": {
+    "span_text": "ಅಲೆ ನೋವು ಇದೆಯಾ ಅಮಾಕ್ಸ 250 mg ಕ್ಯಾಪ್ಸೂಲ್ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಮೂರು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದರೆ ಮತ್ತೆ ಬನ್ನಿ",
+    "char_start": 0,
+    "char_end": 115,
+    "audio_start": null,
+    "audio_end": null
+   }
+  },
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-h4-005__v7audio__white_snr10",
+  "source_transcript_id": "m1-h4-005__v7audio__white_snr10",
+  "events": [
+   {
+    "rule": "symptom_skipped_conditional",
+    "item": "pain",
+    "char_start": 4
+   },
+   {
+    "rule": "follow_up_fallback",
+    "char_start": 0
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "amoxicillin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "amoxicillin.dose_value",
+   "reference": 250,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "amoxicillin.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "amoxicillin.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "amoxicillin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "amoxicillin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: amoxicillin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: headache",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

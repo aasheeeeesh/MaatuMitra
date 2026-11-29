@@ -1,0 +1,401 @@
+{
+ "input": {
+  "id": "m1-e6-005__v7audio__clean",
+  "conversation": "m1-e6-005",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-e6-005.wav",
+  "audio_sha256": "dba3d20fd9a57c1d70b97cc0cab91dad7e0269efbd5fe95a18af1a9e222b25a4",
+  "reference_file": "data/transcripts/gold/m1-e6-005__gold.json",
+  "reference_sha256": "a605f5c02fa24db967a956edc80ad8cfb5bba8566c8a8576ed16e40038f79b31"
+ },
+ "config": "beam_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e6-005__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಜಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳಿ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಅಲ್ವಾ ಹೌದು ಸೆಫ ನಾತ್ಸಿಲ್ಕ್ 500 mg ಮಾರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಒಂದು ವಾರ ಕೂಡ ತೆಗೆದುಕೊಳ್ಳಿ",
+  "words": [
+   {
+    "w": "ಜಿನ್",
+    "char_start": 0,
+    "char_end": 4,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 5,
+    "char_end": 9,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 10,
+    "char_end": 16,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 17,
+    "char_end": 24,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 25,
+    "char_end": 29,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 30,
+    "char_end": 34,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 35,
+    "char_end": 40,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 41,
+    "char_end": 53,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 54,
+    "char_end": 61,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 62,
+    "char_end": 66,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 67,
+    "char_end": 71,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಅಲ್ವಾ",
+    "char_start": 72,
+    "char_end": 77,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಹೌದು",
+    "char_start": 78,
+    "char_end": 82,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸೆಫ",
+    "char_start": 83,
+    "char_end": 86,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನಾತ್ಸಿಲ್ಕ್",
+    "char_start": 87,
+    "char_end": 97,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "500",
+    "char_start": 98,
+    "char_end": 101,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "mg",
+    "char_start": 102,
+    "char_end": 104,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾರೆ",
+    "char_start": 105,
+    "char_end": 109,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 110,
+    "char_end": 117,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 118,
+    "char_end": 122,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 123,
+    "char_end": 127,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 128,
+    "char_end": 132,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವಾರ",
+    "char_start": 133,
+    "char_end": 136,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೂಡ",
+    "char_start": 137,
+    "char_end": 140,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 141,
+    "char_end": 153,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 3660.3,
+  "audio_duration_s": 19.272,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:27:36Z"
+ },
+ "reference_text": "ಜಿಂಕ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳಿ.\nದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ, ಅಲ್ವಾ?\nಹೌದು. ಸೆಫಾಡ್ರಾಕ್ಸಿಲ್ 500 mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಒಂದು ವಾರ ಕೂಡ ತೆಗೆದುಕೊಳ್ಳಿ.",
+ "metrics": {
+  "ref_chars": 161,
+  "char_edits": 16,
+  "cer": 0.09937888198757763,
+  "ref_graphemes": 101,
+  "grapheme_edits": 13,
+  "gcer": 0.12871287128712872,
+  "ref_words": 24,
+  "word_edits": 9,
+  "wer": 0.375,
+  "ref_chars_nopunct": 156,
+  "cer_nopunct": 0.07051282051282051,
+  "word_edits_nopunct": 4,
+  "ref_words_nopunct": 24,
+  "wer_nopunct": 0.16666666666666666
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 6,
+   "reference_mentions": 6,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e6-005__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e6-005__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e6-005__v7audio__clean",
+  "source_transcript_id": "m1-e6-005__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cefadroxil.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.dose_value",
+   "reference": 500,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefadroxil",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: zinc",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "zinc",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 0,
+    "end": 4,
+    "text": "ಜಿನ್"
+   },
+   "biased_text": "ಜಿಂಕ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 2,
+  "suggestions": 1,
+  "correct": 1,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

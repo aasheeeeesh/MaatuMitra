@@ -1,0 +1,234 @@
+{
+ "input": {
+  "id": "m1-b6-006__v7audio__white_snr10",
+  "conversation": "m1-b6-006",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-b6-006.wav",
+  "audio_sha256": "6b6c94ad88f27463f823972452a24e9c1d0dff08355083608b6733e5d28d337f",
+  "reference_file": "data/transcripts/gold/m1-b6-006__gold.json",
+  "reference_sha256": "a54a0041e455cf7d96a8d766296e67fdcf78d114d34c38d52790d50c73697107"
+ },
+ "config": "protected_lm_a08_b10_R",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam, regions replaced by LM-fused beam unless critical (negation/number/unit)",
+  "fix_a": true,
+  "repair": true,
+  "written_form": false,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.8,
+  "beta": 1.0,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b6-006__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಮಗುವಿಗೆ ಔಷಧಿ ಕೊಡುತ್ತಿದ್ದ ಕೊಡುತ್ತವೆ ಆದರೆ ಮಗು ಅಮಾಸಡಿಯಲ್ಲ ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಕೊಡಿಸಿ",
+  "words": [
+   {
+    "w": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಔಷಧಿ",
+    "char_start": 8,
+    "char_end": 12,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡುತ್ತಿದ್ದ",
+    "char_start": 13,
+    "char_end": 24,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡುತ್ತವೆ",
+    "char_start": 25,
+    "char_end": 34,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆದರೆ",
+    "char_start": 35,
+    "char_end": 39,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಗು",
+    "char_start": 40,
+    "char_end": 43,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಅಮಾಸಡಿಯಲ್ಲ",
+    "char_start": 44,
+    "char_end": 54,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸ್ವಲ್ಪ",
+    "char_start": 55,
+    "char_end": 61,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸ್ವಲ್ಪ",
+    "char_start": 62,
+    "char_end": 68,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡಿಸಿ",
+    "char_start": 69,
+    "char_end": 75,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 1725.2,
+  "audio_duration_s": 11.592,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:17:17Z"
+ },
+ "reference_text": "ಮಗುವಿಗೆ ಔಷಧಿ ಕೊಡುತ್ತಿದ್ದೀರಾ?\nಕೊಡುತ್ತೇವೆ, ಆದರೆ ಮಗು ಅಮಾಕ್ಸಿಸಿಲಿನ್ ಸಿರಪ್ ಕುಡಿಯಲ್ಲ.\nಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಕುಡಿಸಿ.",
+ "metrics": {
+  "ref_chars": 101,
+  "char_edits": 27,
+  "cer": 0.26732673267326734,
+  "ref_graphemes": 65,
+  "grapheme_edits": 19,
+  "gcer": 0.2923076923076923,
+  "ref_words": 12,
+  "word_edits": 6,
+  "wer": 0.5,
+  "ref_chars_nopunct": 97,
+  "cer_nopunct": 0.23711340206185566,
+  "word_edits_nopunct": 6,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 0.5
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b6-006__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b6-006__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "audio_start": null,
+    "audio_end": null
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b6-006__v7audio__white_snr10",
+  "source_transcript_id": "m1-b6-006__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "amoxicillin.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "amoxicillin.status",
+   "reference": "not_taken",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: amoxicillin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "amoxicillin",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 44,
+    "end": 54,
+    "text": "ಅಮಾಸಡಿಯಲ್ಲ"
+   },
+   "biased_text": "ಅಮಾಕ್ಸಿಸಿಲಿನ್ ಆಸಿಡ್ ಪಡಿಯಲ್ಲ"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 1,
+  "correct": 1,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

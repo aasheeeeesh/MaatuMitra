@@ -1,0 +1,407 @@
+{
+ "input": {
+  "id": "m1-e5-012__v7audio__white_snr10",
+  "conversation": "m1-e5-012",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-e5-012.wav",
+  "audio_sha256": "c0bfef9ee8f5499acebefef60ebc8edc805e24661a9b8a1372ed191be8d5478f",
+  "reference_file": "data/transcripts/gold/m1-e5-012__gold.json",
+  "reference_sha256": "7da378622b38fc7385e0b5543e9e75a69dcdd3c2949dcf87dd21d9d99d2dd2fb"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e5-012__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಸಾನ್ ದಬ್ಯೂಟ ಮಾಲು ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಇದು ಓಆರ್ಎಸ್ ಮಾತ್ರೇನು ಇದು ಓಆರ್ಎಸ್ ನಾನು ಹೇಳಿದ ಮಾತ್ರದ್ದೇ ಸರಿ ಸರಿ ಸರಿ ಸರಿ ಸರಿ ಸರಿ ಸರಿ ಸರಿ ಸರಿ ಸರಿ ಸರಿ",
+  "words": [
+   {
+    "w": "ಸಾನ್",
+    "char_start": 0,
+    "char_end": 4,
+    "start": 0.0,
+    "end": 0.86,
+    "conf": 0.9074753863470895
+   },
+   {
+    "w": "ದಬ್ಯೂಟ",
+    "char_start": 5,
+    "char_end": 11,
+    "start": 0.86,
+    "end": 1.3,
+    "conf": 0.8510522706942125
+   },
+   {
+    "w": "ಮಾಲು",
+    "char_start": 12,
+    "char_end": 16,
+    "start": 1.3,
+    "end": 1.76,
+    "conf": 0.9568461775779724
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 17,
+    "char_end": 21,
+    "start": 1.76,
+    "end": 2.54,
+    "conf": 0.9997976869344711
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 22,
+    "char_end": 28,
+    "start": 2.54,
+    "end": 3.0,
+    "conf": 0.9984699325128035
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 29,
+    "char_end": 36,
+    "start": 3.0,
+    "end": 3.82,
+    "conf": 0.9994234763658963
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 37,
+    "char_end": 41,
+    "start": 3.82,
+    "end": 4.3,
+    "conf": 0.9994243085384369
+   },
+   {
+    "w": "ಸಾರಿ",
+    "char_start": 42,
+    "char_end": 46,
+    "start": 4.3,
+    "end": 4.84,
+    "conf": 0.9978557750582695
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 47,
+    "char_end": 50,
+    "start": 4.84,
+    "end": 5.6,
+    "conf": 0.9993896782398224
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 51,
+    "char_end": 54,
+    "start": 5.6,
+    "end": 5.8,
+    "conf": 0.9990639785925547
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 55,
+    "char_end": 67,
+    "start": 5.8,
+    "end": 6.62,
+    "conf": 0.9977801234825797
+   },
+   {
+    "w": "ಇದು",
+    "char_start": 68,
+    "char_end": 71,
+    "start": 6.62,
+    "end": 8.4,
+    "conf": 0.9991844395796458
+   },
+   {
+    "w": "ಓಆರ್ಎಸ್",
+    "char_start": 72,
+    "char_end": 79,
+    "start": 8.4,
+    "end": 9.26,
+    "conf": 0.9171753029028574
+   },
+   {
+    "w": "ಮಾತ್ರೇನು",
+    "char_start": 80,
+    "char_end": 88,
+    "start": 9.26,
+    "end": 10.22,
+    "conf": 0.9525103549162547
+   },
+   {
+    "w": "ಇದು",
+    "char_start": 89,
+    "char_end": 92,
+    "start": 10.22,
+    "end": 11.66,
+    "conf": 0.999705026547114
+   },
+   {
+    "w": "ಓಆರ್ಎಸ್",
+    "char_start": 93,
+    "char_end": 100,
+    "start": 11.66,
+    "end": 13.1,
+    "conf": 0.9982378135124842
+   },
+   {
+    "w": "ನಾನು",
+    "char_start": 101,
+    "char_end": 105,
+    "start": 13.1,
+    "end": 13.68,
+    "conf": 0.9992910772562027
+   },
+   {
+    "w": "ಹೇಳಿದ",
+    "char_start": 106,
+    "char_end": 111,
+    "start": 13.68,
+    "end": 14.04,
+    "conf": 0.9976092517375946
+   },
+   {
+    "w": "ಮಾತ್ರದ್ದೇ",
+    "char_start": 112,
+    "char_end": 121,
+    "start": 14.04,
+    "end": 14.9,
+    "conf": 0.9835548102855682
+   },
+   {
+    "w": "ಸರಿ",
+    "char_start": 122,
+    "char_end": 125,
+    "start": 14.9,
+    "end": 15.02,
+    "conf": 0.8090661230186621
+   },
+   {
+    "w": "ಸರಿ",
+    "char_start": 126,
+    "char_end": 129,
+    "start": 15.02,
+    "end": 15.32,
+    "conf": 0.8332745830217997
+   },
+   {
+    "w": "ಸರಿ",
+    "char_start": 130,
+    "char_end": 133,
+    "start": 15.32,
+    "end": 15.32,
+    "conf": 0.8923719028631846
+   },
+   {
+    "w": "ಸರಿ",
+    "char_start": 134,
+    "char_end": 137,
+    "start": 15.32,
+    "end": 15.32,
+    "conf": 0.9354922572771708
+   },
+   {
+    "w": "ಸರಿ",
+    "char_start": 138,
+    "char_end": 141,
+    "start": 15.32,
+    "end": 15.32,
+    "conf": 0.9689461886882782
+   },
+   {
+    "w": "ಸರಿ",
+    "char_start": 142,
+    "char_end": 145,
+    "start": 15.32,
+    "end": 15.32,
+    "conf": 0.9737152457237244
+   },
+   {
+    "w": "ಸರಿ",
+    "char_start": 146,
+    "char_end": 149,
+    "start": 15.32,
+    "end": 15.32,
+    "conf": 0.9796531001726786
+   },
+   {
+    "w": "ಸರಿ",
+    "char_start": 150,
+    "char_end": 153,
+    "start": 15.32,
+    "end": 15.32,
+    "conf": 0.9811258117357889
+   },
+   {
+    "w": "ಸರಿ",
+    "char_start": 154,
+    "char_end": 157,
+    "start": 15.32,
+    "end": 15.32,
+    "conf": 0.983933707078298
+   },
+   {
+    "w": "ಸರಿ",
+    "char_start": 158,
+    "char_end": 161,
+    "start": 15.32,
+    "end": 15.32,
+    "conf": 0.9828192392985026
+   },
+   {
+    "w": "ಸರಿ",
+    "char_start": 162,
+    "char_end": 165,
+    "start": 15.32,
+    "end": 15.32,
+    "conf": 0.9847854574521383
+   }
+  ],
+  "latency_ms": 17854.2,
+  "audio_duration_s": 15.352,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:16:10Z"
+ },
+ "reference_text": "ಸಾಲ್ಬ್ಯುಟಮಾಲ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.\nಇದು ಓ.ಆರ್.ಎಸ್ ಮಾತ್ರೆನಾ?\nಇದು ಓ.ಆರ್.ಎಸ್, ನಾನು ಹೇಳಿದ ಮಾತ್ರೆ ಬೇರೆ.",
+ "metrics": {
+  "ref_chars": 128,
+  "char_edits": 61,
+  "cer": 0.4765625,
+  "ref_graphemes": 83,
+  "grapheme_edits": 50,
+  "gcer": 0.6024096385542169,
+  "ref_words": 18,
+  "word_edits": 19,
+  "wer": 1.0555555555555556,
+  "ref_chars_nopunct": 124,
+  "cer_nopunct": 0.46774193548387094,
+  "word_edits_nopunct": 21,
+  "ref_words_nopunct": 22,
+  "wer_nopunct": 0.9545454545454546
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e5-012__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e5-012__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e5-012__v7audio__white_snr10",
+  "source_transcript_id": "m1-e5-012__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: ors",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: salbutamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ors.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ors.status",
+   "reference": "unknown",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

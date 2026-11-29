@@ -1,0 +1,274 @@
+{
+ "input": {
+  "id": "m1-f3-001__v7audio__white_snr10",
+  "conversation": "m1-f3-001",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-f3-001.wav",
+  "audio_sha256": "10659e7d3f990b0d3b7bb14eb35d9ea44cd17d8ae0c7d1fd29dab379adb79a63",
+  "reference_file": "data/transcripts/gold/m1-f3-001__gold.json",
+  "reference_sha256": "909b004b6ae517f432ddc7662d6eeef98be35ad65771d2bde126a17fa444b67c"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-f3-001__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಇದರೆ ಇದೆ ಕೆಮ್ಮು ಇದೆ ಹಾಗು ವಾಂತಿ ಇದೆ ಹೇಳಿರಿ ನಾನು ನಾನು ನಾನು ನಾನು ನಾನು ನಾನು ನಾನು ನಾನು ನಾನು ನೋಡಬಹುದು",
+  "words": [
+   {
+    "w": "ಇದರೆ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": 0.0,
+    "end": 0.86,
+    "conf": 0.9206710085272789
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 5,
+    "char_end": 8,
+    "start": 0.86,
+    "end": 1.5,
+    "conf": 0.9465250770250956
+   },
+   {
+    "w": "ಕೆಮ್ಮು",
+    "char_start": 9,
+    "char_end": 15,
+    "start": 1.5,
+    "end": 2.96,
+    "conf": 0.9879165291786194
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 16,
+    "char_end": 19,
+    "start": 2.96,
+    "end": 3.28,
+    "conf": 0.9933458268642426
+   },
+   {
+    "w": "ಹಾಗು",
+    "char_start": 20,
+    "char_end": 24,
+    "start": 3.28,
+    "end": 3.76,
+    "conf": 0.8878309261053801
+   },
+   {
+    "w": "ವಾಂತಿ",
+    "char_start": 25,
+    "char_end": 30,
+    "start": 3.76,
+    "end": 4.36,
+    "conf": 0.9939759552478791
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 31,
+    "char_end": 34,
+    "start": 4.36,
+    "end": 4.68,
+    "conf": 0.8916447013616562
+   },
+   {
+    "w": "ಹೇಳಿರಿ",
+    "char_start": 35,
+    "char_end": 41,
+    "start": 4.8,
+    "end": 4.92,
+    "conf": 0.8036690056324005
+   },
+   {
+    "w": "ನಾನು",
+    "char_start": 42,
+    "char_end": 46,
+    "start": 4.92,
+    "end": 4.98,
+    "conf": 0.7206935100257397
+   },
+   {
+    "w": "ನಾನು",
+    "char_start": 47,
+    "char_end": 51,
+    "start": 4.98,
+    "end": 5.0,
+    "conf": 0.7947808317840099
+   },
+   {
+    "w": "ನಾನು",
+    "char_start": 52,
+    "char_end": 56,
+    "start": 5.0,
+    "end": 5.04,
+    "conf": 0.859377633780241
+   },
+   {
+    "w": "ನಾನು",
+    "char_start": 57,
+    "char_end": 61,
+    "start": 5.04,
+    "end": 5.1,
+    "conf": 0.9167909845709801
+   },
+   {
+    "w": "ನಾನು",
+    "char_start": 62,
+    "char_end": 66,
+    "start": 5.1,
+    "end": 5.1,
+    "conf": 0.9296143651008606
+   },
+   {
+    "w": "ನಾನು",
+    "char_start": 67,
+    "char_end": 71,
+    "start": 5.1,
+    "end": 5.1,
+    "conf": 0.9337905570864677
+   },
+   {
+    "w": "ನಾನು",
+    "char_start": 72,
+    "char_end": 76,
+    "start": 5.1,
+    "end": 5.1,
+    "conf": 0.9559576958417892
+   },
+   {
+    "w": "ನಾನು",
+    "char_start": 77,
+    "char_end": 81,
+    "start": 5.1,
+    "end": 5.1,
+    "conf": 0.9563310369849205
+   },
+   {
+    "w": "ನಾನು",
+    "char_start": 82,
+    "char_end": 86,
+    "start": 5.1,
+    "end": 5.1,
+    "conf": 0.9586611688137054
+   },
+   {
+    "w": "ನೋಡಬಹುದು",
+    "char_start": 87,
+    "char_end": 95,
+    "start": 5.1,
+    "end": 5.1,
+    "conf": 0.8592323120683432
+   }
+  ],
+  "latency_ms": 13515.1,
+  "audio_duration_s": 5.124,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:17:50Z"
+ },
+ "reference_text": "ಈಗ ಹೇಗಿದೆ?\nಕೆಮ್ಮು ಇದೆ ಹಾಗೂ ವಾಂತಿ ಇದೆ.",
+ "metrics": {
+  "ref_chars": 37,
+  "char_edits": 70,
+  "cer": 1.8918918918918919,
+  "ref_graphemes": 24,
+  "grapheme_edits": 44,
+  "gcer": 1.8333333333333333,
+  "ref_words": 7,
+  "word_edits": 15,
+  "wer": 2.142857142857143,
+  "ref_chars_nopunct": 35,
+  "cer_nopunct": 1.9714285714285715,
+  "word_edits_nopunct": 14,
+  "ref_words_nopunct": 7,
+  "wer_nopunct": 2.0
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-f3-001__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-f3-001__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-f3-001__v7audio__white_snr10",
+  "source_transcript_id": "m1-f3-001__v7audio__white_snr10",
+  "events": [
+   {
+    "rule": "symptom_skipped_conditional",
+    "item": "cough",
+    "char_start": 9
+   },
+   {
+    "rule": "symptom_skipped_conditional",
+    "item": "vomiting",
+    "char_start": 25
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: cough",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: vomiting",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

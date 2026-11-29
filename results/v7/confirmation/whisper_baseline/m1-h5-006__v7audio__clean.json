@@ -1,0 +1,231 @@
+{
+ "input": {
+  "id": "m1-h5-006__v7audio__clean",
+  "conversation": "m1-h5-006",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-h5-006.wav",
+  "audio_sha256": "5be62c338a7020671da160fcbc53c87465bf373407ab02ee2362c158a32a998b",
+  "reference_file": "data/transcripts/gold/m1-h5-006__gold.json",
+  "reference_sha256": "9f1110abc6f39690124a6adae0a667da97dc7654758b692f10ca9e00f1e283b7"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-h5-006__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಮಾಂತಿ ಮತ್ತು ಗತಿ ಸಾರಂಧಿ ಓಹದ್ಯೆಸ್ ಆಗಾಗ ಕುಡಿಯಿರಿ ವಾಂತಿ ನಿಲ್ಲದಿದ್ದರೆ ತಕ್ಷಣ ಬನ್ನೆ",
+  "words": [
+   {
+    "w": "ಮಾಂತಿ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": 0.0,
+    "end": 1.02,
+    "conf": 0.9701109528541565
+   },
+   {
+    "w": "ಮತ್ತು",
+    "char_start": 6,
+    "char_end": 11,
+    "start": 1.02,
+    "end": 1.4,
+    "conf": 0.9974303245544434
+   },
+   {
+    "w": "ಗತಿ",
+    "char_start": 12,
+    "char_end": 15,
+    "start": 1.4,
+    "end": 1.7,
+    "conf": 0.9692141910394033
+   },
+   {
+    "w": "ಸಾರಂಧಿ",
+    "char_start": 16,
+    "char_end": 22,
+    "start": 1.7,
+    "end": 2.34,
+    "conf": 0.9278430491685867
+   },
+   {
+    "w": "ಓಹದ್ಯೆಸ್",
+    "char_start": 23,
+    "char_end": 31,
+    "start": 2.34,
+    "end": 4.34,
+    "conf": 0.8897071331739426
+   },
+   {
+    "w": "ಆಗಾಗ",
+    "char_start": 32,
+    "char_end": 36,
+    "start": 4.34,
+    "end": 4.86,
+    "conf": 0.9717751517891884
+   },
+   {
+    "w": "ಕುಡಿಯಿರಿ",
+    "char_start": 37,
+    "char_end": 45,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವಾಂತಿ",
+    "char_start": 46,
+    "char_end": 51,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನಿಲ್ಲದಿದ್ದರೆ",
+    "char_start": 52,
+    "char_end": 64,
+    "start": 7.76,
+    "end": 9.06,
+    "conf": 0.9784956466067921
+   },
+   {
+    "w": "ತಕ್ಷಣ",
+    "char_start": 65,
+    "char_end": 70,
+    "start": 9.06,
+    "end": 9.94,
+    "conf": 0.9982505838076273
+   },
+   {
+    "w": "ಬನ್ನೆ",
+    "char_start": 71,
+    "char_end": 76,
+    "start": 9.94,
+    "end": 10.36,
+    "conf": 0.9258796837594774
+   }
+  ],
+  "latency_ms": 5531.6,
+  "audio_duration_s": 10.824,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:21:37Z"
+ },
+ "reference_text": "ವಾಂತಿ ಮತ್ತು ಅತಿಸಾರ ಇದೆ.\nಓ.ಆರ್.ಎಸ್ ಆಗಾಗ ಕುಡಿಯಿರಿ.\nವಾಂತಿ ನಿಲ್ಲದಿದ್ದರೆ ತಕ್ಷಣ ಬನ್ನಿ.",
+ "metrics": {
+  "ref_chars": 80,
+  "char_edits": 16,
+  "cer": 0.2,
+  "ref_graphemes": 54,
+  "grapheme_edits": 15,
+  "gcer": 0.2777777777777778,
+  "ref_words": 11,
+  "word_edits": 6,
+  "wer": 0.5454545454545454,
+  "ref_chars_nopunct": 77,
+  "cer_nopunct": 0.16883116883116883,
+  "word_edits_nopunct": 7,
+  "ref_words_nopunct": 13,
+  "wer_nopunct": 0.5384615384615384
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-h5-006__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-h5-006__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-h5-006__v7audio__clean",
+  "source_transcript_id": "m1-h5-006__v7audio__clean",
+  "events": [
+   {
+    "rule": "symptom_skipped_conditional",
+    "item": "vomiting",
+    "char_start": 46
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: ors",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ors.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ors.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: diarrhoea",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: vomiting",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

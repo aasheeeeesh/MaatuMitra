@@ -1,0 +1,379 @@
+{
+ "input": {
+  "id": "m1-g5-003__v7audio__clean",
+  "conversation": "m1-g5-003",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-g5-003.wav",
+  "audio_sha256": "093e13c8e61eb6e6b2810e434e9e2b2a0b4537e739bde2bceea6375c48eb394d",
+  "reference_file": "data/transcripts/gold/m1-g5-003__gold.json",
+  "reference_sha256": "c1d6a01b432b6db58dfdeff15c6f9a4f8a7dd8b4eb418f277a382172dc65660a"
+ },
+ "config": "protected_lm_a05_b05_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam, regions replaced by LM-fused beam unless critical (negation/number/unit)",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.5,
+  "beta": 0.5,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g5-003__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "tablet ಅಚಿತ್ಮ್ಮೈಸನ್ ಇನ್ನೂರ ಐವತ್ತು ಮಿಲಿಗ್ರಾಮ್ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿ ಯಾರ ಸಮಾರು ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಮಾತ್ರ fever ಇದ್ದರೆ ಮಾತ್ರಾ",
+  "words": [
+   {
+    "w": "tablet",
+    "char_start": 0,
+    "char_end": 6,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಅಚಿತ್ಮ್ಮೈಸನ್",
+    "char_start": 7,
+    "char_end": 19,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇನ್ನೂರ",
+    "char_start": 20,
+    "char_end": 26,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐವತ್ತು",
+    "char_start": 27,
+    "char_end": 33,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಿಲಿಗ್ರಾಮ್",
+    "char_start": 34,
+    "char_end": 44,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 45,
+    "char_end": 52,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 53,
+    "char_end": 57,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 58,
+    "char_end": 62,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 63,
+    "char_end": 66,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿ",
+    "char_start": 67,
+    "char_end": 69,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಯಾರ",
+    "char_start": 70,
+    "char_end": 73,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಮಾರು",
+    "char_start": 74,
+    "char_end": 79,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 80,
+    "char_end": 84,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 85,
+    "char_end": 91,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 92,
+    "char_end": 99,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 100,
+    "char_end": 106,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 107,
+    "char_end": 111,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 112,
+    "char_end": 117,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "fever",
+    "char_start": 118,
+    "char_end": 123,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದ್ದರೆ",
+    "char_start": 124,
+    "char_end": 130,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರಾ",
+    "char_start": 131,
+    "char_end": 137,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 1759.1,
+  "audio_duration_s": 16.936,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:31:44Z"
+ },
+ "reference_text": "Tablet azithro 250 mg ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿನ.\nParacetamol ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಮಾತ್ರ, fever ಇದ್ದರೆ ಮಾತ್ರ.\nಸರಿ.",
+ "metrics": {
+  "ref_chars": 124,
+  "char_edits": 55,
+  "cer": 0.4435483870967742,
+  "ref_graphemes": 95,
+  "grapheme_edits": 41,
+  "gcer": 0.43157894736842106,
+  "ref_words": 20,
+  "word_edits": 10,
+  "wer": 0.5,
+  "ref_chars_nopunct": 120,
+  "cer_nopunct": 0.425,
+  "word_edits_nopunct": 9,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 0.45
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 4,
+   "reference_mentions": 5,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g5-003__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g5-003__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g5-003__v7audio__clean",
+  "source_transcript_id": "m1-g5-003__v7audio__clean",
+  "events": [
+   {
+    "rule": "symptom_skipped_conditional",
+    "item": "fever",
+    "char_start": 118
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "azithromycin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "azithromycin.dose_value",
+   "reference": 250,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "azithromycin.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "azithromycin.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "azithromycin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "azithromycin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: azithromycin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "azithromycin",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 0,
+    "end": 19,
+    "text": "tablet ಅಚಿತ್ಮ್ಮೈಸನ್"
+   },
+   "biased_text": "ಟ್ಯಾಬ್ಲೆಟ್ ಅಜಿತ್ರೋಮೈಸಿನ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 2,
+  "suggestions": 1,
+  "correct": 1,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

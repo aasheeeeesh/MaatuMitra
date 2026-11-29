@@ -1,0 +1,281 @@
+{
+ "input": {
+  "id": "m1-g7-001__v7audio__clean",
+  "conversation": "m1-g7-001",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-g7-001.wav",
+  "audio_sha256": "99647a9e6a507793ee6cc0824a8e6640a593f1b81df134b1f28a20ae6f9585b2",
+  "reference_file": "data/transcripts/gold/m1-g7-001__gold.json",
+  "reference_sha256": "6dcddbb6a37c74f499eeb42fc5b5f40336d67de82f6f12afd95d88c6d6874273"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g7-001__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಸೆಟ್ಟ ಕ್ರೈಯಾಕ್ಸೋನ್ ಎರಡು ಸಾವಿರ ಮಿಲಿಗಾನ್ ಇಂಜೆಕ್ಷನ್ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿನ ಕೊಡುತ್ತೇವೆ",
+  "words": [
+   {
+    "w": "ಸೆಟ್ಟ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": 0.0,
+    "end": 0.74,
+    "conf": 0.9280644787682427
+   },
+   {
+    "w": "ಕ್ರೈಯಾಕ್ಸೋನ್",
+    "char_start": 6,
+    "char_end": 18,
+    "start": 0.74,
+    "end": 1.58,
+    "conf": 0.9333686069363639
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 19,
+    "char_end": 23,
+    "start": 1.58,
+    "end": 1.94,
+    "conf": 0.9855196252465248
+   },
+   {
+    "w": "ಸಾವಿರ",
+    "char_start": 24,
+    "char_end": 29,
+    "start": 1.94,
+    "end": 2.4,
+    "conf": 0.9947923243045806
+   },
+   {
+    "w": "ಮಿಲಿಗಾನ್",
+    "char_start": 30,
+    "char_end": 38,
+    "start": 2.4,
+    "end": 3.12,
+    "conf": 0.9599013447761535
+   },
+   {
+    "w": "ಇಂಜೆಕ್ಷನ್",
+    "char_start": 39,
+    "char_end": 48,
+    "start": 3.12,
+    "end": 4.06,
+    "conf": 0.9900812581181526
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 49,
+    "char_end": 56,
+    "start": 4.06,
+    "end": 4.58,
+    "conf": 0.9866978296866784
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 57,
+    "char_end": 61,
+    "start": 4.58,
+    "end": 5.4,
+    "conf": 0.9943132773041725
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 62,
+    "char_end": 66,
+    "start": 5.4,
+    "end": 5.84,
+    "conf": 0.9853487014770508
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 67,
+    "char_end": 70,
+    "start": 5.84,
+    "end": 6.72,
+    "conf": 0.9761156539122263
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 71,
+    "char_end": 74,
+    "start": 6.72,
+    "end": 6.94,
+    "conf": 0.9979180296262106
+   },
+   {
+    "w": "ಕೊಡುತ್ತೇವೆ",
+    "char_start": 75,
+    "char_end": 85,
+    "start": 6.94,
+    "end": 7.76,
+    "conf": 0.9938236067169591
+   }
+  ],
+  "latency_ms": 3989.6,
+  "audio_duration_s": 16.824,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:11:39Z"
+ },
+ "reference_text": "Ceftriaxone 2000 mg injection ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿನ ಕೊಡುತ್ತೇವೆ.\nParacetamol ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಸಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ.\nಸರಿ ಡಾಕ್ಟರ್.",
+ "metrics": {
+  "ref_chars": 138,
+  "char_edits": 103,
+  "cer": 0.7463768115942029,
+  "ref_graphemes": 101,
+  "grapheme_edits": 77,
+  "gcer": 0.7623762376237624,
+  "ref_words": 19,
+  "word_edits": 16,
+  "wer": 0.8421052631578947,
+  "ref_chars_nopunct": 135,
+  "cer_nopunct": 0.7555555555555555,
+  "word_edits_nopunct": 15,
+  "ref_words_nopunct": 19,
+  "wer_nopunct": 0.7894736842105263
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 2,
+   "reference_mentions": 5,
+   "extra": 2
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g7-001__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g7-001__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g7-001__v7audio__clean",
+  "source_transcript_id": "m1-g7-001__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "ceftriaxone.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ceftriaxone.dose_value",
+   "reference": 2000,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ceftriaxone.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ceftriaxone.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ceftriaxone.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ceftriaxone.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ceftriaxone",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

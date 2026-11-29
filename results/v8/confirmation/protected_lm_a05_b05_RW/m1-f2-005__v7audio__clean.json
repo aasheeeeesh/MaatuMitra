@@ -1,0 +1,215 @@
+{
+ "input": {
+  "id": "m1-f2-005__v7audio__clean",
+  "conversation": "m1-f2-005",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-f2-005.wav",
+  "audio_sha256": "2632d14f4367cd85d993cbe2fadfd759c4116b76860e017297ca32378a153073",
+  "reference_file": "data/transcripts/gold/m1-f2-005__gold.json",
+  "reference_sha256": "2d99a28a612f704fb9452b7430e0598b8c9bdce47620df1b1df3a92d4697dc40"
+ },
+ "config": "protected_lm_a05_b05_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam, regions replaced by LM-fused beam unless critical (negation/number/unit)",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.5,
+  "beta": 0.5,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-f2-005__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಏನು ತಂದೆ ಯಾವುದೇ ಜ್ವರ ಇಲ್ಲ ಮತ್ತು ತಲೆನೋವು ಇಲ್ಲ",
+  "words": [
+   {
+    "w": "ಏನು",
+    "char_start": 0,
+    "char_end": 3,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತಂದೆ",
+    "char_start": 4,
+    "char_end": 8,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಯಾವುದೇ",
+    "char_start": 9,
+    "char_end": 15,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 16,
+    "char_end": 20,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 21,
+    "char_end": 25,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮತ್ತು",
+    "char_start": 26,
+    "char_end": 31,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತಲೆನೋವು",
+    "char_start": 32,
+    "char_end": 39,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 40,
+    "char_end": 44,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 89.3,
+  "audio_duration_s": 6.34,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:31:42Z"
+ },
+ "reference_text": "ಏನು ತೊಂದರೆ?\nಯಾವುದೇ ಜ್ವರ ಇಲ್ಲ ಮತ್ತು ತಲೆನೋವು ಇಲ್ಲಾ.",
+ "metrics": {
+  "ref_chars": 49,
+  "char_edits": 5,
+  "cer": 0.10204081632653061,
+  "ref_graphemes": 33,
+  "grapheme_edits": 6,
+  "gcer": 0.18181818181818182,
+  "ref_words": 8,
+  "word_edits": 2,
+  "wer": 0.25,
+  "ref_chars_nopunct": 47,
+  "cer_nopunct": 0.06382978723404255,
+  "word_edits_nopunct": 2,
+  "ref_words_nopunct": 8,
+  "wer_nopunct": 0.25
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-f2-005__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-f2-005__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "fever",
+    "present": false,
+    "evidence": {
+     "span_text": "ಜ್ವರ ಇಲ್ಲ",
+     "char_start": 16,
+     "char_end": 25,
+     "audio_start": null,
+     "audio_end": null
+    }
+   },
+   {
+    "name": "headache",
+    "present": false,
+    "evidence": {
+     "span_text": "ತಲೆನೋವು ಇಲ್ಲ",
+     "char_start": 32,
+     "char_end": 44,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-f2-005__v7audio__clean",
+  "source_transcript_id": "m1-f2-005__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: fever",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: headache",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 0,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

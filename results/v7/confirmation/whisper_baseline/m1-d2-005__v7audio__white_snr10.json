@@ -1,0 +1,255 @@
+{
+ "input": {
+  "id": "m1-d2-005__v7audio__white_snr10",
+  "conversation": "m1-d2-005",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-d2-005.wav",
+  "audio_sha256": "e1899727495050c24ae058fd88bd498858ef0d19d0b7840bfaa13b6c42526265",
+  "reference_file": "data/transcripts/gold/m1-d2-005__gold.json",
+  "reference_sha256": "0e8d5b65e2c13e3c7d731a2b1d0d60d090f80f8fc40eb56b0d564ec09f6a4435"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-d2-005__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ನೆಗಡಿ ಇದೆ ಆಂತಿಬಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಟೆಫರ್ಡ್ ರೊಕ್ಕ ಸೇವಿದೆಯಾ ವೈದ್ಯರ ಚೀಟಿ ಇಲ್ಲದೆ ಆಂತಿಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ ಹಾಂ",
+  "words": [
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": 0.0,
+    "end": 0.84,
+    "conf": 0.9984221577644348
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 6,
+    "char_end": 9,
+    "start": 0.84,
+    "end": 1.74,
+    "conf": 0.9638284146785736
+   },
+   {
+    "w": "ಆಂತಿಬಯಾಟಿಕ್",
+    "char_start": 10,
+    "char_end": 21,
+    "start": 1.74,
+    "end": 3.2,
+    "conf": 0.947194428670974
+   },
+   {
+    "w": "ಕೊಡಿ",
+    "char_start": 22,
+    "char_end": 26,
+    "start": 3.2,
+    "end": 3.54,
+    "conf": 0.9911731779575348
+   },
+   {
+    "w": "ನೆಗಡಿಗೆ",
+    "char_start": 27,
+    "char_end": 34,
+    "start": 3.54,
+    "end": 5.48,
+    "conf": 0.9989192613533565
+   },
+   {
+    "w": "ಟೆಫರ್ಡ್",
+    "char_start": 35,
+    "char_end": 42,
+    "start": 5.48,
+    "end": 6.22,
+    "conf": 0.853123489767313
+   },
+   {
+    "w": "ರೊಕ್ಕ",
+    "char_start": 43,
+    "char_end": 48,
+    "start": 6.22,
+    "end": 6.46,
+    "conf": 0.9600692854987251
+   },
+   {
+    "w": "ಸೇವಿದೆಯಾ",
+    "char_start": 49,
+    "char_end": 57,
+    "start": 6.46,
+    "end": 7.24,
+    "conf": 0.8808906264603138
+   },
+   {
+    "w": "ವೈದ್ಯರ",
+    "char_start": 58,
+    "char_end": 64,
+    "start": 7.24,
+    "end": 8.9,
+    "conf": 0.9950151280923323
+   },
+   {
+    "w": "ಚೀಟಿ",
+    "char_start": 65,
+    "char_end": 69,
+    "start": 8.9,
+    "end": 9.52,
+    "conf": 0.9102108925580978
+   },
+   {
+    "w": "ಇಲ್ಲದೆ",
+    "char_start": 70,
+    "char_end": 76,
+    "start": 9.52,
+    "end": 10.4,
+    "conf": 0.9833778251301158
+   },
+   {
+    "w": "ಆಂತಿಬಯಾಟಿಕ್",
+    "char_start": 77,
+    "char_end": 88,
+    "start": 10.4,
+    "end": 11.86,
+    "conf": 0.9985513630367461
+   },
+   {
+    "w": "ಕೊಡುವಂತಿಲ್ಲ",
+    "char_start": 89,
+    "char_end": 100,
+    "start": 11.86,
+    "end": 12.72,
+    "conf": 0.9991648140407744
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 101,
+    "char_end": 104,
+    "start": 12.72,
+    "end": 12.94,
+    "conf": 0.9697718322277069
+   }
+  ],
+  "latency_ms": 11266.5,
+  "audio_duration_s": 13.16,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:13:24Z"
+ },
+ "reference_text": "ನೆಗಡಿ ಇದೆ, ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ.\nನೆಗಡಿಗೆ ಸೆಫಡ್ರೋಕ್ಸಿಲ್ ಬೇಡ.\nವೈದ್ಯರ ಚೀಟಿ ಇಲ್ಲದೆ ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ.",
+ "metrics": {
+  "ref_chars": 99,
+  "char_edits": 23,
+  "cer": 0.23232323232323232,
+  "ref_graphemes": 63,
+  "grapheme_edits": 16,
+  "gcer": 0.25396825396825395,
+  "ref_words": 12,
+  "word_edits": 9,
+  "wer": 0.75,
+  "ref_chars_nopunct": 95,
+  "cer_nopunct": 0.21052631578947367,
+  "word_edits_nopunct": 6,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 0.5
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-d2-005__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-d2-005__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cold",
+    "present": false,
+    "evidence": {
+     "span_text": "ನೆಗಡಿ ಇದೆ ಆಂತಿಬಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಟೆಫರ್ಡ್ ರೊಕ್ಕ ಸೇವಿದೆಯಾ ವೈದ್ಯರ ಚೀಟಿ ಇಲ್ಲದೆ ಆಂತಿಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ",
+     "char_start": 0,
+     "char_end": 100,
+     "audio_start": 0.0,
+     "audio_end": 12.72
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-d2-005__v7audio__white_snr10",
+  "source_transcript_id": "m1-d2-005__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cefadroxil.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.status",
+   "reference": "advised_against",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefadroxil",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cold",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ]
+}

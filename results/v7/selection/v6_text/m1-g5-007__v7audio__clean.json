@@ -1,0 +1,367 @@
+{
+ "input": {
+  "id": "m1-g5-007__v7audio__clean",
+  "conversation": "m1-g5-007",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-g5-007.wav",
+  "audio_sha256": "9131d15f99a03bf2e77b15e5bdd7029829f76a405b8ea2091cb9734f350c8b01",
+  "reference_file": "data/transcripts/gold/m1-g5-007__gold.json",
+  "reference_sha256": "a29773bd7fd023a36f327cd0fc829038634c3d15db86b1314779b489653bcbf3"
+ },
+ "config": "v6_text",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "greedy",
+  "fix_a": true,
+  "repair": false,
+  "written_form": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g5-007__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಟ್ಯಾಬ್ಲೆಟ್ ಸೆಪಲೆಕ್ಸೀನು ಒಂದು ಯಾಪ್ಸೂಲ್ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಒಂದುವ ಐದ್ಯು ಪ್ರೊಫೆನ್ ಇನ್ನೂರು ಮಿಲಕ್ಕ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮಾತ್ರ ಸೀವ ಇದ್ದರೆ ಮಾತ್ತ ಪ್ಲೆ",
+  "words": [
+   {
+    "w": "ಟ್ಯಾಬ್ಲೆಟ್",
+    "char_start": 0,
+    "char_end": 10,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸೆಪಲೆಕ್ಸೀನು",
+    "char_start": 11,
+    "char_end": 22,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 23,
+    "char_end": 27,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಯಾಪ್ಸೂಲ್",
+    "char_start": 28,
+    "char_end": 36,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 37,
+    "char_end": 44,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 45,
+    "char_end": 51,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 52,
+    "char_end": 56,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದುವ",
+    "char_start": 57,
+    "char_end": 62,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐದ್ಯು",
+    "char_start": 63,
+    "char_end": 68,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಪ್ರೊಫೆನ್",
+    "char_start": 69,
+    "char_end": 77,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇನ್ನೂರು",
+    "char_start": 78,
+    "char_end": 85,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಿಲಕ್ಕ",
+    "char_start": 86,
+    "char_end": 92,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 93,
+    "char_end": 100,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 101,
+    "char_end": 105,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 106,
+    "char_end": 110,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 111,
+    "char_end": 116,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸೀವ",
+    "char_start": 117,
+    "char_end": 120,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದ್ದರೆ",
+    "char_start": 121,
+    "char_end": 127,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ತ",
+    "char_start": 128,
+    "char_end": 133,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಪ್ಲೆ",
+    "char_start": 134,
+    "char_end": 138,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 1303.8,
+  "audio_duration_s": 15.912,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:03:12Z"
+ },
+ "reference_text": "Tablet cephalexin ಒಂದು ಕ್ಯಾಪ್ಸೂಲ್ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಒಂದು ವಾರ.\nibuprofen ೨೦೦ mg ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮಾತ್ರ, fever ಇದ್ದರೆ ಮಾತ್ರ.\nಸರಿ.",
+ "metrics": {
+  "ref_chars": 130,
+  "char_edits": 63,
+  "cer": 0.4846153846153846,
+  "ref_graphemes": 98,
+  "grapheme_edits": 47,
+  "gcer": 0.47959183673469385,
+  "ref_words": 20,
+  "word_edits": 12,
+  "wer": 0.6,
+  "ref_chars_nopunct": 126,
+  "cer_nopunct": 0.48412698412698413,
+  "word_edits_nopunct": 11,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 0.55
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 5,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g5-007__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g5-007__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g5-007__v7audio__clean",
+  "source_transcript_id": "m1-g5-007__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cephalexin.dose_unit",
+   "reference": "capsule",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cephalexin.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cephalexin.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cephalexin.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cephalexin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cephalexin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.dose_value",
+   "reference": 200,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cephalexin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ibuprofen",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "cephalexin",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 11,
+    "end": 22,
+    "text": "ಸೆಪಲೆಕ್ಸೀನು"
+   },
+   "biased_text": "ಸೆಫಲೆಕ್ಸಿನ್"
+  },
+  {
+   "drug": "ibuprofen",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 63,
+    "end": 77,
+    "text": "ಐದ್ಯು ಪ್ರೊಫೆನ್"
+   },
+   "biased_text": "ಐಬ್ಯುಪ್ರೋಫೆನ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 2,
+  "suggestions": 2,
+  "correct": 2,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

@@ -1,0 +1,248 @@
+{
+ "input": {
+  "id": "m1-i5-007__v7audio__clean",
+  "conversation": "m1-i5-007",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-i5-007.wav",
+  "audio_sha256": "3c1ee1f4a506f94bb23fb9b1022799595dc3aa6d1105f1a1573a9ffd849214e2",
+  "reference_file": "data/transcripts/gold/m1-i5-007__gold.json",
+  "reference_sha256": "e9351c8f995fdee135d8161711aab4bffa1d43b06dbb83be9c492dd1deb87e02"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-i5-007__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಮಗುವಿಗೆ ದ್ವರ ಬಂದಿನೆ ದ್ವರ ಇದ್ದರೆ ಮಾತ್ರ ಪ್ಯಾರಸಿ ತಮೋನ್ ಸಿರಪ್ ಹತ್ತು ಮಿಲಿಲಿತ ಕೊಡಿ",
+  "words": [
+   {
+    "w": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 0.94,
+    "conf": 0.9955603522913796
+   },
+   {
+    "w": "ದ್ವರ",
+    "char_start": 8,
+    "char_end": 12,
+    "start": 0.94,
+    "end": 1.22,
+    "conf": 0.9388178672109332
+   },
+   {
+    "w": "ಬಂದಿನೆ",
+    "char_start": 13,
+    "char_end": 19,
+    "start": 1.22,
+    "end": 2.06,
+    "conf": 0.964598094423612
+   },
+   {
+    "w": "ದ್ವರ",
+    "char_start": 20,
+    "char_end": 24,
+    "start": 2.06,
+    "end": 3.38,
+    "conf": 0.9961037380354745
+   },
+   {
+    "w": "ಇದ್ದರೆ",
+    "char_start": 25,
+    "char_end": 31,
+    "start": 3.38,
+    "end": 4.14,
+    "conf": 0.9858609383756464
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 32,
+    "char_end": 37,
+    "start": 4.14,
+    "end": 4.9,
+    "conf": 0.9378331667847104
+   },
+   {
+    "w": "ಪ್ಯಾರಸಿ",
+    "char_start": 38,
+    "char_end": 45,
+    "start": 4.9,
+    "end": 5.58,
+    "conf": 0.9492772909311148
+   },
+   {
+    "w": "ತಮೋನ್",
+    "char_start": 46,
+    "char_end": 51,
+    "start": 5.58,
+    "end": 6.06,
+    "conf": 0.9012478391329447
+   },
+   {
+    "w": "ಸಿರಪ್",
+    "char_start": 52,
+    "char_end": 57,
+    "start": 6.06,
+    "end": 6.44,
+    "conf": 0.9588368468814426
+   },
+   {
+    "w": "ಹತ್ತು",
+    "char_start": 58,
+    "char_end": 63,
+    "start": 6.44,
+    "end": 6.82,
+    "conf": 0.9949800239668952
+   },
+   {
+    "w": "ಮಿಲಿಲಿತ",
+    "char_start": 64,
+    "char_end": 71,
+    "start": 6.82,
+    "end": 7.38,
+    "conf": 0.8963219182831901
+   },
+   {
+    "w": "ಕೊಡಿ",
+    "char_start": 72,
+    "char_end": 76,
+    "start": 7.38,
+    "end": 7.92,
+    "conf": 0.9546320512890816
+   }
+  ],
+  "latency_ms": 3724.9,
+  "audio_duration_s": 8.292,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:14:22Z"
+ },
+ "reference_text": "ಮಗುವಿಗೆ ಜ್ವರ ಬಂದಿದೆ.\nಜ್ವರ ಇದ್ದರೆ ಮಾತ್ರ ಪ್ಯಾರಸಿಟಮೋಲ್ ಸಿರಪ್ 10 ml ಕೊಡಿ.",
+ "metrics": {
+  "ref_chars": 69,
+  "char_edits": 20,
+  "cer": 0.2898550724637681,
+  "ref_graphemes": 48,
+  "grapheme_edits": 15,
+  "gcer": 0.3125,
+  "ref_words": 11,
+  "word_edits": 8,
+  "wer": 0.7272727272727273,
+  "ref_chars_nopunct": 67,
+  "cer_nopunct": 0.26865671641791045,
+  "word_edits_nopunct": 7,
+  "ref_words_nopunct": 11,
+  "wer_nopunct": 0.6363636363636364
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 1
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-i5-007__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-i5-007__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "audio_start": 0.0,
+    "audio_end": 0.94
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-i5-007__v7audio__clean",
+  "source_transcript_id": "m1-i5-007__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "ml",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 10,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

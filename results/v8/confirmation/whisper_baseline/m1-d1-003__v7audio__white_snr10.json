@@ -1,0 +1,381 @@
+{
+ "input": {
+  "id": "m1-d1-003__v7audio__white_snr10",
+  "conversation": "m1-d1-003",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-d1-003.wav",
+  "audio_sha256": "04b42fc732ee4e4dd1cb5ad85e2a4e6228e402a2ad000bf97ae1abddce84e3ea",
+  "reference_file": "data/transcripts/gold/m1-d1-003__gold.json",
+  "reference_sha256": "4a61db2975387cec8e09e4662302e27a1a86b023cc3788df3c0c3b5ad49f9b01"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-d1-003__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ನೆಗಡಿ ಮತ್ತು ಕೆಮ್ಮು ಮೂರು ದಿನದಿಂದ ಇದೆ ಆಂಟಿ ಬಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಆಂಟಿ ಬಯಾಟಿಕ್ ಇದ್ದೆಯಾ ಸಿಟಿ ವಿಜಿನ್ನು ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಸಾರಿ ಮೂರು ದಿವಸ � ತೆಗೆದುಕೊಳ್ಳಿ",
+  "words": [
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": 0.0,
+    "end": 0.94,
+    "conf": 0.9918403446674346
+   },
+   {
+    "w": "ಮತ್ತು",
+    "char_start": 6,
+    "char_end": 11,
+    "start": 0.94,
+    "end": 1.98,
+    "conf": 0.9988489482137892
+   },
+   {
+    "w": "ಕೆಮ್ಮು",
+    "char_start": 12,
+    "char_end": 18,
+    "start": 1.98,
+    "end": 2.38,
+    "conf": 0.9987709468061273
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 19,
+    "char_end": 23,
+    "start": 2.38,
+    "end": 2.84,
+    "conf": 0.9038903713226318
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 24,
+    "char_end": 31,
+    "start": 2.84,
+    "end": 3.54,
+    "conf": 0.9982432169573647
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 32,
+    "char_end": 35,
+    "start": 3.54,
+    "end": 4.12,
+    "conf": 0.9673430422941843
+   },
+   {
+    "w": "ಆಂಟಿ",
+    "char_start": 36,
+    "char_end": 40,
+    "start": 4.12,
+    "end": 4.76,
+    "conf": 0.9129002466797829
+   },
+   {
+    "w": "ಬಯಾಟಿಕ್",
+    "char_start": 41,
+    "char_end": 48,
+    "start": 4.76,
+    "end": 5.42,
+    "conf": 0.9520493035133069
+   },
+   {
+    "w": "ಕೊಡಿ",
+    "char_start": 49,
+    "char_end": 53,
+    "start": 5.42,
+    "end": 5.82,
+    "conf": 0.9989080280065536
+   },
+   {
+    "w": "ನೆಗಡಿಗೆ",
+    "char_start": 54,
+    "char_end": 61,
+    "start": 5.82,
+    "end": 7.76,
+    "conf": 0.9991245269775391
+   },
+   {
+    "w": "ಆಂಟಿ",
+    "char_start": 62,
+    "char_end": 66,
+    "start": 7.76,
+    "end": 8.34,
+    "conf": 0.998706191778183
+   },
+   {
+    "w": "ಬಯಾಟಿಕ್",
+    "char_start": 67,
+    "char_end": 74,
+    "start": 8.34,
+    "end": 8.96,
+    "conf": 0.9778766219432538
+   },
+   {
+    "w": "ಇದ್ದೆಯಾ",
+    "char_start": 75,
+    "char_end": 82,
+    "start": 8.96,
+    "end": 10.52,
+    "conf": 0.8274774390917558
+   },
+   {
+    "w": "ಸಿಟಿ",
+    "char_start": 83,
+    "char_end": 87,
+    "start": 10.52,
+    "end": 11.04,
+    "conf": 0.7896803952753544
+   },
+   {
+    "w": "ವಿಜಿನ್ನು",
+    "char_start": 88,
+    "char_end": 96,
+    "start": 11.04,
+    "end": 11.52,
+    "conf": 0.8734370509783427
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 97,
+    "char_end": 101,
+    "start": 11.52,
+    "end": 11.88,
+    "conf": 0.9989103004336357
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 102,
+    "char_end": 108,
+    "start": 11.88,
+    "end": 12.44,
+    "conf": 0.9910240281711925
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 109,
+    "char_end": 116,
+    "start": 12.44,
+    "end": 13.34,
+    "conf": 0.9995732995179983
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 117,
+    "char_end": 121,
+    "start": 13.34,
+    "end": 13.82,
+    "conf": 0.9997706338763237
+   },
+   {
+    "w": "ಸಾರಿ",
+    "char_start": 122,
+    "char_end": 126,
+    "start": 13.82,
+    "end": 14.22,
+    "conf": 0.9904050007462502
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 127,
+    "char_end": 131,
+    "start": 14.22,
+    "end": 14.62,
+    "conf": 0.9994970411062241
+   },
+   {
+    "w": "ದಿವಸ",
+    "char_start": 132,
+    "char_end": 136,
+    "start": 14.62,
+    "end": 15.0,
+    "conf": 0.9957022145390511
+   },
+   {
+    "w": "�",
+    "char_start": 137,
+    "char_end": 138,
+    "start": 15.0,
+    "end": 15.12,
+    "conf": 0.9978979825973511
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 139,
+    "char_end": 151,
+    "start": 15.12,
+    "end": 15.88,
+    "conf": 0.994077091631682
+   }
+  ],
+  "latency_ms": 8014.5,
+  "audio_duration_s": 16.296,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:07:08Z"
+ },
+ "reference_text": "ನೆಗಡಿ ಮತ್ತು ಕೆಮ್ಮು ಮೂರು ದಿನದಿಂದ ಇದೆ, ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ.\nನೆಗಡಿಗೆ ಆಂಟಿಬಯಾಟಿಕ್ ಬೇಡ.\nಸೆಟಿರಿಜಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಸಾರಿ ಮೂರು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ.",
+ "metrics": {
+  "ref_chars": 144,
+  "char_edits": 19,
+  "cer": 0.13194444444444445,
+  "ref_graphemes": 89,
+  "grapheme_edits": 15,
+  "gcer": 0.16853932584269662,
+  "ref_words": 20,
+  "word_edits": 11,
+  "wer": 0.55,
+  "ref_chars_nopunct": 140,
+  "cer_nopunct": 0.1,
+  "word_edits_nopunct": 7,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 0.35
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 4,
+   "reference_mentions": 4,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-d1-003__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-d1-003__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cold",
+    "present": true,
+    "evidence": {
+     "span_text": "ನೆಗಡಿ",
+     "char_start": 0,
+     "char_end": 5,
+     "audio_start": 0.0,
+     "audio_end": 0.94
+    }
+   },
+   {
+    "name": "cough",
+    "present": true,
+    "evidence": {
+     "span_text": "ಕೆಮ್ಮು",
+     "char_start": 12,
+     "char_end": 18,
+     "audio_start": 1.98,
+     "audio_end": 2.38
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-d1-003__v7audio__white_snr10",
+  "source_transcript_id": "m1-d1-003__v7audio__white_snr10",
+  "events": [
+   {
+    "rule": "coordination",
+    "item": "cold"
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "cetirizine.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cetirizine.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cetirizine.duration_days",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cetirizine.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cetirizine.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cetirizine.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cetirizine",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cold",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: cough",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  }
+ ]
+}

@@ -1,0 +1,382 @@
+{
+ "input": {
+  "id": "m1-c4-006__v7audio__white_snr10",
+  "conversation": "m1-c4-006",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-c4-006.wav",
+  "audio_sha256": "1c875f0bb18f3a739c615c65cc6459c2a145f875f406fe1c59063a069ea8953f",
+  "reference_file": "data/transcripts/gold/m1-c4-006__gold.json",
+  "reference_sha256": "565f0586889d3b592f8b28774e29a6f18d69fff023c7f511fdcab4a34595d6ae"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-c4-006__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಜ್ವರ ಕಡಿಮೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದ್ದೀರಿ ಸಿಪ್ರುಪ್ಟಾಸಿನ್ ಇನ್ನೂರ ಐವತ್ತು ಮಿಲಿಗ ಮಾತ್ರೆ ತೆರೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ ಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳ ಕೂಡಲು ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": 0.0,
+    "end": 0.82,
+    "conf": 0.9722008875438145
+   },
+   {
+    "w": "ಕಡಿಮೆ",
+    "char_start": 5,
+    "char_end": 10,
+    "start": 0.82,
+    "end": 1.44,
+    "conf": 0.998480749130249
+   },
+   {
+    "w": "ಆದ",
+    "char_start": 11,
+    "char_end": 13,
+    "start": 1.44,
+    "end": 1.88,
+    "conf": 0.9986331760883331
+   },
+   {
+    "w": "ಮೇಲೆ",
+    "char_start": 14,
+    "char_end": 18,
+    "start": 1.88,
+    "end": 2.4,
+    "conf": 0.9304277934134007
+   },
+   {
+    "w": "ಏನು",
+    "char_start": 19,
+    "char_end": 22,
+    "start": 2.4,
+    "end": 2.86,
+    "conf": 0.9777651230494181
+   },
+   {
+    "w": "ಮಾಡಿದ್ದೀರಿ",
+    "char_start": 23,
+    "char_end": 33,
+    "start": 2.86,
+    "end": 3.74,
+    "conf": 0.9349713568624697
+   },
+   {
+    "w": "ಸಿಪ್ರುಪ್ಟಾಸಿನ್",
+    "char_start": 34,
+    "char_end": 48,
+    "start": 3.74,
+    "end": 6.26,
+    "conf": 0.8149795246124267
+   },
+   {
+    "w": "ಇನ್ನೂರ",
+    "char_start": 49,
+    "char_end": 55,
+    "start": 6.26,
+    "end": 7.04,
+    "conf": 0.9963715509934858
+   },
+   {
+    "w": "ಐವತ್ತು",
+    "char_start": 56,
+    "char_end": 62,
+    "start": 7.04,
+    "end": 7.8,
+    "conf": 0.9772676500407133
+   },
+   {
+    "w": "ಮಿಲಿಗ",
+    "char_start": 63,
+    "char_end": 68,
+    "start": 7.8,
+    "end": 8.22,
+    "conf": 0.8811166167259217
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 69,
+    "char_end": 75,
+    "start": 8.22,
+    "end": 9.06,
+    "conf": 0.9394864927638661
+   },
+   {
+    "w": "ತೆರೆದುಕೊಳ್ಳದೆ",
+    "char_start": 76,
+    "char_end": 89,
+    "start": 9.06,
+    "end": 10.06,
+    "conf": 0.9915565538406372
+   },
+   {
+    "w": "ಬಿಟ್ಟೆ",
+    "char_start": 90,
+    "char_end": 96,
+    "start": 10.06,
+    "end": 11.88,
+    "conf": 0.9930763027884744
+   },
+   {
+    "w": "ಉಳಿದ",
+    "char_start": 97,
+    "char_end": 101,
+    "start": 11.88,
+    "end": 12.34,
+    "conf": 0.9971729516983032
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 102,
+    "char_end": 108,
+    "start": 12.34,
+    "end": 12.94,
+    "conf": 0.9866627563129772
+   },
+   {
+    "w": "ಹಂಚಿಕೊಳ್ಳ",
+    "char_start": 109,
+    "char_end": 118,
+    "start": 12.94,
+    "end": 13.86,
+    "conf": 0.9977887202711666
+   },
+   {
+    "w": "ಕೂಡಲು",
+    "char_start": 119,
+    "char_end": 124,
+    "start": 13.86,
+    "end": 14.34,
+    "conf": 0.9644079744815827
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 125,
+    "char_end": 128,
+    "start": 14.34,
+    "end": 14.34,
+    "conf": 0.8494672377904257
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 129,
+    "char_end": 132,
+    "start": 14.34,
+    "end": 14.62,
+    "conf": 0.8745747009913126
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 133,
+    "char_end": 136,
+    "start": 14.62,
+    "end": 14.68,
+    "conf": 0.9143296877543131
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 137,
+    "char_end": 140,
+    "start": 14.68,
+    "end": 14.68,
+    "conf": 0.9207531809806824
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 141,
+    "char_end": 144,
+    "start": 14.68,
+    "end": 14.68,
+    "conf": 0.9392489790916443
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 145,
+    "char_end": 148,
+    "start": 14.68,
+    "end": 14.68,
+    "conf": 0.9355953931808472
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 149,
+    "char_end": 152,
+    "start": 14.68,
+    "end": 14.68,
+    "conf": 0.9449294706185659
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 153,
+    "char_end": 156,
+    "start": 14.68,
+    "end": 14.68,
+    "conf": 0.9514162639776865
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 157,
+    "char_end": 160,
+    "start": 14.68,
+    "end": 14.68,
+    "conf": 0.9447370966275533
+   }
+  ],
+  "latency_ms": 30583.1,
+  "audio_duration_s": 14.712,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:09:40Z"
+ },
+ "reference_text": "ಜ್ವರ ಕಡಿಮೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದಿರಿ?\nಸಿಪ್ರೋಫ್ಲಾಕ್ಸಾಸಿನ್ ೨೫೦ mg ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ.\nಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳಕೂಡದು.",
+ "metrics": {
+  "ref_chars": 115,
+  "char_edits": 67,
+  "cer": 0.5826086956521739,
+  "ref_graphemes": 74,
+  "grapheme_edits": 41,
+  "gcer": 0.5540540540540541,
+  "ref_words": 15,
+  "word_edits": 18,
+  "wer": 1.2,
+  "ref_chars_nopunct": 112,
+  "cer_nopunct": 0.5803571428571429,
+  "word_edits_nopunct": 17,
+  "ref_words_nopunct": 15,
+  "wer_nopunct": 1.1333333333333333
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-c4-006__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-c4-006__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "fever",
+    "present": true,
+    "evidence": {
+     "span_text": "ಜ್ವರ",
+     "char_start": 0,
+     "char_end": 4,
+     "audio_start": 0.0,
+     "audio_end": 0.82
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [
+   {
+    "text": "share leftover tablets",
+    "negated": false,
+    "evidence": {
+     "span_text": "ಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳ ಕೂಡಲು ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+     "char_start": 97,
+     "char_end": 160,
+     "audio_start": 11.88,
+     "audio_end": 14.68
+    },
+    "speaker": "unknown"
+   }
+  ],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-c4-006__v7audio__white_snr10",
+  "source_transcript_id": "m1-c4-006__v7audio__white_snr10",
+  "events": [
+   {
+    "rule": "phrase",
+    "pattern": "ADV-LEFTOVER-SHARE",
+    "negated": false
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "ciprofloxacin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.dose_value",
+   "reference": 250,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.status",
+   "reference": "stopped_early",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ciprofloxacin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": null,
+   "output": true,
+   "comparison": "extra"
+  }
+ ]
+}

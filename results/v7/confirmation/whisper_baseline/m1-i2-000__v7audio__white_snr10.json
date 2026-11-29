@@ -1,0 +1,432 @@
+{
+ "input": {
+  "id": "m1-i2-000__v7audio__white_snr10",
+  "conversation": "m1-i2-000",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-i2-000.wav",
+  "audio_sha256": "c8c6f64eda12bd1785d909194817bd28fd5cfb47fc960b2d4a57149681b5a5e4",
+  "reference_file": "data/transcripts/gold/m1-i2-000__gold.json",
+  "reference_sha256": "e3bcd68387d847e4b38334d52659fbe36a2ced477c21ce5abc215774f2b26e45"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-i2-000__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಲೈಕ್ಯೋಸೆ ನ ಒಂದು ಮಾತ್ರ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಮೂರು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಆಸ್ಪತ್ರೆ ಅಲ್ಲಿ ಇದೆಯಾ ಹೌದು ಅಲ್ಲಿಗಿದೆ ಎಲ್ಲ ಮಾತ್ರೆ ಮುಗಿಸಿ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಲೈಕ್ಯೋಸೆ",
+    "char_start": 0,
+    "char_end": 8,
+    "start": 0.0,
+    "end": 1.16,
+    "conf": 0.960359271367391
+   },
+   {
+    "w": "ನ",
+    "char_start": 9,
+    "char_end": 10,
+    "start": 1.16,
+    "end": 1.28,
+    "conf": 0.5933220461010933
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 11,
+    "char_end": 15,
+    "start": 1.28,
+    "end": 2.12,
+    "conf": 0.9865012392401695
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 16,
+    "char_end": 21,
+    "start": 2.12,
+    "end": 2.46,
+    "conf": 0.9996196230252584
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 22,
+    "char_end": 29,
+    "start": 2.46,
+    "end": 3.12,
+    "conf": 0.9777801449482257
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 30,
+    "char_end": 34,
+    "start": 3.12,
+    "end": 3.64,
+    "conf": 0.9965882003307343
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 35,
+    "char_end": 39,
+    "start": 3.64,
+    "end": 4.28,
+    "conf": 0.9970628917217255
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 40,
+    "char_end": 44,
+    "start": 4.28,
+    "end": 4.96,
+    "conf": 0.9993779063224792
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 45,
+    "char_end": 48,
+    "start": 4.96,
+    "end": 5.18,
+    "conf": 0.9989175101121267
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 49,
+    "char_end": 61,
+    "start": 5.18,
+    "end": 6.0,
+    "conf": 0.9983703727307527
+   },
+   {
+    "w": "ಆಸ್ಪತ್ರೆ",
+    "char_start": 62,
+    "char_end": 70,
+    "start": 6.0,
+    "end": 8.1,
+    "conf": 0.9990966362612588
+   },
+   {
+    "w": "ಅಲ್ಲಿ",
+    "char_start": 71,
+    "char_end": 76,
+    "start": 8.1,
+    "end": 8.48,
+    "conf": 0.9942474762598673
+   },
+   {
+    "w": "ಇದೆಯಾ",
+    "char_start": 77,
+    "char_end": 82,
+    "start": 8.48,
+    "end": 9.54,
+    "conf": 0.9964621424674988
+   },
+   {
+    "w": "ಹೌದು",
+    "char_start": 83,
+    "char_end": 87,
+    "start": 9.54,
+    "end": 10.82,
+    "conf": 0.9970273673534393
+   },
+   {
+    "w": "ಅಲ್ಲಿಗಿದೆ",
+    "char_start": 88,
+    "char_end": 97,
+    "start": 10.82,
+    "end": 11.56,
+    "conf": 0.9944433464723474
+   },
+   {
+    "w": "ಎಲ್ಲ",
+    "char_start": 98,
+    "char_end": 102,
+    "start": 11.56,
+    "end": 12.2,
+    "conf": 0.9986411843981061
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 103,
+    "char_end": 109,
+    "start": 12.2,
+    "end": 12.7,
+    "conf": 0.9392227693037554
+   },
+   {
+    "w": "ಮುಗಿಸಿ",
+    "char_start": 110,
+    "char_end": 116,
+    "start": 12.7,
+    "end": 13.26,
+    "conf": 0.9985261708498001
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 117,
+    "char_end": 120,
+    "start": 13.26,
+    "end": 13.36,
+    "conf": 0.8302505215009054
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 121,
+    "char_end": 124,
+    "start": 13.36,
+    "end": 13.46,
+    "conf": 0.8439882198969523
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 125,
+    "char_end": 128,
+    "start": 13.46,
+    "end": 13.46,
+    "conf": 0.8975043197472891
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 129,
+    "char_end": 132,
+    "start": 13.46,
+    "end": 13.5,
+    "conf": 0.9106639722983042
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 133,
+    "char_end": 136,
+    "start": 13.5,
+    "end": 13.5,
+    "conf": 0.9127591053644816
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 137,
+    "char_end": 140,
+    "start": 13.5,
+    "end": 13.5,
+    "conf": 0.9180897275606791
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 141,
+    "char_end": 144,
+    "start": 13.5,
+    "end": 13.5,
+    "conf": 0.8399185140927633
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 145,
+    "char_end": 148,
+    "start": 13.5,
+    "end": 13.5,
+    "conf": 0.8493028829495112
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 149,
+    "char_end": 152,
+    "start": 13.5,
+    "end": 13.54,
+    "conf": 0.9030868510405222
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 153,
+    "char_end": 156,
+    "start": 13.54,
+    "end": 13.54,
+    "conf": 0.8978777329126993
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 157,
+    "char_end": 160,
+    "start": 13.54,
+    "end": 13.54,
+    "conf": 0.9301334619522095
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 161,
+    "char_end": 164,
+    "start": 13.54,
+    "end": 13.54,
+    "conf": 0.9183417161305746
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 165,
+    "char_end": 168,
+    "start": 13.54,
+    "end": 13.54,
+    "conf": 0.9516298472881317
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 169,
+    "char_end": 172,
+    "start": 13.54,
+    "end": 13.54,
+    "conf": 0.932890514532725
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 173,
+    "char_end": 176,
+    "start": 13.54,
+    "end": 13.54,
+    "conf": 0.9432171881198883
+   }
+  ],
+  "latency_ms": 17364.8,
+  "audio_duration_s": 13.56,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:22:10Z"
+ },
+ "reference_text": "diclofenac ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಮೂರು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.\nಆಸ್ಪತ್ರೆ ಅಲ್ಲಿ ಇದೆಯಾ?\nಹೌದು, ಅಲ್ಲಿ ಇದೆ. ಎಲ್ಲ ಮಾತ್ರೆ ಮುಗಿಸಿ.",
+ "metrics": {
+  "ref_chars": 122,
+  "char_edits": 77,
+  "cer": 0.6311475409836066,
+  "ref_graphemes": 83,
+  "grapheme_edits": 47,
+  "gcer": 0.5662650602409639,
+  "ref_words": 18,
+  "word_edits": 24,
+  "wer": 1.3333333333333333,
+  "ref_chars_nopunct": 117,
+  "cer_nopunct": 0.6239316239316239,
+  "word_edits_nopunct": 20,
+  "ref_words_nopunct": 18,
+  "wer_nopunct": 1.1111111111111112
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-i2-000__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-i2-000__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [
+   {
+    "text": "finish all tablets",
+    "negated": false,
+    "evidence": {
+     "span_text": "ಎಲ್ಲ ಮಾತ್ರೆ ಮುಗಿಸಿ",
+     "char_start": 98,
+     "char_end": 116,
+     "audio_start": 11.56,
+     "audio_end": 13.26
+    },
+    "speaker": "unknown"
+   }
+  ],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-i2-000__v7audio__white_snr10",
+  "source_transcript_id": "m1-i2-000__v7audio__white_snr10",
+  "events": [
+   {
+    "rule": "phrase",
+    "pattern": "ADV-FINISH-ALL",
+    "negated": false
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "diclofenac.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.duration_days",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: diclofenac",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

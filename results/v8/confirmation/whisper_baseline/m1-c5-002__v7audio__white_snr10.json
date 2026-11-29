@@ -1,0 +1,351 @@
+{
+ "input": {
+  "id": "m1-c5-002__v7audio__white_snr10",
+  "conversation": "m1-c5-002",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-c5-002.wav",
+  "audio_sha256": "ae2cb0b782f3cc4ef336f4373ed128c29559a0191c1569cecd8d09b4f54bfb41",
+  "reference_file": "data/transcripts/gold/m1-c5-002__gold.json",
+  "reference_sha256": "ab09e610e715edbc00bb9b5abba8d93a5e81c6a9d9d3cbb9b5e7022a2c36fa7a"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-c5-002__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ನನಗೆ ಜ್ವರ ಇದೆಯೇ ಮನೆಯಲ್ಲಿ ಇದ್ದ ಕಾರಿತ್ರೋಮರಿಸಿನ ತೆಗೆದುಕೊಳ್ಳಬಹುದಾ ಇಲ್ಲ ಸ್ವಯನ್ಕೋಶದಿ ಮಾಡದೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ನನಗೆ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": 0.0,
+    "end": 0.92,
+    "conf": 0.9987586513161659
+   },
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 5,
+    "char_end": 9,
+    "start": 0.92,
+    "end": 1.34,
+    "conf": 0.9693154096603394
+   },
+   {
+    "w": "ಇದೆಯೇ",
+    "char_start": 10,
+    "char_end": 15,
+    "start": 1.34,
+    "end": 1.92,
+    "conf": 0.9530709743499756
+   },
+   {
+    "w": "ಮನೆಯಲ್ಲಿ",
+    "char_start": 16,
+    "char_end": 24,
+    "start": 1.92,
+    "end": 2.82,
+    "conf": 0.9995075146357218
+   },
+   {
+    "w": "ಇದ್ದ",
+    "char_start": 25,
+    "char_end": 29,
+    "start": 2.82,
+    "end": 3.18,
+    "conf": 0.991692738873618
+   },
+   {
+    "w": "ಕಾರಿತ್ರೋಮರಿಸಿನ",
+    "char_start": 30,
+    "char_end": 44,
+    "start": 3.18,
+    "end": 4.48,
+    "conf": 0.9571870101822747
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಬಹುದಾ",
+    "char_start": 45,
+    "char_end": 61,
+    "start": 4.48,
+    "end": 5.92,
+    "conf": 0.9618441212561822
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 62,
+    "char_end": 66,
+    "start": 5.92,
+    "end": 7.34,
+    "conf": 0.9736176218305316
+   },
+   {
+    "w": "ಸ್ವಯನ್ಕೋಶದಿ",
+    "char_start": 67,
+    "char_end": 78,
+    "start": 7.34,
+    "end": 9.96,
+    "conf": 0.9272152155637741
+   },
+   {
+    "w": "ಮಾಡದೆ",
+    "char_start": 79,
+    "char_end": 84,
+    "start": 9.96,
+    "end": 10.66,
+    "conf": 0.9450146436691285
+   },
+   {
+    "w": "ವೈದ್ಯರನ್ನು",
+    "char_start": 85,
+    "char_end": 95,
+    "start": 10.66,
+    "end": 11.78,
+    "conf": 0.996600329875946
+   },
+   {
+    "w": "ಸಂಪರ್ಕಿಸಿ",
+    "char_start": 96,
+    "char_end": 105,
+    "start": 11.78,
+    "end": 12.74,
+    "conf": 0.9717246118713828
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 106,
+    "char_end": 109,
+    "start": 12.74,
+    "end": 12.76,
+    "conf": 0.8290827174981436
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 110,
+    "char_end": 113,
+    "start": 12.76,
+    "end": 12.76,
+    "conf": 0.8706289529800415
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 114,
+    "char_end": 117,
+    "start": 12.76,
+    "end": 12.76,
+    "conf": 0.8957926332950592
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 118,
+    "char_end": 121,
+    "start": 12.76,
+    "end": 12.76,
+    "conf": 0.9204801817735037
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 122,
+    "char_end": 125,
+    "start": 12.76,
+    "end": 12.76,
+    "conf": 0.8939978380997976
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 126,
+    "char_end": 129,
+    "start": 12.76,
+    "end": 12.76,
+    "conf": 0.9277454316616058
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 130,
+    "char_end": 133,
+    "start": 12.76,
+    "end": 12.9,
+    "conf": 0.9434372286001841
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 134,
+    "char_end": 137,
+    "start": 12.9,
+    "end": 12.98,
+    "conf": 0.9444844722747803
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 138,
+    "char_end": 141,
+    "start": 12.98,
+    "end": 12.98,
+    "conf": 0.8572022418181101
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 142,
+    "char_end": 145,
+    "start": 12.98,
+    "end": 12.98,
+    "conf": 0.8758471508820852
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 146,
+    "char_end": 149,
+    "start": 12.98,
+    "end": 13.02,
+    "conf": 0.9061088462670644
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 150,
+    "char_end": 153,
+    "start": 13.02,
+    "end": 13.02,
+    "conf": 0.9117148319880167
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 154,
+    "char_end": 157,
+    "start": 13.02,
+    "end": 13.02,
+    "conf": 0.9252558350563049
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 158,
+    "char_end": 161,
+    "start": 13.02,
+    "end": 13.02,
+    "conf": 0.9299188653628031
+   }
+  ],
+  "latency_ms": 11929.3,
+  "audio_duration_s": 13.048,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:06:26Z"
+ },
+ "reference_text": "ನನಗೆ ಜ್ವರ ಇದೆ, ಮನೆಯಲ್ಲಿ ಇದ್ದ ಕ್ಲಾರಿಥ್ರೋಮೈಸಿನ್ ತೆಗೆದುಕೊಳ್ಳಬಹುದಾ?\nಇಲ್ಲ.\nಸ್ವಯಂ ಔಷಧಿ ಮಾಡದೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+ "metrics": {
+  "ref_chars": 108,
+  "char_edits": 72,
+  "cer": 0.6666666666666666,
+  "ref_graphemes": 72,
+  "grapheme_edits": 42,
+  "gcer": 0.5833333333333334,
+  "ref_words": 13,
+  "word_edits": 21,
+  "wer": 1.6153846153846154,
+  "ref_chars_nopunct": 104,
+  "cer_nopunct": 0.6730769230769231,
+  "word_edits_nopunct": 18,
+  "ref_words_nopunct": 13,
+  "wer_nopunct": 1.3846153846153846
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-c5-002__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-c5-002__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "fever",
+    "present": false,
+    "evidence": {
+     "span_text": "ಜ್ವರ ಇದೆಯೇ ಮನೆಯಲ್ಲಿ ಇದ್ದ ಕಾರಿತ್ರೋಮರಿಸಿನ ತೆಗೆದುಕೊಳ್ಳಬಹುದಾ ಇಲ್ಲ ಸ್ವಯನ್ಕೋಶದಿ ಮಾಡದೆ",
+     "char_start": 5,
+     "char_end": 84,
+     "audio_start": 0.92,
+     "audio_end": 10.66
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-c5-002__v7audio__white_snr10",
+  "source_transcript_id": "m1-c5-002__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "clarithromycin.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clarithromycin.status",
+   "reference": "advised_against",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: clarithromycin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ]
+}

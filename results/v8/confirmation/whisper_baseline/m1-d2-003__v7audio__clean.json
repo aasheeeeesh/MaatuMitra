@@ -1,0 +1,231 @@
+{
+ "input": {
+  "id": "m1-d2-003__v7audio__clean",
+  "conversation": "m1-d2-003",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-d2-003.wav",
+  "audio_sha256": "eacfa058ee99108ccd72a7f5332c37a135169bfea63933bd9d22f3063467b573",
+  "reference_file": "data/transcripts/gold/m1-d2-003__gold.json",
+  "reference_sha256": "a095c211b1ca11e0991dfe02bc797a8671f6d37bdfbf9ae6f51a9a58609ec369"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-d2-003__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ನೆಗಡಿ ಇದೆ ಅಂತಿಭಯಾಟಿ ಕೊಡಿ ನೆಗಡಿಗೆ ಅಮಾತ್ಸಿಸಿಲಿಂದೆ ವೈದ್ಯರ ಚೀತಿ ಇಲ್ಲದೆ ಅಂತಿಭಯಾಟಿ ಕೊಡುವಂತಿಲ್ಲಾ",
+  "words": [
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": 0.0,
+    "end": 0.94,
+    "conf": 0.9882332742214203
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 6,
+    "char_end": 9,
+    "start": 0.94,
+    "end": 1.76,
+    "conf": 0.9666218558947245
+   },
+   {
+    "w": "ಅಂತಿಭಯಾಟಿ",
+    "char_start": 10,
+    "char_end": 19,
+    "start": 1.76,
+    "end": 3.28,
+    "conf": 0.9082013434833951
+   },
+   {
+    "w": "ಕೊಡಿ",
+    "char_start": 20,
+    "char_end": 24,
+    "start": 3.28,
+    "end": 3.74,
+    "conf": 0.9828100875020027
+   },
+   {
+    "w": "ನೆಗಡಿಗೆ",
+    "char_start": 25,
+    "char_end": 32,
+    "start": 3.74,
+    "end": 5.58,
+    "conf": 0.9803369172981807
+   },
+   {
+    "w": "ಅಮಾತ್ಸಿಸಿಲಿಂದೆ",
+    "char_start": 33,
+    "char_end": 47,
+    "start": 5.58,
+    "end": 7.96,
+    "conf": 0.9270383516947428
+   },
+   {
+    "w": "ವೈದ್ಯರ",
+    "char_start": 48,
+    "char_end": 54,
+    "start": 7.96,
+    "end": 8.82,
+    "conf": 0.9886235594749451
+   },
+   {
+    "w": "ಚೀತಿ",
+    "char_start": 55,
+    "char_end": 59,
+    "start": 8.82,
+    "end": 9.46,
+    "conf": 0.950516901910305
+   },
+   {
+    "w": "ಇಲ್ಲದೆ",
+    "char_start": 60,
+    "char_end": 66,
+    "start": 9.46,
+    "end": 10.34,
+    "conf": 0.98631305586208
+   },
+   {
+    "w": "ಅಂತಿಭಯಾಟಿ",
+    "char_start": 67,
+    "char_end": 76,
+    "start": 10.34,
+    "end": 11.62,
+    "conf": 0.9910562071535323
+   },
+   {
+    "w": "ಕೊಡುವಂತಿಲ್ಲಾ",
+    "char_start": 77,
+    "char_end": 89,
+    "start": 11.62,
+    "end": 12.66,
+    "conf": 0.9911156944606615
+   }
+  ],
+  "latency_ms": 4447.1,
+  "audio_duration_s": 12.968,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:08:00Z"
+ },
+ "reference_text": "ನೆಗಡಿ ಇದೆ, ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ.\nನೆಗಡಿಗೆ ಅಮಾಕ್ಸಿಸಿಲಿನ್ ಬೇಡ.\nವೈದ್ಯರ ಚೀಟಿ ಇಲ್ಲದೆ ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ.",
+ "metrics": {
+  "ref_chars": 99,
+  "char_edits": 22,
+  "cer": 0.2222222222222222,
+  "ref_graphemes": 63,
+  "grapheme_edits": 20,
+  "gcer": 0.31746031746031744,
+  "ref_words": 12,
+  "word_edits": 8,
+  "wer": 0.6666666666666666,
+  "ref_chars_nopunct": 95,
+  "cer_nopunct": 0.2,
+  "word_edits_nopunct": 6,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 0.5
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-d2-003__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-d2-003__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cold",
+    "present": false,
+    "evidence": {
+     "span_text": "ನೆಗಡಿ ಇದೆ ಅಂತಿಭಯಾಟಿ ಕೊಡಿ ನೆಗಡಿಗೆ ಅಮಾತ್ಸಿಸಿಲಿಂದೆ ವೈದ್ಯರ ಚೀತಿ ಇಲ್ಲದೆ ಅಂತಿಭಯಾಟಿ ಕೊಡುವಂತಿಲ್ಲಾ",
+     "char_start": 0,
+     "char_end": 89,
+     "audio_start": 0.0,
+     "audio_end": 12.66
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-d2-003__v7audio__clean",
+  "source_transcript_id": "m1-d2-003__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "amoxicillin.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "amoxicillin.status",
+   "reference": "advised_against",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: amoxicillin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cold",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ]
+}

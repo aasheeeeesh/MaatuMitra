@@ -1,0 +1,405 @@
+{
+ "input": {
+  "id": "m1-h6-007__v7audio__white_snr10",
+  "conversation": "m1-h6-007",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-h6-007.wav",
+  "audio_sha256": "1facdb27d0597b1d9dad035a2fc3def04ca12c8e6b83e16b28ea4cdc917b2273",
+  "reference_file": "data/transcripts/gold/m1-h6-007__gold.json",
+  "reference_sha256": "2a44760f3de31cbea821d63ef4ecad718a0ad1e6a548da2c427fc20e00953f34"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-h6-007__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಪ್ರಾರಿತ್ರೊಂಬೈಸಿನ್ ಇನ್ನೂರ ಐವತ್ತು ವಿಲಿಗ್ರಾಂ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಒಂದು ವಾರ ತೆಗೆದುಕೊಳ್ಳಿ ಲಕ್ಷಣಗಳು ಮುಂದುವರಿದರೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಪ್ರಾರಿತ್ರೊಂಬೈಸಿನ್",
+    "char_start": 0,
+    "char_end": 17,
+    "start": 0.0,
+    "end": 2.04,
+    "conf": 0.9212854446903351
+   },
+   {
+    "w": "ಇನ್ನೂರ",
+    "char_start": 18,
+    "char_end": 24,
+    "start": 2.04,
+    "end": 2.74,
+    "conf": 0.9663541371172125
+   },
+   {
+    "w": "ಐವತ್ತು",
+    "char_start": 25,
+    "char_end": 31,
+    "start": 2.74,
+    "end": 3.64,
+    "conf": 0.9761994589458812
+   },
+   {
+    "w": "ವಿಲಿಗ್ರಾಂ",
+    "char_start": 32,
+    "char_end": 41,
+    "start": 3.64,
+    "end": 4.24,
+    "conf": 0.9083744830944959
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 42,
+    "char_end": 48,
+    "start": 4.24,
+    "end": 5.18,
+    "conf": 0.9920813928950917
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 49,
+    "char_end": 56,
+    "start": 5.18,
+    "end": 6.0,
+    "conf": 0.9979204489634588
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 57,
+    "char_end": 61,
+    "start": 6.0,
+    "end": 6.64,
+    "conf": 0.9980722591280937
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 62,
+    "char_end": 66,
+    "start": 6.64,
+    "end": 7.08,
+    "conf": 0.9959486052393913
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 67,
+    "char_end": 71,
+    "start": 7.08,
+    "end": 8.06,
+    "conf": 0.9987980201840401
+   },
+   {
+    "w": "ವಾರ",
+    "char_start": 72,
+    "char_end": 75,
+    "start": 8.06,
+    "end": 8.34,
+    "conf": 0.9992903769016266
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 76,
+    "char_end": 88,
+    "start": 8.34,
+    "end": 9.16,
+    "conf": 0.9983443151349607
+   },
+   {
+    "w": "ಲಕ್ಷಣಗಳು",
+    "char_start": 89,
+    "char_end": 97,
+    "start": 9.16,
+    "end": 11.54,
+    "conf": 0.9729186415672302
+   },
+   {
+    "w": "ಮುಂದುವರಿದರೆ",
+    "char_start": 98,
+    "char_end": 109,
+    "start": 11.54,
+    "end": 12.74,
+    "conf": 0.9879401895132932
+   },
+   {
+    "w": "ವೈದ್ಯರನ್ನು",
+    "char_start": 110,
+    "char_end": 120,
+    "start": 12.74,
+    "end": 13.74,
+    "conf": 0.9931307898627387
+   },
+   {
+    "w": "ಸಂಪರ್ಕಿಸಿ",
+    "char_start": 121,
+    "char_end": 130,
+    "start": 13.74,
+    "end": 14.76,
+    "conf": 0.9883654959061566
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 131,
+    "char_end": 134,
+    "start": 14.76,
+    "end": 14.98,
+    "conf": 0.8551705280939738
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 135,
+    "char_end": 138,
+    "start": 14.98,
+    "end": 15.0,
+    "conf": 0.8727812071641287
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 139,
+    "char_end": 142,
+    "start": 15.0,
+    "end": 15.06,
+    "conf": 0.871526817480723
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 143,
+    "char_end": 146,
+    "start": 15.06,
+    "end": 15.06,
+    "conf": 0.9157071908315023
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 147,
+    "char_end": 150,
+    "start": 15.06,
+    "end": 15.06,
+    "conf": 0.9293013314406077
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 151,
+    "char_end": 154,
+    "start": 15.06,
+    "end": 15.06,
+    "conf": 0.9088437060515085
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 155,
+    "char_end": 158,
+    "start": 15.06,
+    "end": 15.06,
+    "conf": 0.9368704160054525
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 159,
+    "char_end": 162,
+    "start": 15.06,
+    "end": 15.06,
+    "conf": 0.937983383735021
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 163,
+    "char_end": 166,
+    "start": 15.06,
+    "end": 15.06,
+    "conf": 0.9351375997066498
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 167,
+    "char_end": 170,
+    "start": 15.06,
+    "end": 15.06,
+    "conf": 0.9492687980333964
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 171,
+    "char_end": 174,
+    "start": 15.06,
+    "end": 15.06,
+    "conf": 0.8372115095456442
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 175,
+    "char_end": 178,
+    "start": 15.06,
+    "end": 15.06,
+    "conf": 0.857356662551562
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 179,
+    "char_end": 182,
+    "start": 15.06,
+    "end": 15.1,
+    "conf": 0.91429736216863
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 183,
+    "char_end": 186,
+    "start": 15.1,
+    "end": 15.1,
+    "conf": 0.9127809007962545
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 187,
+    "char_end": 190,
+    "start": 15.1,
+    "end": 15.1,
+    "conf": 0.9234483440717062
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 191,
+    "char_end": 194,
+    "start": 15.1,
+    "end": 15.1,
+    "conf": 0.9234608511130015
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 195,
+    "char_end": 198,
+    "start": 15.1,
+    "end": 15.1,
+    "conf": 0.9522998134295145
+   }
+  ],
+  "latency_ms": 13191.5,
+  "audio_duration_s": 15.124,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:13:36Z"
+ },
+ "reference_text": "clarithromycin ೨೫೦ mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಒಂದು ವಾರ ತೆಗೆದುಕೊಳ್ಳಿ.\nಲಕ್ಷಣಗಳು ಮುಂದುವರಿದರೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+ "metrics": {
+  "ref_chars": 112,
+  "char_edits": 108,
+  "cer": 0.9642857142857143,
+  "ref_graphemes": 79,
+  "grapheme_edits": 57,
+  "gcer": 0.7215189873417721,
+  "ref_words": 14,
+  "word_edits": 23,
+  "wer": 1.6428571428571428,
+  "ref_chars_nopunct": 110,
+  "cer_nopunct": 0.9727272727272728,
+  "word_edits_nopunct": 21,
+  "ref_words_nopunct": 14,
+  "wer_nopunct": 1.5
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-h6-007__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-h6-007__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-h6-007__v7audio__white_snr10",
+  "source_transcript_id": "m1-h6-007__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "clarithromycin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clarithromycin.dose_value",
+   "reference": 250,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clarithromycin.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clarithromycin.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clarithromycin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clarithromycin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: clarithromycin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

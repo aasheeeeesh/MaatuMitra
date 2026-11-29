@@ -1,0 +1,335 @@
+{
+ "input": {
+  "id": "m1-h4-000__v7audio__white_snr10",
+  "conversation": "m1-h4-000",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-h4-000.wav",
+  "audio_sha256": "be07d88cd22810fa81ea8ea1c208c3dbdb3606fae6b672d7061a545d5cdbe415",
+  "reference_file": "data/transcripts/gold/m1-h4-000__gold.json",
+  "reference_sha256": "f95e09bfae8b57e23f005bc5c99b7bfa6d8629d2c49268e2e862651ec86644f1"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-h4-000__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ತಲೆನೋವು ಇದೆಯಾ ಹೂವ್ ಸಿಪ್ರೋಪಾ ಸಾಸಿನ್ ಇನ್ನೂರ ಐವತ್ತು ಲಿಲಿಗ್ರಾ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಮೂರು ದಿವಸ ತೆರೆದುಕೊಳ್ಳಿ ಮೂರು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ",
+  "words": [
+   {
+    "w": "ತಲೆನೋವು",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 1.18,
+    "conf": 0.9585411463465009
+   },
+   {
+    "w": "ಇದೆಯಾ",
+    "char_start": 8,
+    "char_end": 13,
+    "start": 1.18,
+    "end": 2.28,
+    "conf": 0.9774308025836944
+   },
+   {
+    "w": "ಹೂವ್",
+    "char_start": 14,
+    "char_end": 18,
+    "start": 2.28,
+    "end": 4.04,
+    "conf": 0.6679171515362603
+   },
+   {
+    "w": "ಸಿಪ್ರೋಪಾ",
+    "char_start": 19,
+    "char_end": 27,
+    "start": 4.04,
+    "end": 4.9,
+    "conf": 0.94603617588679
+   },
+   {
+    "w": "ಸಾಸಿನ್",
+    "char_start": 28,
+    "char_end": 34,
+    "start": 4.9,
+    "end": 5.44,
+    "conf": 0.8991965543140065
+   },
+   {
+    "w": "ಇನ್ನೂರ",
+    "char_start": 35,
+    "char_end": 41,
+    "start": 5.44,
+    "end": 6.34,
+    "conf": 0.9948964064771478
+   },
+   {
+    "w": "ಐವತ್ತು",
+    "char_start": 42,
+    "char_end": 48,
+    "start": 6.34,
+    "end": 7.1,
+    "conf": 0.965488547628576
+   },
+   {
+    "w": "ಲಿಲಿಗ್ರಾ",
+    "char_start": 49,
+    "char_end": 57,
+    "start": 7.1,
+    "end": 7.58,
+    "conf": 0.9500200688838959
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 58,
+    "char_end": 64,
+    "start": 7.58,
+    "end": 8.18,
+    "conf": 0.9417345361276106
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 65,
+    "char_end": 72,
+    "start": 8.18,
+    "end": 9.18,
+    "conf": 0.9992309946280259
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 73,
+    "char_end": 77,
+    "start": 9.18,
+    "end": 9.9,
+    "conf": 0.998415894806385
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 78,
+    "char_end": 82,
+    "start": 9.9,
+    "end": 10.7,
+    "conf": 0.9963138401508331
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 83,
+    "char_end": 87,
+    "start": 10.7,
+    "end": 11.42,
+    "conf": 0.9994719475507736
+   },
+   {
+    "w": "ದಿವಸ",
+    "char_start": 88,
+    "char_end": 92,
+    "start": 11.42,
+    "end": 11.76,
+    "conf": 0.999693289399147
+   },
+   {
+    "w": "ತೆರೆದುಕೊಳ್ಳಿ",
+    "char_start": 93,
+    "char_end": 105,
+    "start": 11.76,
+    "end": 12.64,
+    "conf": 0.9961418898209281
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 106,
+    "char_end": 110,
+    "start": 12.64,
+    "end": 14.5,
+    "conf": 0.9985921904444695
+   },
+   {
+    "w": "ದಿನದಲ್ಲಿ",
+    "char_start": 111,
+    "char_end": 119,
+    "start": 14.5,
+    "end": 15.2,
+    "conf": 0.9997398575146993
+   },
+   {
+    "w": "ಸುಧಾರಿಸದಿದ್ದರೆ",
+    "char_start": 120,
+    "char_end": 134,
+    "start": 15.2,
+    "end": 16.58,
+    "conf": 0.9960636342013324
+   },
+   {
+    "w": "ಮತ್ತೆ",
+    "char_start": 135,
+    "char_end": 140,
+    "start": 16.58,
+    "end": 17.26,
+    "conf": 0.9646270937389798
+   },
+   {
+    "w": "ಬನ್ನಿ",
+    "char_start": 141,
+    "char_end": 146,
+    "start": 17.26,
+    "end": 17.72,
+    "conf": 0.9991084668371413
+   }
+  ],
+  "latency_ms": 7908.2,
+  "audio_duration_s": 18.172,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:12:28Z"
+ },
+ "reference_text": "ತಲೆನೋವು ಇದೆಯಾ?\nಹೌದು.\nCiprofloxacin 250 mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಮೂರು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ.\nಮೂರು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ.",
+ "metrics": {
+  "ref_chars": 132,
+  "char_edits": 43,
+  "cer": 0.32575757575757575,
+  "ref_graphemes": 92,
+  "grapheme_edits": 28,
+  "gcer": 0.30434782608695654,
+  "ref_words": 18,
+  "word_edits": 9,
+  "wer": 0.5,
+  "ref_chars_nopunct": 128,
+  "cer_nopunct": 0.3125,
+  "word_edits_nopunct": 7,
+  "ref_words_nopunct": 18,
+  "wer_nopunct": 0.3888888888888889
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 4,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-h4-000__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-h4-000__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": {
+   "text": "if you do not improve in three days, come back",
+   "evidence": {
+    "span_text": "ಮೂರು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ",
+    "char_start": 106,
+    "char_end": 146,
+    "audio_start": 12.64,
+    "audio_end": 17.72
+   }
+  },
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-h4-000__v7audio__white_snr10",
+  "source_transcript_id": "m1-h4-000__v7audio__white_snr10",
+  "events": [
+   {
+    "rule": "symptom_skipped_conditional",
+    "item": "headache",
+    "char_start": 0
+   },
+   {
+    "rule": "phrase",
+    "pattern": "FU-IMPROVE-N-DAYS",
+    "negated": false
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "ciprofloxacin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.dose_value",
+   "reference": 250,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.duration_days",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ciprofloxacin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: headache",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "input": {
+  "id": "m1-a2-007__v7audio__clean",
+  "conversation": "m1-a2-007",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-a2-007.wav",
+  "audio_sha256": "10bb86f5e42551bb5d3da1180891a619d1e72110b2674f174ff5937774d30ce0",
+  "reference_file": "data/transcripts/gold/m1-a2-007__gold.json",
+  "reference_sha256": "a4fca34ca9d76ceb85500a1b5ad85ca44d8e4e8865bf542e2fbd6165507e153d"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-a2-007__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಮಗುವಿಗೆ ಕೆಮ್ಮು ಇದೆಯಾ ಎಷ್ಟು ದಿನದಿಲ್ಲಾ ಹೌದು ಕೆಮ್ಮು ಮೂರು ದಿನದಿಂದ ಇದೆ ನೆಗಡಿ ಇದೆ",
+  "words": [
+   {
+    "w": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 1.22,
+    "conf": 0.996673298733575
+   },
+   {
+    "w": "ಕೆಮ್ಮು",
+    "char_start": 8,
+    "char_end": 14,
+    "start": 1.22,
+    "end": 1.78,
+    "conf": 0.99595553224737
+   },
+   {
+    "w": "ಇದೆಯಾ",
+    "char_start": 15,
+    "char_end": 20,
+    "start": 1.78,
+    "end": 2.44,
+    "conf": 0.9684317350387573
+   },
+   {
+    "w": "ಎಷ್ಟು",
+    "char_start": 21,
+    "char_end": 26,
+    "start": 2.44,
+    "end": 3.24,
+    "conf": 0.9632933007346259
+   },
+   {
+    "w": "ದಿನದಿಲ್ಲಾ",
+    "char_start": 27,
+    "char_end": 36,
+    "start": 3.24,
+    "end": 3.9,
+    "conf": 0.9637371161404777
+   },
+   {
+    "w": "ಹೌದು",
+    "char_start": 37,
+    "char_end": 41,
+    "start": 3.9,
+    "end": 5.8,
+    "conf": 0.9879793524742126
+   },
+   {
+    "w": "ಕೆಮ್ಮು",
+    "char_start": 42,
+    "char_end": 48,
+    "start": 5.8,
+    "end": 6.3,
+    "conf": 0.9962358257987283
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 49,
+    "char_end": 53,
+    "start": 6.3,
+    "end": 6.74,
+    "conf": 0.9875024929642677
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 54,
+    "char_end": 61,
+    "start": 6.74,
+    "end": 7.4,
+    "conf": 0.9977751799992153
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 62,
+    "char_end": 65,
+    "start": 7.4,
+    "end": 8.14,
+    "conf": 0.9289026359717051
+   },
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 66,
+    "char_end": 71,
+    "start": 8.14,
+    "end": 8.96,
+    "conf": 0.9966878414154052
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 72,
+    "char_end": 75,
+    "start": 8.96,
+    "end": 9.34,
+    "conf": 0.9951983292897543
+   }
+  ],
+  "latency_ms": 4366.1,
+  "audio_duration_s": 9.716,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:03:14Z"
+ },
+ "reference_text": "ಮಗುವಿಗೆ ಕೆಮ್ಮು ಇದೆಯಾ? ಎಷ್ಟು ದಿನದಿಂದ?\nಹೌದು, ಕೆಮ್ಮು ಮೂರು ದಿನದಿಂದ ಇದೆ, ನೆಗಡಿ ಇದೆ.",
+ "metrics": {
+  "ref_chars": 78,
+  "char_edits": 8,
+  "cer": 0.10256410256410256,
+  "ref_graphemes": 51,
+  "grapheme_edits": 7,
+  "gcer": 0.13725490196078433,
+  "ref_words": 12,
+  "word_edits": 5,
+  "wer": 0.4166666666666667,
+  "ref_chars_nopunct": 73,
+  "cer_nopunct": 0.0547945205479452,
+  "word_edits_nopunct": 1,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 0.08333333333333333
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-a2-007__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-a2-007__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cough",
+    "present": false,
+    "evidence": {
+     "span_text": "ದಿನದಿಲ್ಲಾ ಹೌದು ಕೆಮ್ಮು",
+     "char_start": 27,
+     "char_end": 48,
+     "audio_start": 3.24,
+     "audio_end": 6.3
+    }
+   },
+   {
+    "name": "cold",
+    "present": false,
+    "evidence": {
+     "span_text": "ದಿನದಿಲ್ಲಾ ಹೌದು ಕೆಮ್ಮು ಮೂರು ದಿನದಿಂದ ಇದೆ ನೆಗಡಿ",
+     "char_start": 27,
+     "char_end": 71,
+     "audio_start": 3.24,
+     "audio_end": 8.96
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "audio_start": 0.0,
+    "audio_end": 1.22
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-a2-007__v7audio__clean",
+  "source_transcript_id": "m1-a2-007__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: cold",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  },
+  {
+   "field": "symptom: cough",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ]
+}

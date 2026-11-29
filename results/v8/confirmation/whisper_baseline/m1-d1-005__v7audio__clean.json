@@ -1,0 +1,383 @@
+{
+ "input": {
+  "id": "m1-d1-005__v7audio__clean",
+  "conversation": "m1-d1-005",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-d1-005.wav",
+  "audio_sha256": "d29c5b148a3ecb531011477c6726a9bd92020ae60e6bf44cac7b87fb8c8d2d36",
+  "reference_file": "data/transcripts/gold/m1-d1-005__gold.json",
+  "reference_sha256": "6fae9faada6ba97ebc6adc9bde29f4bb33bd4f475e690c9e07a6bf0f400adc04"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-d1-005__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ನೆಗಡಿ ಮತ್ತು ಕೆಮ್ಮು ಎರಡು ದಿನದಿಂದ ಇದೆ ಆಂತಿ ಬಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಪ್ರತಿಜೈವಿಕ ತೆಗೆದುಕೊಳ್ಳಬಾರದು ಯಾರ ಸಿತಮ್ಮೋಲ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಮೂವು ದಿನ ತೆಗೆದುಕೊಳಿಲಿ",
+  "words": [
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": 0.0,
+    "end": 0.92,
+    "conf": 0.9673760175704956
+   },
+   {
+    "w": "ಮತ್ತು",
+    "char_start": 6,
+    "char_end": 11,
+    "start": 0.92,
+    "end": 1.68,
+    "conf": 0.9974099331431918
+   },
+   {
+    "w": "ಕೆಮ್ಮು",
+    "char_start": 12,
+    "char_end": 18,
+    "start": 1.68,
+    "end": 2.36,
+    "conf": 0.9906005534258756
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 19,
+    "char_end": 23,
+    "start": 2.36,
+    "end": 3.0,
+    "conf": 0.9917137026786804
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 24,
+    "char_end": 31,
+    "start": 3.0,
+    "end": 3.52,
+    "conf": 0.9971231903348651
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 32,
+    "char_end": 35,
+    "start": 3.52,
+    "end": 4.36,
+    "conf": 0.9713883697986603
+   },
+   {
+    "w": "ಆಂತಿ",
+    "char_start": 36,
+    "char_end": 40,
+    "start": 4.36,
+    "end": 4.98,
+    "conf": 0.9576129540801048
+   },
+   {
+    "w": "ಬಯಾಟಿಕ್",
+    "char_start": 41,
+    "char_end": 48,
+    "start": 4.98,
+    "end": 5.7,
+    "conf": 0.9646820105039157
+   },
+   {
+    "w": "ಕೊಡಿ",
+    "char_start": 49,
+    "char_end": 53,
+    "start": 5.7,
+    "end": 5.92,
+    "conf": 0.9729065075516701
+   },
+   {
+    "w": "ನೆಗಡಿಗೆ",
+    "char_start": 54,
+    "char_end": 61,
+    "start": 5.92,
+    "end": 7.94,
+    "conf": 0.9920040113585336
+   },
+   {
+    "w": "ಪ್ರತಿಜೈವಿಕ",
+    "char_start": 62,
+    "char_end": 72,
+    "start": 7.94,
+    "end": 8.96,
+    "conf": 0.9960179548514517
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಬಾರದು",
+    "char_start": 73,
+    "char_end": 89,
+    "start": 8.96,
+    "end": 11.1,
+    "conf": 0.9887407595111478
+   },
+   {
+    "w": "ಯಾರ",
+    "char_start": 90,
+    "char_end": 93,
+    "start": 11.1,
+    "end": 11.94,
+    "conf": 0.9951012432575226
+   },
+   {
+    "w": "ಸಿತಮ್ಮೋಲ್",
+    "char_start": 94,
+    "char_end": 103,
+    "start": 11.94,
+    "end": 12.78,
+    "conf": 0.8563853465020657
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 104,
+    "char_end": 108,
+    "start": 12.78,
+    "end": 13.24,
+    "conf": 0.979449063539505
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 109,
+    "char_end": 115,
+    "start": 13.24,
+    "end": 13.78,
+    "conf": 0.9919293035160411
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 116,
+    "char_end": 123,
+    "start": 13.78,
+    "end": 14.72,
+    "conf": 0.99400283740117
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 124,
+    "char_end": 130,
+    "start": 14.72,
+    "end": 15.36,
+    "conf": 0.9617365490306508
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 131,
+    "char_end": 135,
+    "start": 15.36,
+    "end": 16.1,
+    "conf": 0.9872273951768875
+   },
+   {
+    "w": "ಮೂವು",
+    "char_start": 136,
+    "char_end": 140,
+    "start": 16.1,
+    "end": 16.84,
+    "conf": 0.9882381483912468
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 141,
+    "char_end": 144,
+    "start": 16.84,
+    "end": 17.0,
+    "conf": 0.9889122446378072
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳಿಲಿ",
+    "char_start": 145,
+    "char_end": 157,
+    "start": 17.0,
+    "end": 17.96,
+    "conf": 0.9718953222036362
+   }
+  ],
+  "latency_ms": 9055.8,
+  "audio_duration_s": 18.312,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:07:17Z"
+ },
+ "reference_text": "ನೆಗಡಿ ಮತ್ತು ಕೆಮ್ಮು ಎರಡು ದಿನದಿಂದ ಇದೆ, ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ.\nನೆಗಡಿಗೆ ಪ್ರತಿಜೈವಿಕ ತೆಗೆದುಕೊಳ್ಳ ಬಾರದು.\nಪ್ಯಾರಸಿಟಮೋಲ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಮೂರು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.",
+ "metrics": {
+  "ref_chars": 160,
+  "char_edits": 16,
+  "cer": 0.1,
+  "ref_graphemes": 100,
+  "grapheme_edits": 13,
+  "gcer": 0.13,
+  "ref_words": 21,
+  "word_edits": 9,
+  "wer": 0.42857142857142855,
+  "ref_chars_nopunct": 156,
+  "cer_nopunct": 0.07692307692307693,
+  "word_edits_nopunct": 7,
+  "ref_words_nopunct": 21,
+  "wer_nopunct": 0.3333333333333333
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 4,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-d1-005__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-d1-005__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cold",
+    "present": false,
+    "evidence": {
+     "span_text": "ನೆಗಡಿ ಮತ್ತು ಕೆಮ್ಮು ಎರಡು ದಿನದಿಂದ ಇದೆ ಆಂತಿ ಬಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಪ್ರತಿಜೈವಿಕ ತೆಗೆದುಕೊಳ್ಳಬಾರದು",
+     "char_start": 0,
+     "char_end": 89,
+     "audio_start": 0.0,
+     "audio_end": 11.1
+    }
+   },
+   {
+    "name": "cough",
+    "present": false,
+    "evidence": {
+     "span_text": "ಕೆಮ್ಮು ಎರಡು ದಿನದಿಂದ ಇದೆ ಆಂತಿ ಬಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಪ್ರತಿಜೈವಿಕ ತೆಗೆದುಕೊಳ್ಳಬಾರದು",
+     "char_start": 12,
+     "char_end": 89,
+     "audio_start": 1.68,
+     "audio_end": 11.1
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [
+   {
+    "text": "do not take antibiotics for a cold",
+    "negated": true,
+    "evidence": {
+     "span_text": "ನೆಗಡಿಗೆ ಪ್ರತಿಜೈವಿಕ ತೆಗೆದುಕೊಳ್ಳಬಾರದು ಯಾರ ಸಿತಮ್ಮೋಲ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಮೂವು ದಿನ ತೆಗೆದುಕೊಳಿಲಿ",
+     "char_start": 54,
+     "char_end": 157,
+     "audio_start": 5.92,
+     "audio_end": 17.96
+    },
+    "speaker": "unknown"
+   }
+  ],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-d1-005__v7audio__clean",
+  "source_transcript_id": "m1-d1-005__v7audio__clean",
+  "events": [
+   {
+    "rule": "coordination",
+    "item": "cold"
+   },
+   {
+    "rule": "phrase",
+    "pattern": "ADV-NO-ANTIBIOTIC-COLD",
+    "negated": true
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.duration_days",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cold",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  },
+  {
+   "field": "symptom: cough",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ]
+}

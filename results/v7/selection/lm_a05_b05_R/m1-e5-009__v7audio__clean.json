@@ -1,0 +1,367 @@
+{
+ "input": {
+  "id": "m1-e5-009__v7audio__clean",
+  "conversation": "m1-e5-009",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-e5-009.wav",
+  "audio_sha256": "b36f9b1296e94d764395ae13bb26d64027c934373ed24152c7a9220a055cb463",
+  "reference_file": "data/transcripts/gold/m1-e5-009__gold.json",
+  "reference_sha256": "6055b618aded27a126eb6435aa0212aa090d028e486dc797ebd980e3fa1022d5"
+ },
+ "config": "lm_a05_b05_R",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "lm",
+  "fix_a": true,
+  "repair": true,
+  "written_form": false,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.5,
+  "beta": 0.5,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e5-009__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಐಬ್ಯುಪ್ಲೋಕನ್ ಇನ್ನೂರು ಮಿಲಿಗ್ರಾಂ ಮಾತ್ರ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಇದು ಸಿಪ್ರೋತಾಸಾಸಿನ್ ಮಾತ್ರ ಇದು ಸಿಪೋಲಾಸಾಸಿನ್ ಅಲ್ಲ ನಾನು ಹೇಳಿದ ಮಾತ್ರ ಬೇ",
+  "words": [
+   {
+    "w": "ಐಬ್ಯುಪ್ಲೋಕನ್",
+    "char_start": 0,
+    "char_end": 12,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇನ್ನೂರು",
+    "char_start": 13,
+    "char_end": 20,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಿಲಿಗ್ರಾಂ",
+    "char_start": 21,
+    "char_end": 30,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 31,
+    "char_end": 36,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 37,
+    "char_end": 44,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 45,
+    "char_end": 49,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 50,
+    "char_end": 54,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 55,
+    "char_end": 59,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 60,
+    "char_end": 63,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 64,
+    "char_end": 76,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದು",
+    "char_start": 77,
+    "char_end": 80,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಿಪ್ರೋತಾಸಾಸಿನ್",
+    "char_start": 81,
+    "char_end": 95,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 96,
+    "char_end": 101,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದು",
+    "char_start": 102,
+    "char_end": 105,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಿಪೋಲಾಸಾಸಿನ್",
+    "char_start": 106,
+    "char_end": 118,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಅಲ್ಲ",
+    "char_start": 119,
+    "char_end": 123,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನಾನು",
+    "char_start": 124,
+    "char_end": 128,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಹೇಳಿದ",
+    "char_start": 129,
+    "char_end": 134,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 135,
+    "char_end": 140,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬೇ",
+    "char_start": 141,
+    "char_end": 143,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 1566.3,
+  "audio_duration_s": 17.464,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:34:48Z"
+ },
+ "reference_text": "Ibuprofen 200 mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.\nಇದು ಸಿಪ್ರೋಫ್ಲಾಕ್ಸಾಸಿನ್ ಮಾತ್ರೆನಾ?\nಇದು ಸಿಪ್ರೋಫ್ಲಾಕ್ಸಾಸಿನ್ ಅಲ್ಲ, ನಾನು ಹೇಳಿದ ಮಾತ್ರೆ ಬೇರೆ.",
+ "metrics": {
+  "ref_chars": 150,
+  "char_edits": 50,
+  "cer": 0.3333333333333333,
+  "ref_graphemes": 97,
+  "grapheme_edits": 33,
+  "gcer": 0.3402061855670103,
+  "ref_words": 20,
+  "word_edits": 11,
+  "wer": 0.55,
+  "ref_chars_nopunct": 146,
+  "cer_nopunct": 0.3150684931506849,
+  "word_edits_nopunct": 9,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 0.45
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "number": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 3,
+   "extra": 1
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e5-009__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e5-009__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e5-009__v7audio__clean",
+  "source_transcript_id": "m1-e5-009__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "ciprofloxacin.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.status",
+   "reference": "unknown",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.dose_value",
+   "reference": 200,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.duration_days",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ciprofloxacin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ibuprofen",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "ibuprofen",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 0,
+    "end": 12,
+    "text": "ಐಬ್ಯುಪ್ಲೋಕನ್"
+   },
+   "biased_text": "ಐಬ್ಯುಪ್ರೋಫೆನ್"
+  },
+  {
+   "drug": "ciprofloxacin",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 81,
+    "end": 101,
+    "text": "ಸಿಪ್ರೋತಾಸಾಸಿನ್ ಮಾತ್ರ"
+   },
+   "biased_text": "ಸಿಪ್ರೋಫ್ಲಾಕ್ಸಾಸಿನ್ ಮಾತ್ರೇನಾ"
+  },
+  {
+   "drug": "ciprofloxacin",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 106,
+    "end": 118,
+    "text": "ಸಿಪೋಲಾಸಾಸಿನ್"
+   },
+   "biased_text": "ಸಿಪ್ರೋಫ್ಲಾಕ್ಸಾಸಿನ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 3,
+  "suggestions": 3,
+  "correct": 3,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

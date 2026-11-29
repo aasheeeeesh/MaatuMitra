@@ -1,0 +1,351 @@
+{
+ "input": {
+  "id": "m1-c5-004__v7audio__clean",
+  "conversation": "m1-c5-004",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-c5-004.wav",
+  "audio_sha256": "f5076249664fe0fd9dd2935e827e0c20135336852498ae1600885142edab94e1",
+  "reference_file": "data/transcripts/gold/m1-c5-004__gold.json",
+  "reference_sha256": "bfb7ad55090cde3c0dba21701db2a354a52cbbd1ab5362657ff0dafe260e04e7"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-c5-004__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ನನಗೆ ಜ್ವರ ಇದೆ ಮನೆಯಲ್ಲಿ ಇದ್ದ ಲೇವೋ ತ್ರಾಕ್ಸಾಸಿನ್ ತೆಗೆದುಕೊಳ್ಳಬಹುದಾ ಇಲ್ಲಾ ಸ್ವಯನುಕಾಶದಿ ಮಾಡದೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ ಹ್ಞೂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ನನಗೆ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": 0.0,
+    "end": 0.9,
+    "conf": 0.9670182093977928
+   },
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 5,
+    "char_end": 9,
+    "start": 0.9,
+    "end": 1.42,
+    "conf": 0.9297449844224113
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 10,
+    "char_end": 13,
+    "start": 1.42,
+    "end": 2.2,
+    "conf": 0.9868876834710439
+   },
+   {
+    "w": "ಮನೆಯಲ್ಲಿ",
+    "char_start": 14,
+    "char_end": 22,
+    "start": 2.2,
+    "end": 3.16,
+    "conf": 0.9967510461807251
+   },
+   {
+    "w": "ಇದ್ದ",
+    "char_start": 23,
+    "char_end": 27,
+    "start": 3.16,
+    "end": 3.58,
+    "conf": 0.9900256735937936
+   },
+   {
+    "w": "ಲೇವೋ",
+    "char_start": 28,
+    "char_end": 32,
+    "start": 3.58,
+    "end": 4.2,
+    "conf": 0.8952114880084991
+   },
+   {
+    "w": "ತ್ರಾಕ್ಸಾಸಿನ್",
+    "char_start": 33,
+    "char_end": 45,
+    "start": 4.2,
+    "end": 5.14,
+    "conf": 0.8679371036234356
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಬಹುದಾ",
+    "char_start": 46,
+    "char_end": 62,
+    "start": 5.14,
+    "end": 7.28,
+    "conf": 0.9738181656406771
+   },
+   {
+    "w": "ಇಲ್ಲಾ",
+    "char_start": 63,
+    "char_end": 68,
+    "start": 7.28,
+    "end": 8.46,
+    "conf": 0.893626461426417
+   },
+   {
+    "w": "ಸ್ವಯನುಕಾಶದಿ",
+    "char_start": 69,
+    "char_end": 80,
+    "start": 8.46,
+    "end": 10.28,
+    "conf": 0.9630218432063148
+   },
+   {
+    "w": "ಮಾಡದೆ",
+    "char_start": 81,
+    "char_end": 86,
+    "start": 10.28,
+    "end": 10.86,
+    "conf": 0.9629212975502014
+   },
+   {
+    "w": "ವೈದ್ಯರನ್ನು",
+    "char_start": 87,
+    "char_end": 97,
+    "start": 10.86,
+    "end": 12.1,
+    "conf": 0.9967175722122192
+   },
+   {
+    "w": "ಸಂಪರ್ಕಿಸಿ",
+    "char_start": 98,
+    "char_end": 107,
+    "start": 12.1,
+    "end": 13.08,
+    "conf": 0.9941591900937697
+   },
+   {
+    "w": "ಹ್ಞೂ",
+    "char_start": 108,
+    "char_end": 112,
+    "start": 13.08,
+    "end": 13.08,
+    "conf": 0.9615855131830487
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 113,
+    "char_end": 116,
+    "start": 13.08,
+    "end": 13.44,
+    "conf": 0.6781000892321268
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 117,
+    "char_end": 120,
+    "start": 13.44,
+    "end": 13.44,
+    "conf": 0.9048440555731455
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 121,
+    "char_end": 124,
+    "start": 13.44,
+    "end": 13.44,
+    "conf": 0.9506328304608663
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 125,
+    "char_end": 128,
+    "start": 13.44,
+    "end": 13.44,
+    "conf": 0.9512550334135691
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 129,
+    "char_end": 132,
+    "start": 13.44,
+    "end": 13.44,
+    "conf": 0.9577185213565826
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 133,
+    "char_end": 136,
+    "start": 13.44,
+    "end": 13.44,
+    "conf": 0.9571146567662557
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 137,
+    "char_end": 140,
+    "start": 13.44,
+    "end": 13.44,
+    "conf": 0.9587348898251852
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 141,
+    "char_end": 144,
+    "start": 13.44,
+    "end": 13.44,
+    "conf": 0.9645085434118906
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 145,
+    "char_end": 148,
+    "start": 13.44,
+    "end": 13.44,
+    "conf": 0.9666763842105865
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 149,
+    "char_end": 152,
+    "start": 13.44,
+    "end": 13.44,
+    "conf": 0.9650356074174246
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 153,
+    "char_end": 156,
+    "start": 13.44,
+    "end": 13.44,
+    "conf": 0.9477957288424174
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 157,
+    "char_end": 160,
+    "start": 13.44,
+    "end": 13.44,
+    "conf": 0.9668543636798859
+   }
+  ],
+  "latency_ms": 16187.6,
+  "audio_duration_s": 13.464,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:10:33Z"
+ },
+ "reference_text": "ನನಗೆ ಜ್ವರ ಇದೆ, ಮನೆಯಲ್ಲಿ ಇದ್ದ ಲೇವೋಫ್ಲಾಕ್ಸಾಸಿನ್ ತೆಗೆದುಕೊಳ್ಳಬಹುದಾ?\nಇಲ್ಲ.\nಸ್ವಯಂ ಔಷಧಿ ಮಾಡದೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+ "metrics": {
+  "ref_chars": 108,
+  "char_edits": 65,
+  "cer": 0.6018518518518519,
+  "ref_graphemes": 72,
+  "grapheme_edits": 39,
+  "gcer": 0.5416666666666666,
+  "ref_words": 13,
+  "word_edits": 20,
+  "wer": 1.5384615384615385,
+  "ref_chars_nopunct": 104,
+  "cer_nopunct": 0.6057692307692307,
+  "word_edits_nopunct": 18,
+  "ref_words_nopunct": 13,
+  "wer_nopunct": 1.3846153846153846
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-c5-004__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-c5-004__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "fever",
+    "present": false,
+    "evidence": {
+     "span_text": "ಜ್ವರ ಇದೆ ಮನೆಯಲ್ಲಿ ಇದ್ದ ಲೇವೋ ತ್ರಾಕ್ಸಾಸಿನ್ ತೆಗೆದುಕೊಳ್ಳಬಹುದಾ ಇಲ್ಲಾ ಸ್ವಯನುಕಾಶದಿ ಮಾಡದೆ",
+     "char_start": 5,
+     "char_end": 86,
+     "audio_start": 0.9,
+     "audio_end": 10.86
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-c5-004__v7audio__clean",
+  "source_transcript_id": "m1-c5-004__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "levofloxacin.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.status",
+   "reference": "advised_against",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: levofloxacin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ]
+}

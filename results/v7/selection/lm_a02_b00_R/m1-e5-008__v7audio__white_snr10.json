@@ -1,0 +1,422 @@
+{
+ "input": {
+  "id": "m1-e5-008__v7audio__white_snr10",
+  "conversation": "m1-e5-008",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-e5-008.wav",
+  "audio_sha256": "3f943c61a35c097f26afe01f5cba6a5020f8d9dd552d30e3f4640a9d7211e87c",
+  "reference_file": "data/transcripts/gold/m1-e5-008__gold.json",
+  "reference_sha256": "bb6e7fb471a9aeefbd9b7ab53408be63a06daf633f2b3b24ed8c98590ce7bc6f"
+ },
+ "config": "lm_a02_b00_R",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "lm",
+  "fix_a": true,
+  "repair": true,
+  "written_form": false,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.2,
+  "beta": 0.0,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e5-008__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಸೆಫಡಾಕ್ ಸಿಲ್ಕ್ ಐನೂರು ಮಿಲಿಗ್ರಾಮ್ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಒಂದು ವಾರ ತೆಗೆದುಕೊಳ್ಳಿ ಇದು ಪ್ಯಾರಾಸಿಟಮಾಲ್ ಮಾತ್ರ ಇದು ಪ್ಯಾರಾಸಿಟಮಾಲ್ ಅಲ್ಲ ನಾನು ಹೇಳಿದ ಮಾತ್ ಬೇರೆ",
+  "words": [
+   {
+    "w": "ಸೆಫಡಾಕ್",
+    "char_start": 0,
+    "char_end": 7,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಿಲ್ಕ್",
+    "char_start": 8,
+    "char_end": 14,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐನೂರು",
+    "char_start": 15,
+    "char_end": 20,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಿಲಿಗ್ರಾಮ್",
+    "char_start": 21,
+    "char_end": 31,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 32,
+    "char_end": 38,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 39,
+    "char_end": 46,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 47,
+    "char_end": 51,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 52,
+    "char_end": 56,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 57,
+    "char_end": 61,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವಾರ",
+    "char_start": 62,
+    "char_end": 65,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 66,
+    "char_end": 78,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದು",
+    "char_start": 79,
+    "char_end": 82,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಪ್ಯಾರಾಸಿಟಮಾಲ್",
+    "char_start": 83,
+    "char_end": 96,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 97,
+    "char_end": 102,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದು",
+    "char_start": 103,
+    "char_end": 106,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಪ್ಯಾರಾಸಿಟಮಾಲ್",
+    "char_start": 107,
+    "char_end": 120,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಅಲ್ಲ",
+    "char_start": 121,
+    "char_end": 125,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನಾನು",
+    "char_start": 126,
+    "char_end": 130,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಹೇಳಿದ",
+    "char_start": 131,
+    "char_end": 136,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್",
+    "char_start": 137,
+    "char_end": 141,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬೇರೆ",
+    "char_start": 142,
+    "char_end": 146,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 1219.5,
+  "audio_duration_s": 16.872,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:23:58Z"
+ },
+ "reference_text": "ಸೆಫಾಡ್ರಾಕ್ಸಿಲ್ 500 mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಒಂದು ವಾರ ತೆಗೆದುಕೊಳ್ಳಿ.\nಇದು ಪ್ಯಾರಾಸಿಟಮಾಲ್ ಮಾತ್ರೆನಾ?\nಇದು ಪ್ಯಾರಾಸಿಟಮಾಲ್ ಅಲ್ಲ, ನಾನು ಹೇಳಿದ ಮಾತ್ರೆ ಬೇರೆ.",
+ "metrics": {
+  "ref_chars": 145,
+  "char_edits": 30,
+  "cer": 0.20689655172413793,
+  "ref_graphemes": 91,
+  "grapheme_edits": 20,
+  "gcer": 0.21978021978021978,
+  "ref_words": 20,
+  "word_edits": 9,
+  "wer": 0.45,
+  "ref_chars_nopunct": 141,
+  "cer_nopunct": 0.18439716312056736,
+  "word_edits_nopunct": 6,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 0.3
+ },
+ "critical": {
+  "drug": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "number": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 1
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e5-008__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e5-008__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [
+   {
+    "drug": "paracetamol",
+    "dose_value": null,
+    "dose_unit": null,
+    "frequency_per_day": 1,
+    "duration_days": 7,
+    "negated": true,
+    "evidence": {
+     "span_text": "ಸೆಫಡಾಕ್ ಸಿಲ್ಕ್ ಐನೂರು ಮಿಲಿಗ್ರಾಮ್ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಒಂದು ವಾರ ತೆಗೆದುಕೊಳ್ಳಿ ಇದು ಪ್ಯಾರಾಸಿಟಮಾಲ್ ಮಾತ್ರ ಇದು ಪ್ಯಾರಾಸಿಟಮಾಲ್ ಅಲ್ಲ",
+     "char_start": 0,
+     "char_end": 125,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "route": "oral",
+    "strength_value": null,
+    "strength_unit": null,
+    "formulation": "tablet",
+    "as_needed": null,
+    "food_timing": null,
+    "status": "unknown",
+    "speaker": "unknown",
+    "field_evidence": {
+     "route": {
+      "span_text": "ಮಾತ್ರೆ",
+      "char_start": 32,
+      "char_end": 38,
+      "audio_start": null,
+      "audio_end": null
+     },
+     "formulation": {
+      "span_text": "ಮಾತ್ರೆ",
+      "char_start": 32,
+      "char_end": 38,
+      "audio_start": null,
+      "audio_end": null
+     }
+    }
+   }
+  ],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e5-008__v7audio__white_snr10",
+  "source_transcript_id": "m1-e5-008__v7audio__white_snr10",
+  "events": [
+   {
+    "rule": "drug_match",
+    "drug": "paracetamol",
+    "match_type": "variant",
+    "form": "ಪ್ಯಾರಾಸಿಟಮಾಲ್",
+    "char_start": 83
+   },
+   {
+    "rule": "drug_match",
+    "drug": "paracetamol",
+    "match_type": "variant",
+    "form": "ಪ್ಯಾರಾಸಿಟಮಾಲ್",
+    "char_start": 107
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "cefadroxil.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.dose_value",
+   "reference": 500,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefadroxil",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": "entry exists",
+   "comparison": "match"
+  },
+  {
+   "field": "paracetamol.duration_days",
+   "reference": null,
+   "output": 7,
+   "comparison": "extra"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": null,
+   "output": 1,
+   "comparison": "extra"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "unknown",
+   "output": "unknown",
+   "comparison": "match"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "cefadroxil",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 0,
+    "end": 14,
+    "text": "ಸೆಫಡಾಕ್ ಸಿಲ್ಕ್"
+   },
+   "biased_text": "ಸೆಫಾಡ್ರಾಕ್ಸಿಲ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 1,
+  "correct": 1,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

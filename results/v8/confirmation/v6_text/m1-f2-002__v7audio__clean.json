@@ -1,0 +1,207 @@
+{
+ "input": {
+  "id": "m1-f2-002__v7audio__clean",
+  "conversation": "m1-f2-002",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-f2-002.wav",
+  "audio_sha256": "0007e133461ce727da42beab700d95d933b80fe77406abc631dcd2ea6e30c384",
+  "reference_file": "data/transcripts/gold/m1-f2-002__gold.json",
+  "reference_sha256": "57b8d0911abe8d8c86affd9a6a417cd5b348ffe6d16d48e7a053132eb276a869"
+ },
+ "config": "v6_text",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "greedy",
+  "fix_a": true,
+  "repair": false,
+  "written_form": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-f2-002__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಏನು ತೊಂದೆ ಯಾವುದೇ ನೆಗಡಿ ಇಲ್ಲ ಮತ್ತು ಚಳಿ ಎ",
+  "words": [
+   {
+    "w": "ಏನು",
+    "char_start": 0,
+    "char_end": 3,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೊಂದೆ",
+    "char_start": 4,
+    "char_end": 9,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಯಾವುದೇ",
+    "char_start": 10,
+    "char_end": 16,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 17,
+    "char_end": 22,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 23,
+    "char_end": 27,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮತ್ತು",
+    "char_start": 28,
+    "char_end": 33,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಚಳಿ",
+    "char_start": 34,
+    "char_end": 37,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎ",
+    "char_start": 38,
+    "char_end": 39,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 44.9,
+  "audio_duration_s": 6.468,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:29:33Z"
+ },
+ "reference_text": "ಏನು ತೊಂದರೆ?\nಯಾವುದೇ ನೆಗಡಿ ಇಲ್ಲ ಮತ್ತು ಚಳಿ ಇದೆ.",
+ "metrics": {
+  "ref_chars": 44,
+  "char_edits": 6,
+  "cer": 0.13636363636363635,
+  "ref_graphemes": 30,
+  "grapheme_edits": 6,
+  "gcer": 0.2,
+  "ref_words": 8,
+  "word_edits": 2,
+  "wer": 0.25,
+  "ref_chars_nopunct": 42,
+  "cer_nopunct": 0.09523809523809523,
+  "word_edits_nopunct": 2,
+  "ref_words_nopunct": 8,
+  "wer_nopunct": 0.25
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-f2-002__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-f2-002__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cold",
+    "present": false,
+    "evidence": {
+     "span_text": "ನೆಗಡಿ ಇಲ್ಲ",
+     "char_start": 17,
+     "char_end": 27,
+     "audio_start": null,
+     "audio_end": null
+    }
+   },
+   {
+    "name": "chills",
+    "present": true,
+    "evidence": {
+     "span_text": "ಚಳಿ",
+     "char_start": 34,
+     "char_end": 37,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-f2-002__v7audio__clean",
+  "source_transcript_id": "m1-f2-002__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: chills",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: cold",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 0,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

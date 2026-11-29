@@ -1,0 +1,238 @@
+{
+ "input": {
+  "id": "m1-b6-005__v7audio__clean",
+  "conversation": "m1-b6-005",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-b6-005.wav",
+  "audio_sha256": "53f8aeb504220f0a55fae90919cdee816e7200a690451a9701cca6b30c48d239",
+  "reference_file": "data/transcripts/gold/m1-b6-005__gold.json",
+  "reference_sha256": "b891a440f548da26d317a2b65ed720363c30324655731c305650eff766174135"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b6-005__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಮಗುವಿಗೆ ಹೊಷದಿ ಕೊಡುತ್ತಿದ್ದೀಯೇ ಕೊಡುತ್ತೇವೆ ಆದರೆ ಮಗು ಐದು ಪ್ರೋಸನ್ ಸಿರಪ್ ಕುಡಿಯುವುದಿಲ್ಲ ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಕೊಡಿಸಿ",
+  "words": [
+   {
+    "w": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 1.32,
+    "conf": 0.9972717038222721
+   },
+   {
+    "w": "ಹೊಷದಿ",
+    "char_start": 8,
+    "char_end": 13,
+    "start": 1.32,
+    "end": 2.0,
+    "conf": 0.8697037518024444
+   },
+   {
+    "w": "ಕೊಡುತ್ತಿದ್ದೀಯೇ",
+    "char_start": 14,
+    "char_end": 28,
+    "start": 2.0,
+    "end": 3.66,
+    "conf": 0.93866421855413
+   },
+   {
+    "w": "ಕೊಡುತ್ತೇವೆ",
+    "char_start": 29,
+    "char_end": 39,
+    "start": 3.66,
+    "end": 5.2,
+    "conf": 0.9968287756568507
+   },
+   {
+    "w": "ಆದರೆ",
+    "char_start": 40,
+    "char_end": 44,
+    "start": 5.2,
+    "end": 6.6,
+    "conf": 0.9938464313745499
+   },
+   {
+    "w": "ಮಗು",
+    "char_start": 45,
+    "char_end": 48,
+    "start": 6.6,
+    "end": 7.2,
+    "conf": 0.9980094234148661
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 49,
+    "char_end": 52,
+    "start": 7.2,
+    "end": 7.96,
+    "conf": 0.9137742519378662
+   },
+   {
+    "w": "ಪ್ರೋಸನ್",
+    "char_start": 53,
+    "char_end": 60,
+    "start": 7.96,
+    "end": 8.76,
+    "conf": 0.9533311128616333
+   },
+   {
+    "w": "ಸಿರಪ್",
+    "char_start": 61,
+    "char_end": 66,
+    "start": 8.76,
+    "end": 9.18,
+    "conf": 0.9588163296381632
+   },
+   {
+    "w": "ಕುಡಿಯುವುದಿಲ್ಲ",
+    "char_start": 67,
+    "char_end": 80,
+    "start": 9.18,
+    "end": 10.9,
+    "conf": 0.9788740730285644
+   },
+   {
+    "w": "ಸ್ವಲ್ಪ",
+    "char_start": 81,
+    "char_end": 87,
+    "start": 10.9,
+    "end": 11.68,
+    "conf": 0.9948753774166107
+   },
+   {
+    "w": "ಸ್ವಲ್ಪ",
+    "char_start": 88,
+    "char_end": 94,
+    "start": 11.68,
+    "end": 12.14,
+    "conf": 0.9986585319042206
+   },
+   {
+    "w": "ಕೊಡಿಸಿ",
+    "char_start": 95,
+    "char_end": 101,
+    "start": 12.14,
+    "end": 12.76,
+    "conf": 0.9849375188350677
+   }
+  ],
+  "latency_ms": 4643.2,
+  "audio_duration_s": 13.08,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:05:06Z"
+ },
+ "reference_text": "ಮಗುವಿಗೆ ಔಷಧಿ ಕೊಡುತ್ತಿದ್ದೀರಾ?\nಕೊಡುತ್ತೇವೆ, ಆದರೆ ಮಗು ibuprofen ಸಿರಪ್ ಕುಡಿಯುವುದಿಲ್ಲ.\nಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಕುಡಿಸಿ.",
+ "metrics": {
+  "ref_chars": 102,
+  "char_edits": 21,
+  "cer": 0.20588235294117646,
+  "ref_graphemes": 69,
+  "grapheme_edits": 17,
+  "gcer": 0.2463768115942029,
+  "ref_words": 12,
+  "word_edits": 7,
+  "wer": 0.5833333333333334,
+  "ref_chars_nopunct": 98,
+  "cer_nopunct": 0.17346938775510204,
+  "word_edits_nopunct": 5,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 0.4166666666666667
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 1
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b6-005__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b6-005__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "audio_start": 0.0,
+    "audio_end": 1.32
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b6-005__v7audio__clean",
+  "source_transcript_id": "m1-b6-005__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "ibuprofen.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.status",
+   "reference": "not_taken",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ibuprofen",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

@@ -27,13 +27,13 @@ def test_real_audio_to_draft_review_and_database_save(tmp_path):
     import os
 
     engine = os.environ.get("MAATUMITRA_ASR_ENGINE") or read_env_file().get(
-        "MAATUMITRA_ASR_ENGINE", "v6"
+        "MAATUMITRA_ASR_ENGINE", "v8"
     )
-    if engine == "v6":
+    if engine in ("v6", "v8"):
         try:
             speech_adapter()
-        except Exception as exc:  # weights, onnx runtime or decoder missing
-            pytest.skip(f"round-v6 recognizer unavailable: {exc}")
+        except Exception as exc:  # weights, onnx runtime, decoder or language model missing
+            pytest.skip(f"round-{engine} recognizer unavailable: {exc}")
     else:
         model_dir = read_env_file().get("MAATUMITRA_ASR_MODEL_DIR", "")
         if not (Path(model_dir) / "model.bin").is_file() or not importlib.util.find_spec(
@@ -72,9 +72,9 @@ def test_real_audio_to_draft_review_and_database_save(tmp_path):
             item for key in ("symptoms", "medications", "advice") for item in stored["json"][key]
         ]
         assert items, "The live workflow test must exercise actual extracted evidence"
-        if engine == "v6":
+        if engine in ("v6", "v8"):
             assert out["transcript"]["model"]["name"] == "indicconformer-kannada-int8"
-            # The v6 recognizer gives no word timings: snippets say "no timing available".
+            # The v6/v8 recognizers gives no word timings: snippets say "no timing available".
             assert all(item["evidence"]["audio_start"] is None for item in items)
             sugg_path = f"/records/{rid}/drug-suggestions"
             got = client.get(sugg_path, headers=headers("P1"))

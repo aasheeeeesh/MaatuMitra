@@ -1,0 +1,625 @@
+{
+ "input": {
+  "id": "m1-e4-007__v7audio__white_snr10",
+  "conversation": "m1-e4-007",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-e4-007.wav",
+  "audio_sha256": "7b930fd1a0350b9c2dd075eb8b7c43bcb6275aa9f7ebc7c00ef43ce01e3d0ada",
+  "reference_file": "data/transcripts/gold/m1-e4-007__gold.json",
+  "reference_sha256": "ffb19e1cb89ce707283a953a4cdb4f7e3b3c8b5b87c0551ff16c4d72fec8f6c7"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e4-007__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಡಾಕ್ಟರ್ ಚೀಟಿ ಇಲ್ಲಿ ಇದೆ ಚಿಲ್ಕ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹದಿನಾಲ್ಕು ದಿವಿ ಡೈಕಿಲೋಪೆನಾ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಮೂರು ದಿವಿ ನೈಟ್ ಒತ್ತಿಯುರಾಂಟೋ ಇನ್ನೂರು ಮಿಲಿದ್ರ ಆ ಮಾತ್ರ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಒಂದು ವಾರ ಊಟದ ನಂದ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಡಾಕ್ಟರ್",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 0.98,
+    "conf": 0.9835218638181686
+   },
+   {
+    "w": "ಚೀಟಿ",
+    "char_start": 8,
+    "char_end": 12,
+    "start": 0.98,
+    "end": 1.42,
+    "conf": 0.9141938164830208
+   },
+   {
+    "w": "ಇಲ್ಲಿ",
+    "char_start": 13,
+    "char_end": 18,
+    "start": 1.42,
+    "end": 1.72,
+    "conf": 0.9786793258455064
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 19,
+    "char_end": 22,
+    "start": 1.72,
+    "end": 2.42,
+    "conf": 0.7570582504073778
+   },
+   {
+    "w": "ಚಿಲ್ಕ್",
+    "char_start": 23,
+    "char_end": 29,
+    "start": 2.42,
+    "end": 3.8,
+    "conf": 0.8994865328073501
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 30,
+    "char_end": 34,
+    "start": 3.8,
+    "end": 4.3,
+    "conf": 0.9996101036667824
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 35,
+    "char_end": 41,
+    "start": 4.3,
+    "end": 4.78,
+    "conf": 0.9977995590730147
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 42,
+    "char_end": 49,
+    "start": 4.78,
+    "end": 5.48,
+    "conf": 0.9709853208982028
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 50,
+    "char_end": 54,
+    "start": 5.48,
+    "end": 6.3,
+    "conf": 0.999803751707077
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 55,
+    "char_end": 59,
+    "start": 6.3,
+    "end": 6.72,
+    "conf": 0.998148575425148
+   },
+   {
+    "w": "ಹದಿನಾಲ್ಕು",
+    "char_start": 60,
+    "char_end": 69,
+    "start": 6.72,
+    "end": 7.82,
+    "conf": 0.9976642973282758
+   },
+   {
+    "w": "ದಿವಿ",
+    "char_start": 70,
+    "char_end": 74,
+    "start": 7.82,
+    "end": 8.22,
+    "conf": 0.8085651248693466
+   },
+   {
+    "w": "ಡೈಕಿಲೋಪೆನಾ",
+    "char_start": 75,
+    "char_end": 85,
+    "start": 8.22,
+    "end": 10.56,
+    "conf": 0.8908368021249771
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 86,
+    "char_end": 90,
+    "start": 10.56,
+    "end": 11.24,
+    "conf": 0.9995964914560318
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 91,
+    "char_end": 97,
+    "start": 11.24,
+    "end": 11.74,
+    "conf": 0.9992509213360873
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 98,
+    "char_end": 105,
+    "start": 11.74,
+    "end": 12.28,
+    "conf": 0.9997197206203754
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 106,
+    "char_end": 110,
+    "start": 12.28,
+    "end": 12.7,
+    "conf": 0.9978870823979378
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 111,
+    "char_end": 115,
+    "start": 12.7,
+    "end": 13.04,
+    "conf": 0.9995942413806915
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 116,
+    "char_end": 120,
+    "start": 13.04,
+    "end": 13.6,
+    "conf": 0.9993900582194328
+   },
+   {
+    "w": "ದಿವಿ",
+    "char_start": 121,
+    "char_end": 125,
+    "start": 13.6,
+    "end": 15.02,
+    "conf": 0.9957699105143547
+   },
+   {
+    "w": "ನೈಟ್",
+    "char_start": 126,
+    "char_end": 130,
+    "start": 15.02,
+    "end": 15.66,
+    "conf": 0.9835082122257778
+   },
+   {
+    "w": "ಒತ್ತಿಯುರಾಂಟೋ",
+    "char_start": 131,
+    "char_end": 143,
+    "start": 15.66,
+    "end": 16.62,
+    "conf": 0.864116739967595
+   },
+   {
+    "w": "ಇನ್ನೂರು",
+    "char_start": 144,
+    "char_end": 151,
+    "start": 16.62,
+    "end": 17.14,
+    "conf": 0.9655806513933035
+   },
+   {
+    "w": "ಮಿಲಿದ್ರ",
+    "char_start": 152,
+    "char_end": 159,
+    "start": 17.14,
+    "end": 17.6,
+    "conf": 0.9423256516456604
+   },
+   {
+    "w": "ಆ",
+    "char_start": 160,
+    "char_end": 161,
+    "start": 17.6,
+    "end": 17.66,
+    "conf": 0.8907257914543152
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 162,
+    "char_end": 167,
+    "start": 17.66,
+    "end": 18.08,
+    "conf": 0.998715897401174
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 168,
+    "char_end": 175,
+    "start": 18.08,
+    "end": 18.6,
+    "conf": 0.9934440897061274
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 176,
+    "char_end": 182,
+    "start": 18.6,
+    "end": 19.52,
+    "conf": 0.9991754510185935
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 183,
+    "char_end": 187,
+    "start": 19.52,
+    "end": 20.06,
+    "conf": 0.9942842647433281
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 188,
+    "char_end": 192,
+    "start": 20.06,
+    "end": 20.56,
+    "conf": 0.9999014288187027
+   },
+   {
+    "w": "ವಾರ",
+    "char_start": 193,
+    "char_end": 196,
+    "start": 20.56,
+    "end": 20.82,
+    "conf": 0.9952277938524882
+   },
+   {
+    "w": "ಊಟದ",
+    "char_start": 197,
+    "char_end": 200,
+    "start": 20.82,
+    "end": 21.28,
+    "conf": 0.984164834022522
+   },
+   {
+    "w": "ನಂದ",
+    "char_start": 201,
+    "char_end": 204,
+    "start": 21.28,
+    "end": 21.6,
+    "conf": 0.9320590694745382
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 205,
+    "char_end": 208,
+    "start": 21.6,
+    "end": 21.8,
+    "conf": 0.8723445137341818
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 209,
+    "char_end": 212,
+    "start": 21.8,
+    "end": 21.9,
+    "conf": 0.8623741020758947
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 213,
+    "char_end": 216,
+    "start": 21.9,
+    "end": 22.02,
+    "conf": 0.9188973804314932
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 217,
+    "char_end": 220,
+    "start": 22.02,
+    "end": 22.02,
+    "conf": 0.9471158385276794
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 221,
+    "char_end": 224,
+    "start": 22.02,
+    "end": 22.02,
+    "conf": 0.9505872925122579
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 225,
+    "char_end": 228,
+    "start": 22.02,
+    "end": 22.02,
+    "conf": 0.9559369087219238
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 229,
+    "char_end": 232,
+    "start": 22.02,
+    "end": 22.02,
+    "conf": 0.9542867541313171
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 233,
+    "char_end": 236,
+    "start": 22.02,
+    "end": 22.02,
+    "conf": 0.9661832451820374
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 237,
+    "char_end": 240,
+    "start": 22.02,
+    "end": 22.02,
+    "conf": 0.9694651265939077
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 241,
+    "char_end": 244,
+    "start": 22.02,
+    "end": 22.02,
+    "conf": 0.8527074158191681
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 245,
+    "char_end": 248,
+    "start": 22.02,
+    "end": 22.02,
+    "conf": 0.8584699034690857
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 249,
+    "char_end": 252,
+    "start": 22.02,
+    "end": 22.04,
+    "conf": 0.8934219678243002
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 253,
+    "char_end": 256,
+    "start": 22.04,
+    "end": 22.04,
+    "conf": 0.9109878341356913
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 257,
+    "char_end": 260,
+    "start": 22.04,
+    "end": 22.04,
+    "conf": 0.9194256862004598
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 261,
+    "char_end": 264,
+    "start": 22.04,
+    "end": 22.04,
+    "conf": 0.9212446312109629
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 265,
+    "char_end": 268,
+    "start": 22.04,
+    "end": 22.04,
+    "conf": 0.9349884390830994
+   }
+  ],
+  "latency_ms": 39135.4,
+  "audio_duration_s": 22.06,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:14:55Z"
+ },
+ "reference_text": "ಡಾಕ್ಟರ್ ಚೀಟಿ ಇಲ್ಲಿ ಇದೆ.\nzinc ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹದಿನಾಲ್ಕು ದಿನ.\nಡೈಕ್ಲೋಫೆನಾಕ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಮೂರು ದಿನ.\nNitrofurantoin ೧೦೦ mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಒಂದು ವಾರ, ಊಟದ ನಂತರ.",
+ "metrics": {
+  "ref_chars": 195,
+  "char_edits": 115,
+  "cer": 0.5897435897435898,
+  "ref_graphemes": 135,
+  "grapheme_edits": 67,
+  "gcer": 0.4962962962962963,
+  "ref_words": 31,
+  "word_edits": 29,
+  "wer": 0.9354838709677419,
+  "ref_chars_nopunct": 190,
+  "cer_nopunct": 0.5947368421052631,
+  "word_edits_nopunct": 27,
+  "ref_words_nopunct": 31,
+  "wer_nopunct": 0.8709677419354839
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "number": {
+   "hits": 7,
+   "reference_mentions": 8,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 4,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e4-007__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e4-007__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e4-007__v7audio__white_snr10",
+  "source_transcript_id": "m1-e4-007__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "diclofenac.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.duration_days",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: diclofenac",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: nitrofurantoin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: zinc",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.dose_value",
+   "reference": 100,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.duration_days",
+   "reference": 14,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

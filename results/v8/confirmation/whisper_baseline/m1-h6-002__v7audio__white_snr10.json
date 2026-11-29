@@ -1,0 +1,261 @@
+{
+ "input": {
+  "id": "m1-h6-002__v7audio__white_snr10",
+  "conversation": "m1-h6-002",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-h6-002.wav",
+  "audio_sha256": "7df714aee85bb67fd43b6d47ce2f14c103ffff7c7b646ff133f0f164595d0392",
+  "reference_file": "data/transcripts/gold/m1-h6-002__gold.json",
+  "reference_sha256": "103f5393a1996cbfb929b8d2431b941e53005e234a9c51a0f9741be1b3f65c50"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-h6-002__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಎರಿತ್ರು ಮೈಸಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾವಿ ಏಳು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿವಿ ಲಕ್ಷಣಗಳು ಮುಂದುವರಿದರೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ",
+  "words": [
+   {
+    "w": "ಎರಿತ್ರು",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 0.96,
+    "conf": 0.9731353521347046
+   },
+   {
+    "w": "ಮೈಸಿನ್",
+    "char_start": 8,
+    "char_end": 14,
+    "start": 0.96,
+    "end": 1.46,
+    "conf": 0.8983580686829307
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 15,
+    "char_end": 19,
+    "start": 1.46,
+    "end": 1.86,
+    "conf": 0.99940475076437
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 20,
+    "char_end": 26,
+    "start": 1.86,
+    "end": 2.38,
+    "conf": 0.9944544597105547
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 27,
+    "char_end": 34,
+    "start": 2.38,
+    "end": 2.96,
+    "conf": 0.9994764144604023
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 35,
+    "char_end": 39,
+    "start": 2.96,
+    "end": 3.46,
+    "conf": 0.9976549223065376
+   },
+   {
+    "w": "ಬಾವಿ",
+    "char_start": 40,
+    "char_end": 44,
+    "start": 3.46,
+    "end": 3.9,
+    "conf": 0.9521871358156204
+   },
+   {
+    "w": "ಏಳು",
+    "char_start": 45,
+    "char_end": 48,
+    "start": 3.9,
+    "end": 4.98,
+    "conf": 0.9994616409142812
+   },
+   {
+    "w": "ದಿವಸ",
+    "char_start": 49,
+    "char_end": 53,
+    "start": 4.98,
+    "end": 5.36,
+    "conf": 0.9994915798306465
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿವಿ",
+    "char_start": 54,
+    "char_end": 68,
+    "start": 5.36,
+    "end": 7.4,
+    "conf": 0.9772252992347434
+   },
+   {
+    "w": "ಲಕ್ಷಣಗಳು",
+    "char_start": 69,
+    "char_end": 77,
+    "start": 7.4,
+    "end": 8.68,
+    "conf": 0.9987974445025126
+   },
+   {
+    "w": "ಮುಂದುವರಿದರೆ",
+    "char_start": 78,
+    "char_end": 89,
+    "start": 8.68,
+    "end": 9.74,
+    "conf": 0.9959812137213621
+   },
+   {
+    "w": "ವೈದ್ಯರನ್ನು",
+    "char_start": 90,
+    "char_end": 100,
+    "start": 9.74,
+    "end": 10.84,
+    "conf": 0.9924813508987427
+   },
+   {
+    "w": "ಸಂಪರ್ಕಿಸಿ",
+    "char_start": 101,
+    "char_end": 110,
+    "start": 10.84,
+    "end": 11.84,
+    "conf": 0.9953250008470872
+   }
+  ],
+  "latency_ms": 8389.3,
+  "audio_duration_s": 12.164,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:13:12Z"
+ },
+ "reference_text": "ಎರಿಥ್ರೊಮೈಸಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಏಳು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ.\nಲಕ್ಷಣಗಳು ಮುಂದುವರಿದರೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+ "metrics": {
+  "ref_chars": 109,
+  "char_edits": 7,
+  "cer": 0.06422018348623854,
+  "ref_graphemes": 69,
+  "grapheme_edits": 6,
+  "gcer": 0.08695652173913043,
+  "ref_words": 13,
+  "word_edits": 5,
+  "wer": 0.38461538461538464,
+  "ref_chars_nopunct": 107,
+  "cer_nopunct": 0.056074766355140186,
+  "word_edits_nopunct": 4,
+  "ref_words_nopunct": 13,
+  "wer_nopunct": 0.3076923076923077
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-h6-002__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-h6-002__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-h6-002__v7audio__white_snr10",
+  "source_transcript_id": "m1-h6-002__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "erythromycin.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: erythromycin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

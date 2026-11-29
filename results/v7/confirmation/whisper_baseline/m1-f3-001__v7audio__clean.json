@@ -1,0 +1,171 @@
+{
+ "input": {
+  "id": "m1-f3-001__v7audio__clean",
+  "conversation": "m1-f3-001",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-f3-001.wav",
+  "audio_sha256": "40af878a37c479d3433a35fb4b0385347b579273bbb326e4678594ad20ad3687",
+  "reference_file": "data/transcripts/gold/m1-f3-001__gold.json",
+  "reference_sha256": "909b004b6ae517f432ddc7662d6eeef98be35ad65771d2bde126a17fa444b67c"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-f3-001__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಈಗರೇಗಿದೆ ಕೆಮ್ಮು ಇದೆ ಹಾಗೂ ವಾಂತಿಗಿದೆ",
+  "words": [
+   {
+    "w": "ಈಗರೇಗಿದೆ",
+    "char_start": 0,
+    "char_end": 8,
+    "start": 0.0,
+    "end": 1.48,
+    "conf": 0.965585470199585
+   },
+   {
+    "w": "ಕೆಮ್ಮು",
+    "char_start": 9,
+    "char_end": 15,
+    "start": 1.48,
+    "end": 2.96,
+    "conf": 0.9962322657758539
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 16,
+    "char_end": 19,
+    "start": 2.96,
+    "end": 3.26,
+    "conf": 0.9738254845142365
+   },
+   {
+    "w": "ಹಾಗೂ",
+    "char_start": 20,
+    "char_end": 24,
+    "start": 3.26,
+    "end": 3.74,
+    "conf": 0.9719569906592369
+   },
+   {
+    "w": "ವಾಂತಿಗಿದೆ",
+    "char_start": 25,
+    "char_end": 34,
+    "start": 3.74,
+    "end": 4.74,
+    "conf": 0.9754541218280792
+   }
+  ],
+  "latency_ms": 4426.7,
+  "audio_duration_s": 5.124,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:17:36Z"
+ },
+ "reference_text": "ಈಗ ಹೇಗಿದೆ?\nಕೆಮ್ಮು ಇದೆ ಹಾಗೂ ವಾಂತಿ ಇದೆ.",
+ "metrics": {
+  "ref_chars": 37,
+  "char_edits": 6,
+  "cer": 0.16216216216216217,
+  "ref_graphemes": 24,
+  "grapheme_edits": 6,
+  "gcer": 0.25,
+  "ref_words": 7,
+  "word_edits": 4,
+  "wer": 0.5714285714285714,
+  "ref_chars_nopunct": 35,
+  "cer_nopunct": 0.11428571428571428,
+  "word_edits_nopunct": 4,
+  "ref_words_nopunct": 7,
+  "wer_nopunct": 0.5714285714285714
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-f3-001__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-f3-001__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cough",
+    "present": true,
+    "evidence": {
+     "span_text": "ಕೆಮ್ಮು ಇದೆ",
+     "char_start": 9,
+     "char_end": 19,
+     "audio_start": 1.48,
+     "audio_end": 3.26
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-f3-001__v7audio__clean",
+  "source_transcript_id": "m1-f3-001__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: cough",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: vomiting",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

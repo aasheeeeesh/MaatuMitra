@@ -1,0 +1,351 @@
+{
+ "input": {
+  "id": "m1-d2-003__v7audio__white_snr10",
+  "conversation": "m1-d2-003",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-d2-003.wav",
+  "audio_sha256": "74533e92d53457d6e6b15e87bb1d57a0c9538389214f005af5f5bb7fda96b66c",
+  "reference_file": "data/transcripts/gold/m1-d2-003__gold.json",
+  "reference_sha256": "a095c211b1ca11e0991dfe02bc797a8671f6d37bdfbf9ae6f51a9a58609ec369"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-d2-003__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ನೆಗಡಿ ಇದೆ ಆಂತಿಬಯಾಟಿ ಕೊಡಿ ನೆಗಡಿಗೆ ಅಮಾತ್ರಿಸಿಲಿಂದೆಯೇ ವೈದ್ಯರ ಚೀಟಿ ಇಲ್ಲದೆ ಆಂತಿಬಯಾಟಿ ಕೊಡುವಂತಿಲ್ಲ ಹ್ಞೂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": 0.0,
+    "end": 0.88,
+    "conf": 0.9989118576049805
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 6,
+    "char_end": 9,
+    "start": 0.88,
+    "end": 1.78,
+    "conf": 0.9455134769280752
+   },
+   {
+    "w": "ಆಂತಿಬಯಾಟಿ",
+    "char_start": 10,
+    "char_end": 19,
+    "start": 1.78,
+    "end": 3.26,
+    "conf": 0.9326649175749885
+   },
+   {
+    "w": "ಕೊಡಿ",
+    "char_start": 20,
+    "char_end": 24,
+    "start": 3.26,
+    "end": 3.66,
+    "conf": 0.9855356812477112
+   },
+   {
+    "w": "ನೆಗಡಿಗೆ",
+    "char_start": 25,
+    "char_end": 32,
+    "start": 3.66,
+    "end": 5.58,
+    "conf": 0.9981668719223568
+   },
+   {
+    "w": "ಅಮಾತ್ರಿಸಿಲಿಂದೆಯೇ",
+    "char_start": 33,
+    "char_end": 49,
+    "start": 5.58,
+    "end": 7.34,
+    "conf": 0.8912475580169309
+   },
+   {
+    "w": "ವೈದ್ಯರ",
+    "char_start": 50,
+    "char_end": 56,
+    "start": 7.34,
+    "end": 8.82,
+    "conf": 0.9627196626229719
+   },
+   {
+    "w": "ಚೀಟಿ",
+    "char_start": 57,
+    "char_end": 61,
+    "start": 8.82,
+    "end": 9.46,
+    "conf": 0.9230738878250122
+   },
+   {
+    "w": "ಇಲ್ಲದೆ",
+    "char_start": 62,
+    "char_end": 68,
+    "start": 9.46,
+    "end": 10.14,
+    "conf": 0.9794657338749279
+   },
+   {
+    "w": "ಆಂತಿಬಯಾಟಿ",
+    "char_start": 69,
+    "char_end": 78,
+    "start": 10.14,
+    "end": 11.6,
+    "conf": 0.9969268805450864
+   },
+   {
+    "w": "ಕೊಡುವಂತಿಲ್ಲ",
+    "char_start": 79,
+    "char_end": 90,
+    "start": 11.6,
+    "end": 12.54,
+    "conf": 0.9990482727686564
+   },
+   {
+    "w": "ಹ್ಞೂ",
+    "char_start": 91,
+    "char_end": 95,
+    "start": 12.54,
+    "end": 12.58,
+    "conf": 0.8552431975092206
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 96,
+    "char_end": 99,
+    "start": 12.58,
+    "end": 12.74,
+    "conf": 0.7630734990040461
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 100,
+    "char_end": 103,
+    "start": 12.74,
+    "end": 12.88,
+    "conf": 0.9416404267152151
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 104,
+    "char_end": 107,
+    "start": 12.88,
+    "end": 12.9,
+    "conf": 0.9455679953098297
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 108,
+    "char_end": 111,
+    "start": 12.9,
+    "end": 12.9,
+    "conf": 0.9547263483206431
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 112,
+    "char_end": 115,
+    "start": 12.9,
+    "end": 12.9,
+    "conf": 0.9653133451938629
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 116,
+    "char_end": 119,
+    "start": 12.9,
+    "end": 12.9,
+    "conf": 0.9481639762719473
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 120,
+    "char_end": 123,
+    "start": 12.9,
+    "end": 12.9,
+    "conf": 0.9638429482777914
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 124,
+    "char_end": 127,
+    "start": 12.9,
+    "end": 12.92,
+    "conf": 0.8357321918010712
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 128,
+    "char_end": 131,
+    "start": 12.92,
+    "end": 12.94,
+    "conf": 0.8596358547608057
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 132,
+    "char_end": 135,
+    "start": 12.94,
+    "end": 12.94,
+    "conf": 0.8912732303142548
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 136,
+    "char_end": 139,
+    "start": 12.94,
+    "end": 12.94,
+    "conf": 0.9066952367623647
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 140,
+    "char_end": 143,
+    "start": 12.94,
+    "end": 12.94,
+    "conf": 0.9120811025301615
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 144,
+    "char_end": 147,
+    "start": 12.94,
+    "end": 12.94,
+    "conf": 0.9185620844364166
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 148,
+    "char_end": 151,
+    "start": 12.94,
+    "end": 12.94,
+    "conf": 0.939455250898997
+   }
+  ],
+  "latency_ms": 11809.3,
+  "audio_duration_s": 12.968,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:08:12Z"
+ },
+ "reference_text": "ನೆಗಡಿ ಇದೆ, ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ.\nನೆಗಡಿಗೆ ಅಮಾಕ್ಸಿಸಿಲಿನ್ ಬೇಡ.\nವೈದ್ಯರ ಚೀಟಿ ಇಲ್ಲದೆ ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ.",
+ "metrics": {
+  "ref_chars": 99,
+  "char_edits": 77,
+  "cer": 0.7777777777777778,
+  "ref_graphemes": 63,
+  "grapheme_edits": 45,
+  "gcer": 0.7142857142857143,
+  "ref_words": 12,
+  "word_edits": 22,
+  "wer": 1.8333333333333333,
+  "ref_chars_nopunct": 95,
+  "cer_nopunct": 0.7789473684210526,
+  "word_edits_nopunct": 19,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 1.5833333333333333
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-d2-003__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-d2-003__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cold",
+    "present": false,
+    "evidence": {
+     "span_text": "ನೆಗಡಿ ಇದೆ ಆಂತಿಬಯಾಟಿ ಕೊಡಿ ನೆಗಡಿಗೆ ಅಮಾತ್ರಿಸಿಲಿಂದೆಯೇ ವೈದ್ಯರ ಚೀಟಿ ಇಲ್ಲದೆ ಆಂತಿಬಯಾಟಿ ಕೊಡುವಂತಿಲ್ಲ",
+     "char_start": 0,
+     "char_end": 90,
+     "audio_start": 0.0,
+     "audio_end": 12.54
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-d2-003__v7audio__white_snr10",
+  "source_transcript_id": "m1-d2-003__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "amoxicillin.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "amoxicillin.status",
+   "reference": "advised_against",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: amoxicillin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cold",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ]
+}

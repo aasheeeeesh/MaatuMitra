@@ -1,0 +1,548 @@
+{
+ "beam_R": {
+  "speech_clips": 160,
+  "cer": 0.2155293608737969,
+  "wer": 0.49655963302752293,
+  "drug": {
+   "hits": 23,
+   "reference_mentions": 208,
+   "extra": 1
+  },
+  "number": {
+   "hits": 347,
+   "reference_mentions": 430,
+   "extra": 40
+  },
+  "unit": {
+   "hits": 102,
+   "reference_mentions": 220,
+   "extra": 20
+  },
+  "negation": {
+   "hits": 54,
+   "reference_mentions": 88,
+   "extra": 12
+  },
+  "control_nonempty": 0,
+  "controls": 2,
+  "medication_entries_missing": 178,
+  "false_medication_entries": 1,
+  "fields": {
+   "match": 141,
+   "different": 46,
+   "missing": 1095,
+   "extra": 24
+  },
+  "wer_nopunct": 0.35827664399092973,
+  "suggestions": {
+   "missed_mentions": 185,
+   "suggestions": 88,
+   "correct": 76,
+   "wrong": 12
+  }
+ },
+ "beam_RW": {
+  "speech_clips": 160,
+  "cer": 0.19087271547528928,
+  "wer": 0.47553516819571867,
+  "drug": {
+   "hits": 23,
+   "reference_mentions": 208,
+   "extra": 1
+  },
+  "number": {
+   "hits": 362,
+   "reference_mentions": 430,
+   "extra": 34
+  },
+  "unit": {
+   "hits": 128,
+   "reference_mentions": 220,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 54,
+   "reference_mentions": 88,
+   "extra": 12
+  },
+  "control_nonempty": 0,
+  "controls": 2,
+  "medication_entries_missing": 178,
+  "false_medication_entries": 1,
+  "fields": {
+   "match": 148,
+   "different": 47,
+   "missing": 1087,
+   "extra": 24
+  },
+  "wer_nopunct": 0.3348450491307634,
+  "suggestions": {
+   "missed_mentions": 185,
+   "suggestions": 88,
+   "correct": 76,
+   "wrong": 12
+  }
+ },
+ "greedy_R": {
+  "speech_clips": 160,
+  "cer": 0.21823294041310695,
+  "wer": 0.49503058103975534,
+  "drug": {
+   "hits": 23,
+   "reference_mentions": 208,
+   "extra": 1
+  },
+  "number": {
+   "hits": 347,
+   "reference_mentions": 430,
+   "extra": 39
+  },
+  "unit": {
+   "hits": 89,
+   "reference_mentions": 220,
+   "extra": 18
+  },
+  "negation": {
+   "hits": 55,
+   "reference_mentions": 88,
+   "extra": 12
+  },
+  "control_nonempty": 0,
+  "controls": 2,
+  "medication_entries_missing": 178,
+  "false_medication_entries": 1,
+  "fields": {
+   "match": 140,
+   "different": 46,
+   "missing": 1096,
+   "extra": 24
+  },
+  "wer_nopunct": 0.36092214663643235,
+  "suggestions": {
+   "missed_mentions": 185,
+   "suggestions": 88,
+   "correct": 76,
+   "wrong": 12
+  }
+ },
+ "greedy_RW": {
+  "speech_clips": 160,
+  "cer": 0.19454958364875094,
+  "wer": 0.47477064220183485,
+  "drug": {
+   "hits": 23,
+   "reference_mentions": 208,
+   "extra": 1
+  },
+  "number": {
+   "hits": 362,
+   "reference_mentions": 430,
+   "extra": 33
+  },
+  "unit": {
+   "hits": 113,
+   "reference_mentions": 220,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 55,
+   "reference_mentions": 88,
+   "extra": 12
+  },
+  "control_nonempty": 0,
+  "controls": 2,
+  "medication_entries_missing": 178,
+  "false_medication_entries": 1,
+  "fields": {
+   "match": 148,
+   "different": 46,
+   "missing": 1088,
+   "extra": 24
+  },
+  "wer_nopunct": 0.3382464096749811,
+  "suggestions": {
+   "missed_mentions": 185,
+   "suggestions": 88,
+   "correct": 76,
+   "wrong": 12
+  }
+ },
+ "lm_a02_b00_R": {
+  "speech_clips": 160,
+  "cer": 0.22526224721531307,
+  "wer": 0.5126146788990825,
+  "drug": {
+   "hits": 29,
+   "reference_mentions": 208,
+   "extra": 1
+  },
+  "number": {
+   "hits": 349,
+   "reference_mentions": 430,
+   "extra": 44
+  },
+  "unit": {
+   "hits": 91,
+   "reference_mentions": 220,
+   "extra": 33
+  },
+  "negation": {
+   "hits": 48,
+   "reference_mentions": 88,
+   "extra": 19
+  },
+  "control_nonempty": 0,
+  "controls": 2,
+  "medication_entries_missing": 175,
+  "false_medication_entries": 1,
+  "fields": {
+   "match": 167,
+   "different": 47,
+   "missing": 1068,
+   "extra": 28
+  },
+  "wer_nopunct": 0.3779289493575208,
+  "suggestions": {
+   "missed_mentions": 179,
+   "suggestions": 82,
+   "correct": 70,
+   "wrong": 12
+  }
+ },
+ "lm_a02_b00_RW": {
+  "speech_clips": 160,
+  "cer": 0.1920082188817995,
+  "wer": 0.4808868501529052,
+  "drug": {
+   "hits": 29,
+   "reference_mentions": 208,
+   "extra": 1
+  },
+  "number": {
+   "hits": 376,
+   "reference_mentions": 430,
+   "extra": 30
+  },
+  "unit": {
+   "hits": 130,
+   "reference_mentions": 220,
+   "extra": 2
+  },
+  "negation": {
+   "hits": 48,
+   "reference_mentions": 88,
+   "extra": 19
+  },
+  "control_nonempty": 0,
+  "controls": 2,
+  "medication_entries_missing": 175,
+  "false_medication_entries": 1,
+  "fields": {
+   "match": 173,
+   "different": 47,
+   "missing": 1062,
+   "extra": 28
+  },
+  "wer_nopunct": 0.3435374149659864,
+  "suggestions": {
+   "missed_mentions": 179,
+   "suggestions": 82,
+   "correct": 70,
+   "wrong": 12
+  }
+ },
+ "lm_a03_b00_R": {
+  "speech_clips": 160,
+  "cer": 0.2268303233481129,
+  "wer": 0.4904434250764526,
+  "drug": {
+   "hits": 32,
+   "reference_mentions": 208,
+   "extra": 1
+  },
+  "number": {
+   "hits": 351,
+   "reference_mentions": 430,
+   "extra": 45
+  },
+  "unit": {
+   "hits": 86,
+   "reference_mentions": 220,
+   "extra": 34
+  },
+  "negation": {
+   "hits": 48,
+   "reference_mentions": 88,
+   "extra": 20
+  },
+  "control_nonempty": 0,
+  "controls": 2,
+  "medication_entries_missing": 173,
+  "false_medication_entries": 1,
+  "fields": {
+   "match": 174,
+   "different": 51,
+   "missing": 1057,
+   "extra": 30
+  },
+  "wer_nopunct": 0.35600907029478457,
+  "suggestions": {
+   "missed_mentions": 176,
+   "suggestions": 79,
+   "correct": 67,
+   "wrong": 12
+  }
+ },
+ "lm_a03_b00_RW": {
+  "speech_clips": 160,
+  "cer": 0.19206229047258572,
+  "wer": 0.4568042813455658,
+  "drug": {
+   "hits": 32,
+   "reference_mentions": 208,
+   "extra": 1
+  },
+  "number": {
+   "hits": 381,
+   "reference_mentions": 430,
+   "extra": 29
+  },
+  "unit": {
+   "hits": 127,
+   "reference_mentions": 220,
+   "extra": 1
+  },
+  "negation": {
+   "hits": 48,
+   "reference_mentions": 88,
+   "extra": 20
+  },
+  "control_nonempty": 0,
+  "controls": 2,
+  "medication_entries_missing": 173,
+  "false_medication_entries": 1,
+  "fields": {
+   "match": 182,
+   "different": 51,
+   "missing": 1049,
+   "extra": 32
+  },
+  "wer_nopunct": 0.31897203325774753,
+  "suggestions": {
+   "missed_mentions": 176,
+   "suggestions": 79,
+   "correct": 67,
+   "wrong": 12
+  }
+ },
+ "lm_a03_b10_R": {
+  "speech_clips": 160,
+  "cer": 0.22580296312317508,
+  "wer": 0.5076452599388379,
+  "drug": {
+   "hits": 34,
+   "reference_mentions": 208,
+   "extra": 1
+  },
+  "number": {
+   "hits": 353,
+   "reference_mentions": 430,
+   "extra": 46
+  },
+  "unit": {
+   "hits": 84,
+   "reference_mentions": 220,
+   "extra": 30
+  },
+  "negation": {
+   "hits": 50,
+   "reference_mentions": 88,
+   "extra": 18
+  },
+  "control_nonempty": 0,
+  "controls": 2,
+  "medication_entries_missing": 171,
+  "false_medication_entries": 1,
+  "fields": {
+   "match": 184,
+   "different": 47,
+   "missing": 1051,
+   "extra": 32
+  },
+  "wer_nopunct": 0.37377173091458804,
+  "suggestions": {
+   "missed_mentions": 174,
+   "suggestions": 77,
+   "correct": 65,
+   "wrong": 12
+  }
+ },
+ "lm_a03_b10_RW": {
+  "speech_clips": 160,
+  "cer": 0.19249486319887532,
+  "wer": 0.47553516819571867,
+  "drug": {
+   "hits": 34,
+   "reference_mentions": 208,
+   "extra": 1
+  },
+  "number": {
+   "hits": 381,
+   "reference_mentions": 430,
+   "extra": 31
+  },
+  "unit": {
+   "hits": 122,
+   "reference_mentions": 220,
+   "extra": 1
+  },
+  "negation": {
+   "hits": 50,
+   "reference_mentions": 88,
+   "extra": 18
+  },
+  "control_nonempty": 0,
+  "controls": 2,
+  "medication_entries_missing": 171,
+  "false_medication_entries": 1,
+  "fields": {
+   "match": 190,
+   "different": 47,
+   "missing": 1045,
+   "extra": 34
+  },
+  "wer_nopunct": 0.3393801965230537,
+  "suggestions": {
+   "missed_mentions": 174,
+   "suggestions": 77,
+   "correct": 65,
+   "wrong": 12
+  }
+ },
+ "lm_a05_b05_R": {
+  "speech_clips": 160,
+  "cer": 0.22796582675462312,
+  "wer": 0.4713302752293578,
+  "drug": {
+   "hits": 38,
+   "reference_mentions": 208,
+   "extra": 0
+  },
+  "number": {
+   "hits": 353,
+   "reference_mentions": 430,
+   "extra": 41
+  },
+  "unit": {
+   "hits": 74,
+   "reference_mentions": 220,
+   "extra": 38
+  },
+  "negation": {
+   "hits": 54,
+   "reference_mentions": 88,
+   "extra": 22
+  },
+  "control_nonempty": 0,
+  "controls": 2,
+  "medication_entries_missing": 168,
+  "false_medication_entries": 0,
+  "fields": {
+   "match": 193,
+   "different": 50,
+   "missing": 1039,
+   "extra": 29
+  },
+  "wer_nopunct": 0.3374905517762661,
+  "suggestions": {
+   "missed_mentions": 170,
+   "suggestions": 73,
+   "correct": 61,
+   "wrong": 12
+  }
+ },
+ "lm_a05_b05_RW": {
+  "speech_clips": 160,
+  "cer": 0.19217043365415812,
+  "wer": 0.4353975535168196,
+  "drug": {
+   "hits": 38,
+   "reference_mentions": 208,
+   "extra": 0
+  },
+  "number": {
+   "hits": 386,
+   "reference_mentions": 430,
+   "extra": 24
+  },
+  "unit": {
+   "hits": 119,
+   "reference_mentions": 220,
+   "extra": 1
+  },
+  "negation": {
+   "hits": 54,
+   "reference_mentions": 88,
+   "extra": 22
+  },
+  "control_nonempty": 0,
+  "controls": 2,
+  "medication_entries_missing": 168,
+  "false_medication_entries": 0,
+  "fields": {
+   "match": 207,
+   "different": 50,
+   "missing": 1025,
+   "extra": 31
+  },
+  "wer_nopunct": 0.29931972789115646,
+  "suggestions": {
+   "missed_mentions": 170,
+   "suggestions": 73,
+   "correct": 61,
+   "wrong": 12
+  }
+ },
+ "v6_text": {
+  "speech_clips": 160,
+  "cer": 0.22023358927219638,
+  "wer": 0.4969418960244648,
+  "drug": {
+   "hits": 22,
+   "reference_mentions": 208,
+   "extra": 1
+  },
+  "number": {
+   "hits": 345,
+   "reference_mentions": 430,
+   "extra": 39
+  },
+  "unit": {
+   "hits": 89,
+   "reference_mentions": 220,
+   "extra": 18
+  },
+  "negation": {
+   "hits": 54,
+   "reference_mentions": 88,
+   "extra": 13
+  },
+  "control_nonempty": 0,
+  "controls": 2,
+  "medication_entries_missing": 179,
+  "false_medication_entries": 1,
+  "fields": {
+   "match": 134,
+   "different": 46,
+   "missing": 1102,
+   "extra": 24
+  },
+  "wer_nopunct": 0.36470143613000755,
+  "suggestions": {
+   "missed_mentions": 186,
+   "suggestions": 89,
+   "correct": 77,
+   "wrong": 12
+  }
+ }
+}

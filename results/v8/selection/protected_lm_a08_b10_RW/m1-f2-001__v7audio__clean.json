@@ -1,0 +1,207 @@
+{
+ "input": {
+  "id": "m1-f2-001__v7audio__clean",
+  "conversation": "m1-f2-001",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-f2-001.wav",
+  "audio_sha256": "74ecb0b168001ce1af2774f0944482d5d3beb47670a7ce7e26f6dd255a82928e",
+  "reference_file": "data/transcripts/gold/m1-f2-001__gold.json",
+  "reference_sha256": "5c48fe5d1fff452179a4820172451c6864fe1f194986cc79d448e87c7b7e7a8f"
+ },
+ "config": "protected_lm_a08_b10_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam, regions replaced by LM-fused beam unless critical (negation/number/unit)",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.8,
+  "beta": 1.0,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-f2-001__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಏನು ತಂದೆ ಅತಿಸಾರ ಇಲ್ಲ ಮತ್ತು ತಲೆನೋವು ಇಲ್ಲ",
+  "words": [
+   {
+    "w": "ಏನು",
+    "char_start": 0,
+    "char_end": 3,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತಂದೆ",
+    "char_start": 4,
+    "char_end": 8,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಅತಿಸಾರ",
+    "char_start": 9,
+    "char_end": 15,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 16,
+    "char_end": 20,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮತ್ತು",
+    "char_start": 21,
+    "char_end": 26,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತಲೆನೋವು",
+    "char_start": 27,
+    "char_end": 34,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 35,
+    "char_end": 39,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 79.4,
+  "audio_duration_s": 5.956,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:23:29Z"
+ },
+ "reference_text": "ಏನು ತೊಂದರೆ?\nಅತಿಸಾರ ಇಲ್ಲಾ ಮತ್ತು ತಲೆನೋವು ಇಲ್ಲಾ.",
+ "metrics": {
+  "ref_chars": 45,
+  "char_edits": 6,
+  "cer": 0.13333333333333333,
+  "ref_graphemes": 30,
+  "grapheme_edits": 7,
+  "gcer": 0.23333333333333334,
+  "ref_words": 7,
+  "word_edits": 3,
+  "wer": 0.42857142857142855,
+  "ref_chars_nopunct": 43,
+  "cer_nopunct": 0.09302325581395349,
+  "word_edits_nopunct": 3,
+  "ref_words_nopunct": 7,
+  "wer_nopunct": 0.42857142857142855
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 2
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-f2-001__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-f2-001__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "diarrhoea",
+    "present": false,
+    "evidence": {
+     "span_text": "ಅತಿಸಾರ ಇಲ್ಲ",
+     "char_start": 9,
+     "char_end": 20,
+     "audio_start": null,
+     "audio_end": null
+    }
+   },
+   {
+    "name": "headache",
+    "present": false,
+    "evidence": {
+     "span_text": "ತಲೆನೋವು ಇಲ್ಲ",
+     "char_start": 27,
+     "char_end": 39,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-f2-001__v7audio__clean",
+  "source_transcript_id": "m1-f2-001__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: diarrhoea",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: headache",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 0,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

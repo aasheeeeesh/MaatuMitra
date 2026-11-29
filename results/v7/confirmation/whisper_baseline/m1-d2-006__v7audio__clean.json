@@ -1,0 +1,239 @@
+{
+ "input": {
+  "id": "m1-d2-006__v7audio__clean",
+  "conversation": "m1-d2-006",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-d2-006.wav",
+  "audio_sha256": "bbbd6cedc182403706082db5aa693eab126074e295d87bc6d1e00931a32de1a1",
+  "reference_file": "data/transcripts/gold/m1-d2-006__gold.json",
+  "reference_sha256": "a7832e80478ae2f6cdb12535c48a0c8afe6290a09cbfff002037b19bce3afe1d"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-d2-006__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ನೆಗಡಿ ಇದೆ ಆಂತಿಬಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಸೆಫಲೆಕ್ಸಿನುಬೆ ವೈದ್ಯರ ಚೀತಿ ಇಲ್ಲದೆ ಆಂತಿಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ ಹಾಂ",
+  "words": [
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": 0.0,
+    "end": 0.92,
+    "conf": 0.9703637838363648
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 6,
+    "char_end": 9,
+    "start": 0.92,
+    "end": 1.7,
+    "conf": 0.9765672981739044
+   },
+   {
+    "w": "ಆಂತಿಬಯಾಟಿಕ್",
+    "char_start": 10,
+    "char_end": 21,
+    "start": 1.7,
+    "end": 3.12,
+    "conf": 0.9294452156339373
+   },
+   {
+    "w": "ಕೊಡಿ",
+    "char_start": 22,
+    "char_end": 26,
+    "start": 3.12,
+    "end": 3.42,
+    "conf": 0.9491972625255585
+   },
+   {
+    "w": "ನೆಗಡಿಗೆ",
+    "char_start": 27,
+    "char_end": 34,
+    "start": 3.42,
+    "end": 5.44,
+    "conf": 0.9934725037642888
+   },
+   {
+    "w": "ಸೆಫಲೆಕ್ಸಿನುಬೆ",
+    "char_start": 35,
+    "char_end": 48,
+    "start": 5.44,
+    "end": 6.62,
+    "conf": 0.8700940394401551
+   },
+   {
+    "w": "ವೈದ್ಯರ",
+    "char_start": 49,
+    "char_end": 55,
+    "start": 6.62,
+    "end": 8.6,
+    "conf": 0.9894347407601096
+   },
+   {
+    "w": "ಚೀತಿ",
+    "char_start": 56,
+    "char_end": 60,
+    "start": 8.6,
+    "end": 9.22,
+    "conf": 0.9588835388422012
+   },
+   {
+    "w": "ಇಲ್ಲದೆ",
+    "char_start": 61,
+    "char_end": 67,
+    "start": 9.22,
+    "end": 9.96,
+    "conf": 0.9880092631686818
+   },
+   {
+    "w": "ಆಂತಿಬಯಾಟಿಕ್",
+    "char_start": 68,
+    "char_end": 79,
+    "start": 9.96,
+    "end": 11.5,
+    "conf": 0.9919989988917396
+   },
+   {
+    "w": "ಕೊಡುವಂತಿಲ್ಲ",
+    "char_start": 80,
+    "char_end": 91,
+    "start": 11.5,
+    "end": 12.24,
+    "conf": 0.9940074001039777
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 92,
+    "char_end": 95,
+    "start": 12.24,
+    "end": 12.42,
+    "conf": 0.9847176770369211
+   }
+  ],
+  "latency_ms": 10656.6,
+  "audio_duration_s": 12.68,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:13:35Z"
+ },
+ "reference_text": "ನೆಗಡಿ ಇದೆ, ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ.\nನೆಗಡಿಗೆ ಸೆಫಲೆಕ್ಸಿನ್ ಬೇಡ.\nವೈದ್ಯರ ಚೀಟಿ ಇಲ್ಲದೆ ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ.",
+ "metrics": {
+  "ref_chars": 97,
+  "char_edits": 14,
+  "cer": 0.14432989690721648,
+  "ref_graphemes": 62,
+  "grapheme_edits": 12,
+  "gcer": 0.1935483870967742,
+  "ref_words": 12,
+  "word_edits": 9,
+  "wer": 0.75,
+  "ref_chars_nopunct": 93,
+  "cer_nopunct": 0.11827956989247312,
+  "word_edits_nopunct": 6,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 0.5
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-d2-006__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-d2-006__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cold",
+    "present": false,
+    "evidence": {
+     "span_text": "ನೆಗಡಿ ಇದೆ ಆಂತಿಬಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಸೆಫಲೆಕ್ಸಿನುಬೆ ವೈದ್ಯರ ಚೀತಿ ಇಲ್ಲದೆ ಆಂತಿಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ",
+     "char_start": 0,
+     "char_end": 91,
+     "audio_start": 0.0,
+     "audio_end": 12.24
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-d2-006__v7audio__clean",
+  "source_transcript_id": "m1-d2-006__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cephalexin.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cephalexin.status",
+   "reference": "advised_against",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cephalexin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cold",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ]
+}

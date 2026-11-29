@@ -1,0 +1,239 @@
+{
+ "input": {
+  "id": "m1-a1-005__v7audio__clean",
+  "conversation": "m1-a1-005",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-a1-005.wav",
+  "audio_sha256": "d946d96cc1c827347bec9a40e5d4046b249026487c0168ed5b4a50c93a4bd721",
+  "reference_file": "data/transcripts/gold/m1-a1-005__gold.json",
+  "reference_sha256": "13bcfdf9ed75e460b93216a60e3f742dd066f7cfa1cc0fa346a7c7ab96a29cba"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-a1-005__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಮಗುವಿಗೆ ಎಷ್ಟು ದಿನದಿಂದ ಜ್ವರ ಇದೆ ಅರಿದು ದಿನದಿಂದ ಜ್ವರ ಇದೆ ಕೆಮ್ಮು ಇದೆ",
+  "words": [
+   {
+    "w": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 1.14,
+    "conf": 0.996925196477345
+   },
+   {
+    "w": "ಎಷ್ಟು",
+    "char_start": 8,
+    "char_end": 13,
+    "start": 1.14,
+    "end": 1.66,
+    "conf": 0.9398261772261726
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 14,
+    "char_end": 21,
+    "start": 1.66,
+    "end": 2.2,
+    "conf": 0.9862837025097438
+   },
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 22,
+    "char_end": 26,
+    "start": 2.2,
+    "end": 2.48,
+    "conf": 0.9953035286494664
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 27,
+    "char_end": 30,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಅರಿದು",
+    "char_start": 31,
+    "char_end": 36,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 37,
+    "char_end": 44,
+    "start": 4.5,
+    "end": 5.08,
+    "conf": 0.9941384749753135
+   },
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 45,
+    "char_end": 49,
+    "start": 5.08,
+    "end": 5.44,
+    "conf": 0.9909477319036212
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 50,
+    "char_end": 53,
+    "start": 5.44,
+    "end": 5.9,
+    "conf": 0.988230288028717
+   },
+   {
+    "w": "ಕೆಮ್ಮು",
+    "char_start": 54,
+    "char_end": 60,
+    "start": 5.9,
+    "end": 6.42,
+    "conf": 0.9948067556728016
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 61,
+    "char_end": 64,
+    "start": 6.42,
+    "end": 6.9,
+    "conf": 0.995764156182607
+   }
+  ],
+  "latency_ms": 5214.2,
+  "audio_duration_s": 7.092,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:04:29Z"
+ },
+ "reference_text": "ಮಗುವಿಗೆ ಎಷ್ಟು ದಿನದಿಂದ ಜ್ವರ ಇದೆ?\nಐದು ದಿನದಿಂದ ಜ್ವರ ಇದೆ, ಕೆಮ್ಮು ಇದೆ.",
+ "metrics": {
+  "ref_chars": 65,
+  "char_edits": 6,
+  "cer": 0.09230769230769231,
+  "ref_graphemes": 45,
+  "grapheme_edits": 5,
+  "gcer": 0.1111111111111111,
+  "ref_words": 11,
+  "word_edits": 4,
+  "wer": 0.36363636363636365,
+  "ref_chars_nopunct": 62,
+  "cer_nopunct": 0.04838709677419355,
+  "word_edits_nopunct": 1,
+  "ref_words_nopunct": 11,
+  "wer_nopunct": 0.09090909090909091
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-a1-005__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-a1-005__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "fever",
+    "present": true,
+    "evidence": {
+     "span_text": "ಜ್ವರ ಇದೆ",
+     "char_start": 45,
+     "char_end": 53,
+     "audio_start": 5.08,
+     "audio_end": 5.9
+    }
+   },
+   {
+    "name": "cough",
+    "present": true,
+    "evidence": {
+     "span_text": "ಕೆಮ್ಮು ಇದೆ",
+     "char_start": 54,
+     "char_end": 64,
+     "audio_start": 5.9,
+     "audio_end": 6.9
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "audio_start": 0.0,
+    "audio_end": 1.14
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-a1-005__v7audio__clean",
+  "source_transcript_id": "m1-a1-005__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: cough",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  }
+ ]
+}

@@ -1,0 +1,399 @@
+{
+ "input": {
+  "id": "m1-g6-001__v7audio__clean",
+  "conversation": "m1-g6-001",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-g6-001.wav",
+  "audio_sha256": "51f7a873d4e76ed633dc38f2d205c5f63e0181287a8690f151ad2a66f201646e",
+  "reference_file": "data/transcripts/gold/m1-g6-001__gold.json",
+  "reference_sha256": "870e7427069bab6d5ebfc0c89786c2b005978713fac9b7c7f8484f10fe70487e"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g6-001__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ತಲೆನೋವು ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ ನಾಲ್ಕು ದಿನದಿಂದ ವಾಂತಿರಿಲ್ಲ ಓಕೆ ಸಿಪ್ರೋತ್ ಆಫ್ ಸಾಸಿನ್ ಇನ್ನೂರ ಐವತ್ತು ಮಿಲಿಗ್ರಾಂ ದಿನಕ್ಕೆ ಎರಡು ಸಾರಿ ಏಳು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ತ್ಯಾರಸೀತಮಾನ್ ಎರಡು ಮಾತ್ರ�",
+  "words": [
+   {
+    "w": "ತಲೆನೋವು",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 1.16,
+    "conf": 0.9604126449142184
+   },
+   {
+    "w": "ಎಷ್ಟು",
+    "char_start": 8,
+    "char_end": 13,
+    "start": 1.16,
+    "end": 1.8,
+    "conf": 0.992159538798862
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 14,
+    "char_end": 21,
+    "start": 1.8,
+    "end": 2.28,
+    "conf": 0.9978943978037152
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 22,
+    "char_end": 25,
+    "start": 2.28,
+    "end": 2.9799999999999995,
+    "conf": 0.9939615229765574
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 26,
+    "char_end": 32,
+    "start": 2.98,
+    "end": 4.54,
+    "conf": 0.9624995318326083
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 33,
+    "char_end": 40,
+    "start": 4.54,
+    "end": 5.2,
+    "conf": 0.9986029820782798
+   },
+   {
+    "w": "ವಾಂತಿರಿಲ್ಲ",
+    "char_start": 41,
+    "char_end": 51,
+    "start": 5.2,
+    "end": 6.06,
+    "conf": 0.9864621319268879
+   },
+   {
+    "w": "ಓಕೆ",
+    "char_start": 52,
+    "char_end": 55,
+    "start": 6.06,
+    "end": 7.66,
+    "conf": 0.8272146731615067
+   },
+   {
+    "w": "ಸಿಪ್ರೋತ್",
+    "char_start": 56,
+    "char_end": 64,
+    "start": 7.66,
+    "end": 8.34,
+    "conf": 0.8607200703450612
+   },
+   {
+    "w": "ಆಫ್",
+    "char_start": 65,
+    "char_end": 68,
+    "start": 8.34,
+    "end": 8.44,
+    "conf": 0.9000297069549561
+   },
+   {
+    "w": "ಸಾಸಿನ್",
+    "char_start": 69,
+    "char_end": 75,
+    "start": 8.44,
+    "end": 9.04,
+    "conf": 0.9130759293382819
+   },
+   {
+    "w": "ಇನ್ನೂರ",
+    "char_start": 76,
+    "char_end": 82,
+    "start": 9.04,
+    "end": 9.72,
+    "conf": 0.993548106063496
+   },
+   {
+    "w": "ಐವತ್ತು",
+    "char_start": 83,
+    "char_end": 89,
+    "start": 9.72,
+    "end": 10.6,
+    "conf": 0.9658261916854165
+   },
+   {
+    "w": "ಮಿಲಿಗ್ರಾಂ",
+    "char_start": 90,
+    "char_end": 99,
+    "start": 10.6,
+    "end": 11.2,
+    "conf": 0.9562126888948328
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 100,
+    "char_end": 107,
+    "start": 11.2,
+    "end": 11.7,
+    "conf": 0.9967629680266747
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 108,
+    "char_end": 112,
+    "start": 11.7,
+    "end": 12.16,
+    "conf": 0.997813031077385
+   },
+   {
+    "w": "ಸಾರಿ",
+    "char_start": 113,
+    "char_end": 117,
+    "start": 12.16,
+    "end": 12.56,
+    "conf": 0.9981791004538536
+   },
+   {
+    "w": "ಏಳು",
+    "char_start": 118,
+    "char_end": 121,
+    "start": 12.56,
+    "end": 13.62,
+    "conf": 0.9985963006814321
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 122,
+    "char_end": 125,
+    "start": 13.62,
+    "end": 13.78,
+    "conf": 0.9991146524747213
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 126,
+    "char_end": 138,
+    "start": 13.78,
+    "end": 14.52,
+    "conf": 0.984084023081738
+   },
+   {
+    "w": "ತ್ಯಾರಸೀತಮಾನ್",
+    "char_start": 139,
+    "char_end": 151,
+    "start": 14.52,
+    "end": 15.64,
+    "conf": 0.9224509217522361
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 152,
+    "char_end": 156,
+    "start": 15.64,
+    "end": 16.04,
+    "conf": 0.9946302250027657
+   },
+   {
+    "w": "ಮಾತ್ರ�",
+    "char_start": 157,
+    "char_end": 163,
+    "start": 16.04,
+    "end": 21.02,
+    "conf": 0.9578611612319946
+   }
+  ],
+  "latency_ms": 14047.6,
+  "audio_duration_s": 21.048,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:11:14Z"
+ },
+ "reference_text": "ತಲೆನೋವು ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ?\nನಾಲ್ಕು ದಿನದಿಂದ, ವಾಂತಿ ಇಲ್ಲಾ.\nOK. ciprofloxacin ೨೫೦ mg ದಿನಕ್ಕೆ ಎರಡು ಸಾರಿ ಏಳು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ. paracetamol ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಸಾರಿ ಮೂರು ದಿವಸ ಕೂಡ.",
+ "metrics": {
+  "ref_chars": 179,
+  "char_edits": 97,
+  "cer": 0.5418994413407822,
+  "ref_graphemes": 129,
+  "grapheme_edits": 69,
+  "gcer": 0.5348837209302325,
+  "ref_words": 27,
+  "word_edits": 19,
+  "wer": 0.7037037037037037,
+  "ref_chars_nopunct": 173,
+  "cer_nopunct": 0.5375722543352601,
+  "word_edits_nopunct": 16,
+  "ref_words_nopunct": 27,
+  "wer_nopunct": 0.5925925925925926
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 4,
+   "reference_mentions": 7,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 1
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g6-001__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g6-001__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "headache",
+    "present": false,
+    "evidence": {
+     "span_text": "ತಲೆನೋವು ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ ನಾಲ್ಕು ದಿನದಿಂದ ವಾಂತಿರಿಲ್ಲ",
+     "char_start": 0,
+     "char_end": 51,
+     "audio_start": 0.0,
+     "audio_end": 6.06
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g6-001__v7audio__clean",
+  "source_transcript_id": "m1-g6-001__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "ciprofloxacin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.dose_value",
+   "reference": 250,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ciprofloxacin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.duration_days",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: headache",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  },
+  {
+   "field": "symptom: vomiting",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}
