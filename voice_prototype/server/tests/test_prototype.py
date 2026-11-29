@@ -147,3 +147,54 @@ def test_visit_needs_roles_and_doctor_checks(client):
     ).json()
     assert saved["status"] == "approved" and saved["approved_by"] == "Dr. Test"
     assert saved["audit"][0]["old"] == "500 mg" and saved["audit"][0]["new"] == "250 mg"
+
+
+# ------------------------------------------------------------------ dose safety check
+@pytest.mark.parametrize(
+    ("text", "warned"),
+    [
+        ("ಪ್ಯಾರಸಿಟಮಾಲ್ ಐನೂರು ಮಿಲಿಗ್ರಾಂ ತೆಗೆದುಕೊಳ್ಳಿ", False),  # 500 mg: usual
+        ("ಪ್ಯಾರಸಿಟಮಾಲ್ ಐದು ಸಾವಿರ ಮಿಲಿಗ್ರಾಂ ತೆಗೆದುಕೊಳ್ಳಿ", True),  # 5000 mg: above daily max
+        ("ಅಮಾಕ್ಸಿಸಿಲಿನ್ ಐವತ್ತು ಮಿಲಿಗ್ರಾಂ", True),  # 50 mg: below usual adult dose
+    ],
+)
+def test_unusual_dose_is_flagged_for_checking(text, warned):
+    (f,) = ex.extract(text, "kn")["fields"]
+    assert bool(f["dose_warning"]) is warned
+    assert (f["check"] == "needs_check") is warned
+
+
+def test_dose_warning_reasons():
+    ref = {"range": [500, 1000], "max_daily": 4000, "strengths": [500, 650]}
+    assert "maximum" in ex.dose_warning("5000 mg", ref)
+    assert "500–1000" in ex.dose_warning("250 mg", ref)
+    assert ex.dose_warning("650 mg", ref) is None
+    assert ex.dose_warning("10 ml", ref) is None  # only mg doses are checked
+    assert ex.dose_warning("500 mg", None) is None
+
+
+# ------------------------------------------------------------------ play this part
+def test_cards_carry_the_time_span_of_their_words():
+    words = [
+        {"text": "ಜ್ವರ", "confidence": 0.9, "start": 0.4, "end": 0.9},
+        {"text": "ಇಲ್ಲ", "confidence": 0.9, "start": 1.0, "end": 1.3},
+        {"text": "ಸೆಫಾಜೋಲಿನ್", "confidence": 0.9, "start": 2.0, "end": 2.8},
+        {"text": "ಸಾವಿರ", "confidence": 0.9, "start": 2.9, "end": 3.2},
+        {"text": "ಮಿಲಿಗ್ರಾಂ", "confidence": 0.9, "start": 3.3, "end": 3.9},
+    ]
+    out = ex.extract(" ".join(w["text"] for w in words), "kn", words)
+    spans = {f["name"]: (f["audio_start"], f["audio_end"]) for f in out["fields"]}
+    assert spans["fever"] == (0.4, 1.3)
+    assert spans["cefazolin"] == (2.0, 3.9)
+    assert "1000 mg" in out["text"]
+
+
+def test_text_only_input_has_no_time_span():
+    (f,) = ex.extract("ಜ್ವರ ಇದೆ", "kn")["fields"]
+    assert f["audio_start"] is None and f["audio_end"] is None
+
+
+def test_joined_words_keep_the_whole_span():
+    raw = [speech.Word("ಮಾತ್ರ", 0.9, 1.0, 1.4), speech.Word("ೆ", 0.7, 1.4, 1.6)]
+    (w,) = speech.clean_words(raw)
+    assert (w.text, w.start, w.end, w.confidence) == ("ಮಾತ್ರೆ", 1.0, 1.6, 0.7)

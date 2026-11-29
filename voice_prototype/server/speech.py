@@ -59,6 +59,16 @@ _REPAIRS = (
 class Word:
     text: str
     confidence: float
+    start: float | None = None  # seconds (model frames until transcribe() converts them)
+    end: float | None = None
+
+
+def _join(a: Word, b: Word, text: str) -> Word:
+    starts = [x for x in (a.start, b.start) if x is not None]
+    ends = [x for x in (a.end, b.end) if x is not None]
+    return Word(
+        text, min(a.confidence, b.confidence), min(starts, default=None), max(ends, default=None)
+    )
 
 
 @dataclass
@@ -79,6 +89,8 @@ class Result:
                     "text": w.text,
                     "confidence": round(w.confidence, 3),
                     "low": w.confidence < LOW_CONFIDENCE,
+                    "start": None if w.start is None else round(w.start, 2),
+                    "end": None if w.end is None else round(w.end, 2),
                 }
                 for w in self.words
             ],
@@ -102,14 +114,14 @@ def clean_words(raw: list[Word]) -> list[Word]:
     for w in raw:
         if joined and COMBINING_START.match(w.text):
             prev = joined[-1]
-            joined[-1] = Word(prev.text + w.text, min(prev.confidence, w.confidence))
+            joined[-1] = _join(prev, w, prev.text + w.text)
         else:
-            joined.append(Word(w.text, w.confidence))
+            joined.append(Word(w.text, w.confidence, w.start, w.end))
     out = []
     for w in joined:
         text = repair_word(w.text)
         if text:
-            out.append(Word(text, w.confidence))
+            out.append(Word(text, w.confidence, w.start, w.end))
     return out
 
 
@@ -237,18 +249,21 @@ class KannadaRecognizer:
     def _greedy_words(self, lp: np.ndarray) -> list[Word]:
         best = lp.argmax(axis=1)
         prob = np.exp(lp.max(axis=1))
-        words, cur, conf, prev = [], "", [], None
+        words, cur, conf, prev, first, last = [], "", [], None, 0, 0
         for t, index in enumerate(best):
             if index != prev and self.labels[index] != "":
                 piece = self.labels[index]
                 if piece.startswith("▁") and cur:
-                    words.append(Word(cur, float(np.mean(conf))))
+                    words.append(Word(cur, float(np.mean(conf)), first, last + 1))
                     cur, conf = "", []
+                if not cur:
+                    first = t
                 cur += piece.replace("▁", "")
                 conf.append(prob[t])
+                last = t
             prev = index
         if cur:
-            words.append(Word(cur, float(np.mean(conf))))
+            words.append(Word(cur, float(np.mean(conf)), first, last + 1))
         return [w for w in words if w.text]
 
     def _beam_words(self, lp: np.ndarray) -> list[Word]:
@@ -257,7 +272,9 @@ class KannadaRecognizer:
         words = []
         for word, (start, end) in frames:
             span = prob[start : max(end, start + 1)]
-            words.append(Word(word, float(span.mean()) if len(span) else 0.0))
+            words.append(
+                Word(word, float(span.mean()) if len(span) else 0.0, start, max(end, start + 1))
+            )
         if " ".join(w.text for w in words) != " ".join(text.split()):
             words = [Word(w, 1.0) for w in text.split()]  # keep the decoder's text exactly
         return words
@@ -273,6 +290,10 @@ class KannadaRecognizer:
         with self._lock:
             lp = self._log_probs(samples)
             raw = self._beam_words(lp) if self.decoder else self._greedy_words(lp)
+        seconds_per_frame = len(samples) / SAMPLE_RATE / max(len(lp), 1)
+        for w in raw:  # model frames -> seconds, so the app can play the words back
+            if w.start is not None:
+                w.start, w.end = w.start * seconds_per_frame, w.end * seconds_per_frame
         words = clean_words(raw)
         text = " ".join(w.text for w in words)
         return Result(text, words, bool(words), snr < NOISY_SNR_DB, snr, level, engine)

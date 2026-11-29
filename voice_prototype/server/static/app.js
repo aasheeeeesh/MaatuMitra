@@ -16,6 +16,7 @@ const EN = {
   keypad: "Please type it instead.",
   nothing_found: "I found no medicine or symptom. Please record again.",
   all_confirmed: "Everything is confirmed. Tap Send to doctor.",
+  dose_warning: "Please check: this dose is unusual ({why}). {item}. Correct? Say yes or no.",
   sent: "Sent to the doctor. Nothing is saved until the doctor approves.",
 };
 const SAMPLES = {
@@ -25,6 +26,7 @@ const SAMPLES = {
     ["Visit: cefazolin (clean)", "visit-cefazolin-clean.wav"],
     ["Same visit, noisy", "visit-cefazolin-noisy.wav"],
     ["Cold, no antibiotic", "visit-cold-no-antibiotic.wav"],
+    ["Unusual dose (5000 mg)", "visit-unusual-dose.wav"],
   ],
 };
 const S = {
@@ -156,7 +158,7 @@ async function handleAudio(blob) {
   $("mic").disabled = true; $("timer").textContent = "Understanding…";
   try {
     const res = await api("/api/transcribe?lang=kn", { method: "POST", body: blob, headers: { "Content-Type": "audio/wav" } });
-    if (S.step === "record") S.audio = blob;
+    if (S.step === "record") { S.audio = blob; S.audioUrl = null; }
     await heard(res);
   } catch (e) { banner(e.status === 503 ? "Speech model not ready: " + (e.data.detail || "") : "Could not understand the audio: " + e.message, true); }
   finally { $("mic").disabled = false; $("timer").textContent = "Tap the mic and speak"; }
@@ -214,7 +216,8 @@ function nextItem(delay = 0) {
   if (S.current >= S.queue.length) { S.step = "done"; setSamples(); $("send").disabled = false; render(); say("all_confirmed"); return; }
   S.step = "confirm"; setSamples(); render();
   const f = field(S.queue[S.current]);
-  setTimeout(() => say("confirm_item", { item: f.sentence }, { item: f.sentence_en }), delay);
+  const key = f.dose_warning ? "dose_warning" : "confirm_item";
+  setTimeout(() => say(key, { item: f.sentence }, { item: f.sentence_en, why: f.dose_warning }), delay);
 }
 const field = (id) => S.fields.find((f) => f.id === id);
 async function answer(text) { return (await api("/api/yesno", { method: "POST", json: { text, lang: S.lang } })).answer; }
@@ -235,7 +238,7 @@ async function onItemRepeat(res) {
   const again = out.fields.find((g) => g.type === f.type) || null;
   if (!again) { S.tries[f.id] = (S.tries[f.id] || 0) + 1; return S.tries[f.id] >= 2 ? openKeypad(f) : say("say_again"); }
   Object.assign(f, { name: again.name, status: again.status, dose: again.dose, days: again.days, sentence: again.sentence,
-    sentence_en: again.sentence_en, evidence: f.evidence + " | repeated: " + again.evidence, check: again.check });
+    sentence_en: again.sentence_en, dose_warning: again.dose_warning, evidence: f.evidence + " | repeated: " + again.evidence, check: again.check });
   S.step = "confirm"; setSamples(); render(); say("confirm_item", { item: f.sentence }, { item: f.sentence_en });
 }
 
@@ -271,17 +274,37 @@ function statusChip(f) {
   const words = { taken: "given / taken", not_taken: "NOT taken", present: "present", absent: "NOT present" };
   return `<span class="chip ${neg ? "no" : "ok"}">${neg ? "✗ " : "✓ "}${words[f.status]}</span>`;
 }
-function cardHtml(f, current) {
+// ------------------------------------------------------------------ play the words behind a card
+const player = new Audio();
+let stopAt = null;
+player.ontimeupdate = () => { if (stopAt !== null && player.currentTime >= stopAt) { player.pause(); stopAt = null; } };
+function playPart(src, start, end) {
+  if (player.src !== src) player.src = src;
+  const go = () => { player.currentTime = Math.max(0, start - 0.3); stopAt = end + 0.3; player.play(); };
+  if (player.readyState >= 1) go(); else player.onloadedmetadata = () => { player.onloadedmetadata = null; go(); };
+}
+document.addEventListener("click", (e) => {
+  const b = e.target.closest(".play-part");
+  if (b) playPart(b.dataset.src, Number(b.dataset.start), Number(b.dataset.end));
+});
+function playButton(f, src) {
+  if (!src || f.audio_start === null || f.audio_start === undefined) return "";
+  return `<button class="small play-part" data-src="${esc(src)}" data-start="${f.audio_start}" data-end="${f.audio_end}">▶ Play this part</button>`;
+}
+
+function cardHtml(f, current, src = null) {
   return `<div class="field ${current ? "current" : ""}">
     <h3>${f.type === "medicine" ? "💊" : "🩺"} ${esc(f.name)} ${f.antibiotic ? '<span class="chip check">antibiotic</span>' : ""}</h3>
     <div>${statusChip(f)}${f.dose ? `<span class="chip ok">${esc(f.dose)}</span>` : ""}${f.days ? `<span class="chip ok">${esc(f.days)} days</span>` : ""}${chip(f)}${f.conflict ? '<span class="chip check">said both ways</span>' : ""}</div>
-    <div class="ev">Heard: “${esc(f.evidence)}”</div></div>`;
+    ${f.dose_warning ? `<div><span class="chip no">⚠ Check dose: ${esc(f.dose_warning)}</span></div>` : ""}
+    <div class="ev">Heard: “${esc(f.evidence)}” ${playButton(f, src)}</div></div>`;
 }
 function render() {
   $("cards-box").classList.toggle("hidden", !S.fields.length);
   const p = S.patient;
   $("patient-line").textContent = p ? `Visit draft – ${p.names.en}, ${p.age}, ${p.village}` : "Visit draft";
-  $("cards").innerHTML = S.fields.map((f) => cardHtml(f, S.step === "confirm" && f.id === S.queue[S.current])).join("");
+  if (S.audio && !S.audioUrl) S.audioUrl = URL.createObjectURL(S.audio);
+  $("cards").innerHTML = S.fields.map((f) => cardHtml(f, S.step === "confirm" && f.id === S.queue[S.current], S.audioUrl)).join("");
   $("suggest").classList.toggle("hidden", !S.suggestions.length);
   $("suggest").innerHTML = "<strong>Possible drug names (unconfirmed)</strong><br>" + S.suggestions.map((s) =>
     `Heard “${esc(s.heard)}” – maybe <b>${esc(s.drug)}</b>? Not added to the record. Listen and add it by hand if correct.`).join("<br>");
@@ -296,7 +319,7 @@ $("send").onclick = async () => {
 };
 $("restart").onclick = () => reset();
 function reset() {
-  Object.assign(S, { step: "patient", patient: null, transcript: "", fields: [], suggestions: [], queue: [], current: -1, audio: null });
+  Object.assign(S, { step: "patient", patient: null, transcript: "", fields: [], suggestions: [], queue: [], current: -1, audio: null, audioUrl: null });
   $("heard-box").classList.add("hidden"); $("keypad").classList.add("hidden"); $("send").disabled = true;
   banner(""); render(); setSamples(); say("which_patient");
 }
@@ -333,7 +356,7 @@ async function review(id) {
     box.innerHTML = `<h3>Review draft</h3>${v.has_audio ? `<audio controls src="/api/visits/${id}/audio?role=doctor"></audio>` : '<p class="note">No audio (browser speech).</p>'}
       <p><b>Transcript:</b> ${esc(v.transcript)}</p>
       ${v.suggestions.length ? `<div class="suggest"><b>Unconfirmed drug suggestions:</b> ${v.suggestions.map((s) => esc(s.drug)).join(", ")} – not in the record.</div>` : ""}
-      ${v.fields.map((f, i) => `<div class="field">${cardHtml(f, false)}
+      ${v.fields.map((f, i) => `<div class="field">${cardHtml(f, false, v.has_audio ? `/api/visits/${id}/audio?role=doctor` : null)}
         <label>Status <select data-i="${i}" data-k="status">${(f.type === "medicine" ? ["taken", "not_taken"] : ["present", "absent"]).map((s) => `<option ${s === f.status ? "selected" : ""}>${s}</option>`).join("")}</select></label>
         ${f.type === "medicine" ? `<label>Dose <input data-i="${i}" data-k="dose" value="${esc(f.dose || "")}"></label>` : ""}
         <label>Days <input data-i="${i}" data-k="days" value="${esc(f.days || "")}"></label>

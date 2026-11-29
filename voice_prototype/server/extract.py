@@ -29,6 +29,14 @@ PUNCT = regex.compile(r"[\p{P}\p{S}]+")
 class Tok:
     text: str
     confidence: float = 1.0
+    start: float | None = None  # seconds into the recording, when the recognizer knows
+    end: float | None = None
+
+
+def _span(toks: list[Tok]) -> tuple[float | None, float | None]:
+    starts = [t.start for t in toks if t.start is not None]
+    ends = [t.end for t in toks if t.end is not None]
+    return (min(starts) if starts else None, max(ends) if ends else None)
 
 
 def norm(s: str) -> str:
@@ -48,7 +56,10 @@ def tokens_from(words: list[dict] | None, text: str) -> list[Tok]:
     if words:
         out = []
         for w in words:
-            out += [Tok(t, float(w.get("confidence", 1.0))) for t in norm(w["text"]).split()]
+            out += [
+                Tok(t, float(w.get("confidence", 1.0)), w.get("start"), w.get("end"))
+                for t in norm(w["text"]).split()
+            ]
         return out
     return [Tok(t) for t in norm(text).split()]
 
@@ -60,7 +71,7 @@ def written_form(toks: list[Tok], p: dict) -> list[Tok]:
     mapped: list[Tok] = []
     for t in toks:
         for part in p["loanwords"].get(t.text, t.text).split():
-            mapped.append(Tok(part, t.confidence))
+            mapped.append(Tok(part, t.confidence, t.start, t.end))
     numbers = {tuple(k.split()): v for k, v in p["number_words"].items()}
     longest = max(map(len, numbers), default=1)
     out, i = [], 0
@@ -70,7 +81,7 @@ def written_form(toks: list[Tok], p: dict) -> list[Tok]:
             nxt = mapped[i + n].text if i + n < len(mapped) else None
             if key in numbers and nxt in p["dose_units"]:
                 conf = min(t.confidence for t in mapped[i : i + n])
-                out.append(Tok(numbers[key], conf))
+                out.append(Tok(numbers[key], conf, *_span(mapped[i : i + n])))
                 i += n
                 break
         else:
@@ -113,6 +124,7 @@ def extract(text: str, lang: str, words: list[dict] | None = None) -> dict:
     texts = [t.text for t in toks]
     drugs, symptoms = _names(p["drugs"]), _names(p["symptoms"])
     antibiotic = {d["id"]: d["antibiotic"] for d in p["drugs"]}
+    doses = {d["id"]: d.get("dose_mg") for d in p["drugs"]}
     mentions, i, used = [], 0, set()
     while i < len(texts):
         hit = next(
@@ -144,6 +156,8 @@ def extract(text: str, lang: str, words: list[dict] | None = None) -> dict:
                 days = value
         evidence = toks[start:stop]
         conf = min((t.confidence for t in evidence), default=1.0)
+        warning = dose_warning(dose, doses.get(key)) if kind == "medicine" else None
+        audio_start, audio_end = _span(evidence)
         status = (
             ("not_taken" if negated else "taken")
             if kind == "medicine"
@@ -161,7 +175,10 @@ def extract(text: str, lang: str, words: list[dict] | None = None) -> dict:
                 "evidence": " ".join(t.text for t in evidence),
                 "confidence": round(conf, 3),
                 "critical": kind == "medicine" or negated,
-                "check": "needs_check" if conf < LOW_CONFIDENCE else "unconfirmed",
+                "check": "needs_check" if conf < LOW_CONFIDENCE or warning else "unconfirmed",
+                "dose_warning": warning,
+                "audio_start": audio_start,
+                "audio_end": audio_end,
             }
         )
     return {
@@ -170,6 +187,23 @@ def extract(text: str, lang: str, words: list[dict] | None = None) -> dict:
         "suggestions": suggestions(toks, used, p),
         "low_confidence_words": [t.text for t in toks if t.confidence < LOW_CONFIDENCE],
     }
+
+
+def dose_warning(dose: str | None, ref: dict | None) -> str | None:
+    """A reason to re-check a heard dose against the drug's usual adult dose, or None.
+    Reference values come from the lexicon (partly unverified); this only asks for a check."""
+    if not dose or not ref or not dose.endswith(" mg"):
+        return None
+    mg = float(dose.split()[0])
+    if ref.get("max_daily") and mg > ref["max_daily"]:
+        return f"above the usual maximum of {ref['max_daily']:g} mg a day"
+    if ref.get("range"):
+        lo, hi = ref["range"]
+        if not lo <= mg <= hi:
+            return f"outside the usual adult dose of {lo:g}–{hi:g} mg"
+    elif ref.get("strengths") and mg > 2 * max(ref["strengths"]):
+        return f"much higher than the usual {max(ref['strengths']):g} mg strength"
+    return None
 
 
 def merge(fields: list[dict]) -> list[dict]:
@@ -186,6 +220,15 @@ def merge(fields: list[dict]) -> list[dict]:
             m["check"], m["conflict"] = "needs_check", True
         m["status"] = f["status"]
         m["dose"], m["days"] = f["dose"] or m["dose"], f["days"] or m["days"]
+        m["dose_warning"] = f["dose_warning"] or m["dose_warning"]
+        if m["audio_start"] is None or (f["audio_start"] or 1e9) < m["audio_start"]:
+            m["audio_start"] = (
+                f["audio_start"] if f["audio_start"] is not None else m["audio_start"]
+            )
+        if f["audio_end"] is not None and (
+            m["audio_end"] is None or f["audio_end"] > m["audio_end"]
+        ):
+            m["audio_end"] = f["audio_end"]
         m["evidence"] += " … " + f["evidence"]
         m["confidence"] = min(m["confidence"], f["confidence"])
         m["critical"] = m["critical"] or f["critical"] or m.get("conflict", False)

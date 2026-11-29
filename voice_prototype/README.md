@@ -34,9 +34,13 @@ Without Docker: `pip install -r server/requirements.txt`, then from `server/`:
    *cefazolin – 1000 mg – 5 days – antibiotic*, with the exact words it came from.
 4. For every critical item (any medicine, dose, number or "not") it asks:
    "cefazolin 1000 mg 5 days. Correct? Say yes or no." Say **ಹೌದು** to confirm or **ಇಲ್ಲ** to
-   say it again; after two "no"s it offers a keypad.
+   say it again; after two "no"s it offers a keypad. Each card has **▶ Play this part**, which
+   plays only the words that card came from.
+   Try the sample **"Unusual dose (5000 mg)"**: the app warns "Please check: this dose is
+   unusual (much higher than the usual 1000 mg strength)" before asking for confirmation.
 5. **Send to doctor** → "Nothing is saved until the doctor approves."
-6. Switch to **Doctor**: play the recording, edit any card, mark each item checked;
+6. Switch to **Doctor**: play the recording or just the words behind any card, edit any card,
+   mark each item checked;
    **Approve and save** stays locked until every item is checked. Every change is logged.
 
 Hindi and Tamil work through the browser's own speech recognition (Chrome), which sends audio
@@ -51,6 +55,7 @@ to the browser maker's servers; the page says so. Kannada runs fully offline in 
 | Word heard unclearly | Underlined; its card is marked **Needs check** instead of guessing |
 | Drug name not on the list | Shown only as "Possible drug: paracetamol? (unconfirmed)" – never added to the record |
 | Same item said two ways ("no cough… yes, cough") | Later answer kept, card marked **Needs check / said both ways** |
+| Dose outside the usual range (misheard or mistaken number) | Spoken warning and **Needs check**, e.g. "much higher than the usual 1000 mg strength"; checked against each drug's usual adult dose and daily maximum |
 | Mixed languages | English words inside Kannada/Hindi/Tamil are expected; doses are written as digits ("1000 mg") |
 | Spelling or accent variants | Language packs list variants (e.g. ಇಲ್ಲ / ಇಲ್ಲಾ); dialect words are never "corrected" |
 | Yes/no not clear | "Please say only yes or no"; big ✓ / ✗ buttons as a fallback |
@@ -69,7 +74,8 @@ SQLite (visits, audio) ◄── /api/visits … /approve (doctor only, every it
 
 - `server/speech.py` – model download/verification, audio checks, decoding, per-word confidence.
 - `server/extract.py` – language-pack rules: written form, drugs, symptoms, doses, days,
-  negation, conflicts, suggestions, yes/no, patient matching.
+  negation, conflicts, dose safety check, suggestions, yes/no, patient matching, and the
+  time span of the words behind each card.
 - `server/main.py` – API; `server/store.py` – SQLite; `server/static/` – the voice UI.
 - `server/packs/{kn,hi,ta}.json` – language packs (Kannada built from the research project's
   34-drug lexicon and negation table; Hindi and Tamil are small, unverified starter packs).
@@ -84,12 +90,15 @@ conversations no recognizer had seen, this configuration had a punctuation-free 
 pip install pytest httpx && cd server && pytest -q
 ```
 
-18 tests: extraction rules, negation, suggestions never entering the record, conflicts, yes/no,
-patient matching, silence/noise detection, API roles and the doctor approval gate.
+25 tests: extraction rules, negation, suggestions never entering the record, conflicts, dose
+safety check, word timings behind each card, yes/no, patient matching, silence/noise detection,
+API roles and the doctor approval gate.
 
 ## Honest limits
 
 - Synthetic, single-voice test audio; no native-speaker or clinical review yet.
 - Very short single words (a name alone) are often misheard; short phrases work better.
 - Roles are a demo switch, not real login; the full research project enforces access in PostgreSQL.
+- Dose reference values come from a 34-drug list that has not had clinical review; the check
+  only asks for a second look and never changes or blocks a dose.
 - Sample recordings are synthetic speech from facebook/mms-tts-kan (CC BY-NC 4.0).

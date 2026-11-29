@@ -10,7 +10,18 @@
    "names": [
     "paracetamol",
     "பாராசிட்டமால்"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     500.0,
+     1000.0
+    ],
+    "max_daily": 4000.0,
+    "strengths": [
+     500.0,
+     650.0
+    ]
+   }
   },
   {
    "id": "amoxicillin",
@@ -18,7 +29,18 @@
    "names": [
     "amoxicillin",
     "அமாக்ஸிசிலின்"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     250.0,
+     1000.0
+    ],
+    "max_daily": null,
+    "strengths": [
+     250.0,
+     500.0
+    ]
+   }
   },
   {
    "id": "azithromycin",
@@ -26,7 +48,18 @@
    "names": [
     "azithromycin",
     "அசித்ரோமைசின்"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     250.0,
+     2000.0
+    ],
+    "max_daily": null,
+    "strengths": [
+     250.0,
+     500.0
+    ]
+   }
   },
   {
    "id": "cefixime",
@@ -34,7 +67,18 @@
    "names": [
     "cefixime",
     "செஃபிக்சைம்"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     200.0,
+     400.0
+    ],
+    "max_daily": null,
+    "strengths": [
+     200.0,
+     400.0
+    ]
+   }
   },
   {
    "id": "ciprofloxacin",
@@ -42,7 +86,18 @@
    "names": [
     "ciprofloxacin",
     "சிப்ரோஃப்ளாக்சசின்"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     250.0,
+     750.0
+    ],
+    "max_daily": null,
+    "strengths": [
+     250.0,
+     500.0
+    ]
+   }
   },
   {
    "id": "metronidazole",
@@ -50,7 +105,18 @@
    "names": [
     "metronidazole",
     "மெட்ரோனிடசோல்"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     250.0,
+     2000.0
+    ],
+    "max_daily": 4000.0,
+    "strengths": [
+     200.0,
+     400.0
+    ]
+   }
   },
   {
    "id": "doxycycline",
@@ -58,7 +124,17 @@
    "names": [
     "doxycycline",
     "டாக்ஸிசைக்ளின்"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     100.0,
+     300.0
+    ],
+    "max_daily": null,
+    "strengths": [
+     100.0
+    ]
+   }
   },
   {
    "id": "ibuprofen",
@@ -66,7 +142,18 @@
    "names": [
     "ibuprofen",
     "ஐபுப்ரோஃபென்"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     200.0,
+     800.0
+    ],
+    "max_daily": 3200.0,
+    "strengths": [
+     200.0,
+     400.0
+    ]
+   }
   },
   {
    "id": "cetirizine",
@@ -74,7 +161,17 @@
    "names": [
     "cetirizine",
     "செட்ரிசின்"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     5.0,
+     10.0
+    ],
+    "max_daily": 10.0,
+    "strengths": [
+     10.0
+    ]
+   }
   },
   {
    "id": "ors",
@@ -82,7 +179,12 @@
    "names": [
     "ors",
     "ஓஆர்எஸ்"
-   ]
+   ],
+   "dose_mg": {
+    "range": null,
+    "max_daily": null,
+    "strengths": []
+   }
   },
   {
    "id": "zinc",
@@ -90,7 +192,14 @@
    "names": [
     "zinc",
     "ஜிங்க்"
-   ]
+   ],
+   "dose_mg": {
+    "range": null,
+    "max_daily": null,
+    "strengths": [
+     20.0
+    ]
+   }
   }
  ],
  "symptoms": [
@@ -221,6 +330,7 @@
   "confirm_item": "{item}. சரியா? ஆமாம் அல்லது இல்லை என்று சொல்லுங்கள்.",
   "yes_or_no": "ஆமாம் அல்லது இல்லை என்று மட்டும் சொல்லுங்கள்.",
   "say_again": "தயவுசெய்து மீண்டும் சொல்லுங்கள்.",
+  "dose_warning": "கவனிக்கவும்: இந்த அளவு வழக்கமான அளவிலிருந்து வேறுபடுகிறது. {item}. சரியா? ஆமாம் அல்லது இல்லை என்று சொல்லுங்கள்.",
   "keypad": "தயவுசெய்து கையால் எழுதுங்கள்.",
   "nothing_found": "மருந்து அல்லது அறிகுறி கிடைக்கவில்லை. மீண்டும் பதிவு செய்யுங்கள்.",
   "all_confirmed": "அனைத்தும் உறுதி செய்யப்பட்டது. மருத்துவருக்கு அனுப்பு அழுத்துங்கள்.",

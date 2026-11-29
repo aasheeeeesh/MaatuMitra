@@ -15,7 +15,18 @@
     "ಅಮಾಕ್ಸಿ",
     "amoxycillin",
     "amox"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     250.0,
+     1000.0
+    ],
+    "max_daily": null,
+    "strengths": [
+     250.0,
+     500.0
+    ]
+   }
   },
   {
    "id": "amoxicillin-clavulanate",
@@ -28,7 +39,14 @@
     "amoxiclav",
     "co-amoxiclav",
     "amoxicillin clavulanic acid"
-   ]
+   ],
+   "dose_mg": {
+    "range": null,
+    "max_daily": null,
+    "strengths": [
+     500.0
+    ]
+   }
   },
   {
    "id": "azithromycin",
@@ -40,7 +58,18 @@
     "ಅಜಿತ್ರೊಮೈಸಿನ್",
     "ಅಜಿಥ್ರೋಮೈಸಿನ್",
     "azithro"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     250.0,
+     2000.0
+    ],
+    "max_daily": null,
+    "strengths": [
+     250.0,
+     500.0
+    ]
+   }
   },
   {
    "id": "cefixime",
@@ -51,7 +80,18 @@
     "ಸೆಫಿಕ್ಸೈಮ್",
     "ಸೇಫಿಕ್ಸಿಮ್",
     "cefixim"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     200.0,
+     400.0
+    ],
+    "max_daily": null,
+    "strengths": [
+     200.0,
+     400.0
+    ]
+   }
   },
   {
    "id": "ciprofloxacin",
@@ -62,7 +102,18 @@
     "ಸಿಪ್ರೊಫ್ಲೋಕ್ಸಾಸಿನ್",
     "ಸಿಪ್ರೋ",
     "cipro"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     250.0,
+     750.0
+    ],
+    "max_daily": null,
+    "strengths": [
+     250.0,
+     500.0
+    ]
+   }
   },
   {
    "id": "doxycycline",
@@ -73,7 +124,17 @@
     "ಡೊಕ್ಸಿಸೈಕ್ಲಿನ್",
     "ಡಾಕ್ಸಿ",
     "doxy"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     100.0,
+     300.0
+    ],
+    "max_daily": null,
+    "strengths": [
+     100.0
+    ]
+   }
   },
   {
    "id": "metronidazole",
@@ -85,7 +146,18 @@
     "ಮೆಟ್ರೋನಿಡಾಜೋಲ್",
     "ಮೆಟ್ರೋ",
     "metro"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     250.0,
+     2000.0
+    ],
+    "max_daily": 4000.0,
+    "strengths": [
+     200.0,
+     400.0
+    ]
+   }
   },
   {
    "id": "cotrimoxazole",
@@ -97,7 +169,18 @@
     "ಕೊಟ್ರಿಮಾಕ್ಸಜೋಲ್",
     "co-trimoxazole",
     "sulfamethoxazole trimethoprim"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     800.0,
+     800.0
+    ],
+    "max_daily": null,
+    "strengths": [
+     400.0,
+     800.0
+    ]
+   }
   },
   {
    "id": "cephalexin",
@@ -108,7 +191,15 @@
     "ಸೆಫಾಲೆಕ್ಸಿನ್",
     "ಸೆಫ್ಲೆಕ್ಸಿನ್",
     "cefalexin"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     250.0,
+     500.0
+    ],
+    "max_daily": 4000.0,
+    "strengths": []
+   }
   },
   {
    "id": "ceftriaxone",
@@ -119,7 +210,17 @@
     "ಸೆಫ್ಟ್ರಯಾಕ್ಸೋನ್",
     "ಸೆಫ್ಟ್ರಿಯಾಕ್ಸೋನ್",
     "ceftriaxon"
-   ]
+   ],
+   "dose_mg": {
+    "range": null,
+    "max_daily": null,
+    "strengths": [
+     250.0,
+     500.0,
+     1000.0,
+     2000.0
+    ]
+   }
   },
   {
    "id": "nitrofurantoin",
@@ -129,7 +230,17 @@
     "ನೈಟ್ರೋಫ್ಯುರಾಂಟೋಯಿನ್",
     "ನೈಟ್ರೊಫ್ಯುರನ್ಟೋಯಿನ್",
     "ನೈಟ್ರೋಫ್ಯುರಾಂಟಿನ್"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     50.0,
+     100.0
+    ],
+    "max_daily": null,
+    "strengths": [
+     100.0
+    ]
+   }
   },
   {
    "id": "clarithromycin",
@@ -140,7 +251,18 @@
     "ಕ್ಲಾರಿತ್ರೋಮೈಸಿನ್",
     "ಕ್ಲರಿಥ್ರೊಮೈಸಿನ್",
     "clarithro"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     250.0,
+     500.0
+    ],
+    "max_daily": null,
+    "strengths": [
+     250.0,
+     500.0
+    ]
+   }
   },
   {
    "id": "cefuroxime",
@@ -151,7 +273,17 @@
     "ಸೆಫುರೋಕ್ಸಿಮ್",
     "ಸೆಫ್ಯುರೋಕ್ಸಿಮ್",
     "cefuroxim"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     250.0,
+     1000.0
+    ],
+    "max_daily": null,
+    "strengths": [
+     500.0
+    ]
+   }
   },
   {
    "id": "cefadroxil",
@@ -161,7 +293,17 @@
     "ಸೆಫಾಡ್ರಾಕ್ಸಿಲ್",
     "ಸೆಫಡ್ರೋಕ್ಸಿಲ್",
     "ಸೆಫಡ್ರಾಕ್ಸಿಲ್"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     500.0,
+     2000.0
+    ],
+    "max_daily": null,
+    "strengths": [
+     500.0
+    ]
+   }
   },
   {
    "id": "levofloxacin",
@@ -171,7 +313,19 @@
     "ಲೇವೋಫ್ಲಾಕ್ಸಾಸಿನ್",
     "ಲೆವೊಫ್ಲೋಕ್ಸಾಸಿನ್",
     "levoflox"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     250.0,
+     750.0
+    ],
+    "max_daily": null,
+    "strengths": [
+     250.0,
+     500.0,
+     750.0
+    ]
+   }
   },
   {
    "id": "erythromycin",
@@ -181,7 +335,15 @@
     "ಎರಿಥ್ರೋಮೈಸಿನ್",
     "ಎರಿಥ್ರೊಮೈಸಿನ್",
     "ಎರಿಥ್ರೋಮಿಸಿನ್"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     250.0,
+     500.0
+    ],
+    "max_daily": 4000.0,
+    "strengths": []
+   }
   },
   {
    "id": "clindamycin",
@@ -191,7 +353,15 @@
     "ಕ್ಲಿಂಡಾಮೈಸಿನ್",
     "ಕ್ಲಿಂಡಮೈಸಿನ್",
     "ಕ್ಲಿನ್ಡಾಮೈಸಿನ್"
-   ]
+   ],
+   "dose_mg": {
+    "range": null,
+    "max_daily": null,
+    "strengths": [
+     150.0,
+     300.0
+    ]
+   }
   },
   {
    "id": "cefazolin",
@@ -202,7 +372,15 @@
     "ಸೆಫಜೊಲಿನ್",
     "ಸೆಫಾಜೊಲಿನ್",
     "cephazolin"
-   ]
+   ],
+   "dose_mg": {
+    "range": null,
+    "max_daily": null,
+    "strengths": [
+     500.0,
+     1000.0
+    ]
+   }
   },
   {
    "id": "paracetamol",
@@ -214,7 +392,18 @@
     "ಪ್ಯಾರಸಿಟಮೋಲ್",
     "acetaminophen",
     "paracetmol"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     500.0,
+     1000.0
+    ],
+    "max_daily": 4000.0,
+    "strengths": [
+     500.0,
+     650.0
+    ]
+   }
   },
   {
    "id": "ibuprofen",
@@ -224,7 +413,18 @@
     "ಐಬ್ಯುಪ್ರೋಫೆನ್",
     "ಐಬುಪ್ರೋಫೆನ್",
     "ಐಬ್ಯುಪ್ರೊಫೆನ್"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     200.0,
+     800.0
+    ],
+    "max_daily": 3200.0,
+    "strengths": [
+     200.0,
+     400.0
+    ]
+   }
   },
   {
    "id": "ors",
@@ -235,7 +435,12 @@
     "ಓ ಆರ್ ಎಸ್",
     "o.r.s",
     "oral rehydration salts"
-   ]
+   ],
+   "dose_mg": {
+    "range": null,
+    "max_daily": null,
+    "strengths": []
+   }
   },
   {
    "id": "zinc",
@@ -246,7 +451,14 @@
     "ಝಿಂಕ್",
     "zinc sulphate",
     "zinc sulfate"
-   ]
+   ],
+   "dose_mg": {
+    "range": null,
+    "max_daily": null,
+    "strengths": [
+     20.0
+    ]
+   }
   },
   {
    "id": "cetirizine",
@@ -257,7 +469,17 @@
     "ಸೆಟ್ರಿಜಿನ್",
     "ಸೇಟಿರಿಜಿನ್",
     "cetrizine"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     5.0,
+     10.0
+    ],
+    "max_daily": 10.0,
+    "strengths": [
+     10.0
+    ]
+   }
   },
   {
    "id": "ondansetron",
@@ -267,7 +489,17 @@
     "ಒಂಡಾನ್ಸೆಟ್ರಾನ್",
     "ಒಂಡನ್ಸಿಟ್ರಾನ್",
     "ಒಂಡಾನ್ಸೆಟ್ರೋನ್"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     4.0,
+     24.0
+    ],
+    "max_daily": null,
+    "strengths": [
+     4.0
+    ]
+   }
   },
   {
    "id": "metformin",
@@ -277,7 +509,18 @@
     "ಮೆಟ್ಫಾರ್ಮಿನ್",
     "ಮೆಟ್ಫೊರ್ಮಿನ್",
     "ಮೆಟ್ಫಾರಮ್"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     500.0,
+     1000.0
+    ],
+    "max_daily": 2550.0,
+    "strengths": [
+     500.0,
+     1000.0
+    ]
+   }
   },
   {
    "id": "amlodipine",
@@ -288,7 +531,15 @@
     "ಅಮ್ಲೋಡಿಪೈನ್",
     "ಆಮ್ಲೋಡಿಪೈನ್",
     "amlo"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     2.5,
+     10.0
+    ],
+    "max_daily": 10.0,
+    "strengths": []
+   }
   },
   {
    "id": "omeprazole",
@@ -298,7 +549,15 @@
     "ಒಮೆಪ್ರಜೋಲ್",
     "ಓಮೆಪ್ರಜೋಲ್",
     "ಒಮಿಪ್ರಜೋಲ್"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     20.0,
+     60.0
+    ],
+    "max_daily": null,
+    "strengths": []
+   }
   },
   {
    "id": "albendazole",
@@ -308,7 +567,17 @@
     "ಆಲ್ಬೆಂಡಜೋಲ್",
     "ಅಲ್ಬೆಂಡಾಜೋಲ್",
     "ಆಲ್ಬೆಂಡಾಜೋಲ್"
-   ]
+   ],
+   "dose_mg": {
+    "range": [
+     400.0,
+     400.0
+    ],
+    "max_daily": 800.0,
+    "strengths": [
+     400.0
+    ]
+   }
   },
   {
    "id": "salbutamol",
@@ -319,7 +588,15 @@
     "ಸಲ್ಬುಟಮೋಲ್",
     "ಸಾಲ್ಬುಟಮಾಲ್",
     "albuterol"
-   ]
+   ],
+   "dose_mg": {
+    "range": null,
+    "max_daily": null,
+    "strengths": [
+     2.0,
+     4.0
+    ]
+   }
   },
   {
    "id": "diclofenac",
@@ -330,7 +607,14 @@
     "ಡಿಕ್ಲೊಫೆನಾಕ್",
     "ಡೈಕ್ಲೋ",
     "diclo"
-   ]
+   ],
+   "dose_mg": {
+    "range": null,
+    "max_daily": null,
+    "strengths": [
+     50.0
+    ]
+   }
   },
   {
    "id": "dexamethasone",
@@ -341,7 +625,16 @@
     "ಡೆಕ್ಸಾಮಿಥಾಸೋನ್",
     "ಡೆಕ್ಸಾ",
     "dexa"
-   ]
+   ],
+   "dose_mg": {
+    "range": null,
+    "max_daily": null,
+    "strengths": [
+     0.5,
+     2.0,
+     4.0
+    ]
+   }
   },
   {
    "id": "prednisolone",
@@ -351,7 +644,16 @@
     "ಪ್ರೆಡ್ನಿಸೋಲೋನ್",
     "ಪ್ರೆಡ್ನಿಸಲೋನ್",
     "ಪ್ರೆಡ್ನಿಸೋಲನ್"
-   ]
+   ],
+   "dose_mg": {
+    "range": null,
+    "max_daily": null,
+    "strengths": [
+     5.0,
+     10.0,
+     20.0
+    ]
+   }
   },
   {
    "id": "montelukast",
@@ -361,7 +663,16 @@
     "ಮಾಂಟೆಲುಕಾಸ್ಟ್",
     "ಮೊಂಟೆಲುಕಾಸ್ಟ್",
     "ಮಾಂಟೆಲುಕಾಸ್"
-   ]
+   ],
+   "dose_mg": {
+    "range": null,
+    "max_daily": null,
+    "strengths": [
+     4.0,
+     5.0,
+     10.0
+    ]
+   }
   },
   {
    "id": "iron-folic acid",
@@ -374,7 +685,12 @@
     "iron folic acid",
     "ifa",
     "ferrous folic acid"
-   ]
+   ],
+   "dose_mg": {
+    "range": null,
+    "max_daily": null,
+    "strengths": []
+   }
   }
  ],
  "symptoms": [
@@ -3376,6 +3692,7 @@
   "confirm_item": "{item}. ಸರಿಯೇ? ಹೌದು ಅಥವಾ ಇಲ್ಲ ಎಂದು ಹೇಳಿ.",
   "yes_or_no": "ಹೌದು ಅಥವಾ ಇಲ್ಲ ಎಂದು ಮಾತ್ರ ಹೇಳಿ.",
   "say_again": "ದಯವಿಟ್ಟು ಅದನ್ನು ಮತ್ತೆ ಹೇಳಿ.",
+  "dose_warning": "ಗಮನಿಸಿ: ಈ ಡೋಸ್ ಸಾಮಾನ್ಯ ಡೋಸ್‌ಗಿಂತ ಬೇರೆ ಇದೆ. {item}. ಸರಿಯೇ? ಹೌದು ಅಥವಾ ಇಲ್ಲ ಎಂದು ಹೇಳಿ.",
   "keypad": "ದಯವಿಟ್ಟು ಕೈಯಿಂದ ಬರೆಯಿರಿ.",
   "nothing_found": "ಔಷಧ ಅಥವಾ ಲಕ್ಷಣ ಸಿಗಲಿಲ್ಲ. ಮತ್ತೆ ರೆಕಾರ್ಡ್ ಮಾಡಿ.",
   "all_confirmed": "ಎಲ್ಲವೂ ದೃಢಪಡಿಸಲಾಗಿದೆ. ವೈದ್ಯರಿಗೆ ಕಳುಹಿಸಿ ಒತ್ತಿ.",

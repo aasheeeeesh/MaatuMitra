@@ -2,5 +2,4 @@
 **/.pytest_cache
 server/data
 server/tests
-tools
 .env
