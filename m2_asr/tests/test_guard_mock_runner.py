@@ -23,7 +23,11 @@ def _wav(p: Path, seconds: float = 1.0) -> Path:
 
 def test_guard_refuses_test_split_audio(tmp_path):
     g = guard.DevGuard(ROOT)
-    test_ids = [x.strip() for x in (ROOT / "data/splits/test.txt").read_text().split() if x.strip()]
+    test_ids = [
+        x.strip()
+        for x in (ROOT / "data/splits/test.txt").read_text(encoding="utf-8").split()
+        if x.strip()
+    ]
     assert test_ids, "test.txt must list conversations"
     with pytest.raises(guard.TestSplitRefused):
         g.check(f"data/audio/tts/test/mms_kan_base/clean/{test_ids[0]}.wav")  # folder 'test'
@@ -35,12 +39,16 @@ def test_guard_refuses_test_split_audio(tmp_path):
         g.check("data/audio/public_real/fleurs_kn_in/test/1.wav")
     lock_line = next(
         ln
-        for ln in (ROOT / "data/splits/test.lock").read_text().splitlines()
+        for ln in (ROOT / "data/splits/test.lock").read_text(encoding="utf-8").splitlines()
         if not ln.startswith("#") and "  " in ln
     )
     with pytest.raises(guard.TestSplitRefused):
         g.check(lock_line.split("  ", 1)[1])
-    dev_ids = [x.strip() for x in (ROOT / "data/splits/dev.txt").read_text().split() if x.strip()]
+    dev_ids = [
+        x.strip()
+        for x in (ROOT / "data/splits/dev.txt").read_text(encoding="utf-8").split()
+        if x.strip()
+    ]
     g.check(f"data/audio/tts/dev/mms_kan_base/clean/{dev_ids[0]}.wav")  # fine
 
 

@@ -34,6 +34,7 @@ def test_reject_only_guard_never_trims_accepted_audio(tmp_path, monkeypatch, spe
     adapter.name, adapter.revision, adapter.hardware = "fixture", "v1", "test"
     adapter.language, adapter.beam_size, adapter.word_timestamps = "kn", 3, False
     adapter.vad_filter, adapter.initial_prompt = False, None
+    adapter.hotwords = None
     calls = []
 
     def transcribe(file, **kwargs):

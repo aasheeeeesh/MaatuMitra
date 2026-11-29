@@ -35,10 +35,12 @@ CONFIGS = {
 
 
 def plan() -> list[dict]:
-    ids = set((ROOT / "data/splits/dev.txt").read_text().split())
+    ids = set((ROOT / "data/splits/dev.txt").read_text(encoding="utf-8").split())
     rows = [
         json.loads(line)
-        for line in (ROOT / "data/audio_index/tts_index.jsonl").read_text().splitlines()
+        for line in (ROOT / "data/audio_index/tts_index.jsonl")
+        .read_text(encoding="utf-8")
+        .splitlines()
     ]
     pool = sorted({r["conv_id"] for r in rows if r["split"] == "dev" and r["variant"] == "clean"})
     rng = random.Random(SEED)  # noqa: S311
@@ -60,7 +62,7 @@ def plan() -> list[dict]:
 
 
 def glossary() -> str:
-    with (ROOT / "data/lexicon/drugs.csv").open() as fh:
+    with (ROOT / "data/lexicon/drugs.csv").open(encoding="utf-8") as fh:
         names = [r["generic_en"] for r in csv.DictReader(fh)]
     return "Kannada health conversation. Medicine vocabulary: " + ", ".join(names[:16]) + "."
 
@@ -87,7 +89,9 @@ def run(config: str):
             raise ValueError("DEV audio hash mismatch")
         DevGuard(ROOT).check(path)
         reference = json.loads(
-            (ROOT / f"data/transcripts/gold/{row['conv_id']}__gold.json").read_text()
+            (ROOT / f"data/transcripts/gold/{row['conv_id']}__gold.json").read_text(
+                encoding="utf-8"
+            )
         )["text"]
         entries.append(
             {
@@ -129,7 +133,7 @@ def run(config: str):
     for i, entry in enumerate(entries, 1):
         destination = OUT / config / f"{entry['id']}.json"
         if destination.exists():
-            transcript = json.loads(destination.read_text())
+            transcript = json.loads(destination.read_text(encoding="utf-8"))
         else:
             transcript = adapter.transcribe(entry["path"], entry["id"], "tts")
             errors = validate_doc("transcript.v1", transcript)
@@ -170,7 +174,7 @@ def summarise():
         path = OUT / config / "metrics.json"
         if not path.exists():
             continue
-        rows = json.loads(path.read_text())["rows"]
+        rows = json.loads(path.read_text(encoding="utf-8"))["rows"]
         metrics[config] = rows
         for variant in ("clean", "white_snr10", "non_speech", "all_speech"):
             part = [
@@ -190,7 +194,11 @@ def summarise():
                 "timing_coverage": sum(r["timed_words"] for r in part)
                 / max(1, sum(r["words"] for r in part)),
                 "nonempty_outputs": sum(
-                    bool(json.loads((OUT / config / f"{r['id']}.json").read_text())["text"].strip())
+                    bool(
+                        json.loads((OUT / config / f"{r['id']}.json").read_text(encoding="utf-8"))[
+                            "text"
+                        ].strip()
+                    )
                     for r in part
                 ),
             }

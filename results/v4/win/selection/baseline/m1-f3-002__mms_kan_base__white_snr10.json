@@ -1,0 +1,188 @@
+{
+ "input": {
+  "id": "m1-f3-002__mms_kan_base__white_snr10",
+  "conversation": "m1-f3-002",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-f3-002.wav",
+  "audio_sha256": "a565930a84593597c997862d9690865524bef38be3820115086995cd7e01d482",
+  "reference_file": "data/transcripts/gold/m1-f3-002__gold.json",
+  "reference_sha256": "cf2fddb8c7928cdcc13a7a29361f63087d49e14a20fd4e80d82c1274b154c2e3",
+  "original_audio_sha256": "a565930a84593597c997862d9690865524bef38be3820115086995cd7e01d482"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-f3-002__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಈಗ ಹೇಗಿದೆ ದ್ವರ ಇದೆ ಹಾಗೂ ನೆಗಡಿ ಇದೆ",
+  "words": [
+   {
+    "w": "ಈಗ",
+    "char_start": 0,
+    "char_end": 2,
+    "start": 0.0,
+    "end": 0.64,
+    "conf": 0.9963303804397583
+   },
+   {
+    "w": "ಹೇಗಿದೆ",
+    "char_start": 3,
+    "char_end": 9,
+    "start": 0.64,
+    "end": 1.2,
+    "conf": 0.9891426960627238
+   },
+   {
+    "w": "ದ್ವರ",
+    "char_start": 10,
+    "char_end": 14,
+    "start": 1.2,
+    "end": 2.8,
+    "conf": 0.9578393357140678
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 15,
+    "char_end": 18,
+    "start": 2.8,
+    "end": 3.22,
+    "conf": 0.9920335511366526
+   },
+   {
+    "w": "ಹಾಗೂ",
+    "char_start": 19,
+    "char_end": 23,
+    "start": 3.22,
+    "end": 4.0,
+    "conf": 0.9718057438731194
+   },
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 24,
+    "char_end": 29,
+    "start": 4.0,
+    "end": 4.42,
+    "conf": 0.9954717636108399
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 30,
+    "char_end": 33,
+    "start": 4.42,
+    "end": 4.72,
+    "conf": 0.9662562012672424
+   }
+  ],
+  "latency_ms": 5297.2,
+  "audio_duration_s": 5.124,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T13:13:18Z"
+ },
+ "reference_text": "ಈಗ ಹೇಗಿದೆ?\nಜ್ವರ ಇದೆ ಹಾಗೂ ನೆಗಡಿ ಇದೆ.",
+ "metrics": {
+  "ref_chars": 35,
+  "char_edits": 3,
+  "cer": 0.08571428571428572,
+  "ref_graphemes": 25,
+  "grapheme_edits": 3,
+  "gcer": 0.12,
+  "ref_words": 7,
+  "word_edits": 3,
+  "wer": 0.42857142857142855,
+  "ref_chars_nopunct": 33,
+  "cer_nopunct": 0.030303030303030304,
+  "word_edits_nopunct": 1,
+  "ref_words_nopunct": 7,
+  "wer_nopunct": 0.14285714285714285
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-f3-002__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-f3-002__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cold",
+    "present": true,
+    "evidence": {
+     "span_text": "ನೆಗಡಿ ಇದೆ",
+     "char_start": 24,
+     "char_end": 33,
+     "audio_start": 4.0,
+     "audio_end": 4.72
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-f3-002__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-f3-002__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: cold",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

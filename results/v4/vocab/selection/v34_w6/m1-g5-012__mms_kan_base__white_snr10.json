@@ -1,0 +1,345 @@
+{
+ "input": {
+  "id": "m1-g5-012__mms_kan_base__white_snr10",
+  "conversation": "m1-g5-012",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-g5-012.wav",
+  "audio_sha256": "4cedbb5c3911c7674ec0324ab2e0cf63c06cc981f2c14ab12c17cf2c4e57faea",
+  "reference_file": "data/transcripts/gold/m1-g5-012__gold.json",
+  "reference_sha256": "cb80ca963c1787c4c0e961086d2be9f68b0e21fd023d6863cb4fe64ac3ede970",
+  "original_audio_sha256": "4cedbb5c3911c7674ec0324ab2e0cf63c06cc981f2c14ab12c17cf2c4e57faea"
+ },
+ "config": "v34_w6",
+ "settings": {
+  "language": "kn",
+  "features": "onnx_asr 0.12.0 NemoPreprocessorNumpy('nemo80')",
+  "decoder": "beam",
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "vocabulary": "v34",
+  "hotword_weight": 6.0,
+  "non_speech_guard": true,
+  "vad_trimming": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g5-012__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಇತ್ಯಾದ್ಯಕ್ತಿ ದಾಟಿಸಂದು ಒಂದು ್ಯಾಪ್ು ದಿನಕ್ಕೆ ಒಂದು ಸಾರಿ ಹೇಳುತ್ತೀವಿ ಯಾರ ಸಟ ಮಾಾಲ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ ಮಾತ್ರ ಫೀವರ್ ಇದ್ದರೆ ಮಾತ್ರೇ",
+  "words": [
+   {
+    "w": "ಇತ್ಯಾದ್ಯಕ್ತಿ",
+    "char_start": 0,
+    "char_end": 12,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಾಟಿಸಂದು",
+    "char_start": 13,
+    "char_end": 21,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 22,
+    "char_end": 26,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "್ಯಾಪ್ು",
+    "char_start": 27,
+    "char_end": 33,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 34,
+    "char_end": 41,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 42,
+    "char_end": 46,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಾರಿ",
+    "char_start": 47,
+    "char_end": 51,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಹೇಳುತ್ತೀವಿ",
+    "char_start": 52,
+    "char_end": 62,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಯಾರ",
+    "char_start": 63,
+    "char_end": 66,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಟ",
+    "char_start": 67,
+    "char_end": 69,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾಾಲ್",
+    "char_start": 70,
+    "char_end": 75,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 76,
+    "char_end": 80,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 81,
+    "char_end": 87,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 88,
+    "char_end": 95,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 96,
+    "char_end": 100,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಾರಿ",
+    "char_start": 101,
+    "char_end": 105,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 106,
+    "char_end": 111,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಫೀವರ್",
+    "char_start": 112,
+    "char_end": 117,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದ್ದರೆ",
+    "char_start": 118,
+    "char_end": 124,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೇ",
+    "char_start": 125,
+    "char_end": 131,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 3825.1,
+  "audio_duration_s": 14.408,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-16T13:34:49Z"
+ },
+ "reference_text": "Tablet doxy ಒಂದು ಕ್ಯಾಪ್ಸೂಲ್ ದಿನಕ್ಕೆ ಒಂದು ಸಾರಿ ಏಳು ದಿನ.\nParacetamol ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ ಮಾತ್ರ, fever ಇದ್ದರೆ ಮಾತ್ರ.\nಸರಿ.",
+ "metrics": {
+  "ref_chars": 128,
+  "char_edits": 57,
+  "cer": 0.4453125,
+  "ref_graphemes": 93,
+  "grapheme_edits": 44,
+  "gcer": 0.4731182795698925,
+  "ref_words": 20,
+  "word_edits": 11,
+  "wer": 0.55,
+  "ref_chars_nopunct": 124,
+  "cer_nopunct": 0.43548387096774194,
+  "word_edits_nopunct": 10,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 0.5
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 4,
+   "reference_mentions": 5,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g5-012__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g5-012__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g5-012__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-g5-012__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "doxycycline.dose_unit",
+   "reference": "capsule",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "doxycycline.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "doxycycline.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "doxycycline.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "doxycycline.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "doxycycline.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: doxycycline",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

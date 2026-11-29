@@ -1,0 +1,320 @@
+{
+ "input": {
+  "id": "m1-a2-000__mms_kan_base__white_snr10",
+  "conversation": "m1-a2-000",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-a2-000.wav",
+  "audio_sha256": "6febedda7eb3d2f95729fe7c10567cabb3a5309d69b0504347b504a2041b7096",
+  "reference_file": "data/transcripts/gold/m1-a2-000__gold.json",
+  "reference_sha256": "8be37668c50108b7d0571633b973977ab8bba0e56e513e692b94482bb9687207",
+  "original_audio_sha256": "6febedda7eb3d2f95729fe7c10567cabb3a5309d69b0504347b504a2041b7096"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-a2-000__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಮಗುವಿಗೆ ಕೆಮ್ಮುಗಿದೆಯಾ ಎಷ್ಟು ದಿನದಿಯಾ ಹೌದು ಕೆಮ್ಮು ನಾಲ್ಕು ದಿನದಿಂದ ಇದೆ ನೆಗಡಿ ಇಲ್ಲಾ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 1.2,
+    "conf": 0.9996337081704821
+   },
+   {
+    "w": "ಕೆಮ್ಮುಗಿದೆಯಾ",
+    "char_start": 8,
+    "char_end": 20,
+    "start": 1.2,
+    "end": 2.28,
+    "conf": 0.9883841457574264
+   },
+   {
+    "w": "ಎಷ್ಟು",
+    "char_start": 21,
+    "char_end": 26,
+    "start": 2.28,
+    "end": 2.88,
+    "conf": 0.9988851679695977
+   },
+   {
+    "w": "ದಿನದಿಯಾ",
+    "char_start": 27,
+    "char_end": 34,
+    "start": 2.88,
+    "end": 3.74,
+    "conf": 0.9590426981449127
+   },
+   {
+    "w": "ಹೌದು",
+    "char_start": 35,
+    "char_end": 39,
+    "start": 3.74,
+    "end": 5.36,
+    "conf": 0.9833934083580971
+   },
+   {
+    "w": "ಕೆಮ್ಮು",
+    "char_start": 40,
+    "char_end": 46,
+    "start": 5.36,
+    "end": 5.78,
+    "conf": 0.9997730905359442
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 47,
+    "char_end": 53,
+    "start": 5.78,
+    "end": 6.22,
+    "conf": 0.9967727823690935
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 54,
+    "char_end": 61,
+    "start": 6.22,
+    "end": 6.82,
+    "conf": 0.9994000281606402
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 62,
+    "char_end": 65,
+    "start": 6.82,
+    "end": 7.48,
+    "conf": 0.9877491394678751
+   },
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 66,
+    "char_end": 71,
+    "start": 7.48,
+    "end": 8.38,
+    "conf": 0.997995275259018
+   },
+   {
+    "w": "ಇಲ್ಲಾ",
+    "char_start": 72,
+    "char_end": 77,
+    "start": 8.38,
+    "end": 8.94,
+    "conf": 0.997880392604404
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 78,
+    "char_end": 81,
+    "start": 8.94,
+    "end": 9.04,
+    "conf": 0.8352496723333994
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 82,
+    "char_end": 85,
+    "start": 9.04,
+    "end": 9.18,
+    "conf": 0.8533978760242462
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 86,
+    "char_end": 89,
+    "start": 9.18,
+    "end": 9.24,
+    "conf": 0.9009302655855814
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 90,
+    "char_end": 93,
+    "start": 9.24,
+    "end": 9.24,
+    "conf": 0.9062600334485372
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 94,
+    "char_end": 97,
+    "start": 9.24,
+    "end": 9.24,
+    "conf": 0.9296418925126394
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 98,
+    "char_end": 101,
+    "start": 9.24,
+    "end": 9.24,
+    "conf": 0.9508123497168223
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 102,
+    "char_end": 105,
+    "start": 9.24,
+    "end": 9.24,
+    "conf": 0.9356724818547567
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 106,
+    "char_end": 109,
+    "start": 9.24,
+    "end": 9.24,
+    "conf": 0.9526000618934631
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 110,
+    "char_end": 113,
+    "start": 9.24,
+    "end": 9.24,
+    "conf": 0.9564206103483835
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 114,
+    "char_end": 117,
+    "start": 9.24,
+    "end": 9.24,
+    "conf": 0.9580556452274323
+   }
+  ],
+  "latency_ms": 19762.9,
+  "audio_duration_s": 9.268,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T13:48:26Z"
+ },
+ "reference_text": "ಮಗುವಿಗೆ ಕೆಮ್ಮು ಇದೆಯಾ? ಎಷ್ಟು ದಿನದಿಂದ?\nಹೌದು, ಕೆಮ್ಮು ನಾಲ್ಕು ದಿನದಿಂದ ಇದೆ, ನೆಗಡಿ ಇಲ್ಲ.",
+ "metrics": {
+  "ref_chars": 81,
+  "char_edits": 49,
+  "cer": 0.6049382716049383,
+  "ref_graphemes": 53,
+  "grapheme_edits": 29,
+  "gcer": 0.5471698113207547,
+  "ref_words": 12,
+  "word_edits": 16,
+  "wer": 1.3333333333333333,
+  "ref_chars_nopunct": 76,
+  "cer_nopunct": 0.5921052631578947,
+  "word_edits_nopunct": 14,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 1.1666666666666667
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-a2-000__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-a2-000__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cough",
+    "present": false,
+    "evidence": {
+     "span_text": "ಕೆಮ್ಮು ನಾಲ್ಕು ದಿನದಿಂದ ಇದೆ ನೆಗಡಿ ಇಲ್ಲಾ",
+     "char_start": 40,
+     "char_end": 77,
+     "audio_start": 5.36,
+     "audio_end": 8.94
+    }
+   },
+   {
+    "name": "cold",
+    "present": false,
+    "evidence": {
+     "span_text": "ನೆಗಡಿ ಇಲ್ಲಾ",
+     "char_start": 66,
+     "char_end": 77,
+     "audio_start": 7.48,
+     "audio_end": 8.94
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "audio_start": 0.0,
+    "audio_end": 1.2
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-a2-000__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-a2-000__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: cold",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: cough",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ]
+}

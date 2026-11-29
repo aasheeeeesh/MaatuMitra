@@ -1,0 +1,366 @@
+{
+ "input": {
+  "id": "m1-d1-004__mms_kan_base__white_snr10",
+  "conversation": "m1-d1-004",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-d1-004.wav",
+  "audio_sha256": "59363b9b7691a2358850c8efd67c3c452104cb48e6ffce8b086e81829ddbb8af",
+  "reference_file": "data/transcripts/gold/m1-d1-004__gold.json",
+  "reference_sha256": "5a031417a9677dcff8875f31169dc5357765854a9e3558b1d070bd5d48237fe9",
+  "original_audio_sha256": "59363b9b7691a2358850c8efd67c3c452104cb48e6ffce8b086e81829ddbb8af"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-d1-004__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ನೆಗಡಿ ಮತ್ತು ಕೆಮ್ಮು ನಾಲ್ಕು ದಿನದಿಂದ ಇದೆ ಆಂತಿಬಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಆಂತಿಬಯಾಟಿಕ್ ತೆಗೆದುಕೊಳ್ಳಬಾರ್ದು ಯಾ ರಸಿಕ ಮಾರು ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳುವುದು",
+  "words": [
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": 0.0,
+    "end": 0.94,
+    "conf": 0.9993412017822265
+   },
+   {
+    "w": "ಮತ್ತು",
+    "char_start": 6,
+    "char_end": 11,
+    "start": 0.94,
+    "end": 1.82,
+    "conf": 0.9989820056491427
+   },
+   {
+    "w": "ಕೆಮ್ಮು",
+    "char_start": 12,
+    "char_end": 18,
+    "start": 1.82,
+    "end": 2.42,
+    "conf": 0.9925193840807135
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 19,
+    "char_end": 25,
+    "start": 2.42,
+    "end": 3.4,
+    "conf": 0.9719333702867682
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 26,
+    "char_end": 33,
+    "start": 3.4,
+    "end": 4.08,
+    "conf": 0.9993765694754464
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 34,
+    "char_end": 37,
+    "start": 4.08,
+    "end": 4.84,
+    "conf": 0.9631385803222656
+   },
+   {
+    "w": "ಆಂತಿಬಯಾಟಿಕ್",
+    "char_start": 38,
+    "char_end": 49,
+    "start": 4.84,
+    "end": 6.36,
+    "conf": 0.9481253411088671
+   },
+   {
+    "w": "ಕೊಡಿ",
+    "char_start": 50,
+    "char_end": 54,
+    "start": 6.36,
+    "end": 6.72,
+    "conf": 0.9965885728597641
+   },
+   {
+    "w": "ನೆಗಡಿಗೆ",
+    "char_start": 55,
+    "char_end": 62,
+    "start": 6.72,
+    "end": 8.96,
+    "conf": 0.9992291927337646
+   },
+   {
+    "w": "ಆಂತಿಬಯಾಟಿಕ್",
+    "char_start": 63,
+    "char_end": 74,
+    "start": 8.96,
+    "end": 10.24,
+    "conf": 0.9990260799725851
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಬಾರ್ದು",
+    "char_start": 75,
+    "char_end": 92,
+    "start": 10.24,
+    "end": 11.8,
+    "conf": 0.9822321496903896
+   },
+   {
+    "w": "ಯಾ",
+    "char_start": 93,
+    "char_end": 95,
+    "start": 11.8,
+    "end": 12.84,
+    "conf": 0.9984129965305328
+   },
+   {
+    "w": "ರಸಿಕ",
+    "char_start": 96,
+    "char_end": 100,
+    "start": 12.84,
+    "end": 13.32,
+    "conf": 0.8674700930714607
+   },
+   {
+    "w": "ಮಾರು",
+    "char_start": 101,
+    "char_end": 105,
+    "start": 13.32,
+    "end": 13.88,
+    "conf": 0.900960173457861
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 106,
+    "char_end": 110,
+    "start": 13.88,
+    "end": 14.38,
+    "conf": 0.9792823866009712
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 111,
+    "char_end": 117,
+    "start": 14.38,
+    "end": 15.02,
+    "conf": 0.9658070423386313
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 118,
+    "char_end": 125,
+    "start": 15.02,
+    "end": 15.9,
+    "conf": 0.9936401064579303
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 126,
+    "char_end": 130,
+    "start": 15.9,
+    "end": 16.68,
+    "conf": 0.9874401018023491
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 131,
+    "char_end": 135,
+    "start": 16.68,
+    "end": 17.26,
+    "conf": 0.9896827787160873
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 136,
+    "char_end": 140,
+    "start": 17.26,
+    "end": 17.72,
+    "conf": 0.9979441612958908
+   },
+   {
+    "w": "ದಿವಸ",
+    "char_start": 141,
+    "char_end": 145,
+    "start": 17.72,
+    "end": 18.18,
+    "conf": 0.998564250767231
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳುವುದು",
+    "char_start": 146,
+    "char_end": 162,
+    "start": 18.18,
+    "end": 19.22,
+    "conf": 0.9497154970322886
+   }
+  ],
+  "latency_ms": 16901.5,
+  "audio_duration_s": 19.528,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T13:52:04Z"
+ },
+ "reference_text": "ನೆಗಡಿ ಮತ್ತು ಕೆಮ್ಮು ನಾಲ್ಕು ದಿನದಿಂದ ಇದೆ, ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ.\nನೆಗಡಿಗೆ ಆಂಟಿಬಯಾಟಿಕ್ ತೆಗೆದುಕೊಳ್ಳಬಾರದು.\nparacetamol ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ.",
+ "metrics": {
+  "ref_chars": 160,
+  "char_edits": 23,
+  "cer": 0.14375,
+  "ref_graphemes": 104,
+  "grapheme_edits": 20,
+  "gcer": 0.19230769230769232,
+  "ref_words": 20,
+  "word_edits": 9,
+  "wer": 0.45,
+  "ref_chars_nopunct": 156,
+  "cer_nopunct": 0.1282051282051282,
+  "word_edits_nopunct": 7,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 0.35
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 4,
+   "reference_mentions": 4,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-d1-004__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-d1-004__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cold",
+    "present": true,
+    "evidence": {
+     "span_text": "ನೆಗಡಿ",
+     "char_start": 0,
+     "char_end": 5,
+     "audio_start": 0.0,
+     "audio_end": 0.94
+    }
+   },
+   {
+    "name": "cough",
+    "present": true,
+    "evidence": {
+     "span_text": "ಕೆಮ್ಮು",
+     "char_start": 12,
+     "char_end": 18,
+     "audio_start": 1.82,
+     "audio_end": 2.42
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-d1-004__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-d1-004__mms_kan_base__white_snr10",
+  "events": [
+   {
+    "rule": "coordination",
+    "item": "cold"
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.duration_days",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cold",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: cough",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  }
+ ]
+}

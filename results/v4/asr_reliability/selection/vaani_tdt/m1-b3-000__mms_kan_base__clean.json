@@ -1,0 +1,212 @@
+{
+ "input": {
+  "id": "m1-b3-000__mms_kan_base__clean",
+  "conversation": "m1-b3-000",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-b3-000.wav",
+  "audio_sha256": "c957cf1eaa955a11ec15eea43a55a2dc7491bbed24e5070c88bb62d470c1ae24",
+  "reference_file": "data/transcripts/gold/m1-b3-000__gold.json",
+  "reference_sha256": "adfe55b9b29e8f2f81206bcd65ab32af5ef389d8e4efdc293ba5908849940cb9",
+  "original_audio_sha256": "c957cf1eaa955a11ec15eea43a55a2dc7491bbed24e5070c88bb62d470c1ae24"
+ },
+ "config": "vaani_tdt",
+ "settings": {
+  "language": "kn",
+  "decoder": "tdt",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "non_speech_guard": true,
+  "vad_trimming": false,
+  "word_timestamps": false,
+  "word_confidence": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b3-000__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "vaani-fastconformer-kannada-int8",
+   "revision": "0f0f0080ea1e3da6e18eb6fbbbf1a4d0340b29b2"
+  },
+  "text": "ಈ ವಾರ ತ್ಯಾರಸಿತ ಮಾಲ್ ತೆಗೆದುಕೊಂಡಿದ್ದೀಯ ಇಲ್ಲ ತಲೆನೋವು ಇದೆಯಾ ಇಲ್ಲ",
+  "words": [
+   {
+    "w": "ಈ",
+    "char_start": 0,
+    "char_end": 1,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವಾರ",
+    "char_start": 2,
+    "char_end": 5,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತ್ಯಾರಸಿತ",
+    "char_start": 6,
+    "char_end": 14,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾಲ್",
+    "char_start": 15,
+    "char_end": 19,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಂಡಿದ್ದೀಯ",
+    "char_start": 20,
+    "char_end": 36,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 37,
+    "char_end": 41,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತಲೆನೋವು",
+    "char_start": 42,
+    "char_end": 49,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೆಯಾ",
+    "char_start": 50,
+    "char_end": 55,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 56,
+    "char_end": 60,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 1817.6,
+  "audio_duration_s": 10.38,
+  "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX TDT",
+  "created_at": "2026-11-15T19:15:47Z"
+ },
+ "reference_text": "ಈ ವಾರ ಪ್ಯಾರಸಿಟಮಾಲ್ ತೆಗೆದುಕೊಂಡಿದ್ದೀರಾ?\nಇಲ್ಲ.\nತಲೆನೋವು ಇದೆಯಾ?\nಇಲ್ಲ.",
+ "metrics": {
+  "ref_chars": 64,
+  "char_edits": 9,
+  "cer": 0.140625,
+  "ref_graphemes": 42,
+  "grapheme_edits": 8,
+  "gcer": 0.19047619047619047,
+  "ref_words": 8,
+  "word_edits": 6,
+  "wer": 0.75,
+  "ref_chars_nopunct": 60,
+  "cer_nopunct": 0.08333333333333333,
+  "word_edits_nopunct": 3,
+  "ref_words_nopunct": 8,
+  "wer_nopunct": 0.375
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 2,
+   "reference_mentions": 2,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b3-000__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b3-000__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "headache",
+    "present": false,
+    "evidence": {
+     "span_text": "ಇಲ್ಲ ತಲೆನೋವು ಇದೆಯಾ ಇಲ್ಲ",
+     "char_start": 37,
+     "char_end": 60,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b3-000__mms_kan_base__clean",
+  "source_transcript_id": "m1-b3-000__mms_kan_base__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "not_taken",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: headache",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  }
+ ]
+}

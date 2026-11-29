@@ -1,0 +1,262 @@
+{
+ "input": {
+  "id": "m1-h6-005__mms_kan_base__white_snr10",
+  "conversation": "m1-h6-005",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-h6-005.wav",
+  "audio_sha256": "ed9c0bb7c2ec915a64185d852ce11cc2866e06ee168fbe5a9e3ce3b9105b7a7f",
+  "reference_file": "data/transcripts/gold/m1-h6-005__gold.json",
+  "reference_sha256": "71404d9bdb9660f34c03a1d1da99d33722b1b43427f79713076b5a3ea3822fc8",
+  "original_audio_sha256": "ed9c0bb7c2ec915a64185d852ce11cc2866e06ee168fbe5a9e3ce3b9105b7a7f"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-h6-005__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಮೆತ್ರುವನಿಧ ಜೋಳು ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಲಕ್ಷಣಗಳು ಮುಂದುವರೆದರೆ ವೈದ್ಯರನ್ನು ಸಂಪಾದ್ಸಿಸಿದೆ",
+  "words": [
+   {
+    "w": "ಮೆತ್ರುವನಿಧ",
+    "char_start": 0,
+    "char_end": 10,
+    "start": 0.0,
+    "end": 1.16,
+    "conf": 0.9060676380207664
+   },
+   {
+    "w": "ಜೋಳು",
+    "char_start": 11,
+    "char_end": 15,
+    "start": 1.16,
+    "end": 1.76,
+    "conf": 0.85404122620821
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 16,
+    "char_end": 20,
+    "start": 1.76,
+    "end": 2.24,
+    "conf": 0.9991702884435654
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 21,
+    "char_end": 27,
+    "start": 2.24,
+    "end": 2.68,
+    "conf": 0.9987329298799689
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 28,
+    "char_end": 35,
+    "start": 2.68,
+    "end": 3.6,
+    "conf": 0.9993958106407752
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 36,
+    "char_end": 40,
+    "start": 3.6,
+    "end": 4.08,
+    "conf": 0.9929281547665596
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 41,
+    "char_end": 45,
+    "start": 4.08,
+    "end": 4.68,
+    "conf": 0.9902160093188286
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 46,
+    "char_end": 49,
+    "start": 4.68,
+    "end": 5.28,
+    "conf": 0.9994441966215769
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 50,
+    "char_end": 53,
+    "start": 5.28,
+    "end": 5.46,
+    "conf": 0.9974454740683237
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 54,
+    "char_end": 66,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಲಕ್ಷಣಗಳು",
+    "char_start": 67,
+    "char_end": 75,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮುಂದುವರೆದರೆ",
+    "char_start": 76,
+    "char_end": 87,
+    "start": 8.46,
+    "end": 9.54,
+    "conf": 0.971021144227548
+   },
+   {
+    "w": "ವೈದ್ಯರನ್ನು",
+    "char_start": 88,
+    "char_end": 98,
+    "start": 9.54,
+    "end": 10.56,
+    "conf": 0.9935697582032945
+   },
+   {
+    "w": "ಸಂಪಾದ್ಸಿಸಿದೆ",
+    "char_start": 99,
+    "char_end": 111,
+    "start": 10.56,
+    "end": 11.5,
+    "conf": 0.9315083765465281
+   }
+  ],
+  "latency_ms": 9367.9,
+  "audio_duration_s": 11.892,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:16:34Z"
+ },
+ "reference_text": "ಮೆಟ್ರೋನಿಡಜೋಲ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.\nಲಕ್ಷಣಗಳು ಮುಂದುವರಿದರೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+ "metrics": {
+  "ref_chars": 108,
+  "char_edits": 14,
+  "cer": 0.12962962962962962,
+  "ref_graphemes": 67,
+  "grapheme_edits": 12,
+  "gcer": 0.1791044776119403,
+  "ref_words": 13,
+  "word_edits": 5,
+  "wer": 0.38461538461538464,
+  "ref_chars_nopunct": 106,
+  "cer_nopunct": 0.12264150943396226,
+  "word_edits_nopunct": 4,
+  "ref_words_nopunct": 13,
+  "wer_nopunct": 0.3076923076923077
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-h6-005__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-h6-005__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-h6-005__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-h6-005__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: metronidazole",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

@@ -1,0 +1,394 @@
+{
+ "input": {
+  "id": "m1-g5-007__mms_kan_base__white_snr10",
+  "conversation": "m1-g5-007",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-g5-007.wav",
+  "audio_sha256": "18b3c2d5a530ccc75de503e77230b40b17a19c35ac35d2ff3215551c60f68fff",
+  "reference_file": "data/transcripts/gold/m1-g5-007__gold.json",
+  "reference_sha256": "a29773bd7fd023a36f327cd0fc829038634c3d15db86b1314779b489653bcbf3",
+  "original_audio_sha256": "18b3c2d5a530ccc75de503e77230b40b17a19c35ac35d2ff3215551c60f68fff"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g5-007__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಸೋಕಿಯಾಗ್ಲೆ ತಪಲೆಕ್ಸಿನು ಒಂದು ಯಾಪ್ಸುಲ್ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಹೊಂದುವ ಐದು ಪ್ರೋಫೆಂಟ್ ಮಿಲಿಗಾನ್ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮಾತ್ರ ತೀವ ಇದ್ದರೆ ಮಾತಾ ಬಿಡಿ ಬಿಡಿ ಬಿಡಿ ಬಿಡಿ ಬಿಡಿ ಬಿಡಿ ಬಿಡಿ ಬಿಡಿ",
+  "words": [
+   {
+    "w": "ಸೋಕಿಯಾಗ್ಲೆ",
+    "char_start": 0,
+    "char_end": 10,
+    "start": 0.0,
+    "end": 0.66,
+    "conf": 0.8211632065082851
+   },
+   {
+    "w": "ತಪಲೆಕ್ಸಿನು",
+    "char_start": 11,
+    "char_end": 21,
+    "start": 0.66,
+    "end": 1.82,
+    "conf": 0.8247007633510389
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 22,
+    "char_end": 26,
+    "start": 1.82,
+    "end": 2.2,
+    "conf": 0.987116277217865
+   },
+   {
+    "w": "ಯಾಪ್ಸುಲ್",
+    "char_start": 27,
+    "char_end": 35,
+    "start": 2.2,
+    "end": 2.8,
+    "conf": 0.8930528078760419
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 36,
+    "char_end": 43,
+    "start": 2.8,
+    "end": 3.48,
+    "conf": 0.9982406909649189
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 44,
+    "char_end": 50,
+    "start": 3.48,
+    "end": 4.16,
+    "conf": 0.9962619055401195
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 51,
+    "char_end": 55,
+    "start": 4.16,
+    "end": 4.58,
+    "conf": 0.9964926391839981
+   },
+   {
+    "w": "ಹೊಂದುವ",
+    "char_start": 56,
+    "char_end": 62,
+    "start": 4.58,
+    "end": 5.18,
+    "conf": 0.9722674638032913
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 63,
+    "char_end": 66,
+    "start": 5.18,
+    "end": 7.08,
+    "conf": 0.9416621923446655
+   },
+   {
+    "w": "ಪ್ರೋಫೆಂಟ್",
+    "char_start": 67,
+    "char_end": 76,
+    "start": 7.08,
+    "end": 8.04,
+    "conf": 0.9119566939771175
+   },
+   {
+    "w": "ಮಿಲಿಗಾನ್",
+    "char_start": 77,
+    "char_end": 85,
+    "start": 8.04,
+    "end": 8.78,
+    "conf": 0.9567391753196717
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 86,
+    "char_end": 93,
+    "start": 8.78,
+    "end": 9.36,
+    "conf": 0.999454126908229
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 94,
+    "char_end": 98,
+    "start": 9.36,
+    "end": 9.72,
+    "conf": 0.9932516142725945
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 99,
+    "char_end": 103,
+    "start": 9.72,
+    "end": 10.1,
+    "conf": 0.9985711723566055
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 104,
+    "char_end": 109,
+    "start": 10.1,
+    "end": 10.74,
+    "conf": 0.9996069537268745
+   },
+   {
+    "w": "ತೀವ",
+    "char_start": 110,
+    "char_end": 113,
+    "start": 10.74,
+    "end": 11.46,
+    "conf": 0.9507205684979757
+   },
+   {
+    "w": "ಇದ್ದರೆ",
+    "char_start": 114,
+    "char_end": 120,
+    "start": 11.46,
+    "end": 12.26,
+    "conf": 0.9819901260462675
+   },
+   {
+    "w": "ಮಾತಾ",
+    "char_start": 121,
+    "char_end": 125,
+    "start": 12.26,
+    "end": 13.8,
+    "conf": 0.9315543361008167
+   },
+   {
+    "w": "ಬಿಡಿ",
+    "char_start": 126,
+    "char_end": 130,
+    "start": 13.8,
+    "end": 14.34,
+    "conf": 0.7307699639350176
+   },
+   {
+    "w": "ಬಿಡಿ",
+    "char_start": 131,
+    "char_end": 135,
+    "start": 14.34,
+    "end": 14.48,
+    "conf": 0.8323679398745298
+   },
+   {
+    "w": "ಬಿಡಿ",
+    "char_start": 136,
+    "char_end": 140,
+    "start": 14.48,
+    "end": 14.66,
+    "conf": 0.953005738556385
+   },
+   {
+    "w": "ಬಿಡಿ",
+    "char_start": 141,
+    "char_end": 145,
+    "start": 14.66,
+    "end": 14.66,
+    "conf": 0.9427240118384361
+   },
+   {
+    "w": "ಬಿಡಿ",
+    "char_start": 146,
+    "char_end": 150,
+    "start": 14.66,
+    "end": 14.66,
+    "conf": 0.9549493342638016
+   },
+   {
+    "w": "ಬಿಡಿ",
+    "char_start": 151,
+    "char_end": 155,
+    "start": 14.66,
+    "end": 14.66,
+    "conf": 0.9590540155768394
+   },
+   {
+    "w": "ಬಿಡಿ",
+    "char_start": 156,
+    "char_end": 160,
+    "start": 14.66,
+    "end": 14.66,
+    "conf": 0.9606370478868484
+   },
+   {
+    "w": "ಬಿಡಿ",
+    "char_start": 161,
+    "char_end": 165,
+    "start": 14.66,
+    "end": 14.66,
+    "conf": 0.9654285907745361
+   }
+  ],
+  "latency_ms": 10028.3,
+  "audio_duration_s": 14.68,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:14:27Z"
+ },
+ "reference_text": "Tablet cephalexin ಒಂದು ಕ್ಯಾಪ್ಸೂಲ್ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಒಂದು ವಾರ.\nibuprofen ೨೦೦ mg ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮಾತ್ರ, fever ಇದ್ದರೆ ಮಾತ್ರ.\nಸರಿ.",
+ "metrics": {
+  "ref_chars": 130,
+  "char_edits": 92,
+  "cer": 0.7076923076923077,
+  "ref_graphemes": 98,
+  "grapheme_edits": 68,
+  "gcer": 0.6938775510204082,
+  "ref_words": 20,
+  "word_edits": 19,
+  "wer": 0.95,
+  "ref_chars_nopunct": 126,
+  "cer_nopunct": 0.7142857142857143,
+  "word_edits_nopunct": 18,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 0.9
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 5,
+   "extra": 1
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g5-007__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g5-007__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g5-007__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-g5-007__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cephalexin.dose_unit",
+   "reference": "capsule",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cephalexin.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cephalexin.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cephalexin.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cephalexin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cephalexin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.dose_value",
+   "reference": 200,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cephalexin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ibuprofen",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

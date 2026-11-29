@@ -1,0 +1,256 @@
+{
+ "input": {
+  "id": "m1-f4-002__mms_kan_base__white_snr10",
+  "conversation": "m1-f4-002",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-f4-002.wav",
+  "audio_sha256": "0d4f62341987eedc592b320a0015bafb00335343cebdf8c3caec253f937c4ac0",
+  "reference_file": "data/transcripts/gold/m1-f4-002__gold.json",
+  "reference_sha256": "f6216d820a7c1b42e08cf4e9afddb821a9747488ab6ffd9ac866a732efea5496",
+  "original_audio_sha256": "0d4f62341987eedc592b320a0015bafb00335343cebdf8c3caec253f937c4ac0"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-f4-002__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ನೆಗಡಿ ತಲೆನೋವು ಸುಸ್ತು ಇದೆಯಾ ಯಾವುದೇ ನೆಗಡಿ ಇಲ್ಲ ಯಾವುದೇ ತಲೆನೋವು ಇಲ್ಲ ಸುಸ್ತು ಇದೆ",
+  "words": [
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": 0.0,
+    "end": 1.1,
+    "conf": 0.9902073204517364
+   },
+   {
+    "w": "ತಲೆನೋವು",
+    "char_start": 6,
+    "char_end": 13,
+    "start": 1.1,
+    "end": 2.0,
+    "conf": 0.9938685085092273
+   },
+   {
+    "w": "ಸುಸ್ತು",
+    "char_start": 14,
+    "char_end": 20,
+    "start": 2.0,
+    "end": 2.5,
+    "conf": 0.9981007305058566
+   },
+   {
+    "w": "ಇದೆಯಾ",
+    "char_start": 21,
+    "char_end": 26,
+    "start": 2.5,
+    "end": 3.48,
+    "conf": 0.9954537451267242
+   },
+   {
+    "w": "ಯಾವುದೇ",
+    "char_start": 27,
+    "char_end": 33,
+    "start": 3.48,
+    "end": 5.04,
+    "conf": 0.997403159737587
+   },
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 34,
+    "char_end": 39,
+    "start": 5.04,
+    "end": 5.88,
+    "conf": 0.999448037147522
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 40,
+    "char_end": 44,
+    "start": 5.88,
+    "end": 6.44,
+    "conf": 0.9980067610740662
+   },
+   {
+    "w": "ಯಾವುದೇ",
+    "char_start": 45,
+    "char_end": 51,
+    "start": 6.44,
+    "end": 7.82,
+    "conf": 0.9772791514794031
+   },
+   {
+    "w": "ತಲೆನೋವು",
+    "char_start": 52,
+    "char_end": 59,
+    "start": 7.82,
+    "end": 9.02,
+    "conf": 0.9867023187024253
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 60,
+    "char_end": 64,
+    "start": 9.02,
+    "end": 9.62,
+    "conf": 0.9996026584080288
+   },
+   {
+    "w": "ಸುಸ್ತು",
+    "char_start": 65,
+    "char_end": 71,
+    "start": 9.62,
+    "end": 10.62,
+    "conf": 0.9968644109639254
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 72,
+    "char_end": 75,
+    "start": 10.62,
+    "end": 10.9,
+    "conf": 0.9914581775665283
+   }
+  ],
+  "latency_ms": 3517.4,
+  "audio_duration_s": 11.3,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:14:10Z"
+ },
+ "reference_text": "ನೆಗಡಿ, ತಲೆನೋವು, ಸುಸ್ತು ಇದೆಯಾ?\nಯಾವುದೇ ನೆಗಡಿ ಇಲ್ಲ, ಯಾವುದೇ ತಲೆನೋವು ಇಲ್ಲ, ಸುಸ್ತು ಇದೆ.",
+ "metrics": {
+  "ref_chars": 81,
+  "char_edits": 6,
+  "cer": 0.07407407407407407,
+  "ref_graphemes": 54,
+  "grapheme_edits": 6,
+  "gcer": 0.1111111111111111,
+  "ref_words": 12,
+  "word_edits": 6,
+  "wer": 0.5,
+  "ref_chars_nopunct": 75,
+  "cer_nopunct": 0.0,
+  "word_edits_nopunct": 0,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 0.0
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 2,
+   "reference_mentions": 2,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-f4-002__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-f4-002__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cold",
+    "present": false,
+    "evidence": {
+     "span_text": "ನೆಗಡಿ ಇಲ್ಲ ಯಾವುದೇ ತಲೆನೋವು ಇಲ್ಲ",
+     "char_start": 34,
+     "char_end": 64,
+     "audio_start": 5.04,
+     "audio_end": 9.62
+    }
+   },
+   {
+    "name": "headache",
+    "present": false,
+    "evidence": {
+     "span_text": "ಇಲ್ಲ ಯಾವುದೇ ತಲೆನೋವು ಇಲ್ಲ",
+     "char_start": 40,
+     "char_end": 64,
+     "audio_start": 5.88,
+     "audio_end": 9.62
+    }
+   },
+   {
+    "name": "tiredness",
+    "present": false,
+    "evidence": {
+     "span_text": "ಇಲ್ಲ ಯಾವುದೇ ತಲೆನೋವು ಇಲ್ಲ ಸುಸ್ತು",
+     "char_start": 40,
+     "char_end": 71,
+     "audio_start": 5.88,
+     "audio_end": 10.62
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-f4-002__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-f4-002__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: cold",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: headache",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: tiredness",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ]
+}

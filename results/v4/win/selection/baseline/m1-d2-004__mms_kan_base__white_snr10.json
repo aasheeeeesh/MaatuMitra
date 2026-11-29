@@ -1,0 +1,400 @@
+{
+ "input": {
+  "id": "m1-d2-004__mms_kan_base__white_snr10",
+  "conversation": "m1-d2-004",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-d2-004.wav",
+  "audio_sha256": "2ae821ceb18354bdc573715dcb81e792ccd709124cddcb5f6ac38f8d728d931b",
+  "reference_file": "data/transcripts/gold/m1-d2-004__gold.json",
+  "reference_sha256": "225cea5f42a34a2fb9ac5900632fa897d4b483cba64b2c6a63fb10c53553d9e7",
+  "original_audio_sha256": "2ae821ceb18354bdc573715dcb81e792ccd709124cddcb5f6ac38f8d728d931b"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-d2-004__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ನೆಗಡಿ ಇದೆ ಆಂತಿ ಬಯಾಟಿಕ್ ಹೊಡಿ ನೆಗಡಿಗೆ ಮೆಕ್ರೋನಿರ ಜೋನ್ ಬೇಯರ್ ವೈದ್ಯರ ಚೀಟಿ ಇಲ್ಲದೆ ಆಂತಿ ಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": 0.0,
+    "end": 1.14,
+    "conf": 0.9991492033004761
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 6,
+    "char_end": 9,
+    "start": 1.14,
+    "end": 1.84,
+    "conf": 0.9775024652481079
+   },
+   {
+    "w": "ಆಂತಿ",
+    "char_start": 10,
+    "char_end": 14,
+    "start": 1.84,
+    "end": 2.44,
+    "conf": 0.9066178128123283
+   },
+   {
+    "w": "ಬಯಾಟಿಕ್",
+    "char_start": 15,
+    "char_end": 22,
+    "start": 2.44,
+    "end": 3.18,
+    "conf": 0.9781196209100577
+   },
+   {
+    "w": "ಹೊಡಿ",
+    "char_start": 23,
+    "char_end": 27,
+    "start": 3.18,
+    "end": 3.5,
+    "conf": 0.9317855313420296
+   },
+   {
+    "w": "ನೆಗಡಿಗೆ",
+    "char_start": 28,
+    "char_end": 35,
+    "start": 3.5,
+    "end": 5.36,
+    "conf": 0.999144183737891
+   },
+   {
+    "w": "ಮೆಕ್ರೋನಿರ",
+    "char_start": 36,
+    "char_end": 45,
+    "start": 5.36,
+    "end": 6.04,
+    "conf": 0.9102010919767267
+   },
+   {
+    "w": "ಜೋನ್",
+    "char_start": 46,
+    "char_end": 50,
+    "start": 6.04,
+    "end": 6.48,
+    "conf": 0.9210343956947327
+   },
+   {
+    "w": "ಬೇಯರ್",
+    "char_start": 51,
+    "char_end": 56,
+    "start": 6.48,
+    "end": 7.88,
+    "conf": 0.8711515466372172
+   },
+   {
+    "w": "ವೈದ್ಯರ",
+    "char_start": 57,
+    "char_end": 63,
+    "start": 7.88,
+    "end": 8.64,
+    "conf": 0.9977461153810675
+   },
+   {
+    "w": "ಚೀಟಿ",
+    "char_start": 64,
+    "char_end": 68,
+    "start": 8.64,
+    "end": 9.28,
+    "conf": 0.871112771332264
+   },
+   {
+    "w": "ಇಲ್ಲದೆ",
+    "char_start": 69,
+    "char_end": 75,
+    "start": 9.28,
+    "end": 9.84,
+    "conf": 0.9823775887489319
+   },
+   {
+    "w": "ಆಂತಿ",
+    "char_start": 76,
+    "char_end": 80,
+    "start": 9.84,
+    "end": 10.64,
+    "conf": 0.996861033141613
+   },
+   {
+    "w": "ಬಯಾಟಿಕ್",
+    "char_start": 81,
+    "char_end": 88,
+    "start": 10.64,
+    "end": 11.38,
+    "conf": 0.9995529697491572
+   },
+   {
+    "w": "ಕೊಡುವಂತಿಲ್ಲ",
+    "char_start": 89,
+    "char_end": 100,
+    "start": 11.38,
+    "end": 12.14,
+    "conf": 0.9995319162096296
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 101,
+    "char_end": 104,
+    "start": 12.14,
+    "end": 12.36,
+    "conf": 0.9142674803733826
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 105,
+    "char_end": 108,
+    "start": 12.36,
+    "end": 12.48,
+    "conf": 0.9328351219495138
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 109,
+    "char_end": 112,
+    "start": 12.48,
+    "end": 12.54,
+    "conf": 0.9628887275854746
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 113,
+    "char_end": 116,
+    "start": 12.54,
+    "end": 12.54,
+    "conf": 0.9590271413326263
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 117,
+    "char_end": 120,
+    "start": 12.54,
+    "end": 12.54,
+    "conf": 0.958492229382197
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 121,
+    "char_end": 124,
+    "start": 12.54,
+    "end": 12.54,
+    "conf": 0.9557223618030548
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 125,
+    "char_end": 128,
+    "start": 12.54,
+    "end": 12.54,
+    "conf": 0.9575092494487762
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 129,
+    "char_end": 132,
+    "start": 12.54,
+    "end": 12.54,
+    "conf": 0.9644329448541006
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 133,
+    "char_end": 136,
+    "start": 12.54,
+    "end": 12.54,
+    "conf": 0.8332818647225698
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 137,
+    "char_end": 140,
+    "start": 12.54,
+    "end": 12.54,
+    "conf": 0.8536528944969177
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 141,
+    "char_end": 144,
+    "start": 12.54,
+    "end": 12.56,
+    "conf": 0.89899875720342
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 145,
+    "char_end": 148,
+    "start": 12.56,
+    "end": 12.56,
+    "conf": 0.8961629470189413
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 149,
+    "char_end": 152,
+    "start": 12.56,
+    "end": 12.56,
+    "conf": 0.9272329111893972
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 153,
+    "char_end": 156,
+    "start": 12.56,
+    "end": 12.56,
+    "conf": 0.9257255295912424
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 157,
+    "char_end": 160,
+    "start": 12.56,
+    "end": 12.56,
+    "conf": 0.9471745292345682
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 161,
+    "char_end": 164,
+    "start": 12.56,
+    "end": 12.56,
+    "conf": 0.952816923459371
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 165,
+    "char_end": 168,
+    "start": 12.56,
+    "end": 12.56,
+    "conf": 0.9564025501410166
+   }
+  ],
+  "latency_ms": 25768.4,
+  "audio_duration_s": 12.584,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T13:12:33Z"
+ },
+ "reference_text": "ನೆಗಡಿ ಇದೆ, ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ.\nನೆಗಡಿಗೆ ಮೆಟ್ರೋನಿಡಜೋಲ್ ಬೇಡ.\nವೈದ್ಯರ ಚೀಟಿ ಇಲ್ಲದೆ ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ.",
+ "metrics": {
+  "ref_chars": 99,
+  "char_edits": 82,
+  "cer": 0.8282828282828283,
+  "ref_graphemes": 63,
+  "grapheme_edits": 47,
+  "gcer": 0.746031746031746,
+  "ref_words": 12,
+  "word_edits": 27,
+  "wer": 2.25,
+  "ref_chars_nopunct": 95,
+  "cer_nopunct": 0.8421052631578947,
+  "word_edits_nopunct": 25,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 2.0833333333333335
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-d2-004__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-d2-004__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cold",
+    "present": false,
+    "evidence": {
+     "span_text": "ನೆಗಡಿ ಇದೆ ಆಂತಿ ಬಯಾಟಿಕ್ ಹೊಡಿ ನೆಗಡಿಗೆ ಮೆಕ್ರೋನಿರ ಜೋನ್ ಬೇಯರ್ ವೈದ್ಯರ ಚೀಟಿ ಇಲ್ಲದೆ ಆಂತಿ ಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ",
+     "char_start": 0,
+     "char_end": 100,
+     "audio_start": 0.0,
+     "audio_end": 12.14
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-d2-004__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-d2-004__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: metronidazole",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.status",
+   "reference": "advised_against",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cold",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ]
+}

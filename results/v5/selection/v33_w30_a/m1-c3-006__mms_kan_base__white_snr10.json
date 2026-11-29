@@ -1,0 +1,250 @@
+{
+ "input": {
+  "id": "m1-c3-006__mms_kan_base__white_snr10",
+  "conversation": "m1-c3-006",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-c3-006.wav",
+  "audio_sha256": "57b54732a528be1a022dbd40e544ac901ec8914c84f8cf51c5c08f883afb9760",
+  "reference_file": "data/transcripts/gold/m1-c3-006__gold.json",
+  "reference_sha256": "bf48e4c7c9809eb18853d4807fc6e5dcaa1b8d564ddae8a6d8829f5368d1b88f",
+  "original_audio_sha256": "57b54732a528be1a022dbd40e544ac901ec8914c84f8cf51c5c08f883afb9760"
+ },
+ "config": "v33_w30_a",
+ "settings": {
+  "language": "kn",
+  "features": "onnx_asr 0.12.0 NemoPreprocessorNumpy('nemo80')",
+  "decoder": "beam",
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "vocabulary": "v33",
+  "hotword_weight": 30.0,
+  "fix_a_rejoin_before_vowel_sign": true,
+  "fix_b_min_grapheme_clusters": 4,
+  "non_speech_guard": true,
+  "vad_trimming": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-c3-006__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಪತ್ರ ಈ ಮಾ ಆಸಿಡ್ ಚೋಲ್ ಎಲ್ಲ ಮುಗಿಸಿದಯಾ ಐರನ್ ಉಳಿದ ಮಾತ್ರೆ ಬೇರೆಯವರಿಗೆ ಕೊಡ ಕೂಡಲು",
+  "words": [
+   {
+    "w": "ಪತ್ರ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಈ",
+    "char_start": 5,
+    "char_end": 6,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾ",
+    "char_start": 7,
+    "char_end": 9,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆಸಿಡ್",
+    "char_start": 10,
+    "char_end": 15,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಚೋಲ್",
+    "char_start": 16,
+    "char_end": 20,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎಲ್ಲ",
+    "char_start": 21,
+    "char_end": 25,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮುಗಿಸಿದಯಾ",
+    "char_start": 26,
+    "char_end": 35,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐರನ್",
+    "char_start": 36,
+    "char_end": 40,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಉಳಿದ",
+    "char_start": 41,
+    "char_end": 45,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 46,
+    "char_end": 52,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬೇರೆಯವರಿಗೆ",
+    "char_start": 53,
+    "char_end": 63,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡ",
+    "char_start": 64,
+    "char_end": 67,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೂಡಲು",
+    "char_start": 68,
+    "char_end": 73,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 3699.3,
+  "audio_duration_s": 9.896,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-16T14:08:55Z"
+ },
+ "reference_text": "ಕೊಟ್ರೈಮಾಕ್ಸಜೋಲ್ ಎಲ್ಲ ಮುಗಿಸಿದಿರಾ?\nಇಲ್ಲ.\nಉಳಿದ ಮಾತ್ರೆ ಬೇರೆಯವರಿಗೆ ಕೊಡ ಕೂಡದು.",
+ "metrics": {
+  "ref_chars": 72,
+  "char_edits": 23,
+  "cer": 0.3194444444444444,
+  "ref_graphemes": 47,
+  "grapheme_edits": 21,
+  "gcer": 0.44680851063829785,
+  "ref_words": 9,
+  "word_edits": 8,
+  "wer": 0.8888888888888888,
+  "ref_chars_nopunct": 69,
+  "cer_nopunct": 0.2898550724637681,
+  "word_edits_nopunct": 8,
+  "ref_words_nopunct": 9,
+  "wer_nopunct": 0.8888888888888888
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-c3-006__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-c3-006__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [
+   {
+    "text": "give leftover tablets to others",
+    "negated": false,
+    "evidence": {
+     "span_text": "ಉಳಿದ ಮಾತ್ರೆ ಬೇರೆಯವರಿಗೆ ಕೊಡ ಕೂಡಲು",
+     "char_start": 41,
+     "char_end": 73,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "speaker": "unknown"
+   }
+  ],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-c3-006__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-c3-006__mms_kan_base__white_snr10",
+  "events": [
+   {
+    "rule": "phrase",
+    "pattern": "ADV-LEFTOVER-GIVE",
+    "negated": false
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "cotrimoxazole.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cotrimoxazole.status",
+   "reference": "stopped_early",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cotrimoxazole",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

@@ -1,0 +1,485 @@
+{
+ "input": {
+  "id": "m1-g6-004__mms_kan_base__clean",
+  "conversation": "m1-g6-004",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-g6-004.wav",
+  "audio_sha256": "a4816cec45f0b7e84fbf4d0c2a5c5b9029d1f6b6f42f42c6a824f1e7505af5c3",
+  "reference_file": "data/transcripts/gold/m1-g6-004__gold.json",
+  "reference_sha256": "7adbbb184d1afa8636cc0590ba50a401718ce57e9be1a0da8d44851a80001b33",
+  "original_audio_sha256": "a4816cec45f0b7e84fbf4d0c2a5c5b9029d1f6b6f42f42c6a824f1e7505af5c3"
+ },
+ "config": "v34_w20_a",
+ "settings": {
+  "language": "kn",
+  "features": "onnx_asr 0.12.0 NemoPreprocessorNumpy('nemo80')",
+  "decoder": "beam",
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "vocabulary": "v34",
+  "hotword_weight": 20.0,
+  "fix_a_rejoin_before_vowel_sign": true,
+  "fix_b_min_grapheme_clusters": null,
+  "non_speech_guard": true,
+  "vad_trimming": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g6-004__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ತಲೆನೋವು ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ ನಾಲ್ಕು ದಿನದಿಂದ ಚಳಿ ಇಲ್ಲ ಒಕೆ ಕ್ಲಿಂಡಾಮೈಸಿನ್ ಅರ ಮಿಲಿಗ್ ಗಾ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ತ್ಯಾರಸ್ಸಿಗ ಮಾು ಒಂದು ಮಾತ್ರರೆ ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ ಮೂರು ದಿವಸಕೋ",
+  "words": [
+   {
+    "w": "ತಲೆನೋವು",
+    "char_start": 0,
+    "char_end": 7,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎಷ್ಟು",
+    "char_start": 8,
+    "char_end": 13,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 14,
+    "char_end": 21,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 22,
+    "char_end": 25,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 26,
+    "char_end": 32,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 33,
+    "char_end": 40,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಚಳಿ",
+    "char_start": 41,
+    "char_end": 44,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 45,
+    "char_end": 49,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಕೆ",
+    "char_start": 50,
+    "char_end": 53,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕ್ಲಿಂಡಾಮೈಸಿನ್",
+    "char_start": 54,
+    "char_end": 67,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಅರ",
+    "char_start": 68,
+    "char_end": 70,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಿಲಿಗ್",
+    "char_start": 71,
+    "char_end": 77,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಗಾ",
+    "char_start": 78,
+    "char_end": 80,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 81,
+    "char_end": 88,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 89,
+    "char_end": 93,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 94,
+    "char_end": 98,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 99,
+    "char_end": 102,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 103,
+    "char_end": 106,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 107,
+    "char_end": 119,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತ್ಯಾರಸ್ಸಿಗ",
+    "char_start": 120,
+    "char_end": 130,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾು",
+    "char_start": 131,
+    "char_end": 134,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 135,
+    "char_end": 139,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರರೆ",
+    "char_start": 140,
+    "char_end": 147,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 148,
+    "char_end": 155,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 156,
+    "char_end": 160,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಾರಿ",
+    "char_start": 161,
+    "char_end": 165,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 166,
+    "char_end": 170,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿವಸಕೋ",
+    "char_start": 171,
+    "char_end": 177,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 7724.9,
+  "audio_duration_s": 21.128,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-16T14:19:28Z"
+ },
+ "reference_text": "ತಲೆನೋವು ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ?\nನಾಲ್ಕು ದಿನದಿಂದ, ಚಳಿ ಇಲ್ಲಾ.\nOK. clindamycin 300 mg ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ. Paracetamol ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ ಮೂರು ದಿವಸ ಕೂಡ.",
+ "metrics": {
+  "ref_chars": 173,
+  "char_edits": 50,
+  "cer": 0.28901734104046245,
+  "ref_graphemes": 124,
+  "grapheme_edits": 40,
+  "gcer": 0.3225806451612903,
+  "ref_words": 27,
+  "word_edits": 14,
+  "wer": 0.5185185185185185,
+  "ref_chars_nopunct": 167,
+  "cer_nopunct": 0.2754491017964072,
+  "word_edits_nopunct": 11,
+  "ref_words_nopunct": 27,
+  "wer_nopunct": 0.4074074074074074
+ },
+ "critical": {
+  "drug": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 6,
+   "reference_mentions": 7,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g6-004__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g6-004__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "headache",
+    "present": false,
+    "evidence": {
+     "span_text": "ತಲೆನೋವು ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ ನಾಲ್ಕು ದಿನದಿಂದ ಚಳಿ ಇಲ್ಲ",
+     "char_start": 0,
+     "char_end": 49,
+     "audio_start": null,
+     "audio_end": null
+    }
+   },
+   {
+    "name": "chills",
+    "present": false,
+    "evidence": {
+     "span_text": "ಚಳಿ ಇಲ್ಲ",
+     "char_start": 41,
+     "char_end": 49,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [
+   {
+    "drug": "clindamycin",
+    "dose_value": null,
+    "dose_unit": null,
+    "frequency_per_day": 3,
+    "duration_days": 5,
+    "negated": true,
+    "evidence": {
+     "span_text": "ಇಲ್ಲ ಒಕೆ ಕ್ಲಿಂಡಾಮೈಸಿನ್ ಅರ ಮಿಲಿಗ್ ಗಾ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿನ",
+     "char_start": 45,
+     "char_end": 106,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "route": null,
+    "strength_value": null,
+    "strength_unit": null,
+    "formulation": null,
+    "as_needed": null,
+    "food_timing": null,
+    "status": "unknown",
+    "speaker": "unknown",
+    "field_evidence": {}
+   }
+  ],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g6-004__mms_kan_base__clean",
+  "source_transcript_id": "m1-g6-004__mms_kan_base__clean",
+  "events": [
+   {
+    "rule": "drug_match",
+    "drug": "clindamycin",
+    "match_type": "exact",
+    "form": "ಕ್ಲಿಂಡಾಮೈಸಿನ್",
+    "char_start": 54
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "clindamycin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clindamycin.dose_value",
+   "reference": 300,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clindamycin.duration_days",
+   "reference": 5,
+   "output": 5,
+   "comparison": "match"
+  },
+  {
+   "field": "clindamycin.frequency_per_day",
+   "reference": 3,
+   "output": 3,
+   "comparison": "match"
+  },
+  {
+   "field": "clindamycin.negated",
+   "reference": false,
+   "output": true,
+   "comparison": "different"
+  },
+  {
+   "field": "clindamycin.status",
+   "reference": "prescribed",
+   "output": "unknown",
+   "comparison": "different"
+  },
+  {
+   "field": "medication entry: clindamycin",
+   "reference": "entry exists",
+   "output": "entry exists",
+   "comparison": "match"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.duration_days",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: chills",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: headache",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ]
+}

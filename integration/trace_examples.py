@@ -74,12 +74,12 @@ def compare_fields(gold: dict, predicted: dict) -> list[dict]:
 def trace(cid: str, config: str, variant: str) -> dict:
     if cid not in CASES or config not in CONFIGS or variant not in VARIANTS:
         raise ValueError("Choose one of the fixed DEV examples/settings")
-    assert cid in set((ROOT / "data/splits/dev.txt").read_text().split())
+    assert cid in set((ROOT / "data/splits/dev.txt").read_text(encoding="utf-8").split())
     reference_path = ROOT / f"data/transcripts/gold/{cid}__gold.json"
     asr_path = OUT / config / f"{cid}__mms_kan_base__{variant}.json"
     gold_path = ROOT / f"data/gold_v2/{cid}.json"
     reference, transcript, gold = [
-        json.loads(p.read_text()) for p in (reference_path, asr_path, gold_path)
+        json.loads(p.read_text(encoding="utf-8")) for p in (reference_path, asr_path, gold_path)
     ]
     meta = {key: gold["gold_record"][key] for key in ("patient_ref", "encounter_type")}
     record, extraction_log = extract(transcript, meta)

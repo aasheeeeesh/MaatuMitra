@@ -62,6 +62,7 @@ class FasterWhisperAdapter(ASRAdapter):
         initial_prompt: str | None = None,
         vad_filter: bool = False,
         non_speech_guard: bool = False,
+        hotwords: str | None = None,
     ):
         from faster_whisper import WhisperModel  # lazy: mock mode needs no package
 
@@ -71,6 +72,7 @@ class FasterWhisperAdapter(ASRAdapter):
         self.word_timestamps, self.initial_prompt = word_timestamps, initial_prompt
         self.vad_filter = vad_filter
         self.non_speech_guard = non_speech_guard
+        self.hotwords = hotwords
         self.hardware = hardware_string(compute_type, cpu_threads)
         self.model = WhisperModel(
             str(model_dir), device="cpu", compute_type=compute_type, cpu_threads=cpu_threads
@@ -89,6 +91,7 @@ class FasterWhisperAdapter(ASRAdapter):
             "word_timestamps": self.word_timestamps,
             "initial_prompt": self.initial_prompt,
             "non_speech_guard": self.non_speech_guard,
+            "hotwords": self.hotwords,
         }
 
     def transcribe(self, audio_path, audio_id=None, source="tts"):
@@ -121,6 +124,7 @@ class FasterWhisperAdapter(ASRAdapter):
             vad_filter=self.vad_filter,
             word_timestamps=self.word_timestamps,
             initial_prompt=self.initial_prompt,
+            hotwords=self.hotwords,
         )
         segments = list(segs)  # generator: decoding happens here
         text = " ".join(s.text.strip() for s in segments)

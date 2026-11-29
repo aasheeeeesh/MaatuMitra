@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import copy
 import json
+import os
 import random
 from pathlib import Path
 from typing import Any
@@ -64,6 +65,19 @@ def plant_negation_flip(record: dict[str, Any]) -> tuple[dict[str, Any], str]:
     return rec, "/symptoms/0/present"
 
 
+def fs_path(path: Path) -> Path:
+    """Path usable for file I/O even when it exceeds Windows' 260-character limit (deep
+    checkouts do). Adds the \\\\?\\ extended-length prefix on Windows; unchanged elsewhere."""
+    if os.name != "nt" or str(path).startswith("\\\\"):
+        return path
+    return Path("\\\\?\\" + os.path.normpath(os.path.abspath(path)))
+
+
+def read_json(path: Path) -> Any:
+    return json.loads(fs_path(path).read_text(encoding="utf-8"))
+
+
 def write_json(obj: Any, path: Path) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(obj, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    target = fs_path(path)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(json.dumps(obj, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

@@ -1,0 +1,428 @@
+{
+ "input": {
+  "id": "m1-c4-001__mms_kan_base__clean",
+  "conversation": "m1-c4-001",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-c4-001.wav",
+  "audio_sha256": "3ee47082cf8ab2d4919899ccf7d1e553c0415e38aea9f7dd6514200d4b754789",
+  "reference_file": "data/transcripts/gold/m1-c4-001__gold.json",
+  "reference_sha256": "0bd82212c57ba2130417880f5f048c79b9febcccf6f93e0df97bcb9764e6880c",
+  "original_audio_sha256": "3ee47082cf8ab2d4919899ccf7d1e553c0415e38aea9f7dd6514200d4b754789"
+ },
+ "config": "medium_beam3",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-c4-001__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-kannada-medium-ct2",
+   "revision": "9f22e66da7869fd9e7a967017ce0345452f08aec"
+  },
+  "text": "ಜ್ವರ ಕಡಿಮೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದೆ ಸತ್ಯರಾಕ್ಸಿನ್ ತಲಾ ಮೆಲ್ಲಿ ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ ಉಳಿದ ಮಾತ್ರ ಹಂಚಿಕೊಳ್ಳಲು ಮುಖ್ಯಮಂತ್ರಿ ಎಚ್ ಡಿ ಕುಮಾರಸ್ವಾಮಿ ಮಾಜಿ ಮುಖ್ಯಮಂತ್ರಿ ಎಚ್ ಡಿ ಕುಮಾರಸ್ವಾಮಿ ಮಾಜಿ ಮುಖ್ಯಮಂತ್ರಿ ಎಚ್ ಡಿ ಕುಮಾರಸ್ವಾಮಿ ಮಾಜಿ ಮುಖ್ಯಮಂತ್ರಿ ಎಚ್ ಡಿ ಕುಮಾರಸ್ವಾಮ�",
+  "words": [
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": 0.0,
+    "end": 0.96,
+    "conf": 0.9796034523418972
+   },
+   {
+    "w": "ಕಡಿಮೆ",
+    "char_start": 5,
+    "char_end": 10,
+    "start": 0.96,
+    "end": 1.5,
+    "conf": 0.9883763015270233
+   },
+   {
+    "w": "ಆದ",
+    "char_start": 11,
+    "char_end": 13,
+    "start": 1.5,
+    "end": 1.92,
+    "conf": 0.9971055388450623
+   },
+   {
+    "w": "ಮೇಲೆ",
+    "char_start": 14,
+    "char_end": 18,
+    "start": 1.92,
+    "end": 2.48,
+    "conf": 0.9906432032585144
+   },
+   {
+    "w": "ಏನು",
+    "char_start": 19,
+    "char_end": 22,
+    "start": 2.48,
+    "end": 2.84,
+    "conf": 0.9998405873775482
+   },
+   {
+    "w": "ಮಾಡಿದೆ",
+    "char_start": 23,
+    "char_end": 29,
+    "start": 2.84,
+    "end": 4.68,
+    "conf": 0.9837118784586588
+   },
+   {
+    "w": "ಸತ್ಯರಾಕ್ಸಿನ್",
+    "char_start": 30,
+    "char_end": 42,
+    "start": 4.68,
+    "end": 6.5,
+    "conf": 0.8096305827299753
+   },
+   {
+    "w": "ತಲಾ",
+    "char_start": 43,
+    "char_end": 46,
+    "start": 6.5,
+    "end": 7.22,
+    "conf": 0.8049994061390559
+   },
+   {
+    "w": "ಮೆಲ್ಲಿ",
+    "char_start": 47,
+    "char_end": 53,
+    "start": 7.22,
+    "end": 7.78,
+    "conf": 0.8626807846806266
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 54,
+    "char_end": 59,
+    "start": 7.78,
+    "end": 8.24,
+    "conf": 0.9387323525216844
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳದೆ",
+    "char_start": 60,
+    "char_end": 73,
+    "start": 8.24,
+    "end": 9.32,
+    "conf": 0.9818752217292785
+   },
+   {
+    "w": "ಬಿಟ್ಟೆ",
+    "char_start": 74,
+    "char_end": 80,
+    "start": 9.32,
+    "end": 11.08,
+    "conf": 0.9812795628200878
+   },
+   {
+    "w": "ಉಳಿದ",
+    "char_start": 81,
+    "char_end": 85,
+    "start": 11.08,
+    "end": 11.5,
+    "conf": 0.9327227100729942
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 86,
+    "char_end": 91,
+    "start": 11.5,
+    "end": 12.02,
+    "conf": 0.9846726655960083
+   },
+   {
+    "w": "ಹಂಚಿಕೊಳ್ಳಲು",
+    "char_start": 92,
+    "char_end": 103,
+    "start": 12.02,
+    "end": 13.86,
+    "conf": 0.9668682245981126
+   },
+   {
+    "w": "ಮುಖ್ಯಮಂತ್ರಿ",
+    "char_start": 104,
+    "char_end": 115,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.8814120993018151
+   },
+   {
+    "w": "ಎಚ್",
+    "char_start": 116,
+    "char_end": 119,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.8152070760726928
+   },
+   {
+    "w": "ಡಿ",
+    "char_start": 120,
+    "char_end": 122,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.8612689524888992
+   },
+   {
+    "w": "ಕುಮಾರಸ್ವಾಮಿ",
+    "char_start": 123,
+    "char_end": 134,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.8990831460271563
+   },
+   {
+    "w": "ಮಾಜಿ",
+    "char_start": 135,
+    "char_end": 139,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.7440167013555765
+   },
+   {
+    "w": "ಮುಖ್ಯಮಂತ್ರಿ",
+    "char_start": 140,
+    "char_end": 151,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.9568563267588616
+   },
+   {
+    "w": "ಎಚ್",
+    "char_start": 152,
+    "char_end": 155,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.8636172235012054
+   },
+   {
+    "w": "ಡಿ",
+    "char_start": 156,
+    "char_end": 158,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.9504600465297699
+   },
+   {
+    "w": "ಕುಮಾರಸ್ವಾಮಿ",
+    "char_start": 159,
+    "char_end": 170,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.9289956177983966
+   },
+   {
+    "w": "ಮಾಜಿ",
+    "char_start": 171,
+    "char_end": 175,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.8317822962999344
+   },
+   {
+    "w": "ಮುಖ್ಯಮಂತ್ರಿ",
+    "char_start": 176,
+    "char_end": 187,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.9433203786611557
+   },
+   {
+    "w": "ಎಚ್",
+    "char_start": 188,
+    "char_end": 191,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.8757584393024445
+   },
+   {
+    "w": "ಡಿ",
+    "char_start": 192,
+    "char_end": 194,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.9619035571813583
+   },
+   {
+    "w": "ಕುಮಾರಸ್ವಾಮಿ",
+    "char_start": 195,
+    "char_end": 206,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.9382609043802533
+   },
+   {
+    "w": "ಮಾಜಿ",
+    "char_start": 207,
+    "char_end": 211,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.852171067148447
+   },
+   {
+    "w": "ಮುಖ್ಯಮಂತ್ರಿ",
+    "char_start": 212,
+    "char_end": 223,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.9503196582198143
+   },
+   {
+    "w": "ಎಚ್",
+    "char_start": 224,
+    "char_end": 227,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.8920683979988098
+   },
+   {
+    "w": "ಡಿ",
+    "char_start": 228,
+    "char_end": 230,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.966247096657753
+   },
+   {
+    "w": "ಕುಮಾರಸ್ವಾಮ�",
+    "char_start": 231,
+    "char_end": 242,
+    "start": 13.86,
+    "end": 14.02,
+    "conf": 0.9356242761015892
+   }
+  ],
+  "latency_ms": 179957.8,
+  "audio_duration_s": 14.056,
+  "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-15T19:18:20Z"
+ },
+ "reference_text": "ಜ್ವರ ಕಡಿಮೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದಿರಿ?\nಸೆಫ್ಯುರಾಕ್ಸಿಮ್ 500 mg ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ.\nಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳ ಕೂಡದು.",
+ "metrics": {
+  "ref_chars": 112,
+  "char_edits": 157,
+  "cer": 1.4017857142857142,
+  "ref_graphemes": 73,
+  "grapheme_edits": 102,
+  "gcer": 1.3972602739726028,
+  "ref_words": 16,
+  "word_edits": 27,
+  "wer": 1.6875,
+  "ref_chars_nopunct": 109,
+  "cer_nopunct": 1.4128440366972477,
+  "word_edits_nopunct": 26,
+  "ref_words_nopunct": 16,
+  "wer_nopunct": 1.625
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-c4-001__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-c4-001__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "fever",
+    "present": false,
+    "evidence": {
+     "span_text": "ಜ್ವರ ಕಡಿಮೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದೆ ಸತ್ಯರಾಕ್ಸಿನ್ ತಲಾ ಮೆಲ್ಲಿ ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳದೆ",
+     "char_start": 0,
+     "char_end": 73,
+     "audio_start": 0.0,
+     "audio_end": 9.32
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-c4-001__mms_kan_base__clean",
+  "source_transcript_id": "m1-c4-001__mms_kan_base__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cefuroxime.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.dose_value",
+   "reference": 500,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.status",
+   "reference": "stopped_early",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefuroxime",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": null,
+   "output": false,
+   "comparison": "extra"
+  }
+ ]
+}

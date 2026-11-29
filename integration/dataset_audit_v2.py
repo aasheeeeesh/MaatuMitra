@@ -18,13 +18,16 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def main():
-    splits = {s: set((ROOT / f"data/splits/{s}.txt").read_text().split()) for s in ("dev", "test")}
+    splits = {
+        s: set((ROOT / f"data/splits/{s}.txt").read_text(encoding="utf-8").split())
+        for s in ("dev", "test")
+    }
     rows, invalid = [], []
     texts = {s: {} for s in splits}
     for split, ids in splits.items():
         for cid in sorted(ids):
             path = ROOT / f"data/gold_v2/{cid}.json"
-            doc = json.loads(path.read_text())
+            doc = json.loads(path.read_text(encoding="utf-8"))
             errors = validate_doc("gold.v2", doc)
             if errors:
                 invalid.append({"id": cid, "errors": errors[:3]})
@@ -49,10 +52,12 @@ def main():
                 }
             )
     guard = SplitGuard(ROOT, "test")
-    families = load_families(guard, json.loads((ROOT / "data/splits/split_plan.json").read_text()))
+    families = load_families(
+        guard, json.loads((ROOT / "data/splits/split_plan.json").read_text(encoding="utf-8"))
+    )
     frames = overlap_rows(families)
     lock_errors, missing_audio = [], 0
-    for line in (ROOT / "data/splits/test.lock").read_text().splitlines():
+    for line in (ROOT / "data/splits/test.lock").read_text(encoding="utf-8").splitlines():
         if not line or line.startswith("#"):
             continue
         expected, name = line.split(maxsplit=1)

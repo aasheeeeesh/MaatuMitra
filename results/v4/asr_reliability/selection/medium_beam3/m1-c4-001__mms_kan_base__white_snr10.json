@@ -1,0 +1,322 @@
+{
+ "input": {
+  "id": "m1-c4-001__mms_kan_base__white_snr10",
+  "conversation": "m1-c4-001",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-c4-001.wav",
+  "audio_sha256": "9d36aacea45e31692e67e1568938f99590b18806869fc176ef24dca765f778a4",
+  "reference_file": "data/transcripts/gold/m1-c4-001__gold.json",
+  "reference_sha256": "0bd82212c57ba2130417880f5f048c79b9febcccf6f93e0df97bcb9764e6880c",
+  "original_audio_sha256": "9d36aacea45e31692e67e1568938f99590b18806869fc176ef24dca765f778a4"
+ },
+ "config": "medium_beam3",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-c4-001__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-kannada-medium-ct2",
+   "revision": "9f22e66da7869fd9e7a967017ce0345452f08aec"
+  },
+  "text": "ಜ್ವರ ಕಡಿಮೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದರೆ ತೆಗೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ ಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳಲು ಮುಖ್ಯಮಂತ್ರಿ ಎಚ್ ಡಿ ಕುಮಾರಸ್ವಾಮಿ ಅವರೊಂದಿಗೆ ಮಾತುಕತೆ ನಡೆಸಿದ್ದಾರೆ ಎಂದು ತಿಳಿಸಿದರು",
+  "words": [
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": 0.0,
+    "end": 0.96,
+    "conf": 0.9612657683236259
+   },
+   {
+    "w": "ಕಡಿಮೆ",
+    "char_start": 5,
+    "char_end": 10,
+    "start": 0.96,
+    "end": 1.54,
+    "conf": 0.9986407041549683
+   },
+   {
+    "w": "ಆದ",
+    "char_start": 11,
+    "char_end": 13,
+    "start": 1.54,
+    "end": 1.92,
+    "conf": 0.9939510226249695
+   },
+   {
+    "w": "ಮೇಲೆ",
+    "char_start": 14,
+    "char_end": 18,
+    "start": 1.92,
+    "end": 2.46,
+    "conf": 0.9735281616449356
+   },
+   {
+    "w": "ಏನು",
+    "char_start": 19,
+    "char_end": 22,
+    "start": 2.46,
+    "end": 2.84,
+    "conf": 0.9997498790423075
+   },
+   {
+    "w": "ಮಾಡಿದರೆ",
+    "char_start": 23,
+    "char_end": 30,
+    "start": 2.84,
+    "end": 6.16,
+    "conf": 0.8844875459160123
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳದೆ",
+    "char_start": 31,
+    "char_end": 44,
+    "start": 6.16,
+    "end": 9.34,
+    "conf": 0.9548441815376282
+   },
+   {
+    "w": "ಬಿಟ್ಟೆ",
+    "char_start": 45,
+    "char_end": 51,
+    "start": 9.34,
+    "end": 11.1,
+    "conf": 0.8969777226448059
+   },
+   {
+    "w": "ಉಳಿದ",
+    "char_start": 52,
+    "char_end": 56,
+    "start": 11.1,
+    "end": 11.52,
+    "conf": 0.9959509968757629
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 57,
+    "char_end": 63,
+    "start": 11.52,
+    "end": 12.48,
+    "conf": 0.9693546999584545
+   },
+   {
+    "w": "ಹಂಚಿಕೊಳ್ಳಲು",
+    "char_start": 64,
+    "char_end": 75,
+    "start": 12.48,
+    "end": 13.64,
+    "conf": 0.9602068974858239
+   },
+   {
+    "w": "ಮುಖ್ಯಮಂತ್ರಿ",
+    "char_start": 76,
+    "char_end": 87,
+    "start": 13.64,
+    "end": 13.86,
+    "conf": 0.8711572248488665
+   },
+   {
+    "w": "ಎಚ್",
+    "char_start": 88,
+    "char_end": 91,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.834352993965149
+   },
+   {
+    "w": "ಡಿ",
+    "char_start": 92,
+    "char_end": 94,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.8623645007610321
+   },
+   {
+    "w": "ಕುಮಾರಸ್ವಾಮಿ",
+    "char_start": 95,
+    "char_end": 106,
+    "start": 13.86,
+    "end": 13.98,
+    "conf": 0.9092055445625669
+   },
+   {
+    "w": "ಅವರೊಂದಿಗೆ",
+    "char_start": 107,
+    "char_end": 116,
+    "start": 13.98,
+    "end": 13.98,
+    "conf": 0.8455434143543243
+   },
+   {
+    "w": "ಮಾತುಕತೆ",
+    "char_start": 117,
+    "char_end": 124,
+    "start": 13.98,
+    "end": 13.98,
+    "conf": 0.9345025760786874
+   },
+   {
+    "w": "ನಡೆಸಿದ್ದಾರೆ",
+    "char_start": 125,
+    "char_end": 136,
+    "start": 13.98,
+    "end": 14.0,
+    "conf": 0.9184350030762809
+   },
+   {
+    "w": "ಎಂದು",
+    "char_start": 137,
+    "char_end": 141,
+    "start": 14.0,
+    "end": 14.0,
+    "conf": 0.9368929266929626
+   },
+   {
+    "w": "ತಿಳಿಸಿದರು",
+    "char_start": 142,
+    "char_end": 151,
+    "start": 14.0,
+    "end": 14.02,
+    "conf": 0.9223011777632766
+   }
+  ],
+  "latency_ms": 87337.0,
+  "audio_duration_s": 14.056,
+  "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-15T19:19:48Z"
+ },
+ "reference_text": "ಜ್ವರ ಕಡಿಮೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದಿರಿ?\nಸೆಫ್ಯುರಾಕ್ಸಿಮ್ 500 mg ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ.\nಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳ ಕೂಡದು.",
+ "metrics": {
+  "ref_chars": 112,
+  "char_edits": 92,
+  "cer": 0.8214285714285714,
+  "ref_graphemes": 73,
+  "grapheme_edits": 59,
+  "gcer": 0.8082191780821918,
+  "ref_words": 16,
+  "word_edits": 14,
+  "wer": 0.875,
+  "ref_chars_nopunct": 109,
+  "cer_nopunct": 0.8256880733944955,
+  "word_edits_nopunct": 14,
+  "ref_words_nopunct": 16,
+  "wer_nopunct": 0.875
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-c4-001__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-c4-001__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [
+   {
+    "text": "do not share leftover tablets",
+    "negated": true,
+    "evidence": {
+     "span_text": "ಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳಲು ಮುಖ್ಯಮಂತ್ರಿ ಎಚ್ ಡಿ ಕುಮಾರಸ್ವಾಮಿ ಅವರೊಂದಿಗೆ ಮಾತುಕತೆ ನಡೆಸಿದ್ದಾರೆ ಎಂದು ತಿಳಿಸಿದರು",
+     "char_start": 52,
+     "char_end": 151,
+     "audio_start": 11.1,
+     "audio_end": 14.02
+    },
+    "speaker": "unknown"
+   }
+  ],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-c4-001__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-c4-001__mms_kan_base__white_snr10",
+  "events": [
+   {
+    "rule": "symptom_skipped_conditional",
+    "item": "fever",
+    "char_start": 0
+   },
+   {
+    "rule": "phrase",
+    "pattern": "ADV-LEFTOVER-SHARE",
+    "negated": true
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "cefuroxime.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.dose_value",
+   "reference": 500,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.status",
+   "reference": "stopped_early",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefuroxime",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

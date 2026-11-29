@@ -1,0 +1,440 @@
+{
+ "input": {
+  "id": "m1-i4-006__mms_kan_base__white_snr10",
+  "conversation": "m1-i4-006",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-i4-006.wav",
+  "audio_sha256": "13ad4642555f1ddd432a618a038fa9b4c37fc5cdd030e928224b28d69602817e",
+  "reference_file": "data/transcripts/gold/m1-i4-006__gold.json",
+  "reference_sha256": "544274cfe9d26b6b9f3847cbf5e39943598188f1d404e88bd5c5c92937312850",
+  "original_audio_sha256": "13ad4642555f1ddd432a618a038fa9b4c37fc5cdd030e928224b28d69602817e"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-i4-006__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಈ ಮಾತ್ರೆ ಎಷ್ಟು ಸಲ ತೆಗೆದುಕೊಳ್ಳಬೇಕು ಚೀಪಿ ಓದಿದ್ದರೆ ಗೊತ್ತಾಗುತ್ತಿತ್ತು ಐರನ್ ಕೋಲಿಕ್ ಆಸಿಕ್ ಒಂದು ಮಾತ್ರ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಈ",
+    "char_start": 0,
+    "char_end": 1,
+    "start": 0.0,
+    "end": 0.54,
+    "conf": 0.9929390847682953
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 2,
+    "char_end": 8,
+    "start": 0.54,
+    "end": 1.48,
+    "conf": 0.9960689165375449
+   },
+   {
+    "w": "ಎಷ್ಟು",
+    "char_start": 9,
+    "char_end": 14,
+    "start": 1.48,
+    "end": 2.04,
+    "conf": 0.9997282955381606
+   },
+   {
+    "w": "ಸಲ",
+    "char_start": 15,
+    "char_end": 17,
+    "start": 2.04,
+    "end": 2.28,
+    "conf": 0.9997375458478928
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಬೇಕು",
+    "char_start": 18,
+    "char_end": 33,
+    "start": 2.28,
+    "end": 4.02,
+    "conf": 0.9965446200864069
+   },
+   {
+    "w": "ಚೀಪಿ",
+    "char_start": 34,
+    "char_end": 38,
+    "start": 4.02,
+    "end": 5.24,
+    "conf": 0.8858357146382332
+   },
+   {
+    "w": "ಓದಿದ್ದರೆ",
+    "char_start": 39,
+    "char_end": 47,
+    "start": 5.24,
+    "end": 6.26,
+    "conf": 0.9714191555976868
+   },
+   {
+    "w": "ಗೊತ್ತಾಗುತ್ತಿತ್ತು",
+    "char_start": 48,
+    "char_end": 64,
+    "start": 6.26,
+    "end": 7.54,
+    "conf": 0.9949889368024366
+   },
+   {
+    "w": "ಐರನ್",
+    "char_start": 65,
+    "char_end": 69,
+    "start": 7.54,
+    "end": 8.28,
+    "conf": 0.9112403988838196
+   },
+   {
+    "w": "ಕೋಲಿಕ್",
+    "char_start": 70,
+    "char_end": 76,
+    "start": 8.28,
+    "end": 8.82,
+    "conf": 0.9450400065292012
+   },
+   {
+    "w": "ಆಸಿಕ್",
+    "char_start": 77,
+    "char_end": 82,
+    "start": 8.82,
+    "end": 9.34,
+    "conf": 0.8951419790585836
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 83,
+    "char_end": 87,
+    "start": 9.34,
+    "end": 9.84,
+    "conf": 0.9249764159321785
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 88,
+    "char_end": 93,
+    "start": 9.84,
+    "end": 10.22,
+    "conf": 0.9976185692681206
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 94,
+    "char_end": 101,
+    "start": 10.22,
+    "end": 11.8,
+    "conf": 0.9325316536885041
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 102,
+    "char_end": 106,
+    "start": 11.8,
+    "end": 12.32,
+    "conf": 0.9997788667678833
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 107,
+    "char_end": 111,
+    "start": 12.32,
+    "end": 12.74,
+    "conf": 0.9985576719045639
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 112,
+    "char_end": 124,
+    "start": 12.74,
+    "end": 13.5,
+    "conf": 0.9964071797287982
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 125,
+    "char_end": 128,
+    "start": 13.5,
+    "end": 13.62,
+    "conf": 0.8398367265860239
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 129,
+    "char_end": 132,
+    "start": 13.62,
+    "end": 13.76,
+    "conf": 0.8758573730786642
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 133,
+    "char_end": 136,
+    "start": 13.76,
+    "end": 13.76,
+    "conf": 0.916979173819224
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 137,
+    "char_end": 140,
+    "start": 13.76,
+    "end": 13.86,
+    "conf": 0.921799490849177
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 141,
+    "char_end": 144,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.952826201915741
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 145,
+    "char_end": 148,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.9396119813124338
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 149,
+    "char_end": 152,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.9507089257240295
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 153,
+    "char_end": 156,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.9576541781425476
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 157,
+    "char_end": 160,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.9615488052368164
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 161,
+    "char_end": 164,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.9558165868123373
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 165,
+    "char_end": 168,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.9605774084726969
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 169,
+    "char_end": 172,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.9708135426044464
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 173,
+    "char_end": 176,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.9714636305967966
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 177,
+    "char_end": 180,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.8485758602619171
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 181,
+    "char_end": 184,
+    "start": 13.86,
+    "end": 13.86,
+    "conf": 0.8535191267728806
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 185,
+    "char_end": 188,
+    "start": 13.86,
+    "end": 13.9,
+    "conf": 0.9005347589651743
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 189,
+    "char_end": 192,
+    "start": 13.9,
+    "end": 13.9,
+    "conf": 0.9212632278601328
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 193,
+    "char_end": 196,
+    "start": 13.9,
+    "end": 13.9,
+    "conf": 0.9113607307275137
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 197,
+    "char_end": 200,
+    "start": 13.9,
+    "end": 13.9,
+    "conf": 0.9073363840579987
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 201,
+    "char_end": 204,
+    "start": 13.9,
+    "end": 13.9,
+    "conf": 0.9378024240334829
+   }
+  ],
+  "latency_ms": 32988.6,
+  "audio_duration_s": 13.924,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T13:57:30Z"
+ },
+ "reference_text": "ಈ ಮಾತ್ರೆ ಎಷ್ಟು ಸಲ ತೆಗೆದುಕೊಳ್ಳಬೇಕು?\nಚೀಟಿ ಓದಿದ್ದರೆ ಗೊತ್ತಾಗುತ್ತಿತ್ತು. ಐರನ್ ಫೋಲಿಕ್ ಆಸಿಡ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ.",
+ "metrics": {
+  "ref_chars": 128,
+  "char_edits": 86,
+  "cer": 0.671875,
+  "ref_graphemes": 79,
+  "grapheme_edits": 46,
+  "gcer": 0.5822784810126582,
+  "ref_words": 17,
+  "word_edits": 27,
+  "wer": 1.588235294117647,
+  "ref_chars_nopunct": 125,
+  "cer_nopunct": 0.672,
+  "word_edits_nopunct": 24,
+  "ref_words_nopunct": 17,
+  "wer_nopunct": 1.411764705882353
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 2,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-i4-006__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-i4-006__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-i4-006__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-i4-006__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "iron-folic acid.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "iron-folic acid.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "iron-folic acid.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "iron-folic acid.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "iron-folic acid.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: iron-folic acid",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

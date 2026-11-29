@@ -1,0 +1,753 @@
+{
+ "seed": 20261116,
+ "scope": "DEV only: model selection and disjoint internal confirmation; synthetic single TTS voice; no native audio validation",
+ "selection_conversations": [
+  "m1-a2-004",
+  "m1-b3-000",
+  "m1-c4-001",
+  "m1-d2-004",
+  "m1-e5-008",
+  "m1-f3-002",
+  "m1-g5-012",
+  "m1-h6-006",
+  "m1-i5-002"
+ ],
+ "confirmation_conversations": [
+  "m1-a2-000",
+  "m1-a3-003",
+  "m1-b6-000",
+  "m1-b7-003",
+  "m1-c3-007",
+  "m1-c4-007",
+  "m1-d1-001",
+  "m1-d1-004",
+  "m1-e4-002",
+  "m1-e7-001",
+  "m1-f2-003",
+  "m1-f4-006",
+  "m1-g7-004",
+  "m1-g7-009",
+  "m1-h6-001",
+  "m1-h6-003",
+  "m1-i4-000",
+  "m1-i4-006"
+ ],
+ "configs": {
+  "baseline": [
+   "whisper-small-vaani-kannada",
+   3,
+   false
+  ],
+  "medium_beam1": [
+   "whisper-kannada-medium-ct2",
+   1,
+   false
+  ],
+  "medium_beam3": [
+   "whisper-kannada-medium-ct2",
+   3,
+   false
+  ],
+  "medium_hotwords": [
+   "whisper-kannada-medium-ct2",
+   3,
+   true
+  ],
+  "indic_ctc": [
+   "indicconformer-kannada-int8",
+   null,
+   false
+  ]
+ },
+ "fixed_hotwords": "ಅಮಾಕ್ಸಿಸಿಲಿನ್, ಅಜಿತ್ರೋಮೈಸಿನ್, ಸೆಫಿಕ್ಸಿಮ್, ಮೆಟ್ರೋನಿಡಜೋಲ್, ಪ್ಯಾರಸಿಟಮಾಲ್, ಐಬ್ಯುಪ್ರೋಫೆನ್",
+ "models": {
+  "whisper-small-vaani-kannada": {
+   "kind": "hf_whisper_to_ct2",
+   "repo": "ARTPARK-IISc/whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b",
+   "licence": "Apache-2.0",
+   "patterns": [
+    "config.json",
+    "model.safetensors",
+    "preprocessor_config.json",
+    "tokenizer_config.json",
+    "vocab.json",
+    "merges.txt",
+    "added_tokens.json",
+    "special_tokens_map.json",
+    "normalizer.json",
+    "generation_config.json"
+   ],
+   "kannada": "Whisper small fine-tuned on Kannada (Vaani); data and quality UNVERIFIED"
+  },
+  "whisper-kannada-medium-ct2": {
+   "kind": "ct2",
+   "repo": "mohankumars26/whisper-kannada-medium-ct2",
+   "revision": "9f22e66da7869fd9e7a967017ce0345452f08aec",
+   "licence": "Apache-2.0",
+   "patterns": [
+    "README.md",
+    "config.json",
+    "model.bin",
+    "preprocessor_config.json",
+    "tokenizer.json",
+    "vocabulary.json"
+   ],
+   "weights": "model.bin",
+   "sha256": "97aed98794715fd3a423ea87c2f73a6d1d8dc6f1d34d6939bdf1b4d801503131",
+   "base_model": "vasista22/whisper-kannada-medium",
+   "kannada": "Community int8 conversion of IIT Madras Kannada-adapted Whisper medium; evaluate locally before selection"
+  },
+  "indicconformer-kannada-int8": {
+   "kind": "sherpa_ctc",
+   "repo": "Docglasses-AI/indic-conformer-600m-sherpa-onnx-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1",
+   "licence": "MIT",
+   "patterns": [
+    "README.md",
+    "indicconformer-kn.int8.onnx",
+    "indicconformer-tokens.txt"
+   ],
+   "weights": "indicconformer-kn.int8.onnx",
+   "sha256": "cd402a375b7af0f64e3e3cb38d451535dfc1f9c053c67bc39232210e01f9e649",
+   "base_model": "ai4bharat/indic-conformer-600m-multilingual",
+   "kannada": "Community int8 CTC export with a fixed Kannada token mask; evaluate locally before selection"
+  }
+ },
+ "entries": [
+  {
+   "id": "control-noise",
+   "conversation": "control-noise",
+   "phase": "confirmation",
+   "variant": "non_speech",
+   "audio_file": "results/v2/asr_dev/audio/control-noise.wav",
+   "audio_sha256": "337a881cee307552fda0c62b6487283e454ab2f17b82f8ee868071638afddb96",
+   "reference_file": null,
+   "reference_sha256": null
+  },
+  {
+   "id": "control-silence",
+   "conversation": "control-silence",
+   "phase": "confirmation",
+   "variant": "non_speech",
+   "audio_file": "results/v2/asr_dev/audio/control-silence.wav",
+   "audio_sha256": "20eaebffe1816e0ffa6f7f854f5ef4ea80d5349faaf0ce1fec1b713e7fde58fa",
+   "reference_file": null,
+   "reference_sha256": null
+  },
+  {
+   "id": "m1-a2-000__mms_kan_base__clean",
+   "conversation": "m1-a2-000",
+   "phase": "confirmation",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-a2-000.wav",
+   "audio_sha256": "d3aa75076b9920773dc2ccaa346392771861f78fd9e4e494eabd6ec64caa1c98",
+   "reference_file": "data/transcripts/gold/m1-a2-000__gold.json",
+   "reference_sha256": "8be37668c50108b7d0571633b973977ab8bba0e56e513e692b94482bb9687207",
+   "original_audio_sha256": "d3aa75076b9920773dc2ccaa346392771861f78fd9e4e494eabd6ec64caa1c98"
+  },
+  {
+   "id": "m1-a2-000__mms_kan_base__white_snr10",
+   "conversation": "m1-a2-000",
+   "phase": "confirmation",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-a2-000.wav",
+   "audio_sha256": "6febedda7eb3d2f95729fe7c10567cabb3a5309d69b0504347b504a2041b7096",
+   "reference_file": "data/transcripts/gold/m1-a2-000__gold.json",
+   "reference_sha256": "8be37668c50108b7d0571633b973977ab8bba0e56e513e692b94482bb9687207",
+   "original_audio_sha256": "6febedda7eb3d2f95729fe7c10567cabb3a5309d69b0504347b504a2041b7096"
+  },
+  {
+   "id": "m1-a3-003__mms_kan_base__clean",
+   "conversation": "m1-a3-003",
+   "phase": "confirmation",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-a3-003.wav",
+   "audio_sha256": "9ffae6fd813273c54e06ac77c57cf650b4b5b35fcd39f77752645a6d432d3802",
+   "reference_file": "data/transcripts/gold/m1-a3-003__gold.json",
+   "reference_sha256": "5bcc936b82a7db407eaefbf75735c8680588c43693313c19df76dfe4164696f1",
+   "original_audio_sha256": "9ffae6fd813273c54e06ac77c57cf650b4b5b35fcd39f77752645a6d432d3802"
+  },
+  {
+   "id": "m1-a3-003__mms_kan_base__white_snr10",
+   "conversation": "m1-a3-003",
+   "phase": "confirmation",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-a3-003.wav",
+   "audio_sha256": "117562f96f348876190d3a00bfeaad30f96af2cb3a62ff09260b4d8fd3989677",
+   "reference_file": "data/transcripts/gold/m1-a3-003__gold.json",
+   "reference_sha256": "5bcc936b82a7db407eaefbf75735c8680588c43693313c19df76dfe4164696f1",
+   "original_audio_sha256": "117562f96f348876190d3a00bfeaad30f96af2cb3a62ff09260b4d8fd3989677"
+  },
+  {
+   "id": "m1-b6-000__mms_kan_base__clean",
+   "conversation": "m1-b6-000",
+   "phase": "confirmation",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-b6-000.wav",
+   "audio_sha256": "c489f8f30a0acb8dcd0d73392a7e29996236f0bdca08ed25a2cb06943413531a",
+   "reference_file": "data/transcripts/gold/m1-b6-000__gold.json",
+   "reference_sha256": "950b306ce8c3cad4c461fbca67a7c6fd1b76ffbfbbf37bd19adae1a6f2e9bc8b",
+   "original_audio_sha256": "c489f8f30a0acb8dcd0d73392a7e29996236f0bdca08ed25a2cb06943413531a"
+  },
+  {
+   "id": "m1-b6-000__mms_kan_base__white_snr10",
+   "conversation": "m1-b6-000",
+   "phase": "confirmation",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-b6-000.wav",
+   "audio_sha256": "ab768ab269490c1623332bff21dc2e67bc70af4aeee9d55e9380ae92d53c7b84",
+   "reference_file": "data/transcripts/gold/m1-b6-000__gold.json",
+   "reference_sha256": "950b306ce8c3cad4c461fbca67a7c6fd1b76ffbfbbf37bd19adae1a6f2e9bc8b",
+   "original_audio_sha256": "ab768ab269490c1623332bff21dc2e67bc70af4aeee9d55e9380ae92d53c7b84"
+  },
+  {
+   "id": "m1-b7-003__mms_kan_base__clean",
+   "conversation": "m1-b7-003",
+   "phase": "confirmation",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-b7-003.wav",
+   "audio_sha256": "c2b062921b40b4de1a868867505b21993624d2637dace5cc44d81b5d231f0dd0",
+   "reference_file": "data/transcripts/gold/m1-b7-003__gold.json",
+   "reference_sha256": "90f4e5d43cdd484e0a663ab4150927647c39452a1ad4408dbed00526d56f2fad",
+   "original_audio_sha256": "c2b062921b40b4de1a868867505b21993624d2637dace5cc44d81b5d231f0dd0"
+  },
+  {
+   "id": "m1-b7-003__mms_kan_base__white_snr10",
+   "conversation": "m1-b7-003",
+   "phase": "confirmation",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-b7-003.wav",
+   "audio_sha256": "31185a44f1b9f53c59b671a7bfef718855647e8151f8b07379e7dbbb3c8fca67",
+   "reference_file": "data/transcripts/gold/m1-b7-003__gold.json",
+   "reference_sha256": "90f4e5d43cdd484e0a663ab4150927647c39452a1ad4408dbed00526d56f2fad",
+   "original_audio_sha256": "31185a44f1b9f53c59b671a7bfef718855647e8151f8b07379e7dbbb3c8fca67"
+  },
+  {
+   "id": "m1-c3-007__mms_kan_base__clean",
+   "conversation": "m1-c3-007",
+   "phase": "confirmation",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-c3-007.wav",
+   "audio_sha256": "adf8f5b8999b4c4ee8c75991e020fffc6a25a4315b71c5561ee81b72726fb0c6",
+   "reference_file": "data/transcripts/gold/m1-c3-007__gold.json",
+   "reference_sha256": "ae72c729ded394c2ad9976d4a99fecaaf48f4763b1ad7730e9861cfd331209ab",
+   "original_audio_sha256": "adf8f5b8999b4c4ee8c75991e020fffc6a25a4315b71c5561ee81b72726fb0c6"
+  },
+  {
+   "id": "m1-c3-007__mms_kan_base__white_snr10",
+   "conversation": "m1-c3-007",
+   "phase": "confirmation",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-c3-007.wav",
+   "audio_sha256": "da852430960122b8e98ba2d561712cb5ce3d32bbec5e6285705a1dc511e14192",
+   "reference_file": "data/transcripts/gold/m1-c3-007__gold.json",
+   "reference_sha256": "ae72c729ded394c2ad9976d4a99fecaaf48f4763b1ad7730e9861cfd331209ab",
+   "original_audio_sha256": "da852430960122b8e98ba2d561712cb5ce3d32bbec5e6285705a1dc511e14192"
+  },
+  {
+   "id": "m1-c4-007__mms_kan_base__clean",
+   "conversation": "m1-c4-007",
+   "phase": "confirmation",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-c4-007.wav",
+   "audio_sha256": "3ecf9f8acab5f7f71eeb86dea3c0bebb86e1491e6f4e85b0a290cb04d103c546",
+   "reference_file": "data/transcripts/gold/m1-c4-007__gold.json",
+   "reference_sha256": "4395201b8e0ade54cea743b92318f7de69c0b6f8edec8e66b4f14732cc441a7a",
+   "original_audio_sha256": "3ecf9f8acab5f7f71eeb86dea3c0bebb86e1491e6f4e85b0a290cb04d103c546"
+  },
+  {
+   "id": "m1-c4-007__mms_kan_base__white_snr10",
+   "conversation": "m1-c4-007",
+   "phase": "confirmation",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-c4-007.wav",
+   "audio_sha256": "db2a750505b395e1f4aab449375677e431f83e80e79ec1f79dd8256fdbd41dd9",
+   "reference_file": "data/transcripts/gold/m1-c4-007__gold.json",
+   "reference_sha256": "4395201b8e0ade54cea743b92318f7de69c0b6f8edec8e66b4f14732cc441a7a",
+   "original_audio_sha256": "db2a750505b395e1f4aab449375677e431f83e80e79ec1f79dd8256fdbd41dd9"
+  },
+  {
+   "id": "m1-d1-001__mms_kan_base__clean",
+   "conversation": "m1-d1-001",
+   "phase": "confirmation",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-d1-001.wav",
+   "audio_sha256": "556094177367d9e49e58f3d64f75a44249d6e590c8a842cc0e78f6d1b85506dd",
+   "reference_file": "data/transcripts/gold/m1-d1-001__gold.json",
+   "reference_sha256": "9c827052a3355b457aa9fcb5ea2732163a6d233c2c31d8e81ac6db66fbc43ebf",
+   "original_audio_sha256": "556094177367d9e49e58f3d64f75a44249d6e590c8a842cc0e78f6d1b85506dd"
+  },
+  {
+   "id": "m1-d1-001__mms_kan_base__white_snr10",
+   "conversation": "m1-d1-001",
+   "phase": "confirmation",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-d1-001.wav",
+   "audio_sha256": "8200c5c8009ce0704f9d345f6c0869c863021db9799847ef210e02e8f766322d",
+   "reference_file": "data/transcripts/gold/m1-d1-001__gold.json",
+   "reference_sha256": "9c827052a3355b457aa9fcb5ea2732163a6d233c2c31d8e81ac6db66fbc43ebf",
+   "original_audio_sha256": "8200c5c8009ce0704f9d345f6c0869c863021db9799847ef210e02e8f766322d"
+  },
+  {
+   "id": "m1-d1-004__mms_kan_base__clean",
+   "conversation": "m1-d1-004",
+   "phase": "confirmation",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-d1-004.wav",
+   "audio_sha256": "33d1d0395550e8bbf4462dff005abca851696d481f734ec336edb95b4d6babce",
+   "reference_file": "data/transcripts/gold/m1-d1-004__gold.json",
+   "reference_sha256": "5a031417a9677dcff8875f31169dc5357765854a9e3558b1d070bd5d48237fe9",
+   "original_audio_sha256": "33d1d0395550e8bbf4462dff005abca851696d481f734ec336edb95b4d6babce"
+  },
+  {
+   "id": "m1-d1-004__mms_kan_base__white_snr10",
+   "conversation": "m1-d1-004",
+   "phase": "confirmation",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-d1-004.wav",
+   "audio_sha256": "59363b9b7691a2358850c8efd67c3c452104cb48e6ffce8b086e81829ddbb8af",
+   "reference_file": "data/transcripts/gold/m1-d1-004__gold.json",
+   "reference_sha256": "5a031417a9677dcff8875f31169dc5357765854a9e3558b1d070bd5d48237fe9",
+   "original_audio_sha256": "59363b9b7691a2358850c8efd67c3c452104cb48e6ffce8b086e81829ddbb8af"
+  },
+  {
+   "id": "m1-e4-002__mms_kan_base__clean",
+   "conversation": "m1-e4-002",
+   "phase": "confirmation",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-e4-002.wav",
+   "audio_sha256": "52ad84a159be0f1df7228d89104a6e58865124ea2244287b8c3c25b24b3cf291",
+   "reference_file": "data/transcripts/gold/m1-e4-002__gold.json",
+   "reference_sha256": "a5a3736fef332047d4ba82e34e08545484f17cc5e42553ed41c411d306932cc6",
+   "original_audio_sha256": "52ad84a159be0f1df7228d89104a6e58865124ea2244287b8c3c25b24b3cf291"
+  },
+  {
+   "id": "m1-e4-002__mms_kan_base__white_snr10",
+   "conversation": "m1-e4-002",
+   "phase": "confirmation",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-e4-002.wav",
+   "audio_sha256": "995c858cdec92efc54fa311f37a2a375f740003ba5c184e5ac85ef78c50ff709",
+   "reference_file": "data/transcripts/gold/m1-e4-002__gold.json",
+   "reference_sha256": "a5a3736fef332047d4ba82e34e08545484f17cc5e42553ed41c411d306932cc6",
+   "original_audio_sha256": "995c858cdec92efc54fa311f37a2a375f740003ba5c184e5ac85ef78c50ff709"
+  },
+  {
+   "id": "m1-e7-001__mms_kan_base__clean",
+   "conversation": "m1-e7-001",
+   "phase": "confirmation",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-e7-001.wav",
+   "audio_sha256": "3c89371841627bea0ed9d1faf4ae901390cd8b267b1b17fdcf83162b221186fd",
+   "reference_file": "data/transcripts/gold/m1-e7-001__gold.json",
+   "reference_sha256": "3a25c0925e608c688b79cbcf0cea910d255c2bd4f162b75b2436afed68134eef",
+   "original_audio_sha256": "3c89371841627bea0ed9d1faf4ae901390cd8b267b1b17fdcf83162b221186fd"
+  },
+  {
+   "id": "m1-e7-001__mms_kan_base__white_snr10",
+   "conversation": "m1-e7-001",
+   "phase": "confirmation",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-e7-001.wav",
+   "audio_sha256": "8ef0c101e04ba7f5ae13208142fb91c5ee883c6b165337cb15393bb521c92db3",
+   "reference_file": "data/transcripts/gold/m1-e7-001__gold.json",
+   "reference_sha256": "3a25c0925e608c688b79cbcf0cea910d255c2bd4f162b75b2436afed68134eef",
+   "original_audio_sha256": "8ef0c101e04ba7f5ae13208142fb91c5ee883c6b165337cb15393bb521c92db3"
+  },
+  {
+   "id": "m1-f2-003__mms_kan_base__clean",
+   "conversation": "m1-f2-003",
+   "phase": "confirmation",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-f2-003.wav",
+   "audio_sha256": "af3c2cefe24e7fe3a005c05b8bb25ead28bc61cd70d5668225b7b7fadc504d82",
+   "reference_file": "data/transcripts/gold/m1-f2-003__gold.json",
+   "reference_sha256": "325b9a37016cd4d017bc23e134a1afb6a311657a40fefe9994342bc8afa5eb56",
+   "original_audio_sha256": "af3c2cefe24e7fe3a005c05b8bb25ead28bc61cd70d5668225b7b7fadc504d82"
+  },
+  {
+   "id": "m1-f2-003__mms_kan_base__white_snr10",
+   "conversation": "m1-f2-003",
+   "phase": "confirmation",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-f2-003.wav",
+   "audio_sha256": "150aadba558a44a3eba5b990551f8f9050803a42a64aa8e76d391b9764cb4972",
+   "reference_file": "data/transcripts/gold/m1-f2-003__gold.json",
+   "reference_sha256": "325b9a37016cd4d017bc23e134a1afb6a311657a40fefe9994342bc8afa5eb56",
+   "original_audio_sha256": "150aadba558a44a3eba5b990551f8f9050803a42a64aa8e76d391b9764cb4972"
+  },
+  {
+   "id": "m1-f4-006__mms_kan_base__clean",
+   "conversation": "m1-f4-006",
+   "phase": "confirmation",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-f4-006.wav",
+   "audio_sha256": "b57108ee7e24b7ee5539113d3feb39b75025dcf7c6fc3da860dec9a14aeabd60",
+   "reference_file": "data/transcripts/gold/m1-f4-006__gold.json",
+   "reference_sha256": "03486b6623c4c31168f7653af741566312b79734b53e60aae9a0a1e4c6382d7d",
+   "original_audio_sha256": "b57108ee7e24b7ee5539113d3feb39b75025dcf7c6fc3da860dec9a14aeabd60"
+  },
+  {
+   "id": "m1-f4-006__mms_kan_base__white_snr10",
+   "conversation": "m1-f4-006",
+   "phase": "confirmation",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-f4-006.wav",
+   "audio_sha256": "b59bb545d4f208d5f900397e18a479b5eb4d3d251b127b7338f8de79fd8bb383",
+   "reference_file": "data/transcripts/gold/m1-f4-006__gold.json",
+   "reference_sha256": "03486b6623c4c31168f7653af741566312b79734b53e60aae9a0a1e4c6382d7d",
+   "original_audio_sha256": "b59bb545d4f208d5f900397e18a479b5eb4d3d251b127b7338f8de79fd8bb383"
+  },
+  {
+   "id": "m1-g7-004__mms_kan_base__clean",
+   "conversation": "m1-g7-004",
+   "phase": "confirmation",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-g7-004.wav",
+   "audio_sha256": "e597dd139af51577618c7c1da6ef1d841e913606f8bb6d3e30646bec3aa7c9e3",
+   "reference_file": "data/transcripts/gold/m1-g7-004__gold.json",
+   "reference_sha256": "3492120ec49c770de5188774f1d3ae901c052bb063482238571ec36fccc53eee",
+   "original_audio_sha256": "e597dd139af51577618c7c1da6ef1d841e913606f8bb6d3e30646bec3aa7c9e3"
+  },
+  {
+   "id": "m1-g7-004__mms_kan_base__white_snr10",
+   "conversation": "m1-g7-004",
+   "phase": "confirmation",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-g7-004.wav",
+   "audio_sha256": "fdb0976251fdfb0cae30bf573eda41f0969244a04f86d44a17f7505fb36580dc",
+   "reference_file": "data/transcripts/gold/m1-g7-004__gold.json",
+   "reference_sha256": "3492120ec49c770de5188774f1d3ae901c052bb063482238571ec36fccc53eee",
+   "original_audio_sha256": "fdb0976251fdfb0cae30bf573eda41f0969244a04f86d44a17f7505fb36580dc"
+  },
+  {
+   "id": "m1-g7-009__mms_kan_base__clean",
+   "conversation": "m1-g7-009",
+   "phase": "confirmation",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-g7-009.wav",
+   "audio_sha256": "e0065fd6e3fcc9319586e5785f6abc75441ab170be55d98febebd45c685b01ad",
+   "reference_file": "data/transcripts/gold/m1-g7-009__gold.json",
+   "reference_sha256": "5341112f877079d415c806402a9e08d4be5e2462181f2eb958f440b7cf30a6c7",
+   "original_audio_sha256": "e0065fd6e3fcc9319586e5785f6abc75441ab170be55d98febebd45c685b01ad"
+  },
+  {
+   "id": "m1-g7-009__mms_kan_base__white_snr10",
+   "conversation": "m1-g7-009",
+   "phase": "confirmation",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-g7-009.wav",
+   "audio_sha256": "ed986f04fd1bc7957eeae0dd4434a109b61efc9445c5c1ee54b4df3076048943",
+   "reference_file": "data/transcripts/gold/m1-g7-009__gold.json",
+   "reference_sha256": "5341112f877079d415c806402a9e08d4be5e2462181f2eb958f440b7cf30a6c7",
+   "original_audio_sha256": "ed986f04fd1bc7957eeae0dd4434a109b61efc9445c5c1ee54b4df3076048943"
+  },
+  {
+   "id": "m1-h6-001__mms_kan_base__clean",
+   "conversation": "m1-h6-001",
+   "phase": "confirmation",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-h6-001.wav",
+   "audio_sha256": "69b6517c33fbc7183d39addf800ac4a7690d5a9d622c9579a0bfc2f37625eefa",
+   "reference_file": "data/transcripts/gold/m1-h6-001__gold.json",
+   "reference_sha256": "0de2dc7e1f8de9fbd704a384a2113875dd7cfa71b9d34a39477c4482dd405c1e",
+   "original_audio_sha256": "69b6517c33fbc7183d39addf800ac4a7690d5a9d622c9579a0bfc2f37625eefa"
+  },
+  {
+   "id": "m1-h6-001__mms_kan_base__white_snr10",
+   "conversation": "m1-h6-001",
+   "phase": "confirmation",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-h6-001.wav",
+   "audio_sha256": "68e236b80556c9a1d1daa818f6ca10f4b7d70d5da2d6586d2c7e7d8a2713bc19",
+   "reference_file": "data/transcripts/gold/m1-h6-001__gold.json",
+   "reference_sha256": "0de2dc7e1f8de9fbd704a384a2113875dd7cfa71b9d34a39477c4482dd405c1e",
+   "original_audio_sha256": "68e236b80556c9a1d1daa818f6ca10f4b7d70d5da2d6586d2c7e7d8a2713bc19"
+  },
+  {
+   "id": "m1-h6-003__mms_kan_base__clean",
+   "conversation": "m1-h6-003",
+   "phase": "confirmation",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-h6-003.wav",
+   "audio_sha256": "57725fc43c929f1bab82af48e96be105a3122b7d1810617394533b16e12feca9",
+   "reference_file": "data/transcripts/gold/m1-h6-003__gold.json",
+   "reference_sha256": "2138706d4afc0a58f7faf097655673f72896ecc1485e6652c8e581cbc3315183",
+   "original_audio_sha256": "57725fc43c929f1bab82af48e96be105a3122b7d1810617394533b16e12feca9"
+  },
+  {
+   "id": "m1-h6-003__mms_kan_base__white_snr10",
+   "conversation": "m1-h6-003",
+   "phase": "confirmation",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-h6-003.wav",
+   "audio_sha256": "3c2d8b052c4cbb319ad60d6eccd0d735622d27c601bf14c3819b57d322f1ad66",
+   "reference_file": "data/transcripts/gold/m1-h6-003__gold.json",
+   "reference_sha256": "2138706d4afc0a58f7faf097655673f72896ecc1485e6652c8e581cbc3315183",
+   "original_audio_sha256": "3c2d8b052c4cbb319ad60d6eccd0d735622d27c601bf14c3819b57d322f1ad66"
+  },
+  {
+   "id": "m1-i4-000__mms_kan_base__clean",
+   "conversation": "m1-i4-000",
+   "phase": "confirmation",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-i4-000.wav",
+   "audio_sha256": "522ede3e616171d72ede885808f0ab1fea478ea650e065acffc82e2ff42624de",
+   "reference_file": "data/transcripts/gold/m1-i4-000__gold.json",
+   "reference_sha256": "3c5ecf39163cd04721642071f9056bcb337515cec46a3930a477c00dc55c7939",
+   "original_audio_sha256": "522ede3e616171d72ede885808f0ab1fea478ea650e065acffc82e2ff42624de"
+  },
+  {
+   "id": "m1-i4-000__mms_kan_base__white_snr10",
+   "conversation": "m1-i4-000",
+   "phase": "confirmation",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-i4-000.wav",
+   "audio_sha256": "5da2a52b9518b0b82262a4cf0f5111660e9de572bf9366ff1de433c8f447b927",
+   "reference_file": "data/transcripts/gold/m1-i4-000__gold.json",
+   "reference_sha256": "3c5ecf39163cd04721642071f9056bcb337515cec46a3930a477c00dc55c7939",
+   "original_audio_sha256": "5da2a52b9518b0b82262a4cf0f5111660e9de572bf9366ff1de433c8f447b927"
+  },
+  {
+   "id": "m1-i4-006__mms_kan_base__clean",
+   "conversation": "m1-i4-006",
+   "phase": "confirmation",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-i4-006.wav",
+   "audio_sha256": "57c6bbd42e093df9cd235e77c19b35a2f39f4dcb0e26cb50326bf9b1df05305b",
+   "reference_file": "data/transcripts/gold/m1-i4-006__gold.json",
+   "reference_sha256": "544274cfe9d26b6b9f3847cbf5e39943598188f1d404e88bd5c5c92937312850",
+   "original_audio_sha256": "57c6bbd42e093df9cd235e77c19b35a2f39f4dcb0e26cb50326bf9b1df05305b"
+  },
+  {
+   "id": "m1-i4-006__mms_kan_base__white_snr10",
+   "conversation": "m1-i4-006",
+   "phase": "confirmation",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-i4-006.wav",
+   "audio_sha256": "13ad4642555f1ddd432a618a038fa9b4c37fc5cdd030e928224b28d69602817e",
+   "reference_file": "data/transcripts/gold/m1-i4-006__gold.json",
+   "reference_sha256": "544274cfe9d26b6b9f3847cbf5e39943598188f1d404e88bd5c5c92937312850",
+   "original_audio_sha256": "13ad4642555f1ddd432a618a038fa9b4c37fc5cdd030e928224b28d69602817e"
+  },
+  {
+   "id": "control-noise",
+   "conversation": "control-noise",
+   "phase": "selection",
+   "variant": "non_speech",
+   "audio_file": "results/v2/asr_dev/audio/control-noise.wav",
+   "audio_sha256": "337a881cee307552fda0c62b6487283e454ab2f17b82f8ee868071638afddb96",
+   "reference_file": null,
+   "reference_sha256": null
+  },
+  {
+   "id": "control-silence",
+   "conversation": "control-silence",
+   "phase": "selection",
+   "variant": "non_speech",
+   "audio_file": "results/v2/asr_dev/audio/control-silence.wav",
+   "audio_sha256": "20eaebffe1816e0ffa6f7f854f5ef4ea80d5349faaf0ce1fec1b713e7fde58fa",
+   "reference_file": null,
+   "reference_sha256": null
+  },
+  {
+   "id": "m1-a2-004__mms_kan_base__clean",
+   "conversation": "m1-a2-004",
+   "phase": "selection",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-a2-004.wav",
+   "audio_sha256": "f946a6c771d1c789178012743ed6180fffdad44797c60dc18b54948c8910c04d",
+   "reference_file": "data/transcripts/gold/m1-a2-004__gold.json",
+   "reference_sha256": "3843d9571fc8a7f6b3d7e69cee698d038882e3f809342575a8be88acee2a2360",
+   "original_audio_sha256": "f946a6c771d1c789178012743ed6180fffdad44797c60dc18b54948c8910c04d"
+  },
+  {
+   "id": "m1-a2-004__mms_kan_base__white_snr10",
+   "conversation": "m1-a2-004",
+   "phase": "selection",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-a2-004.wav",
+   "audio_sha256": "a166c5a3430d6528dd61b989f92cdb687ff0f657eb91cf031495d4d8e26203b8",
+   "reference_file": "data/transcripts/gold/m1-a2-004__gold.json",
+   "reference_sha256": "3843d9571fc8a7f6b3d7e69cee698d038882e3f809342575a8be88acee2a2360",
+   "original_audio_sha256": "a166c5a3430d6528dd61b989f92cdb687ff0f657eb91cf031495d4d8e26203b8"
+  },
+  {
+   "id": "m1-b3-000__mms_kan_base__clean",
+   "conversation": "m1-b3-000",
+   "phase": "selection",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-b3-000.wav",
+   "audio_sha256": "c957cf1eaa955a11ec15eea43a55a2dc7491bbed24e5070c88bb62d470c1ae24",
+   "reference_file": "data/transcripts/gold/m1-b3-000__gold.json",
+   "reference_sha256": "adfe55b9b29e8f2f81206bcd65ab32af5ef389d8e4efdc293ba5908849940cb9",
+   "original_audio_sha256": "c957cf1eaa955a11ec15eea43a55a2dc7491bbed24e5070c88bb62d470c1ae24"
+  },
+  {
+   "id": "m1-b3-000__mms_kan_base__white_snr10",
+   "conversation": "m1-b3-000",
+   "phase": "selection",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-b3-000.wav",
+   "audio_sha256": "2b8b7126128cf3312cfd83c27ca41d3d1557f99e1c8725a4e624495eb5a7b01e",
+   "reference_file": "data/transcripts/gold/m1-b3-000__gold.json",
+   "reference_sha256": "adfe55b9b29e8f2f81206bcd65ab32af5ef389d8e4efdc293ba5908849940cb9",
+   "original_audio_sha256": "2b8b7126128cf3312cfd83c27ca41d3d1557f99e1c8725a4e624495eb5a7b01e"
+  },
+  {
+   "id": "m1-c4-001__mms_kan_base__clean",
+   "conversation": "m1-c4-001",
+   "phase": "selection",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-c4-001.wav",
+   "audio_sha256": "3ee47082cf8ab2d4919899ccf7d1e553c0415e38aea9f7dd6514200d4b754789",
+   "reference_file": "data/transcripts/gold/m1-c4-001__gold.json",
+   "reference_sha256": "0bd82212c57ba2130417880f5f048c79b9febcccf6f93e0df97bcb9764e6880c",
+   "original_audio_sha256": "3ee47082cf8ab2d4919899ccf7d1e553c0415e38aea9f7dd6514200d4b754789"
+  },
+  {
+   "id": "m1-c4-001__mms_kan_base__white_snr10",
+   "conversation": "m1-c4-001",
+   "phase": "selection",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-c4-001.wav",
+   "audio_sha256": "9d36aacea45e31692e67e1568938f99590b18806869fc176ef24dca765f778a4",
+   "reference_file": "data/transcripts/gold/m1-c4-001__gold.json",
+   "reference_sha256": "0bd82212c57ba2130417880f5f048c79b9febcccf6f93e0df97bcb9764e6880c",
+   "original_audio_sha256": "9d36aacea45e31692e67e1568938f99590b18806869fc176ef24dca765f778a4"
+  },
+  {
+   "id": "m1-d2-004__mms_kan_base__clean",
+   "conversation": "m1-d2-004",
+   "phase": "selection",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-d2-004.wav",
+   "audio_sha256": "67133640300804b6f48306ddd2df49f93fa4da53cf9ff5b54ebec46f140d0b29",
+   "reference_file": "data/transcripts/gold/m1-d2-004__gold.json",
+   "reference_sha256": "225cea5f42a34a2fb9ac5900632fa897d4b483cba64b2c6a63fb10c53553d9e7",
+   "original_audio_sha256": "67133640300804b6f48306ddd2df49f93fa4da53cf9ff5b54ebec46f140d0b29"
+  },
+  {
+   "id": "m1-d2-004__mms_kan_base__white_snr10",
+   "conversation": "m1-d2-004",
+   "phase": "selection",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-d2-004.wav",
+   "audio_sha256": "2ae821ceb18354bdc573715dcb81e792ccd709124cddcb5f6ac38f8d728d931b",
+   "reference_file": "data/transcripts/gold/m1-d2-004__gold.json",
+   "reference_sha256": "225cea5f42a34a2fb9ac5900632fa897d4b483cba64b2c6a63fb10c53553d9e7",
+   "original_audio_sha256": "2ae821ceb18354bdc573715dcb81e792ccd709124cddcb5f6ac38f8d728d931b"
+  },
+  {
+   "id": "m1-e5-008__mms_kan_base__clean",
+   "conversation": "m1-e5-008",
+   "phase": "selection",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-e5-008.wav",
+   "audio_sha256": "5cef521a2f845792b374975005c673635eab81b115298bd57dafb52c1c839158",
+   "reference_file": "data/transcripts/gold/m1-e5-008__gold.json",
+   "reference_sha256": "bb6e7fb471a9aeefbd9b7ab53408be63a06daf633f2b3b24ed8c98590ce7bc6f",
+   "original_audio_sha256": "5cef521a2f845792b374975005c673635eab81b115298bd57dafb52c1c839158"
+  },
+  {
+   "id": "m1-e5-008__mms_kan_base__white_snr10",
+   "conversation": "m1-e5-008",
+   "phase": "selection",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-e5-008.wav",
+   "audio_sha256": "c4936cee79fb8087393cb4011ba67c1db9f4e0ff8b4f2b08f8d79816cbdcc92d",
+   "reference_file": "data/transcripts/gold/m1-e5-008__gold.json",
+   "reference_sha256": "bb6e7fb471a9aeefbd9b7ab53408be63a06daf633f2b3b24ed8c98590ce7bc6f",
+   "original_audio_sha256": "c4936cee79fb8087393cb4011ba67c1db9f4e0ff8b4f2b08f8d79816cbdcc92d"
+  },
+  {
+   "id": "m1-f3-002__mms_kan_base__clean",
+   "conversation": "m1-f3-002",
+   "phase": "selection",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-f3-002.wav",
+   "audio_sha256": "d4ed3bd88a9cd70556080f34380e862b748143fea847d17a7d337a887381df56",
+   "reference_file": "data/transcripts/gold/m1-f3-002__gold.json",
+   "reference_sha256": "cf2fddb8c7928cdcc13a7a29361f63087d49e14a20fd4e80d82c1274b154c2e3",
+   "original_audio_sha256": "d4ed3bd88a9cd70556080f34380e862b748143fea847d17a7d337a887381df56"
+  },
+  {
+   "id": "m1-f3-002__mms_kan_base__white_snr10",
+   "conversation": "m1-f3-002",
+   "phase": "selection",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-f3-002.wav",
+   "audio_sha256": "a565930a84593597c997862d9690865524bef38be3820115086995cd7e01d482",
+   "reference_file": "data/transcripts/gold/m1-f3-002__gold.json",
+   "reference_sha256": "cf2fddb8c7928cdcc13a7a29361f63087d49e14a20fd4e80d82c1274b154c2e3",
+   "original_audio_sha256": "a565930a84593597c997862d9690865524bef38be3820115086995cd7e01d482"
+  },
+  {
+   "id": "m1-g5-012__mms_kan_base__clean",
+   "conversation": "m1-g5-012",
+   "phase": "selection",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-g5-012.wav",
+   "audio_sha256": "38352630245b55cedf5b793df2f61c05399e09a2384cb88a397b46d0e25586d2",
+   "reference_file": "data/transcripts/gold/m1-g5-012__gold.json",
+   "reference_sha256": "cb80ca963c1787c4c0e961086d2be9f68b0e21fd023d6863cb4fe64ac3ede970",
+   "original_audio_sha256": "38352630245b55cedf5b793df2f61c05399e09a2384cb88a397b46d0e25586d2"
+  },
+  {
+   "id": "m1-g5-012__mms_kan_base__white_snr10",
+   "conversation": "m1-g5-012",
+   "phase": "selection",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-g5-012.wav",
+   "audio_sha256": "4cedbb5c3911c7674ec0324ab2e0cf63c06cc981f2c14ab12c17cf2c4e57faea",
+   "reference_file": "data/transcripts/gold/m1-g5-012__gold.json",
+   "reference_sha256": "cb80ca963c1787c4c0e961086d2be9f68b0e21fd023d6863cb4fe64ac3ede970",
+   "original_audio_sha256": "4cedbb5c3911c7674ec0324ab2e0cf63c06cc981f2c14ab12c17cf2c4e57faea"
+  },
+  {
+   "id": "m1-h6-006__mms_kan_base__clean",
+   "conversation": "m1-h6-006",
+   "phase": "selection",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-h6-006.wav",
+   "audio_sha256": "0874333bf6bfd24b2657b517b4f37338f0608989a9f48da8b9054481bb38ffe1",
+   "reference_file": "data/transcripts/gold/m1-h6-006__gold.json",
+   "reference_sha256": "4ded7c2771372ce48017afa09faa30d69a0bc8bf68af63adbd42bf26434f5e11",
+   "original_audio_sha256": "0874333bf6bfd24b2657b517b4f37338f0608989a9f48da8b9054481bb38ffe1"
+  },
+  {
+   "id": "m1-h6-006__mms_kan_base__white_snr10",
+   "conversation": "m1-h6-006",
+   "phase": "selection",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-h6-006.wav",
+   "audio_sha256": "1c9c07b9f928b4bee7ad76a00aa5a1518b1130408f528c327c576ace753d3282",
+   "reference_file": "data/transcripts/gold/m1-h6-006__gold.json",
+   "reference_sha256": "4ded7c2771372ce48017afa09faa30d69a0bc8bf68af63adbd42bf26434f5e11",
+   "original_audio_sha256": "1c9c07b9f928b4bee7ad76a00aa5a1518b1130408f528c327c576ace753d3282"
+  },
+  {
+   "id": "m1-i5-002__mms_kan_base__clean",
+   "conversation": "m1-i5-002",
+   "phase": "selection",
+   "variant": "clean",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-i5-002.wav",
+   "audio_sha256": "bf1439155cc2995aed4e36f6db4eceb36464853c8596026f86a511500dcda793",
+   "reference_file": "data/transcripts/gold/m1-i5-002__gold.json",
+   "reference_sha256": "7aea0a00c2f72d6ca6cd1020abfabeac0dd0c2c726aa35f19cc59b12ca65eaec",
+   "original_audio_sha256": "bf1439155cc2995aed4e36f6db4eceb36464853c8596026f86a511500dcda793"
+  },
+  {
+   "id": "m1-i5-002__mms_kan_base__white_snr10",
+   "conversation": "m1-i5-002",
+   "phase": "selection",
+   "variant": "white_snr10",
+   "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-i5-002.wav",
+   "audio_sha256": "9fa89f2b1d68ffa6ff96022bc8b7baac2827e4ffe7da1ed335fe8c7224769f1e",
+   "reference_file": "data/transcripts/gold/m1-i5-002__gold.json",
+   "reference_sha256": "7aea0a00c2f72d6ca6cd1020abfabeac0dd0c2c726aa35f19cc59b12ca65eaec",
+   "original_audio_sha256": "9fa89f2b1d68ffa6ff96022bc8b7baac2827e4ffe7da1ed335fe8c7224769f1e"
+  }
+ ]
+}

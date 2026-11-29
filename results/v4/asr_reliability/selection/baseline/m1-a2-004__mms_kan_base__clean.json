@@ -1,0 +1,240 @@
+{
+ "input": {
+  "id": "m1-a2-004__mms_kan_base__clean",
+  "conversation": "m1-a2-004",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-a2-004.wav",
+  "audio_sha256": "f946a6c771d1c789178012743ed6180fffdad44797c60dc18b54948c8910c04d",
+  "reference_file": "data/transcripts/gold/m1-a2-004__gold.json",
+  "reference_sha256": "3843d9571fc8a7f6b3d7e69cee698d038882e3f809342575a8be88acee2a2360",
+  "original_audio_sha256": "f946a6c771d1c789178012743ed6180fffdad44797c60dc18b54948c8910c04d"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-a2-004__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಮಗುವಿಗೆ ಕೆಮ್ಮುಗಿದೆಯಾ ಎಷ್ಟು ದಿನದಿಲ ಹೌದು ಕೆಮ್ಮು ಐದು ದಿನದಿಂದ ಇದೆ ಜ್ವರ ಇದೆ",
+  "words": [
+   {
+    "w": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 1.12,
+    "conf": 0.9957952499389648
+   },
+   {
+    "w": "ಕೆಮ್ಮುಗಿದೆಯಾ",
+    "char_start": 8,
+    "char_end": 20,
+    "start": 1.12,
+    "end": 2.24,
+    "conf": 0.9760032011115033
+   },
+   {
+    "w": "ಎಷ್ಟು",
+    "char_start": 21,
+    "char_end": 26,
+    "start": 2.24,
+    "end": 3.06,
+    "conf": 0.9780974719259474
+   },
+   {
+    "w": "ದಿನದಿಲ",
+    "char_start": 27,
+    "char_end": 33,
+    "start": 3.06,
+    "end": 3.6,
+    "conf": 0.9897684852282206
+   },
+   {
+    "w": "ಹೌದು",
+    "char_start": 34,
+    "char_end": 38,
+    "start": 3.6,
+    "end": 5.48,
+    "conf": 0.9204278737306595
+   },
+   {
+    "w": "ಕೆಮ್ಮು",
+    "char_start": 39,
+    "char_end": 45,
+    "start": 5.48,
+    "end": 6.04,
+    "conf": 0.9983250769701871
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 46,
+    "char_end": 49,
+    "start": 6.04,
+    "end": 6.56,
+    "conf": 0.9927229682604471
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 50,
+    "char_end": 57,
+    "start": 6.56,
+    "end": 7.16,
+    "conf": 0.9967574562345233
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 58,
+    "char_end": 61,
+    "start": 7.16,
+    "end": 7.76,
+    "conf": 0.9470585187276205
+   },
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 62,
+    "char_end": 66,
+    "start": 7.76,
+    "end": 8.48,
+    "conf": 0.9956685815538678
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 67,
+    "char_end": 70,
+    "start": 8.48,
+    "end": 8.94,
+    "conf": 0.9815427760283152
+   }
+  ],
+  "latency_ms": 16573.3,
+  "audio_duration_s": 9.3,
+  "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-15T19:17:10Z"
+ },
+ "reference_text": "ಮಗುವಿಗೆ ಕೆಮ್ಮು ಇದೆಯಾ? ಎಷ್ಟು ದಿನದಿಂದ?\nಹೌದು, ಕೆಮ್ಮು ಐದು ದಿನದಿಂದ ಇದೆ, ಜ್ವರ ಇದೆ.",
+ "metrics": {
+  "ref_chars": 76,
+  "char_edits": 9,
+  "cer": 0.11842105263157894,
+  "ref_graphemes": 51,
+  "grapheme_edits": 9,
+  "gcer": 0.17647058823529413,
+  "ref_words": 12,
+  "word_edits": 6,
+  "wer": 0.5,
+  "ref_chars_nopunct": 71,
+  "cer_nopunct": 0.056338028169014086,
+  "word_edits_nopunct": 3,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 0.25
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-a2-004__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-a2-004__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cough",
+    "present": true,
+    "evidence": {
+     "span_text": "ಕೆಮ್ಮು",
+     "char_start": 39,
+     "char_end": 45,
+     "audio_start": 5.48,
+     "audio_end": 6.04
+    }
+   },
+   {
+    "name": "fever",
+    "present": true,
+    "evidence": {
+     "span_text": "ಜ್ವರ ಇದೆ",
+     "char_start": 62,
+     "char_end": 70,
+     "audio_start": 7.76,
+     "audio_end": 8.94
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "audio_start": 0.0,
+    "audio_end": 1.12
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-a2-004__mms_kan_base__clean",
+  "source_transcript_id": "m1-a2-004__mms_kan_base__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: cough",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  }
+ ]
+}

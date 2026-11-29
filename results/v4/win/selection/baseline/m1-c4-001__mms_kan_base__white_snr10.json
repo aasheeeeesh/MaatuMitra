@@ -1,0 +1,431 @@
+{
+ "input": {
+  "id": "m1-c4-001__mms_kan_base__white_snr10",
+  "conversation": "m1-c4-001",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-c4-001.wav",
+  "audio_sha256": "9d36aacea45e31692e67e1568938f99590b18806869fc176ef24dca765f778a4",
+  "reference_file": "data/transcripts/gold/m1-c4-001__gold.json",
+  "reference_sha256": "0bd82212c57ba2130417880f5f048c79b9febcccf6f93e0df97bcb9764e6880c",
+  "original_audio_sha256": "9d36aacea45e31692e67e1568938f99590b18806869fc176ef24dca765f778a4"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-c4-001__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಜ್ವರ ಕಡಿಮೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದೆ ಸತಿಯುರಾಗ್ತಿನ್ ಸಾಲ ಮೇಲಿಗಾನ್ ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ ಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳ ಕೂಡನು ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": 0.0,
+    "end": 0.92,
+    "conf": 0.9603345138686044
+   },
+   {
+    "w": "ಕಡಿಮೆ",
+    "char_start": 5,
+    "char_end": 10,
+    "start": 0.92,
+    "end": 1.48,
+    "conf": 0.9911865234375
+   },
+   {
+    "w": "ಆದ",
+    "char_start": 11,
+    "char_end": 13,
+    "start": 1.48,
+    "end": 1.86,
+    "conf": 0.9969398677349091
+   },
+   {
+    "w": "ಮೇಲೆ",
+    "char_start": 14,
+    "char_end": 18,
+    "start": 1.86,
+    "end": 2.44,
+    "conf": 0.9461539685726166
+   },
+   {
+    "w": "ಏನು",
+    "char_start": 19,
+    "char_end": 22,
+    "start": 2.44,
+    "end": 2.86,
+    "conf": 0.9913244843482971
+   },
+   {
+    "w": "ಮಾಡಿದೆ",
+    "char_start": 23,
+    "char_end": 29,
+    "start": 2.86,
+    "end": 3.28,
+    "conf": 0.9312737137079239
+   },
+   {
+    "w": "ಸತಿಯುರಾಗ್ತಿನ್",
+    "char_start": 30,
+    "char_end": 43,
+    "start": 3.28,
+    "end": 6.32,
+    "conf": 0.8768780827522278
+   },
+   {
+    "w": "ಸಾಲ",
+    "char_start": 44,
+    "char_end": 47,
+    "start": 6.32,
+    "end": 6.74,
+    "conf": 0.9090267817179362
+   },
+   {
+    "w": "ಮೇಲಿಗಾನ್",
+    "char_start": 48,
+    "char_end": 56,
+    "start": 6.74,
+    "end": 7.82,
+    "conf": 0.9495838403701782
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 57,
+    "char_end": 63,
+    "start": 7.82,
+    "end": 8.28,
+    "conf": 0.9619794542139227
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳದೆ",
+    "char_start": 64,
+    "char_end": 77,
+    "start": 8.28,
+    "end": 9.28,
+    "conf": 0.9950249290466309
+   },
+   {
+    "w": "ಬಿಟ್ಟೆ",
+    "char_start": 78,
+    "char_end": 84,
+    "start": 9.28,
+    "end": 10.06,
+    "conf": 0.9848888353867964
+   },
+   {
+    "w": "ಉಳಿದ",
+    "char_start": 85,
+    "char_end": 89,
+    "start": 10.06,
+    "end": 11.46,
+    "conf": 0.999239943921566
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 90,
+    "char_end": 96,
+    "start": 11.46,
+    "end": 12.3,
+    "conf": 0.9979764439842918
+   },
+   {
+    "w": "ಹಂಚಿಕೊಳ್ಳ",
+    "char_start": 97,
+    "char_end": 106,
+    "start": 12.3,
+    "end": 13.12,
+    "conf": 0.9982588922276217
+   },
+   {
+    "w": "ಕೂಡನು",
+    "char_start": 107,
+    "char_end": 112,
+    "start": 13.12,
+    "end": 13.66,
+    "conf": 0.9571019649505615
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 113,
+    "char_end": 116,
+    "start": 13.66,
+    "end": 13.86,
+    "conf": 0.8405972619851431
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 117,
+    "char_end": 120,
+    "start": 13.86,
+    "end": 13.92,
+    "conf": 0.8602057993412018
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 121,
+    "char_end": 124,
+    "start": 13.92,
+    "end": 14.0,
+    "conf": 0.9086006184418997
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 125,
+    "char_end": 128,
+    "start": 14.0,
+    "end": 14.0,
+    "conf": 0.9100519220034281
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 129,
+    "char_end": 132,
+    "start": 14.0,
+    "end": 14.0,
+    "conf": 0.9318991700808207
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 133,
+    "char_end": 136,
+    "start": 14.0,
+    "end": 14.0,
+    "conf": 0.9373764793078104
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 137,
+    "char_end": 140,
+    "start": 14.0,
+    "end": 14.0,
+    "conf": 0.9403430720170339
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 141,
+    "char_end": 144,
+    "start": 14.0,
+    "end": 14.0,
+    "conf": 0.8410552144050598
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 145,
+    "char_end": 148,
+    "start": 14.0,
+    "end": 14.0,
+    "conf": 0.8603251526753107
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 149,
+    "char_end": 152,
+    "start": 14.0,
+    "end": 14.0,
+    "conf": 0.9018860161304474
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 153,
+    "char_end": 156,
+    "start": 14.0,
+    "end": 14.02,
+    "conf": 0.908614844083786
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 157,
+    "char_end": 160,
+    "start": 14.02,
+    "end": 14.02,
+    "conf": 0.9144793649514517
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 161,
+    "char_end": 164,
+    "start": 14.02,
+    "end": 14.02,
+    "conf": 0.9210262298583984
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 165,
+    "char_end": 168,
+    "start": 14.02,
+    "end": 14.02,
+    "conf": 0.9369528591632843
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 169,
+    "char_end": 172,
+    "start": 14.02,
+    "end": 14.02,
+    "conf": 0.9472859601179758
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 173,
+    "char_end": 176,
+    "start": 14.02,
+    "end": 14.02,
+    "conf": 0.9529876410961151
+   }
+  ],
+  "latency_ms": 27293.0,
+  "audio_duration_s": 14.056,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T13:11:58Z"
+ },
+ "reference_text": "ಜ್ವರ ಕಡಿಮೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದಿರಿ?\nಸೆಫ್ಯುರಾಕ್ಸಿಮ್ 500 mg ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ.\nಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳ ಕೂಡದು.",
+ "metrics": {
+  "ref_chars": 112,
+  "char_edits": 87,
+  "cer": 0.7767857142857143,
+  "ref_graphemes": 73,
+  "grapheme_edits": 49,
+  "gcer": 0.6712328767123288,
+  "ref_words": 16,
+  "word_edits": 22,
+  "wer": 1.375,
+  "ref_chars_nopunct": 109,
+  "cer_nopunct": 0.7798165137614679,
+  "word_edits_nopunct": 21,
+  "ref_words_nopunct": 16,
+  "wer_nopunct": 1.3125
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-c4-001__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-c4-001__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "fever",
+    "present": false,
+    "evidence": {
+     "span_text": "ಜ್ವರ ಕಡಿಮೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದೆ ಸತಿಯುರಾಗ್ತಿನ್ ಸಾಲ ಮೇಲಿಗಾನ್ ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳದೆ",
+     "char_start": 0,
+     "char_end": 77,
+     "audio_start": 0.0,
+     "audio_end": 9.28
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [
+   {
+    "text": "do not share leftover tablets",
+    "negated": true,
+    "evidence": {
+     "span_text": "ಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳ ಕೂಡನು ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+     "char_start": 85,
+     "char_end": 176,
+     "audio_start": 10.06,
+     "audio_end": 14.02
+    },
+    "speaker": "unknown"
+   }
+  ],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-c4-001__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-c4-001__mms_kan_base__white_snr10",
+  "events": [
+   {
+    "rule": "phrase",
+    "pattern": "ADV-LEFTOVER-SHARE",
+    "negated": true
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "cefuroxime.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.dose_value",
+   "reference": 500,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.status",
+   "reference": "stopped_early",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefuroxime",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": null,
+   "output": false,
+   "comparison": "extra"
+  }
+ ]
+}

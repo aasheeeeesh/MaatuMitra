@@ -1,0 +1,179 @@
+{
+ "input": {
+  "id": "m1-f3-002__mms_kan_base__clean",
+  "conversation": "m1-f3-002",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-f3-002.wav",
+  "audio_sha256": "d4ed3bd88a9cd70556080f34380e862b748143fea847d17a7d337a887381df56",
+  "reference_file": "data/transcripts/gold/m1-f3-002__gold.json",
+  "reference_sha256": "cf2fddb8c7928cdcc13a7a29361f63087d49e14a20fd4e80d82c1274b154c2e3",
+  "original_audio_sha256": "d4ed3bd88a9cd70556080f34380e862b748143fea847d17a7d337a887381df56"
+ },
+ "config": "v6_w20",
+ "settings": {
+  "language": "kn",
+  "features": "onnx_asr 0.12.0 NemoPreprocessorNumpy('nemo80')",
+  "decoder": "beam",
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "vocabulary": "v6",
+  "hotword_weight": 20.0,
+  "non_speech_guard": true,
+  "vad_trimming": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-f3-002__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಈಗ ಹೇಗಿದೆ ಜ್ವರ ಇದೆ ಹಾಗೂ ನೆಗಡಿಗಿದೆ",
+  "words": [
+   {
+    "w": "ಈಗ",
+    "char_start": 0,
+    "char_end": 2,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಹೇಗಿದೆ",
+    "char_start": 3,
+    "char_end": 9,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 10,
+    "char_end": 14,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 15,
+    "char_end": 18,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಹಾಗೂ",
+    "char_start": 19,
+    "char_end": 23,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನೆಗಡಿಗಿದೆ",
+    "char_start": 24,
+    "char_end": 33,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 900.9,
+  "audio_duration_s": 5.124,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-16T13:34:24Z"
+ },
+ "reference_text": "ಈಗ ಹೇಗಿದೆ?\nಜ್ವರ ಇದೆ ಹಾಗೂ ನೆಗಡಿ ಇದೆ.",
+ "metrics": {
+  "ref_chars": 35,
+  "char_edits": 4,
+  "cer": 0.11428571428571428,
+  "ref_graphemes": 25,
+  "grapheme_edits": 4,
+  "gcer": 0.16,
+  "ref_words": 7,
+  "word_edits": 3,
+  "wer": 0.42857142857142855,
+  "ref_chars_nopunct": 33,
+  "cer_nopunct": 0.06060606060606061,
+  "word_edits_nopunct": 2,
+  "ref_words_nopunct": 7,
+  "wer_nopunct": 0.2857142857142857
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-f3-002__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-f3-002__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "fever",
+    "present": true,
+    "evidence": {
+     "span_text": "ಜ್ವರ ಇದೆ",
+     "char_start": 10,
+     "char_end": 18,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-f3-002__mms_kan_base__clean",
+  "source_transcript_id": "m1-f3-002__mms_kan_base__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: cold",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  }
+ ]
+}
