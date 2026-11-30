@@ -9,6 +9,18 @@ wrong dose changes the record.
 
 Theme: **Healthcare access**. Prototype with synthetic demo patients only; not for clinical use.
 
+## Run it in the cloud (GitHub Codespaces, nothing to install)
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/aasheeeeesh/maatumitra-voice?quickstart=1)
+
+Click the button (or **Code → Codespaces → Create codespace on main**). GitHub builds the app
+from `.devcontainer/devcontainer.json`, starts it, and opens it in a new browser tab on port
+3000. The first start downloads the Kannada speech model (~660 MB, a few minutes; the yellow
+bar shows progress). The microphone works there because the link is HTTPS. If the tab does not
+open, use the **Ports** panel → port 3000 → globe icon. The link is private to your GitHub
+account unless you set the port to Public. Codespaces use your free monthly hours and stop
+when idle.
+
 ## Run it (one command, no keys)
 
 ```bash
