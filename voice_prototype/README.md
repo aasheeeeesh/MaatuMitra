@@ -9,6 +9,13 @@ wrong dose changes the record.
 
 Theme: **Healthcare access**. Prototype with synthetic demo patients only; not for clinical use.
 
+## Demo video (3 min)
+
+[![MaatuMitra Voice demo video](https://img.youtube.com/vi/Oc9DIaw2gTk/hqdefault.jpg)](https://youtu.be/Oc9DIaw2gTk)
+
+▶ **Watch on YouTube: https://youtu.be/Oc9DIaw2gTk**: patient by voice, recording a Kannada
+visit, voice confirmation, the dose warning, and doctor review and approval.
+
 ## Run it in the cloud (GitHub Codespaces, nothing to install)
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/aasheeeeesh/maatumitra-voice?quickstart=1)
