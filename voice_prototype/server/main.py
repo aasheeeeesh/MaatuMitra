@@ -41,7 +41,10 @@ else:
 def seed_demo_visits() -> None:
     """First start only: a few demo drafts so the doctor screen is not empty.
     Each comes from a bundled sample recording and the recognizer's real output on it."""
-    if any(v.get("demo") for v in store.visits()) or os.environ.get("MAATUMITRA_DEMO_VISITS", "on") == "off":
+    if (
+        any(v.get("demo") for v in store.visits())
+        or os.environ.get("MAATUMITRA_DEMO_VISITS", "on") == "off"
+    ):
         return
     import json
     import shutil
@@ -51,14 +54,27 @@ def seed_demo_visits() -> None:
         for f in d["fields"]:
             f["sentence"] = ex.item_sentence(f, d["lang"])
             f["sentence_en"] = ex.item_sentence(f, "en")
-        body = {k: d[k] for k in ("patient_id", "lang", "transcript", "fields", "suggestions", "noisy", "engine")}
+        body = {
+            k: d[k]
+            for k in (
+                "patient_id",
+                "lang",
+                "transcript",
+                "fields",
+                "suggestions",
+                "noisy",
+                "engine",
+            )
+        }
         body["demo"] = True
         v = store.create_visit(body)
         v["created"] = time.time() - 3600 * (len(demos) - i)
         shutil.copyfile(HERE / "static" / "samples" / d["audio"], store.audio_path(v["id"]))
         v["has_audio"] = True
         if d["status"] == "approved":
-            v.update(status="approved", approved_by="Dr. Rao (demo)", approved_at=v["created"] + 600)
+            v.update(
+                status="approved", approved_by="Dr. Rao (demo)", approved_at=v["created"] + 600
+            )
         store.save(v)
 
 
