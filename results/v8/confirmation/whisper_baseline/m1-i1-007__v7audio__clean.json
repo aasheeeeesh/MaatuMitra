@@ -1,0 +1,239 @@
+{
+ "input": {
+  "id": "m1-i1-007__v7audio__clean",
+  "conversation": "m1-i1-007",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-i1-007.wav",
+  "audio_sha256": "b8533e0a84084687b139fd3c4ec37d2aacc72e903c7c8be80ae575ca629f530d",
+  "reference_file": "data/transcripts/gold/m1-i1-007__gold.json",
+  "reference_sha256": "48d5e2082e043695c7d964e109ff60db449fb3c3513956b40077ab0fd036f6b8"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-i1-007__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಸೆಪದಾಸಿಲ್ ಐನೂರು ಎಂಜಿ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳಿ ಎಲ್ಲಾ ಮಾತ್ರ ಇಲ್ಲಿಗಿವೆ ಅಲ್ವಾ",
+  "words": [
+   {
+    "w": "ಸೆಪದಾಸಿಲ್",
+    "char_start": 0,
+    "char_end": 9,
+    "start": 0.0,
+    "end": 1.26,
+    "conf": 0.8811071427429423
+   },
+   {
+    "w": "ಐನೂರು",
+    "char_start": 10,
+    "char_end": 15,
+    "start": 1.26,
+    "end": 2.28,
+    "conf": 0.9653819441795349
+   },
+   {
+    "w": "ಎಂಜಿ",
+    "char_start": 16,
+    "char_end": 20,
+    "start": 2.28,
+    "end": 2.72,
+    "conf": 0.8154970332980156
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 21,
+    "char_end": 28,
+    "start": 2.72,
+    "end": 3.3,
+    "conf": 0.9776035180458655
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 29,
+    "char_end": 33,
+    "start": 3.3,
+    "end": 4.08,
+    "conf": 0.9977763667702675
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 34,
+    "char_end": 38,
+    "start": 4.08,
+    "end": 4.54,
+    "conf": 0.9855668917298317
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 39,
+    "char_end": 44,
+    "start": 4.54,
+    "end": 5.04,
+    "conf": 0.9983480042881436
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 45,
+    "char_end": 57,
+    "start": 5.04,
+    "end": 5.98,
+    "conf": 0.9802942820217299
+   },
+   {
+    "w": "ಎಲ್ಲಾ",
+    "char_start": 58,
+    "char_end": 63,
+    "start": 5.98,
+    "end": 7.82,
+    "conf": 0.9851783778932359
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 64,
+    "char_end": 69,
+    "start": 7.82,
+    "end": 8.28,
+    "conf": 0.9945489234394498
+   },
+   {
+    "w": "ಇಲ್ಲಿಗಿವೆ",
+    "char_start": 70,
+    "char_end": 79,
+    "start": 8.28,
+    "end": 9.02,
+    "conf": 0.9527219288489398
+   },
+   {
+    "w": "ಅಲ್ವಾ",
+    "char_start": 80,
+    "char_end": 85,
+    "start": 9.02,
+    "end": 9.72,
+    "conf": 0.9568622443411086
+   }
+  ],
+  "latency_ms": 4059.3,
+  "audio_duration_s": 10.02,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:13:56Z"
+ },
+ "reference_text": "ಸೆಫಡ್ರಾಕ್ಸಿಲ್ 500 ಎಂ.ಜಿ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳಿ.\nಎಲ್ಲಾ ಮಾತ್ರೆ ಇಲ್ಲಿ ಇವೆ, ಅಲ್ವಾ?",
+ "metrics": {
+  "ref_chars": 92,
+  "char_edits": 18,
+  "cer": 0.1956521739130435,
+  "ref_graphemes": 59,
+  "grapheme_edits": 14,
+  "gcer": 0.23728813559322035,
+  "ref_words": 13,
+  "word_edits": 8,
+  "wer": 0.6153846153846154,
+  "ref_chars_nopunct": 89,
+  "cer_nopunct": 0.16853932584269662,
+  "word_edits_nopunct": 7,
+  "ref_words_nopunct": 14,
+  "wer_nopunct": 0.5
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 1
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-i1-007__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-i1-007__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-i1-007__v7audio__clean",
+  "source_transcript_id": "m1-i1-007__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cefadroxil.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.dose_value",
+   "reference": 500,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefadroxil",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

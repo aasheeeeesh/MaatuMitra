@@ -1,0 +1,273 @@
+{
+ "frozen": "protected_lm_a05_b05_RW",
+ "without_written_form": "protected_lm_a05_b05_R",
+ "totals": {
+  "v6_text": {
+   "speech_clips": 80,
+   "cer": 0.20095861585223287,
+   "wer": 0.4806070826306914,
+   "drug": {
+    "hits": 2,
+    "reference_mentions": 82,
+    "extra": 0
+   },
+   "number": {
+    "hits": 125,
+    "reference_mentions": 150,
+    "extra": 15
+   },
+   "unit": {
+    "hits": 26,
+    "reference_mentions": 66,
+    "extra": 6
+   },
+   "negation": {
+    "hits": 31,
+    "reference_mentions": 64,
+    "extra": 19
+   },
+   "control_nonempty": 0,
+   "controls": 2,
+   "medication_entries_missing": 78,
+   "false_medication_entries": 0,
+   "fields": {
+    "different": 29,
+    "match": 40,
+    "missing": 425,
+    "extra": 2
+   },
+   "wer_nopunct": 0.3500837520938023,
+   "suggestions": {
+    "missed_mentions": 80,
+    "suggestions": 40,
+    "correct": 39,
+    "wrong": 1
+   }
+  },
+  "protected_lm_a05_b05_RW": {
+   "speech_clips": 80,
+   "cer": 0.18213701192424597,
+   "wer": 0.4274873524451939,
+   "drug": {
+    "hits": 3,
+    "reference_mentions": 82,
+    "extra": 0
+   },
+   "number": {
+    "hits": 134,
+    "reference_mentions": 150,
+    "extra": 9
+   },
+   "unit": {
+    "hits": 39,
+    "reference_mentions": 66,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 31,
+    "reference_mentions": 64,
+    "extra": 19
+   },
+   "control_nonempty": 0,
+   "controls": 2,
+   "medication_entries_missing": 77,
+   "false_medication_entries": 0,
+   "fields": {
+    "different": 29,
+    "match": 52,
+    "missing": 413,
+    "extra": 2
+   },
+   "wer_nopunct": 0.28726968174204354,
+   "suggestions": {
+    "missed_mentions": 79,
+    "suggestions": 39,
+    "correct": 38,
+    "wrong": 1
+   }
+  },
+  "protected_lm_a05_b05_R": {
+   "speech_clips": 80,
+   "cer": 0.20633621697451485,
+   "wer": 0.4502529510961214,
+   "drug": {
+    "hits": 3,
+    "reference_mentions": 82,
+    "extra": 0
+   },
+   "number": {
+    "hits": 125,
+    "reference_mentions": 150,
+    "extra": 15
+   },
+   "unit": {
+    "hits": 28,
+    "reference_mentions": 66,
+    "extra": 6
+   },
+   "negation": {
+    "hits": 31,
+    "reference_mentions": 64,
+    "extra": 19
+   },
+   "control_nonempty": 0,
+   "controls": 2,
+   "medication_entries_missing": 77,
+   "false_medication_entries": 0,
+   "fields": {
+    "different": 29,
+    "match": 52,
+    "missing": 413,
+    "extra": 2
+   },
+   "wer_nopunct": 0.3132328308207705,
+   "suggestions": {
+    "missed_mentions": 79,
+    "suggestions": 39,
+    "correct": 38,
+    "wrong": 1
+   }
+  },
+  "beam_RW": {
+   "speech_clips": 80,
+   "cer": 0.1779284545241992,
+   "wer": 0.4645868465430017,
+   "drug": {
+    "hits": 2,
+    "reference_mentions": 82,
+    "extra": 0
+   },
+   "number": {
+    "hits": 130,
+    "reference_mentions": 150,
+    "extra": 13
+   },
+   "unit": {
+    "hits": 37,
+    "reference_mentions": 66,
+    "extra": 0
+   },
+   "negation": {
+    "hits": 31,
+    "reference_mentions": 64,
+    "extra": 19
+   },
+   "control_nonempty": 0,
+   "controls": 2,
+   "medication_entries_missing": 78,
+   "false_medication_entries": 0,
+   "fields": {
+    "different": 29,
+    "match": 39,
+    "missing": 426,
+    "extra": 2
+   },
+   "wer_nopunct": 0.3174204355108878,
+   "suggestions": {
+    "missed_mentions": 80,
+    "suggestions": 40,
+    "correct": 39,
+    "wrong": 1
+   }
+  },
+  "whisper_baseline": {
+   "speech_clips": 80,
+   "cer": 0.4441197100771569,
+   "wer": 0.9418212478920742,
+   "drug": {
+    "hits": 0,
+    "reference_mentions": 82,
+    "extra": 0
+   },
+   "number": {
+    "hits": 121,
+    "reference_mentions": 150,
+    "extra": 17
+   },
+   "unit": {
+    "hits": 33,
+    "reference_mentions": 66,
+    "extra": 3
+   },
+   "negation": {
+    "hits": 29,
+    "reference_mentions": 64,
+    "extra": 19
+   },
+   "control_nonempty": 0,
+   "controls": 2,
+   "medication_entries_missing": 80,
+   "false_medication_entries": 0,
+   "fields": {
+    "different": 24,
+    "missing": 445,
+    "match": 25,
+    "extra": 2
+   },
+   "wer_nopunct": 0.8015075376884422
+  }
+ },
+ "paired_wer_nopunct_frozen_minus_v6": {
+  "n": 40,
+  "mean_diff": -0.06996068044364838,
+  "ci_lo": -0.10113357227693044,
+  "ci_hi": -0.04180667185217606,
+  "excludes_zero": true,
+  "seed": 20261122,
+  "n_resamples": 10000
+ },
+ "paired_wer_nopunct_without_w_minus_v6": {
+  "n": 40,
+  "mean_diff": -0.046385359565695915,
+  "ci_lo": -0.07363368076092283,
+  "ci_hi": -0.022089028314416687,
+  "excludes_zero": true,
+  "seed": 20261122,
+  "n_resamples": 10000
+ },
+ "paired_cer_frozen_minus_v6": {
+  "n": 40,
+  "mean_diff": -0.0172730354529296,
+  "ci_lo": -0.03722911319003578,
+  "ci_hi": 0.0005033660268986566,
+  "excludes_zero": false,
+  "seed": 20261122,
+  "n_resamples": 10000
+ },
+ "paired_wer_primary_frozen_minus_v6": {
+  "n": 40,
+  "mean_diff": -0.06167802584985249,
+  "ci_lo": -0.0912426869758889,
+  "ci_hi": -0.03482164849183041,
+  "excludes_zero": true,
+  "seed": 20261122,
+  "n_resamples": 10000
+ },
+ "paired_wer_nopunct_frozen_minus_whisper": {
+  "n": 40,
+  "mean_diff": -0.5490018247688357,
+  "ci_lo": -0.6732084493378999,
+  "ci_hi": -0.43011753355578447,
+  "excludes_zero": true,
+  "seed": 20261122,
+  "n_resamples": 10000
+ },
+ "suggestion_coverage_wilson95": [
+  0.3742973037417242,
+  0.5894889448285875
+ ],
+ "suggestion_precision_wilson95": [
+  0.8681900970295746,
+  0.9954592969492493
+ ],
+ "criteria": {
+  "1_paired_wer_ci_below_zero": true,
+  "2_without_written_form_wer_ci_below_zero": true,
+  "3_paired_cer_not_worse": true,
+  "4_numbers_units_negation_not_worse": true,
+  "5_no_more_drug_extras_or_false_rows": true,
+  "6_controls_empty_and_unsuggested": true,
+  "7_suggestions_coverage_and_precision": true
+ },
+ "passed": true
+}

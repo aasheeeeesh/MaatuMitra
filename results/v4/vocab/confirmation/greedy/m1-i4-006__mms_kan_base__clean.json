@@ -1,0 +1,275 @@
+{
+ "input": {
+  "id": "m1-i4-006__mms_kan_base__clean",
+  "conversation": "m1-i4-006",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-i4-006.wav",
+  "audio_sha256": "57c6bbd42e093df9cd235e77c19b35a2f39f4dcb0e26cb50326bf9b1df05305b",
+  "reference_file": "data/transcripts/gold/m1-i4-006__gold.json",
+  "reference_sha256": "544274cfe9d26b6b9f3847cbf5e39943598188f1d404e88bd5c5c92937312850",
+  "original_audio_sha256": "57c6bbd42e093df9cd235e77c19b35a2f39f4dcb0e26cb50326bf9b1df05305b"
+ },
+ "config": "greedy",
+ "settings": {
+  "language": "kn",
+  "features": "onnx_asr 0.12.0 NemoPreprocessorNumpy('nemo80')",
+  "decoder": "greedy",
+  "vocabulary": null,
+  "hotword_weight": null,
+  "non_speech_guard": true,
+  "vad_trimming": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-i4-006__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಈ ಮಾತ್ರರೆ ಎಷ್ಟು ಸಲ ತೆಗೆದುಕೊಳ್ಳಬೇಕು ಸೀಟಿ ಓದಿದ್ದರೆ ಗೊತ್ತಾಗುತ್ತಿತ್ತು ಐರನ್ ಪೋಲಿಕ್ ಆಸಿ ಒಂದು ಮಾತ್ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ",
+  "words": [
+   {
+    "w": "ಈ",
+    "char_start": 0,
+    "char_end": 1,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರರೆ",
+    "char_start": 2,
+    "char_end": 9,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎಷ್ಟು",
+    "char_start": 10,
+    "char_end": 15,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಲ",
+    "char_start": 16,
+    "char_end": 18,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಬೇಕು",
+    "char_start": 19,
+    "char_end": 34,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸೀಟಿ",
+    "char_start": 35,
+    "char_end": 39,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಓದಿದ್ದರೆ",
+    "char_start": 40,
+    "char_end": 48,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಗೊತ್ತಾಗುತ್ತಿತ್ತು",
+    "char_start": 49,
+    "char_end": 65,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐರನ್",
+    "char_start": 66,
+    "char_end": 70,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಪೋಲಿಕ್",
+    "char_start": 71,
+    "char_end": 77,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆಸಿ",
+    "char_start": 78,
+    "char_end": 81,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 82,
+    "char_end": 86,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್",
+    "char_start": 87,
+    "char_end": 91,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 92,
+    "char_end": 99,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 100,
+    "char_end": 104,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 105,
+    "char_end": 109,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 110,
+    "char_end": 122,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 4375.9,
+  "audio_duration_s": 13.924,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-16T14:00:31Z"
+ },
+ "reference_text": "ಈ ಮಾತ್ರೆ ಎಷ್ಟು ಸಲ ತೆಗೆದುಕೊಳ್ಳಬೇಕು?\nಚೀಟಿ ಓದಿದ್ದರೆ ಗೊತ್ತಾಗುತ್ತಿತ್ತು. ಐರನ್ ಫೋಲಿಕ್ ಆಸಿಡ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ.",
+ "metrics": {
+  "ref_chars": 128,
+  "char_edits": 10,
+  "cer": 0.078125,
+  "ref_graphemes": 79,
+  "grapheme_edits": 8,
+  "gcer": 0.10126582278481013,
+  "ref_words": 17,
+  "word_edits": 8,
+  "wer": 0.47058823529411764,
+  "ref_chars_nopunct": 125,
+  "cer_nopunct": 0.056,
+  "word_edits_nopunct": 5,
+  "ref_words_nopunct": 17,
+  "wer_nopunct": 0.29411764705882354
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 2,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-i4-006__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-i4-006__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-i4-006__mms_kan_base__clean",
+  "source_transcript_id": "m1-i4-006__mms_kan_base__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "iron-folic acid.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "iron-folic acid.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "iron-folic acid.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "iron-folic acid.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "iron-folic acid.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: iron-folic acid",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

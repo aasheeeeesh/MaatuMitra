@@ -1,0 +1,355 @@
+{
+ "input": {
+  "id": "m1-e5-006__v7audio__white_snr10",
+  "conversation": "m1-e5-006",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-e5-006.wav",
+  "audio_sha256": "caad8f6a89027de592add47cff523a8e4a719d9cea91b9d4434c7c8b2f8a012e",
+  "reference_file": "data/transcripts/gold/m1-e5-006__gold.json",
+  "reference_sha256": "2b1db5cf9c919d0bcd9bbab40b1237e022e2bcf78c02f6aa087f7a50bb5c0fe7"
+ },
+ "config": "v6_text",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "greedy",
+  "fix_a": true,
+  "repair": false,
+  "written_form": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e5-006__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಪ್ರೇಡ್ನ ಸೋಲನ್ನು ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಇದು ಲೇಔಫ್ ಲ್ತಾ ಸಿನ್ ಮಾಾತ್ರೇನಾ ಇದು ಲೇಔಫ್ ಲಾ್ತಾ ಸಿನ್ು ಹೇಳಿದ ಮಾತ್ ಬೇ",
+  "words": [
+   {
+    "w": "ಪ್ರೇಡ್ನ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸೋಲನ್ನು",
+    "char_start": 8,
+    "char_end": 15,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 16,
+    "char_end": 20,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 21,
+    "char_end": 27,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 28,
+    "char_end": 35,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 36,
+    "char_end": 40,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 41,
+    "char_end": 45,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 46,
+    "char_end": 49,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 50,
+    "char_end": 53,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 54,
+    "char_end": 66,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದು",
+    "char_start": 67,
+    "char_end": 70,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಲೇಔಫ್",
+    "char_start": 71,
+    "char_end": 76,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಲ್ತಾ",
+    "char_start": 77,
+    "char_end": 81,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಿನ್",
+    "char_start": 82,
+    "char_end": 86,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾಾತ್ರೇನಾ",
+    "char_start": 87,
+    "char_end": 96,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದು",
+    "char_start": 97,
+    "char_end": 100,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಲೇಔಫ್",
+    "char_start": 101,
+    "char_end": 106,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಲಾ್ತಾ",
+    "char_start": 107,
+    "char_end": 112,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಿನ್ು",
+    "char_start": 113,
+    "char_end": 118,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಹೇಳಿದ",
+    "char_start": 119,
+    "char_end": 124,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್",
+    "char_start": 125,
+    "char_end": 129,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬೇ",
+    "char_start": 130,
+    "char_end": 132,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 762.7,
+  "audio_duration_s": 15.736,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:29:30Z"
+ },
+ "reference_text": "ಪ್ರೆಡ್ನಿಸೋಲನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.\nಇದು ಲೇವೋಫ್ಲಾಕ್ಸಾಸಿನ್ ಮಾತ್ರೆನಾ?\nಇದು ಲೇವೋಫ್ಲಾಕ್ಸಾಸಿನ್, ನಾನು ಹೇಳಿದ ಮಾತ್ರೆ ಬೇರೆ.",
+ "metrics": {
+  "ref_chars": 142,
+  "char_edits": 31,
+  "cer": 0.21830985915492956,
+  "ref_graphemes": 85,
+  "grapheme_edits": 25,
+  "gcer": 0.29411764705882354,
+  "ref_words": 18,
+  "word_edits": 12,
+  "wer": 0.6666666666666666,
+  "ref_chars_nopunct": 138,
+  "cer_nopunct": 0.1956521739130435,
+  "word_edits_nopunct": 11,
+  "ref_words_nopunct": 18,
+  "wer_nopunct": 0.6111111111111112
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e5-006__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e5-006__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e5-006__v7audio__white_snr10",
+  "source_transcript_id": "m1-e5-006__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "levofloxacin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.status",
+   "reference": "unknown",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: levofloxacin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: prednisolone",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "prednisolone.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "prednisolone.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "prednisolone.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "prednisolone.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "prednisolone.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "prednisolone.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "prednisolone",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 0,
+    "end": 15,
+    "text": "ಪ್ರೇಡ್ನ ಸೋಲನ್ನು"
+   },
+   "biased_text": "ಪ್ರೆಡ್ನಿಸೋಲೋನ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 3,
+  "suggestions": 1,
+  "correct": 1,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

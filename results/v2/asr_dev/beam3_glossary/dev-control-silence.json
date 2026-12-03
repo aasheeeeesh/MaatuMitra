@@ -1,0 +1,608 @@
+{
+ "schema_version": "transcript.v1",
+ "audio_id": "dev-control-silence",
+ "source": "tts",
+ "model": {
+  "name": "whisper-small-vaani-kannada",
+  "revision": "65a803da247c0727bbd254b3c421046a60dd140b+ct2-int8"
+ },
+ "text": "ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ ಈ",
+ "words": [
+  {
+   "w": "ಈ",
+   "char_start": 0,
+   "char_end": 1,
+   "start": 0.0,
+   "end": 1.98,
+   "conf": 0.6596390427920747
+  },
+  {
+   "w": "ಈ",
+   "char_start": 2,
+   "char_end": 3,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.6611333393181363
+  },
+  {
+   "w": "ಈ",
+   "char_start": 4,
+   "char_end": 5,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.664731752127409
+  },
+  {
+   "w": "ಈ",
+   "char_start": 6,
+   "char_end": 7,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.6748487018048763
+  },
+  {
+   "w": "ಈ",
+   "char_start": 8,
+   "char_end": 9,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.6748391141494116
+  },
+  {
+   "w": "ಈ",
+   "char_start": 10,
+   "char_end": 11,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.7058802545070648
+  },
+  {
+   "w": "ಈ",
+   "char_start": 12,
+   "char_end": 13,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.7246689051389694
+  },
+  {
+   "w": "ಈ",
+   "char_start": 14,
+   "char_end": 15,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.8579084277153015
+  },
+  {
+   "w": "ಈ",
+   "char_start": 16,
+   "char_end": 17,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9196741183598837
+  },
+  {
+   "w": "ಈ",
+   "char_start": 18,
+   "char_end": 19,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.961428701877594
+  },
+  {
+   "w": "ಈ",
+   "char_start": 20,
+   "char_end": 21,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9870437781016032
+  },
+  {
+   "w": "ಈ",
+   "char_start": 22,
+   "char_end": 23,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9921059608459473
+  },
+  {
+   "w": "ಈ",
+   "char_start": 24,
+   "char_end": 25,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9940482576688131
+  },
+  {
+   "w": "ಈ",
+   "char_start": 26,
+   "char_end": 27,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9933097958564758
+  },
+  {
+   "w": "ಈ",
+   "char_start": 28,
+   "char_end": 29,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9959749380747477
+  },
+  {
+   "w": "ಈ",
+   "char_start": 30,
+   "char_end": 31,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9955952763557434
+  },
+  {
+   "w": "ಈ",
+   "char_start": 32,
+   "char_end": 33,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9959040482838949
+  },
+  {
+   "w": "ಈ",
+   "char_start": 34,
+   "char_end": 35,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9947630961736044
+  },
+  {
+   "w": "ಈ",
+   "char_start": 36,
+   "char_end": 37,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9958582123120626
+  },
+  {
+   "w": "ಈ",
+   "char_start": 38,
+   "char_end": 39,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9959249695142111
+  },
+  {
+   "w": "ಈ",
+   "char_start": 40,
+   "char_end": 41,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9965169827143351
+  },
+  {
+   "w": "ಈ",
+   "char_start": 42,
+   "char_end": 43,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9962912996610006
+  },
+  {
+   "w": "ಈ",
+   "char_start": 44,
+   "char_end": 45,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9965470631917318
+  },
+  {
+   "w": "ಈ",
+   "char_start": 46,
+   "char_end": 47,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9957736134529114
+  },
+  {
+   "w": "ಈ",
+   "char_start": 48,
+   "char_end": 49,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9969776670138041
+  },
+  {
+   "w": "ಈ",
+   "char_start": 50,
+   "char_end": 51,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.996435264746348
+  },
+  {
+   "w": "ಈ",
+   "char_start": 52,
+   "char_end": 53,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9963768323262533
+  },
+  {
+   "w": "ಈ",
+   "char_start": 54,
+   "char_end": 55,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9964371720949808
+  },
+  {
+   "w": "ಈ",
+   "char_start": 56,
+   "char_end": 57,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9966996709505717
+  },
+  {
+   "w": "ಈ",
+   "char_start": 58,
+   "char_end": 59,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9964547157287598
+  },
+  {
+   "w": "ಈ",
+   "char_start": 60,
+   "char_end": 61,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9965461691220602
+  },
+  {
+   "w": "ಈ",
+   "char_start": 62,
+   "char_end": 63,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9966273109118143
+  },
+  {
+   "w": "ಈ",
+   "char_start": 64,
+   "char_end": 65,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9961386919021606
+  },
+  {
+   "w": "ಈ",
+   "char_start": 66,
+   "char_end": 67,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.995047946770986
+  },
+  {
+   "w": "ಈ",
+   "char_start": 68,
+   "char_end": 69,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9957364002863566
+  },
+  {
+   "w": "ಈ",
+   "char_start": 70,
+   "char_end": 71,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9955277442932129
+  },
+  {
+   "w": "ಈ",
+   "char_start": 72,
+   "char_end": 73,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9952433506647745
+  },
+  {
+   "w": "ಈ",
+   "char_start": 74,
+   "char_end": 75,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9952879349390665
+  },
+  {
+   "w": "ಈ",
+   "char_start": 76,
+   "char_end": 77,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9956527749697367
+  },
+  {
+   "w": "ಈ",
+   "char_start": 78,
+   "char_end": 79,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9956177870432535
+  },
+  {
+   "w": "ಈ",
+   "char_start": 80,
+   "char_end": 81,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9951470692952474
+  },
+  {
+   "w": "ಈ",
+   "char_start": 82,
+   "char_end": 83,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9958899815877279
+  },
+  {
+   "w": "ಈ",
+   "char_start": 84,
+   "char_end": 85,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9952314098676046
+  },
+  {
+   "w": "ಈ",
+   "char_start": 86,
+   "char_end": 87,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9948542714118958
+  },
+  {
+   "w": "ಈ",
+   "char_start": 88,
+   "char_end": 89,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9957170486450195
+  },
+  {
+   "w": "ಈ",
+   "char_start": 90,
+   "char_end": 91,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9957486391067505
+  },
+  {
+   "w": "ಈ",
+   "char_start": 92,
+   "char_end": 93,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9936313629150391
+  },
+  {
+   "w": "ಈ",
+   "char_start": 94,
+   "char_end": 95,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9941341082255045
+  },
+  {
+   "w": "ಈ",
+   "char_start": 96,
+   "char_end": 97,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9949158231417338
+  },
+  {
+   "w": "ಈ",
+   "char_start": 98,
+   "char_end": 99,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.994855264822642
+  },
+  {
+   "w": "ಈ",
+   "char_start": 100,
+   "char_end": 101,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9941296776135763
+  },
+  {
+   "w": "ಈ",
+   "char_start": 102,
+   "char_end": 103,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9945274790128072
+  },
+  {
+   "w": "ಈ",
+   "char_start": 104,
+   "char_end": 105,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9944310983022054
+  },
+  {
+   "w": "ಈ",
+   "char_start": 106,
+   "char_end": 107,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.99388055006663
+  },
+  {
+   "w": "ಈ",
+   "char_start": 108,
+   "char_end": 109,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9938096205393473
+  },
+  {
+   "w": "ಈ",
+   "char_start": 110,
+   "char_end": 111,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9937872886657715
+  },
+  {
+   "w": "ಈ",
+   "char_start": 112,
+   "char_end": 113,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9951896866162618
+  },
+  {
+   "w": "ಈ",
+   "char_start": 114,
+   "char_end": 115,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9924086531003317
+  },
+  {
+   "w": "ಈ",
+   "char_start": 116,
+   "char_end": 117,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.991978387037913
+  },
+  {
+   "w": "ಈ",
+   "char_start": 118,
+   "char_end": 119,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9939232667287191
+  },
+  {
+   "w": "ಈ",
+   "char_start": 120,
+   "char_end": 121,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9917845328648885
+  },
+  {
+   "w": "ಈ",
+   "char_start": 122,
+   "char_end": 123,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9923120737075806
+  },
+  {
+   "w": "ಈ",
+   "char_start": 124,
+   "char_end": 125,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9938883980115255
+  },
+  {
+   "w": "ಈ",
+   "char_start": 126,
+   "char_end": 127,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9937809705734253
+  },
+  {
+   "w": "ಈ",
+   "char_start": 128,
+   "char_end": 129,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9891041119893392
+  },
+  {
+   "w": "ಈ",
+   "char_start": 130,
+   "char_end": 131,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9899830420811971
+  },
+  {
+   "w": "ಈ",
+   "char_start": 132,
+   "char_end": 133,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9905394713083903
+  },
+  {
+   "w": "ಈ",
+   "char_start": 134,
+   "char_end": 135,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9879865447680155
+  },
+  {
+   "w": "ಈ",
+   "char_start": 136,
+   "char_end": 137,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9889659881591797
+  },
+  {
+   "w": "ಈ",
+   "char_start": 138,
+   "char_end": 139,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9892853498458862
+  },
+  {
+   "w": "ಈ",
+   "char_start": 140,
+   "char_end": 141,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9896683295567831
+  },
+  {
+   "w": "ಈ",
+   "char_start": 142,
+   "char_end": 143,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9905601143836975
+  },
+  {
+   "w": "ಈ",
+   "char_start": 144,
+   "char_end": 145,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9866467515627543
+  },
+  {
+   "w": "ಈ",
+   "char_start": 146,
+   "char_end": 147,
+   "start": 1.98,
+   "end": 1.98,
+   "conf": 0.9883346358935038
+  }
+ ],
+ "latency_ms": 11970.1,
+ "audio_duration_s": 2.0,
+ "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+ "created_at": "2026-11-15T11:33:59Z"
+}

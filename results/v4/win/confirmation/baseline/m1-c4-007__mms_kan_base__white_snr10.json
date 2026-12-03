@@ -1,0 +1,285 @@
+{
+ "input": {
+  "id": "m1-c4-007__mms_kan_base__white_snr10",
+  "conversation": "m1-c4-007",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-c4-007.wav",
+  "audio_sha256": "db2a750505b395e1f4aab449375677e431f83e80e79ec1f79dd8256fdbd41dd9",
+  "reference_file": "data/transcripts/gold/m1-c4-007__gold.json",
+  "reference_sha256": "4395201b8e0ade54cea743b92318f7de69c0b6f8edec8e66b4f14732cc441a7a",
+  "original_audio_sha256": "db2a750505b395e1f4aab449375677e431f83e80e79ec1f79dd8256fdbd41dd9"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-c4-007__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಜೋರ ಕಡಿಮೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದೀವಿ ದಾಕ್ಕಿ ಸೈಕ್ಲಿನ್ ಒಂದು ಕ್ಯಾಪ್ಸುಲ್ ತೆಗೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ ಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳ ಕೂಡದು",
+  "words": [
+   {
+    "w": "ಜೋರ",
+    "char_start": 0,
+    "char_end": 3,
+    "start": 0.0,
+    "end": 0.98,
+    "conf": 0.910630057255427
+   },
+   {
+    "w": "ಕಡಿಮೆ",
+    "char_start": 4,
+    "char_end": 9,
+    "start": 0.98,
+    "end": 1.58,
+    "conf": 0.9630499839782715
+   },
+   {
+    "w": "ಆದ",
+    "char_start": 10,
+    "char_end": 12,
+    "start": 1.58,
+    "end": 1.94,
+    "conf": 0.999393954873085
+   },
+   {
+    "w": "ಮೇಲೆ",
+    "char_start": 13,
+    "char_end": 17,
+    "start": 1.94,
+    "end": 2.52,
+    "conf": 0.9826924279332161
+   },
+   {
+    "w": "ಏನು",
+    "char_start": 18,
+    "char_end": 21,
+    "start": 2.52,
+    "end": 2.92,
+    "conf": 0.9840937356154124
+   },
+   {
+    "w": "ಮಾಡಿದೀವಿ",
+    "char_start": 22,
+    "char_end": 30,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಾಕ್ಕಿ",
+    "char_start": 31,
+    "char_end": 37,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸೈಕ್ಲಿನ್",
+    "char_start": 38,
+    "char_end": 46,
+    "start": 5.44,
+    "end": 6.2,
+    "conf": 0.9437576617513385
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 47,
+    "char_end": 51,
+    "start": 6.2,
+    "end": 6.76,
+    "conf": 0.9978226646780968
+   },
+   {
+    "w": "ಕ್ಯಾಪ್ಸುಲ್",
+    "char_start": 52,
+    "char_end": 62,
+    "start": 6.76,
+    "end": 7.38,
+    "conf": 0.9419192461406484
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳದೆ",
+    "char_start": 63,
+    "char_end": 76,
+    "start": 7.38,
+    "end": 8.28,
+    "conf": 0.9888325786590576
+   },
+   {
+    "w": "ಬಿಟ್ಟೆ",
+    "char_start": 77,
+    "char_end": 83,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಉಳಿದ",
+    "char_start": 84,
+    "char_end": 88,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 89,
+    "char_end": 95,
+    "start": 10.24,
+    "end": 11.14,
+    "conf": 0.9886705604466525
+   },
+   {
+    "w": "ಹಂಚಿಕೊಳ್ಳ",
+    "char_start": 96,
+    "char_end": 105,
+    "start": 11.14,
+    "end": 11.88,
+    "conf": 0.997693633331972
+   },
+   {
+    "w": "ಕೂಡದು",
+    "char_start": 106,
+    "char_end": 111,
+    "start": 11.88,
+    "end": 12.42,
+    "conf": 0.9161412447690964
+   }
+  ],
+  "latency_ms": 9001.8,
+  "audio_duration_s": 12.776,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T13:50:57Z"
+ },
+ "reference_text": "ಜ್ವರ ಕಡಿಮೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದಿರಿ?\ndoxy ಒಂದು ಕ್ಯಾಪ್ಸೂಲ್ ತೆಗೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ.\nಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳ ಕೂಡದು.",
+ "metrics": {
+  "ref_chars": 104,
+  "char_edits": 22,
+  "cer": 0.21153846153846154,
+  "ref_graphemes": 68,
+  "grapheme_edits": 15,
+  "gcer": 0.22058823529411764,
+  "ref_words": 15,
+  "word_edits": 7,
+  "wer": 0.4666666666666667,
+  "ref_chars_nopunct": 101,
+  "cer_nopunct": 0.18811881188118812,
+  "word_edits_nopunct": 5,
+  "ref_words_nopunct": 15,
+  "wer_nopunct": 0.3333333333333333
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-c4-007__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-c4-007__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [
+   {
+    "text": "do not share leftover tablets",
+    "negated": true,
+    "evidence": {
+     "span_text": "ಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳ ಕೂಡದು",
+     "char_start": 84,
+     "char_end": 111,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "speaker": "unknown"
+   }
+  ],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-c4-007__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-c4-007__mms_kan_base__white_snr10",
+  "events": [
+   {
+    "rule": "phrase",
+    "pattern": "ADV-LEFTOVER-SHARE",
+    "negated": true
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "doxycycline.dose_unit",
+   "reference": "capsule",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "doxycycline.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "doxycycline.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "doxycycline.status",
+   "reference": "stopped_early",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: doxycycline",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

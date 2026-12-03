@@ -1,0 +1,9 @@
+{
+  "regression_tests_passed": 13,
+  "ruff": "passed",
+  "full_launch_without_review_exit_code": 2,
+  "full_launch_refusal": "usage: experiment1.py [-h] [--out OUT] [--phase {smoke,full}]\n                      [--model {vaani_whisper_small,indicconformer_ctc_int8,vaani_fastconformer_tdt_int8}]\n                      [--review-approved]\n                      {prepare,smoke,full,worker,summarize}\nexperiment1.py: error: Review approval, three passed smoke tests and optional qualification assessments are required\n",
+  "metadata_matches_smoke": true,
+  "full_run_started": false,
+  "runner_sha256": "57be6943fc3618f209407b62bc4602b45522e6fbf26db6d01817445500adc647"
+}

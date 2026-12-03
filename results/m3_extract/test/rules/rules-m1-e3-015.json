@@ -1,0 +1,157 @@
+{
+ "schema_version": "record.v2",
+ "record_id": "rules-m1-e3-015",
+ "patient_ref": "pt-m1-e3-015",
+ "encounter_type": "pharmacist_dispensing",
+ "source_transcript_id": "m1-e3-015",
+ "extractor": {
+  "name": "m3-rules",
+  "version": "0.2.0+negtable-v2+drugs.csv"
+ },
+ "status": "draft",
+ "symptoms": [],
+ "medications": [
+  {
+   "drug": "erythromycin",
+   "dose_value": 250,
+   "dose_unit": "mg",
+   "frequency_per_day": 2,
+   "duration_days": 7,
+   "negated": false,
+   "evidence": {
+    "span_text": "ಎರಿಥ್ರೋಮೈಸಿನ್ 250 mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಏಳು ದಿವಸ",
+    "char_start": 0,
+    "char_end": 54,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": "oral",
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": "tablet",
+   "as_needed": null,
+   "food_timing": null,
+   "status": "prescribed",
+   "speaker": "unknown",
+   "field_evidence": {
+    "route": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 21,
+     "char_end": 27,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "formulation": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 21,
+     "char_end": 27,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "status": {
+     "span_text": "ತೆಗೆದುಕೊಳ್ಳಿ",
+     "char_start": 55,
+     "char_end": 67,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  },
+  {
+   "drug": "prednisolone",
+   "dose_value": 20,
+   "dose_unit": "mg",
+   "frequency_per_day": 1,
+   "duration_days": 5,
+   "negated": false,
+   "evidence": {
+    "span_text": "ಪ್ರೆಡ್ನಿಸಲೋನ್ 20 mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿನ",
+    "char_start": 69,
+    "char_end": 121,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": "oral",
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": "tablet",
+   "as_needed": null,
+   "food_timing": null,
+   "status": "prescribed",
+   "speaker": "unknown",
+   "field_evidence": {
+    "route": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 89,
+     "char_end": 95,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "formulation": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 89,
+     "char_end": 95,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "status": {
+     "span_text": "ತೆಗೆದುಕೊಳ್ಳಿ",
+     "char_start": 122,
+     "char_end": 134,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  },
+  {
+   "drug": "zinc",
+   "dose_value": 20,
+   "dose_unit": "mg",
+   "frequency_per_day": 1,
+   "duration_days": 14,
+   "negated": false,
+   "evidence": {
+    "span_text": "ಝಿಂಕ್ 20 mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹದಿನಾಲ್ಕು ದಿವಸ",
+    "char_start": 136,
+    "char_end": 187,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": "oral",
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": "tablet",
+   "as_needed": null,
+   "food_timing": null,
+   "status": "prescribed",
+   "speaker": "unknown",
+   "field_evidence": {
+    "route": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 148,
+     "char_end": 154,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "formulation": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 148,
+     "char_end": 154,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "status": {
+     "span_text": "ತೆಗೆದುಕೊಳ್ಳಿ",
+     "char_start": 188,
+     "char_end": 200,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  }
+ ],
+ "advice": [],
+ "follow_up": null,
+ "patient_age_band": null,
+ "weight_kg": null
+}

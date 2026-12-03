@@ -1,0 +1,248 @@
+{
+ "input": {
+  "id": "m1-d2-000__v7audio__clean",
+  "conversation": "m1-d2-000",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-d2-000.wav",
+  "audio_sha256": "2aac6ec94e7be1c862dc87b57c2419ec2ab44d5176bbabe167fac8298f126e40",
+  "reference_file": "data/transcripts/gold/m1-d2-000__gold.json",
+  "reference_sha256": "0d6f3db5c3abd7980653bd5cf9dee455373a9c43e4863677250f6aa355dd331f"
+ },
+ "config": "protected_lm_a05_b05_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam, regions replaced by LM-fused beam unless critical (negation/number/unit)",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.5,
+  "beta": 0.5,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-d2-000__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ನೆಗಡಿ ಇದೇ ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಸೆಫಂಡೋಕ್ಸ್ ಇಲ್ಲದೆಯೇ ವೈದ್ಯರ ಚೀಟಿ ಇಲ್ಲದೆ ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ",
+  "words": [
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೇ",
+    "char_start": 6,
+    "char_end": 9,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆಂಟಿಬಯಾಟಿಕ್",
+    "char_start": 10,
+    "char_end": 21,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡಿ",
+    "char_start": 22,
+    "char_end": 26,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನೆಗಡಿಗೆ",
+    "char_start": 27,
+    "char_end": 34,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸೆಫಂಡೋಕ್ಸ್",
+    "char_start": 35,
+    "char_end": 45,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲದೆಯೇ",
+    "char_start": 46,
+    "char_end": 54,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವೈದ್ಯರ",
+    "char_start": 55,
+    "char_end": 61,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಚೀಟಿ",
+    "char_start": 62,
+    "char_end": 66,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲದೆ",
+    "char_start": 67,
+    "char_end": 73,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆಂಟಿಬಯಾಟಿಕ್",
+    "char_start": 74,
+    "char_end": 85,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡುವಂತಿಲ್ಲ",
+    "char_start": 86,
+    "char_end": 97,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 482.8,
+  "audio_duration_s": 13.064,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:03:48Z"
+ },
+ "reference_text": "ನೆಗಡಿ ಇದೆ, ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ.\nನೆಗಡಿಗೆ ಸೆಫಡ್ರೋಕ್ಸಿಲ್ ಬೇಡ.\nವೈದ್ಯರ ಚೀಟಿ ಇಲ್ಲದೆ ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ.",
+ "metrics": {
+  "ref_chars": 99,
+  "char_edits": 15,
+  "cer": 0.15151515151515152,
+  "ref_graphemes": 63,
+  "grapheme_edits": 14,
+  "gcer": 0.2222222222222222,
+  "ref_words": 12,
+  "word_edits": 5,
+  "wer": 0.4166666666666667,
+  "ref_chars_nopunct": 95,
+  "cer_nopunct": 0.12631578947368421,
+  "word_edits_nopunct": 3,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 0.25
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-d2-000__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-d2-000__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cold",
+    "present": false,
+    "evidence": {
+     "span_text": "ನೆಗಡಿ ಇದೇ ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಸೆಫಂಡೋಕ್ಸ್ ಇಲ್ಲದೆಯೇ ವೈದ್ಯರ ಚೀಟಿ ಇಲ್ಲದೆ ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ",
+     "char_start": 0,
+     "char_end": 97,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-d2-000__v7audio__clean",
+  "source_transcript_id": "m1-d2-000__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cefadroxil.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.status",
+   "reference": "advised_against",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefadroxil",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cold",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

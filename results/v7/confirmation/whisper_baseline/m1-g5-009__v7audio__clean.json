@@ -1,0 +1,361 @@
+{
+ "input": {
+  "id": "m1-g5-009__v7audio__clean",
+  "conversation": "m1-g5-009",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-g5-009.wav",
+  "audio_sha256": "01492aead8f9d651415a8427607f532825c29e4b371ceda7e40f2c1301588e1c",
+  "reference_file": "data/transcripts/gold/m1-g5-009__gold.json",
+  "reference_sha256": "3977690c3b6da0fefc920f6fc8c034b5d898c44855853f9b3cdbc4244d3a3d1d"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g5-009__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ರೆಟ್ ಟ್ಯಾಬ್ಲೆಟ್ ಮೆತ್ತುವನ್ನು ಇದೆ ಚೊಲೊ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿರುಹ ಐದು ಪ್ರೋಫೆನ್ ಇನ್ನೂರು ಮಿಲಿಗಾನ್ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮಾತ್ರ ಸೀವರ್ ಇದ್�",
+  "words": [
+   {
+    "w": "ರೆಟ್",
+    "char_start": 0,
+    "char_end": 4,
+    "start": 0.0,
+    "end": 0.32,
+    "conf": 0.8379921572549003
+   },
+   {
+    "w": "ಟ್ಯಾಬ್ಲೆಟ್",
+    "char_start": 5,
+    "char_end": 15,
+    "start": 0.32,
+    "end": 0.84,
+    "conf": 0.9538770177785088
+   },
+   {
+    "w": "ಮೆತ್ತುವನ್ನು",
+    "char_start": 16,
+    "char_end": 27,
+    "start": 0.84,
+    "end": 1.32,
+    "conf": 0.8700721800327301
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 28,
+    "char_end": 31,
+    "start": 1.32,
+    "end": 1.5,
+    "conf": 0.8012193938096365
+   },
+   {
+    "w": "ಚೊಲೊ",
+    "char_start": 32,
+    "char_end": 36,
+    "start": 1.5,
+    "end": 1.78,
+    "conf": 0.7839280255138874
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 37,
+    "char_end": 41,
+    "start": 1.78,
+    "end": 2.58,
+    "conf": 0.9958819597959518
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 42,
+    "char_end": 48,
+    "start": 2.58,
+    "end": 3.08,
+    "conf": 0.9873055924068798
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 49,
+    "char_end": 56,
+    "start": 3.08,
+    "end": 4.04,
+    "conf": 0.9940937253145071
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 57,
+    "char_end": 61,
+    "start": 4.04,
+    "end": 4.48,
+    "conf": 0.9942364543676376
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 62,
+    "char_end": 66,
+    "start": 4.48,
+    "end": 5.1,
+    "conf": 0.9947714358568192
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 67,
+    "char_end": 70,
+    "start": 5.1,
+    "end": 5.7,
+    "conf": 0.9751542707284292
+   },
+   {
+    "w": "ದಿರುಹ",
+    "char_start": 71,
+    "char_end": 76,
+    "start": 5.7,
+    "end": 6.16,
+    "conf": 0.8990509152412415
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 77,
+    "char_end": 80,
+    "start": 6.16,
+    "end": 7.7,
+    "conf": 0.9537516037623087
+   },
+   {
+    "w": "ಪ್ರೋಫೆನ್",
+    "char_start": 81,
+    "char_end": 89,
+    "start": 7.7,
+    "end": 8.48,
+    "conf": 0.9338657557964325
+   },
+   {
+    "w": "ಇನ್ನೂರು",
+    "char_start": 90,
+    "char_end": 97,
+    "start": 8.48,
+    "end": 9.18,
+    "conf": 0.9912084386898921
+   },
+   {
+    "w": "ಮಿಲಿಗಾನ್",
+    "char_start": 98,
+    "char_end": 106,
+    "start": 9.18,
+    "end": 10.06,
+    "conf": 0.9392233729362488
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 107,
+    "char_end": 114,
+    "start": 10.06,
+    "end": 10.7,
+    "conf": 0.9984071483978858
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 115,
+    "char_end": 119,
+    "start": 10.7,
+    "end": 11.68,
+    "conf": 0.9967127591371536
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 120,
+    "char_end": 124,
+    "start": 11.68,
+    "end": 12.18,
+    "conf": 0.9992202371358871
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 125,
+    "char_end": 130,
+    "start": 12.18,
+    "end": 12.66,
+    "conf": 0.9905098941591051
+   },
+   {
+    "w": "ಸೀವರ್",
+    "char_start": 131,
+    "char_end": 136,
+    "start": 12.66,
+    "end": 13.76,
+    "conf": 0.8799477948082818
+   },
+   {
+    "w": "ಇದ್�",
+    "char_start": 137,
+    "char_end": 141,
+    "start": 13.76,
+    "end": 16.98,
+    "conf": 0.9975789288679758
+   }
+  ],
+  "latency_ms": 14026.2,
+  "audio_duration_s": 17.0,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:18:54Z"
+ },
+ "reference_text": "Tablet metronidazole ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿವಸ.\nibuprofen 200 mg ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮಾತ್ರ, fever ಇದ್ದರೆ ಮಾತ್ರ.\nಸರಿ.",
+ "metrics": {
+  "ref_chars": 127,
+  "char_edits": 86,
+  "cer": 0.6771653543307087,
+  "ref_graphemes": 99,
+  "grapheme_edits": 58,
+  "gcer": 0.5858585858585859,
+  "ref_words": 20,
+  "word_edits": 15,
+  "wer": 0.75,
+  "ref_chars_nopunct": 123,
+  "cer_nopunct": 0.6747967479674797,
+  "word_edits_nopunct": 14,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 0.7
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 4,
+   "reference_mentions": 5,
+   "extra": 1
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g5-009__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g5-009__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g5-009__v7audio__clean",
+  "source_transcript_id": "m1-g5-009__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "ibuprofen.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.dose_value",
+   "reference": 200,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ibuprofen",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: metronidazole",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "metronidazole.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

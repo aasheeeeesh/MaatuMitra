@@ -1,0 +1,323 @@
+{
+ "input": {
+  "id": "m1-h4-001__v7audio__white_snr10",
+  "conversation": "m1-h4-001",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-h4-001.wav",
+  "audio_sha256": "254a77b39a77f518365f375b9a6824ec8f7b9174daa7a4cee125052fa929c353",
+  "reference_file": "data/transcripts/gold/m1-h4-001__gold.json",
+  "reference_sha256": "c8ca17dfe7fd0165638c01b1317feb520a7f346d361c95f6294402c6d5e9c00c"
+ },
+ "config": "protected_lm_a08_b05_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam, regions replaced by LM-fused beam unless critical (negation/number/unit)",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.8,
+  "beta": 0.5,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-h4-001__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಕೆಮ್ಮು ಇದೆಯಾಕ್ಯೂರಾಕ್ಸಿಮ ಐನೂರು ಎ ಮಾತ್ರ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಏಳು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಎರಡು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ",
+  "words": [
+   {
+    "w": "ಕೆಮ್ಮು",
+    "char_start": 0,
+    "char_end": 6,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೆಯಾಕ್ಯೂರಾಕ್ಸಿಮ",
+    "char_start": 7,
+    "char_end": 23,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐನೂರು",
+    "char_start": 24,
+    "char_end": 29,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎ",
+    "char_start": 30,
+    "char_end": 31,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 32,
+    "char_end": 37,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 38,
+    "char_end": 45,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 46,
+    "char_end": 50,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 51,
+    "char_end": 55,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಏಳು",
+    "char_start": 56,
+    "char_end": 59,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 60,
+    "char_end": 63,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 64,
+    "char_end": 76,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 77,
+    "char_end": 81,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನದಲ್ಲಿ",
+    "char_start": 82,
+    "char_end": 90,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸುಧಾರಿಸದಿದ್ದರೆ",
+    "char_start": 91,
+    "char_end": 105,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮತ್ತೆ",
+    "char_start": 106,
+    "char_end": 111,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬನ್ನಿ",
+    "char_start": 112,
+    "char_end": 117,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 972.8,
+  "audio_duration_s": 15.948,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:16:08Z"
+ },
+ "reference_text": "ಕೆಮ್ಮು ಇದೆಯಾ?\nಹೌದು.\nಸೆಫ್ಯುರಾಕ್ಸಿಮ್ 500 ಎಂ.ಜಿ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಏಳು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.\nಎರಡು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ.",
+ "metrics": {
+  "ref_chars": 133,
+  "char_edits": 25,
+  "cer": 0.18796992481203006,
+  "ref_graphemes": 86,
+  "grapheme_edits": 19,
+  "gcer": 0.22093023255813954,
+  "ref_words": 18,
+  "word_edits": 8,
+  "wer": 0.4444444444444444,
+  "ref_chars_nopunct": 129,
+  "cer_nopunct": 0.15503875968992248,
+  "word_edits_nopunct": 7,
+  "ref_words_nopunct": 19,
+  "wer_nopunct": 0.3684210526315789
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 4,
+   "extra": 1
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-h4-001__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-h4-001__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": {
+   "text": "if you do not improve in two days, come back",
+   "evidence": {
+    "span_text": "ಎರಡು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ",
+    "char_start": 77,
+    "char_end": 117,
+    "audio_start": null,
+    "audio_end": null
+   }
+  },
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-h4-001__v7audio__white_snr10",
+  "source_transcript_id": "m1-h4-001__v7audio__white_snr10",
+  "events": [
+   {
+    "rule": "symptom_skipped_conditional",
+    "item": "cough",
+    "char_start": 0
+   },
+   {
+    "rule": "phrase",
+    "pattern": "FU-IMPROVE-N-DAYS",
+    "negated": false
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "cefuroxime.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.dose_value",
+   "reference": 500,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefuroxime",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cough",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "cefuroxime",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 7,
+    "end": 23,
+    "text": "ಇದೆಯಾಕ್ಯೂರಾಕ್ಸಿಮ"
+   },
+   "biased_text": "ಇದೆಯಾ ಸೆಫ್ಯುರಾಕ್ಸಿಮ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 1,
+  "correct": 1,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

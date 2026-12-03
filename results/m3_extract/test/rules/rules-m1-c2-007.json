@@ -1,0 +1,43 @@
+{
+ "schema_version": "record.v2",
+ "record_id": "rules-m1-c2-007",
+ "patient_ref": "pt-m1-c2-007",
+ "encounter_type": "nurse_consult",
+ "source_transcript_id": "m1-c2-007",
+ "extractor": {
+  "name": "m3-rules",
+  "version": "0.2.0+negtable-v2+drugs.csv"
+ },
+ "status": "draft",
+ "symptoms": [],
+ "medications": [
+  {
+   "drug": "cefadroxil",
+   "dose_value": 1,
+   "dose_unit": "tablet",
+   "frequency_per_day": null,
+   "duration_days": null,
+   "negated": true,
+   "evidence": {
+    "span_text": "cefadroxil ಒಂದು ಮಾತ್ರೆ ಮುಗಿಸದೆ",
+    "char_start": 62,
+    "char_end": 92,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": null,
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": null,
+   "as_needed": null,
+   "food_timing": null,
+   "status": "unknown",
+   "speaker": "unknown",
+   "field_evidence": {}
+  }
+ ],
+ "advice": [],
+ "follow_up": null,
+ "patient_age_band": null,
+ "weight_kg": null
+}

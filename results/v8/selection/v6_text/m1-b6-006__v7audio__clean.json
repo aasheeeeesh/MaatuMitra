@@ -1,0 +1,286 @@
+{
+ "input": {
+  "id": "m1-b6-006__v7audio__clean",
+  "conversation": "m1-b6-006",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-b6-006.wav",
+  "audio_sha256": "0acac887b0f468306f08886b869b7ef1855891845ce3699447f647b85a6c5ccf",
+  "reference_file": "data/transcripts/gold/m1-b6-006__gold.json",
+  "reference_sha256": "a54a0041e455cf7d96a8d766296e67fdcf78d114d34c38d52790d50c73697107"
+ },
+ "config": "v6_text",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "greedy",
+  "fix_a": true,
+  "repair": false,
+  "written_form": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b6-006__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಮಗುವಿಗೆ ಔಷಧಿ ಕೊಡುತ್ತಿದ್ದೀಯೇ ಕೊಡುತ್ತೇವೆ ಆದರೆ ಮಗು ಅಮಾಕ್ಸಿಸಿಲಿನ್ ಸಿರಪ್ ಕುಡಿಯಲ್ಲ ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಕೊಡಿಸಿ",
+  "words": [
+   {
+    "w": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಔಷಧಿ",
+    "char_start": 8,
+    "char_end": 12,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡುತ್ತಿದ್ದೀಯೇ",
+    "char_start": 13,
+    "char_end": 27,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡುತ್ತೇವೆ",
+    "char_start": 28,
+    "char_end": 38,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆದರೆ",
+    "char_start": 39,
+    "char_end": 43,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಗು",
+    "char_start": 44,
+    "char_end": 47,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಅಮಾಕ್ಸಿಸಿಲಿನ್",
+    "char_start": 48,
+    "char_end": 61,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಿರಪ್",
+    "char_start": 62,
+    "char_end": 67,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕುಡಿಯಲ್ಲ",
+    "char_start": 68,
+    "char_end": 76,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸ್ವಲ್ಪ",
+    "char_start": 77,
+    "char_end": 83,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸ್ವಲ್ಪ",
+    "char_start": 84,
+    "char_end": 90,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡಿಸಿ",
+    "char_start": 91,
+    "char_end": 97,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 229.9,
+  "audio_duration_s": 11.592,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:56:58Z"
+ },
+ "reference_text": "ಮಗುವಿಗೆ ಔಷಧಿ ಕೊಡುತ್ತಿದ್ದೀರಾ?\nಕೊಡುತ್ತೇವೆ, ಆದರೆ ಮಗು ಅಮಾಕ್ಸಿಸಿಲಿನ್ ಸಿರಪ್ ಕುಡಿಯಲ್ಲ.\nಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಕುಡಿಸಿ.",
+ "metrics": {
+  "ref_chars": 101,
+  "char_edits": 7,
+  "cer": 0.06930693069306931,
+  "ref_graphemes": 65,
+  "grapheme_edits": 6,
+  "gcer": 0.09230769230769231,
+  "ref_words": 12,
+  "word_edits": 4,
+  "wer": 0.3333333333333333,
+  "ref_chars_nopunct": 97,
+  "cer_nopunct": 0.030927835051546393,
+  "word_edits_nopunct": 2,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 0.16666666666666666
+ },
+ "critical": {
+  "drug": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b6-006__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b6-006__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [
+   {
+    "drug": "amoxicillin",
+    "dose_value": null,
+    "dose_unit": null,
+    "frequency_per_day": null,
+    "duration_days": null,
+    "negated": true,
+    "evidence": {
+     "span_text": "ಅಮಾಕ್ಸಿಸಿಲಿನ್ ಸಿರಪ್ ಕುಡಿಯಲ್ಲ",
+     "char_start": 48,
+     "char_end": 76,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "route": "oral",
+    "strength_value": null,
+    "strength_unit": null,
+    "formulation": "syrup",
+    "as_needed": null,
+    "food_timing": null,
+    "status": "not_taken",
+    "speaker": "unknown",
+    "field_evidence": {
+     "route": {
+      "span_text": "ಸಿರಪ್",
+      "char_start": 62,
+      "char_end": 67,
+      "audio_start": null,
+      "audio_end": null
+     },
+     "formulation": {
+      "span_text": "ಸಿರಪ್",
+      "char_start": 62,
+      "char_end": 67,
+      "audio_start": null,
+      "audio_end": null
+     },
+     "status": {
+      "span_text": "ಕುಡಿಯಲ್ಲ",
+      "char_start": 68,
+      "char_end": 76,
+      "audio_start": null,
+      "audio_end": null
+     }
+    }
+   }
+  ],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "audio_start": null,
+    "audio_end": null
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b6-006__v7audio__clean",
+  "source_transcript_id": "m1-b6-006__v7audio__clean",
+  "events": [
+   {
+    "rule": "drug_match",
+    "drug": "amoxicillin",
+    "match_type": "exact",
+    "form": "ಅಮಾಕ್ಸಿಸಿಲಿನ್",
+    "char_start": 48
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "amoxicillin.negated",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  },
+  {
+   "field": "amoxicillin.status",
+   "reference": "not_taken",
+   "output": "not_taken",
+   "comparison": "match"
+  },
+  {
+   "field": "medication entry: amoxicillin",
+   "reference": "entry exists",
+   "output": "entry exists",
+   "comparison": "match"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 0,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

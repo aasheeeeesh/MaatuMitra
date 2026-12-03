@@ -1,0 +1,336 @@
+{
+ "input": {
+  "id": "m1-i3-006__v7audio__white_snr10",
+  "conversation": "m1-i3-006",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-i3-006.wav",
+  "audio_sha256": "1e7e193ec886fda3da661ed0e6ca8d43a30ac59953ba93567f462823d2d6b20e",
+  "reference_file": "data/transcripts/gold/m1-i3-006__gold.json",
+  "reference_sha256": "9b281292f315664e6bfc3300f2367700dd4ab4f7642bf7c208d58960f917f21c"
+ },
+ "config": "beam_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-i3-006__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಈ ಮಾತ್ರೆಗೆ ತುಂಬಾ ಬೇಡಿಕೆ ಇದೆ ದಿ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹದಿನಾಲ್ಕು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಊಟದ ನಂತರ ತೆಗೆದುಕೊಳ್ಳಬೇಕು ಅವಳ ಹ್",
+  "words": [
+   {
+    "w": "ಈ",
+    "char_start": 0,
+    "char_end": 1,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆಗೆ",
+    "char_start": 2,
+    "char_end": 10,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತುಂಬಾ",
+    "char_start": 11,
+    "char_end": 16,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬೇಡಿಕೆ",
+    "char_start": 17,
+    "char_end": 23,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 24,
+    "char_end": 27,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿ",
+    "char_start": 28,
+    "char_end": 30,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 31,
+    "char_end": 35,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 36,
+    "char_end": 42,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 43,
+    "char_end": 50,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 51,
+    "char_end": 55,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 56,
+    "char_end": 60,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಹದಿನಾಲ್ಕು",
+    "char_start": 61,
+    "char_end": 70,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 71,
+    "char_end": 74,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 75,
+    "char_end": 87,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಊಟದ",
+    "char_start": 88,
+    "char_end": 91,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನಂತರ",
+    "char_start": 92,
+    "char_end": 96,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಬೇಕು",
+    "char_start": 97,
+    "char_end": 112,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಅವಳ",
+    "char_start": 113,
+    "char_end": 116,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಹ್",
+    "char_start": 117,
+    "char_end": 119,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 754.2,
+  "audio_duration_s": 15.804,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:56:40Z"
+ },
+ "reference_text": "ಈ ಮಾತ್ರೆಗೆ ತುಂಬಾ ಬೇಡಿಕೆ ಇದೆ.\nಜಿಂಕ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹದಿನಾಲ್ಕು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.\nಊಟದ ನಂತರ ತೆಗೆದುಕೊಳ್ಳಬೇಕು, ಅಲ್ವ?\nಹೌದು.",
+ "metrics": {
+  "ref_chars": 130,
+  "char_edits": 14,
+  "cer": 0.1076923076923077,
+  "ref_graphemes": 82,
+  "grapheme_edits": 10,
+  "gcer": 0.12195121951219512,
+  "ref_words": 19,
+  "word_edits": 6,
+  "wer": 0.3157894736842105,
+  "ref_chars_nopunct": 125,
+  "cer_nopunct": 0.08,
+  "word_edits_nopunct": 3,
+  "ref_words_nopunct": 19,
+  "wer_nopunct": 0.15789473684210525
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 2,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-i3-006__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-i3-006__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [
+   {
+    "text": "take after food",
+    "negated": false,
+    "evidence": {
+     "span_text": "ಊಟದ ನಂತರ",
+     "char_start": 88,
+     "char_end": 96,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "speaker": "unknown"
+   }
+  ],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-i3-006__v7audio__white_snr10",
+  "source_transcript_id": "m1-i3-006__v7audio__white_snr10",
+  "events": [
+   {
+    "rule": "phrase",
+    "pattern": "ADV-AFTER-FOOD",
+    "negated": false
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: zinc",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.duration_days",
+   "reference": 14,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "zinc",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 28,
+    "end": 30,
+    "text": "ದಿ"
+   },
+   "biased_text": "ಜಿಂಕ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 1,
+  "correct": 1,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

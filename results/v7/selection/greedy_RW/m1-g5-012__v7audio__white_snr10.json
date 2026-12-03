@@ -1,0 +1,357 @@
+{
+ "input": {
+  "id": "m1-g5-012__v7audio__white_snr10",
+  "conversation": "m1-g5-012",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-g5-012.wav",
+  "audio_sha256": "ef7d57266031307bde93f8249809cd577e07e422c3b35f356f8f8a6a30bc82a1",
+  "reference_file": "data/transcripts/gold/m1-g5-012__gold.json",
+  "reference_sha256": "cb80ca963c1787c4c0e961086d2be9f68b0e21fd023d6863cb4fe64ac3ede970"
+ },
+ "config": "greedy_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "greedy",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g5-012__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಇತ್ಯ್ಯ ದಾಟಿಸ ಒಂದು್ಯಾಪ್ು ದಿನಕ್ಕೆ ಒಂದು ಸಾರಿ ಹೇಳವಿ ಯಾರ ಸಟ ಮಾಲ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ ಮಾತ್ರ fever ಇದ್ದರೆ ಮಾತ್ರೇ",
+  "words": [
+   {
+    "w": "ಇತ್ಯ್ಯ",
+    "char_start": 0,
+    "char_end": 6,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಾಟಿಸ",
+    "char_start": 7,
+    "char_end": 12,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು್ಯಾಪ್ು",
+    "char_start": 13,
+    "char_end": 23,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 24,
+    "char_end": 31,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 32,
+    "char_end": 36,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಾರಿ",
+    "char_start": 37,
+    "char_end": 41,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಹೇಳವಿ",
+    "char_start": 42,
+    "char_end": 47,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಯಾರ",
+    "char_start": 48,
+    "char_end": 51,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಟ",
+    "char_start": 52,
+    "char_end": 54,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾಲ್",
+    "char_start": 55,
+    "char_end": 59,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 60,
+    "char_end": 64,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 65,
+    "char_end": 71,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 72,
+    "char_end": 79,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 80,
+    "char_end": 84,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಾರಿ",
+    "char_start": 85,
+    "char_end": 89,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 90,
+    "char_end": 95,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "fever",
+    "char_start": 96,
+    "char_end": 101,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದ್ದರೆ",
+    "char_start": 102,
+    "char_end": 108,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೇ",
+    "char_start": 109,
+    "char_end": 115,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 2510.9,
+  "audio_duration_s": 14.408,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:01:13Z"
+ },
+ "reference_text": "Tablet doxy ಒಂದು ಕ್ಯಾಪ್ಸೂಲ್ ದಿನಕ್ಕೆ ಒಂದು ಸಾರಿ ಏಳು ದಿನ.\nParacetamol ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ ಮಾತ್ರ, fever ಇದ್ದರೆ ಮಾತ್ರ.\nಸರಿ.",
+ "metrics": {
+  "ref_chars": 128,
+  "char_edits": 42,
+  "cer": 0.328125,
+  "ref_graphemes": 93,
+  "grapheme_edits": 40,
+  "gcer": 0.43010752688172044,
+  "ref_words": 20,
+  "word_edits": 11,
+  "wer": 0.55,
+  "ref_chars_nopunct": 124,
+  "cer_nopunct": 0.3064516129032258,
+  "word_edits_nopunct": 10,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 0.5
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 5,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g5-012__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g5-012__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g5-012__v7audio__white_snr10",
+  "source_transcript_id": "m1-g5-012__v7audio__white_snr10",
+  "events": [
+   {
+    "rule": "symptom_skipped_conditional",
+    "item": "fever",
+    "char_start": 96
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "doxycycline.dose_unit",
+   "reference": "capsule",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "doxycycline.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "doxycycline.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "doxycycline.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "doxycycline.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "doxycycline.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: doxycycline",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "zinc",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 13,
+    "end": 23,
+    "text": "ಒಂದು್ಯಾಪ್ು"
+   },
+   "biased_text": "ಜಿಂಕ್ ಒಂದು ಆಸಿಡ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 2,
+  "suggestions": 1,
+  "correct": 0,
+  "wrong": 1,
+  "wrong_drugs": [
+   "zinc"
+  ]
+ }
+}

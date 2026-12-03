@@ -1,0 +1,294 @@
+{
+ "input": {
+  "id": "m1-c3-007__v7audio__clean",
+  "conversation": "m1-c3-007",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-c3-007.wav",
+  "audio_sha256": "a65436e9c3ca570efafe1077985cfe01c17f2cee117c71096024722d42399957",
+  "reference_file": "data/transcripts/gold/m1-c3-007__gold.json",
+  "reference_sha256": "ae72c729ded394c2ad9976d4a99fecaaf48f4763b1ad7730e9861cfd331209ab"
+ },
+ "config": "lm_a03_b00_R",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "lm",
+  "fix_a": true,
+  "repair": true,
+  "written_form": false,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.3,
+  "beta": 0.0,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-c3-007__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಅಮಾಕ್ಸಿ ಕಾ ಎಲ್ಲ ಮುಗಿಸಿದ ಇಲ್ಲ ಉಳಿದ ಮಾತ್ರೆ ಬೇರೆಯವರಿಗೆ ಕೊಡಕೂಡದು",
+  "words": [
+   {
+    "w": "ಅಮಾಕ್ಸಿ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕಾ",
+    "char_start": 8,
+    "char_end": 10,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎಲ್ಲ",
+    "char_start": 11,
+    "char_end": 15,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮುಗಿಸಿದ",
+    "char_start": 16,
+    "char_end": 23,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 24,
+    "char_end": 28,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಉಳಿದ",
+    "char_start": 29,
+    "char_end": 33,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 34,
+    "char_end": 40,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬೇರೆಯವರಿಗೆ",
+    "char_start": 41,
+    "char_end": 51,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡಕೂಡದು",
+    "char_start": 52,
+    "char_end": 60,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 506.1,
+  "audio_duration_s": 9.8,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:28:45Z"
+ },
+ "reference_text": "ಅಮಾಕ್ಸಿಕ್ಲಾವ್ ಎಲ್ಲ ಮುಗಿಸಿದಿರಾ?\nಇಲ್ಲಾ.\nಉಳಿದ ಮಾತ್ರೆ ಬೇರೆಯವರಿಗೆ ಕೊಡಕೂಡದು.",
+ "metrics": {
+  "ref_chars": 70,
+  "char_edits": 12,
+  "cer": 0.17142857142857143,
+  "ref_graphemes": 45,
+  "grapheme_edits": 9,
+  "gcer": 0.2,
+  "ref_words": 8,
+  "word_edits": 5,
+  "wer": 0.625,
+  "ref_chars_nopunct": 67,
+  "cer_nopunct": 0.13432835820895522,
+  "word_edits_nopunct": 4,
+  "ref_words_nopunct": 8,
+  "wer_nopunct": 0.5
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 1
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-c3-007__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-c3-007__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [
+   {
+    "drug": "amoxicillin",
+    "dose_value": null,
+    "dose_unit": null,
+    "frequency_per_day": null,
+    "duration_days": null,
+    "negated": true,
+    "evidence": {
+     "span_text": "ಅಮಾಕ್ಸಿ ಕಾ ಎಲ್ಲ ಮುಗಿಸಿದ ಇಲ್ಲ ಉಳಿದ ಮಾತ್ರೆ ಬೇರೆಯವರಿಗೆ ಕೊಡಕೂಡದು",
+     "char_start": 0,
+     "char_end": 60,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "route": "oral",
+    "strength_value": null,
+    "strength_unit": null,
+    "formulation": "tablet",
+    "as_needed": null,
+    "food_timing": null,
+    "status": "advised_against",
+    "speaker": "unknown",
+    "field_evidence": {
+     "route": {
+      "span_text": "ಮಾತ್ರೆ",
+      "char_start": 34,
+      "char_end": 40,
+      "audio_start": null,
+      "audio_end": null
+     },
+     "formulation": {
+      "span_text": "ಮಾತ್ರೆ",
+      "char_start": 34,
+      "char_end": 40,
+      "audio_start": null,
+      "audio_end": null
+     },
+     "status": {
+      "span_text": "ಕೊಡಕೂಡದು",
+      "char_start": 52,
+      "char_end": 60,
+      "audio_start": null,
+      "audio_end": null
+     }
+    }
+   }
+  ],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-c3-007__v7audio__clean",
+  "source_transcript_id": "m1-c3-007__v7audio__clean",
+  "events": [
+   {
+    "rule": "drug_match",
+    "drug": "amoxicillin",
+    "match_type": "variant",
+    "form": "ಅಮಾಕ್ಸಿ",
+    "char_start": 0
+   },
+   {
+    "rule": "advice_skipped_drug_clause",
+    "pattern": "ADV-LEFTOVER-GIVE"
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "amoxicillin-clavulanate.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "amoxicillin-clavulanate.status",
+   "reference": "stopped_early",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "amoxicillin.negated",
+   "reference": null,
+   "output": true,
+   "comparison": "extra"
+  },
+  {
+   "field": "amoxicillin.status",
+   "reference": null,
+   "output": "advised_against",
+   "comparison": "extra"
+  },
+  {
+   "field": "medication entry: amoxicillin",
+   "reference": null,
+   "output": "entry exists",
+   "comparison": "extra"
+  },
+  {
+   "field": "medication entry: amoxicillin-clavulanate",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "amoxicillin-clavulanate",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 0,
+    "end": 10,
+    "text": "ಅಮಾಕ್ಸಿ ಕಾ"
+   },
+   "biased_text": "ಅಮಾಕ್ಸಿಕ್ಲಾವ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 1,
+  "correct": 1,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

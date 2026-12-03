@@ -1,0 +1,357 @@
+{
+ "input": {
+  "id": "m1-e7-001__v7audio__white_snr10",
+  "conversation": "m1-e7-001",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-e7-001.wav",
+  "audio_sha256": "b30c9f42a1c8d7e1f84d11fe568f421e1bea678f8537537fa2dfbf41f8804d0c",
+  "reference_file": "data/transcripts/gold/m1-e7-001__gold.json",
+  "reference_sha256": "3a25c0925e608c688b79cbcf0cea910d255c2bd4f162b75b2436afed68134eef"
+ },
+ "config": "beam_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e7-001__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಮಗುವಿಗೆ ಅತಿಸಾರರಿಳ ಆರ್ಸ್ ಆದಾಗ ಕೂಡರಿಸಿ ಜಿಂಕ್ೊಂದು ಮಾತ್ರರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾವಿ ಹದಿನಾಲ್ಕು ದಿನ ಕೊಡಿ ಮಗು ಕುಡಿಯದಿದ್ದರೆ ಆಸ್ಪತ್ರೆಗೆ ಕರೆದುಕೊಂಡು ಬನ್ನಿ",
+  "words": [
+   {
+    "w": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಅತಿಸಾರರಿಳ",
+    "char_start": 8,
+    "char_end": 17,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆರ್ಸ್",
+    "char_start": 18,
+    "char_end": 23,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆದಾಗ",
+    "char_start": 24,
+    "char_end": 28,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೂಡರಿಸಿ",
+    "char_start": 29,
+    "char_end": 36,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಜಿಂಕ್ೊಂದು",
+    "char_start": 37,
+    "char_end": 46,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರರೆ",
+    "char_start": 47,
+    "char_end": 54,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 55,
+    "char_end": 62,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 63,
+    "char_end": 67,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾವಿ",
+    "char_start": 68,
+    "char_end": 72,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಹದಿನಾಲ್ಕು",
+    "char_start": 73,
+    "char_end": 82,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 83,
+    "char_end": 86,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡಿ",
+    "char_start": 87,
+    "char_end": 91,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಗು",
+    "char_start": 92,
+    "char_end": 95,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕುಡಿಯದಿದ್ದರೆ",
+    "char_start": 96,
+    "char_end": 108,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆಸ್ಪತ್ರೆಗೆ",
+    "char_start": 109,
+    "char_end": 119,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕರೆದುಕೊಂಡು",
+    "char_start": 120,
+    "char_end": 130,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬನ್ನಿ",
+    "char_start": 131,
+    "char_end": 136,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 1478.4,
+  "audio_duration_s": 15.8,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:20:59Z"
+ },
+ "reference_text": "ಮಗುವಿಗೆ ಅತಿಸಾರ ಇದೆ.\nಓ ಆರ್ ಎಸ್ ಆಗಾಗ ಕುಡಿಸಿ. zinc ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹದಿನಾಲ್ಕು ದಿನ ಕೊಡಿ.\nಮಗು ಕುಡಿಯದಿದ್ದರೆ ಆಸ್ಪತ್ರೆಗೆ ಕರೆದುಕೊಂಡು ಬನ್ನಿ.",
+ "metrics": {
+  "ref_chars": 143,
+  "char_edits": 23,
+  "cer": 0.16083916083916083,
+  "ref_graphemes": 95,
+  "grapheme_edits": 23,
+  "gcer": 0.24210526315789474,
+  "ref_words": 22,
+  "word_edits": 13,
+  "wer": 0.5909090909090909,
+  "ref_chars_nopunct": 139,
+  "cer_nopunct": 0.1366906474820144,
+  "word_edits_nopunct": 11,
+  "ref_words_nopunct": 22,
+  "wer_nopunct": 0.5
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e7-001__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e7-001__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": {
+   "text": "if the child does not drink, bring the child to hospital",
+   "evidence": {
+    "span_text": "ಮಗು ಕುಡಿಯದಿದ್ದರೆ ಆಸ್ಪತ್ರೆಗೆ ಕರೆದುಕೊಂಡು ಬನ್ನಿ",
+    "char_start": 92,
+    "char_end": 136,
+    "audio_start": null,
+    "audio_end": null
+   }
+  },
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "audio_start": null,
+    "audio_end": null
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e7-001__v7audio__white_snr10",
+  "source_transcript_id": "m1-e7-001__v7audio__white_snr10",
+  "events": [
+   {
+    "rule": "phrase",
+    "pattern": "FU-DRINK-HOSPITAL",
+    "negated": false
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: ors",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: zinc",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ors.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ors.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: diarrhoea",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.duration_days",
+   "reference": 14,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "zinc",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 37,
+    "end": 46,
+    "text": "ಜಿಂಕ್ೊಂದು"
+   },
+   "biased_text": "ಜಿಂಕ್ ಒಂದು"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 2,
+  "suggestions": 1,
+  "correct": 1,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

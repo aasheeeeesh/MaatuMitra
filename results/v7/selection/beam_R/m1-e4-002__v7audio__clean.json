@@ -1,0 +1,515 @@
+{
+ "input": {
+  "id": "m1-e4-002__v7audio__clean",
+  "conversation": "m1-e4-002",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-e4-002.wav",
+  "audio_sha256": "83163bb6889d1b242250b80185a78f0679a436e70a0efe53cb289849a30b5ae6",
+  "reference_file": "data/transcripts/gold/m1-e4-002__gold.json",
+  "reference_sha256": "a5a3736fef332047d4ba82e34e08545484f17cc5e42553ed41c411d306932cc6"
+ },
+ "config": "beam_R",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam",
+  "fix_a": true,
+  "repair": true,
+  "written_form": false,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e4-002__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಇಡಾಕ್ತ ಚೀಟಿ ಇಲ್ಲಿನೇ ಲೇವೋಪಾಸಾಸಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದೇ ಎರಿತ್ರೋಮೈಸಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಐದು ದೋ ಸಾಂದ ಬ್ಯುಟ ಮಾಲು ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿನ ಊಟ ದ ನನ್ನ",
+  "words": [
+   {
+    "w": "ಇಡಾಕ್ತ",
+    "char_start": 0,
+    "char_end": 6,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಚೀಟಿ",
+    "char_start": 7,
+    "char_end": 11,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲಿನೇ",
+    "char_start": 12,
+    "char_end": 19,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಲೇವೋಪಾಸಾಸಿನ್",
+    "char_start": 20,
+    "char_end": 32,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 33,
+    "char_end": 37,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 38,
+    "char_end": 44,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 45,
+    "char_end": 52,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 53,
+    "char_end": 57,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 58,
+    "char_end": 62,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 63,
+    "char_end": 66,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದೇ",
+    "char_start": 67,
+    "char_end": 69,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎರಿತ್ರೋಮೈಸಿನ್",
+    "char_start": 70,
+    "char_end": 83,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 84,
+    "char_end": 88,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 89,
+    "char_end": 95,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 96,
+    "char_end": 103,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 104,
+    "char_end": 110,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 111,
+    "char_end": 115,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 116,
+    "char_end": 119,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದೋ",
+    "char_start": 120,
+    "char_end": 122,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಾಂದ",
+    "char_start": 123,
+    "char_end": 127,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬ್ಯುಟ",
+    "char_start": 128,
+    "char_end": 133,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾಲು",
+    "char_start": 134,
+    "char_end": 138,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 139,
+    "char_end": 143,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 144,
+    "char_end": 150,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 151,
+    "char_end": 158,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 159,
+    "char_end": 163,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 164,
+    "char_end": 168,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 169,
+    "char_end": 172,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 173,
+    "char_end": 176,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಊಟ",
+    "char_start": 177,
+    "char_end": 179,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದ",
+    "char_start": 180,
+    "char_end": 181,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನನ್ನ",
+    "char_start": 182,
+    "char_end": 186,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 2202.6,
+  "audio_duration_s": 23.804,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:16:15Z"
+ },
+ "reference_text": "ಡಾಕ್ಟರ್ ಚೀಟಿ ಇಲ್ಲಿ ಇದೆ.\nಲೇವೋಫ್ಲಾಕ್ಸಾಸಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿನ.\nErythromycin ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಐದು ದಿವಸ.\nsalbutamol ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿನ, ಊಟದ ನಂತರ.",
+ "metrics": {
+  "ref_chars": 194,
+  "char_edits": 51,
+  "cer": 0.26288659793814434,
+  "ref_graphemes": 134,
+  "grapheme_edits": 45,
+  "gcer": 0.3358208955223881,
+  "ref_words": 30,
+  "word_edits": 14,
+  "wer": 0.4666666666666667,
+  "ref_chars_nopunct": 189,
+  "cer_nopunct": 0.24867724867724866,
+  "word_edits_nopunct": 13,
+  "ref_words_nopunct": 30,
+  "wer_nopunct": 0.43333333333333335
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "number": {
+   "hits": 9,
+   "reference_mentions": 9,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 3,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e4-002__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e4-002__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e4-002__v7audio__clean",
+  "source_transcript_id": "m1-e4-002__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "erythromycin.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: erythromycin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: levofloxacin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: salbutamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "erythromycin",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 70,
+    "end": 83,
+    "text": "ಎರಿತ್ರೋಮೈಸಿನ್"
+   },
+   "biased_text": "ಎರಿಥ್ರೋಮೈಸಿನ್"
+  },
+  {
+   "drug": "salbutamol",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 123,
+    "end": 138,
+    "text": "ಸಾಂದ ಬ್ಯುಟ ಮಾಲು"
+   },
+   "biased_text": "ಸಾಲ್ಬ್ಯುಟಮಾಲ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 3,
+  "suggestions": 2,
+  "correct": 2,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

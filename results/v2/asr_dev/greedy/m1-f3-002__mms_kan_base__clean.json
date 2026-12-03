@@ -1,0 +1,64 @@
+{
+ "schema_version": "transcript.v1",
+ "audio_id": "m1-f3-002__mms_kan_base__clean",
+ "source": "tts",
+ "model": {
+  "name": "whisper-small-vaani-kannada",
+  "revision": "65a803da247c0727bbd254b3c421046a60dd140b+ct2-int8"
+ },
+ "text": "ಈಗ ಹೇಗಿದೆ ಜ್ವರ ಇದೆ ಹಾಗೂ ನೆಗಡಿಗಿದೆ",
+ "words": [
+  {
+   "w": "ಈಗ",
+   "char_start": 0,
+   "char_end": 2,
+   "start": 0.0,
+   "end": 0.64,
+   "conf": 0.994008019566536
+  },
+  {
+   "w": "ಹೇಗಿದೆ",
+   "char_start": 3,
+   "char_end": 9,
+   "start": 0.64,
+   "end": 1.92,
+   "conf": 0.9502708812554678
+  },
+  {
+   "w": "ಜ್ವರ",
+   "char_start": 10,
+   "char_end": 14,
+   "start": 1.92,
+   "end": 2.82,
+   "conf": 0.9955285617283413
+  },
+  {
+   "w": "ಇದೆ",
+   "char_start": 15,
+   "char_end": 18,
+   "start": 2.82,
+   "end": 3.22,
+   "conf": 0.9914119144280752
+  },
+  {
+   "w": "ಹಾಗೂ",
+   "char_start": 19,
+   "char_end": 23,
+   "start": 3.22,
+   "end": 3.98,
+   "conf": 0.9638423547148705
+  },
+  {
+   "w": "ನೆಗಡಿಗಿದೆ",
+   "char_start": 24,
+   "char_end": 33,
+   "start": 3.98,
+   "end": 4.78,
+   "conf": 0.9584897955258688
+  }
+ ],
+ "latency_ms": 3811.8,
+ "audio_duration_s": 5.124,
+ "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+ "created_at": "2026-11-15T11:20:56Z"
+}

@@ -1,0 +1,265 @@
+{
+ "input": {
+  "id": "m1-a3-003__mms_kan_base__clean",
+  "conversation": "m1-a3-003",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-a3-003.wav",
+  "audio_sha256": "9ffae6fd813273c54e06ac77c57cf650b4b5b35fcd39f77752645a6d432d3802",
+  "reference_file": "data/transcripts/gold/m1-a3-003__gold.json",
+  "reference_sha256": "5bcc936b82a7db407eaefbf75735c8680588c43693313c19df76dfe4164696f1",
+  "original_audio_sha256": "9ffae6fd813273c54e06ac77c57cf650b4b5b35fcd39f77752645a6d432d3802"
+ },
+ "config": "greedy",
+ "settings": {
+  "language": "kn",
+  "features": "onnx_asr 0.12.0 NemoPreprocessorNumpy('nemo80')",
+  "decoder": "greedy",
+  "vocabulary": null,
+  "hotword_weight": null,
+  "non_speech_guard": true,
+  "vad_trimming": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-a3-003__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಜ್ವರ ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ ಜ್ವರ ನಾಲ್ಕು ದಿನದಿಂದ ಇದೆ ನಿನ್ನೆ ರಾತ್ರಿ ಐದ್ಯು ಪ್ರೋಸೆನ್ ಸಿರಪ್ ಕೊಟ್ಟೆ ವಾಂತಿಗಿದೆಯೇ",
+  "words": [
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎಷ್ಟು",
+    "char_start": 5,
+    "char_end": 10,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 11,
+    "char_end": 18,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 19,
+    "char_end": 22,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 23,
+    "char_end": 27,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 28,
+    "char_end": 34,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 35,
+    "char_end": 42,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 43,
+    "char_end": 46,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನಿನ್ನೆ",
+    "char_start": 47,
+    "char_end": 53,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ರಾತ್ರಿ",
+    "char_start": 54,
+    "char_end": 60,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐದ್ಯು",
+    "char_start": 61,
+    "char_end": 66,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಪ್ರೋಸೆನ್",
+    "char_start": 67,
+    "char_end": 75,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಿರಪ್",
+    "char_start": 76,
+    "char_end": 81,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಟ್ಟೆ",
+    "char_start": 82,
+    "char_end": 88,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವಾಂತಿಗಿದೆಯೇ",
+    "char_start": 89,
+    "char_end": 100,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 4583.6,
+  "audio_duration_s": 14.62,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-16T13:57:47Z"
+ },
+ "reference_text": "ಜ್ವರ ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ?\nಜ್ವರ ನಾಲ್ಕು ದಿನದಿಂದ ಇದೆ. ನಿನ್ನೆ ರಾತ್ರಿ ಐಬ್ಯುಪ್ರೋಫೆನ್ ಸಿರಪ್ ಕೊಟ್ಟೆ.\nವಾಂತಿ ಇದೆಯಾ?\nಹೌದು.",
+ "metrics": {
+  "ref_chars": 109,
+  "char_edits": 16,
+  "cer": 0.14678899082568808,
+  "ref_graphemes": 70,
+  "grapheme_edits": 14,
+  "gcer": 0.2,
+  "ref_words": 16,
+  "word_edits": 8,
+  "wer": 0.5,
+  "ref_chars_nopunct": 104,
+  "cer_nopunct": 0.10576923076923077,
+  "word_edits_nopunct": 5,
+  "ref_words_nopunct": 16,
+  "wer_nopunct": 0.3125
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-a3-003__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-a3-003__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "fever",
+    "present": true,
+    "evidence": {
+     "span_text": "ಜ್ವರ",
+     "char_start": 23,
+     "char_end": 27,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-a3-003__mms_kan_base__clean",
+  "source_transcript_id": "m1-a3-003__mms_kan_base__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "ibuprofen.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.status",
+   "reference": "already_taken",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ibuprofen",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: vomiting",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

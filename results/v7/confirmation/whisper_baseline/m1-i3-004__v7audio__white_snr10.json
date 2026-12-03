@@ -1,0 +1,344 @@
+{
+ "input": {
+  "id": "m1-i3-004__v7audio__white_snr10",
+  "conversation": "m1-i3-004",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-i3-004.wav",
+  "audio_sha256": "d61fdae02b549a9e70a5e426e3336604fdb9990fcf8bf528e5011f70ae78480b",
+  "reference_file": "data/transcripts/gold/m1-i3-004__gold.json",
+  "reference_sha256": "3d843b746e399395d948c25aa1e0f9f3569d6553d0cd12495358b47e0f2c3cfc"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-i3-004__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಈ ಮಾತ್ರೆಗೆ ತುಂಬ ಬೇಡಿಕೆ ಇಲ್ಲಿ ಸಾಂಬುದ್ಯುಟಮ್ಮ ನಾಲ್ಕು ಮಿಲೀಗ್ರಾನ್ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಊಟದ ನಂತರ ತೆಗೆದುಕೊಳ್ಳಬೇಕು ಅದ ಹ ಹ್ಞೂ ಹ್ಞೂ",
+  "words": [
+   {
+    "w": "ಈ",
+    "char_start": 0,
+    "char_end": 1,
+    "start": 0.0,
+    "end": 0.56,
+    "conf": 0.9966805577278137
+   },
+   {
+    "w": "ಮಾತ್ರೆಗೆ",
+    "char_start": 2,
+    "char_end": 10,
+    "start": 0.56,
+    "end": 1.3,
+    "conf": 0.9437612990538279
+   },
+   {
+    "w": "ತುಂಬ",
+    "char_start": 11,
+    "char_end": 15,
+    "start": 1.3,
+    "end": 1.9,
+    "conf": 0.9999295845627785
+   },
+   {
+    "w": "ಬೇಡಿಕೆ",
+    "char_start": 16,
+    "char_end": 22,
+    "start": 1.9,
+    "end": 2.54,
+    "conf": 0.989981989065806
+   },
+   {
+    "w": "ಇಲ್ಲಿ",
+    "char_start": 23,
+    "char_end": 28,
+    "start": 2.54,
+    "end": 3.28,
+    "conf": 0.89698459704717
+   },
+   {
+    "w": "ಸಾಂಬುದ್ಯುಟಮ್ಮ",
+    "char_start": 29,
+    "char_end": 42,
+    "start": 3.28,
+    "end": 5.14,
+    "conf": 0.8803864497070512
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 43,
+    "char_end": 49,
+    "start": 5.14,
+    "end": 5.68,
+    "conf": 0.9944804473356768
+   },
+   {
+    "w": "ಮಿಲೀಗ್ರಾನ್",
+    "char_start": 50,
+    "char_end": 60,
+    "start": 5.68,
+    "end": 6.44,
+    "conf": 0.9391322533289591
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 61,
+    "char_end": 67,
+    "start": 6.44,
+    "end": 7.28,
+    "conf": 0.9948714375495911
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 68,
+    "char_end": 75,
+    "start": 7.28,
+    "end": 8.02,
+    "conf": 0.9995120534530053
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 76,
+    "char_end": 80,
+    "start": 8.02,
+    "end": 8.48,
+    "conf": 0.9997541308403015
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 81,
+    "char_end": 85,
+    "start": 8.48,
+    "end": 9.06,
+    "conf": 0.9938768595457077
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 86,
+    "char_end": 89,
+    "start": 9.06,
+    "end": 9.56,
+    "conf": 0.9996393521626791
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 90,
+    "char_end": 93,
+    "start": 9.56,
+    "end": 9.72,
+    "conf": 0.9993634521961212
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 94,
+    "char_end": 106,
+    "start": 9.72,
+    "end": 10.52,
+    "conf": 0.9983771521112194
+   },
+   {
+    "w": "ಊಟದ",
+    "char_start": 107,
+    "char_end": 110,
+    "start": 10.52,
+    "end": 12.26,
+    "conf": 0.9983810385068258
+   },
+   {
+    "w": "ನಂತರ",
+    "char_start": 111,
+    "char_end": 115,
+    "start": 12.26,
+    "end": 12.8,
+    "conf": 0.9996881410479546
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಬೇಕು",
+    "char_start": 116,
+    "char_end": 131,
+    "start": 12.8,
+    "end": 14.44,
+    "conf": 0.9844301055217611
+   },
+   {
+    "w": "ಅದ",
+    "char_start": 132,
+    "char_end": 134,
+    "start": 14.44,
+    "end": 14.8,
+    "conf": 0.8276443332433701
+   },
+   {
+    "w": "ಹ",
+    "char_start": 135,
+    "char_end": 136,
+    "start": 14.8,
+    "end": 15.88,
+    "conf": 0.7612159550189972
+   },
+   {
+    "w": "ಹ್ಞೂ",
+    "char_start": 137,
+    "char_end": 141,
+    "start": 15.88,
+    "end": 16.12,
+    "conf": 0.9264986600194659
+   },
+   {
+    "w": "ಹ್ಞೂ",
+    "char_start": 142,
+    "char_end": 146,
+    "start": 16.12,
+    "end": 16.3,
+    "conf": 0.7832088364022118
+   }
+  ],
+  "latency_ms": 12715.1,
+  "audio_duration_s": 16.444,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:22:35Z"
+ },
+ "reference_text": "ಈ ಮಾತ್ರೆಗೆ ತುಂಬಾ ಬೇಡಿಕೆ ಇದೆ.\nಸಾಲ್ಬ್ಯುಟಮಾಲ್ ೪ mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.\nಊಟದ ನಂತರ ತೆಗೆದುಕೊಳ್ಳಬೇಕು, ಅಲ್ವ?\nಹೌದು.",
+ "metrics": {
+  "ref_chars": 132,
+  "char_edits": 38,
+  "cer": 0.2878787878787879,
+  "ref_graphemes": 86,
+  "grapheme_edits": 26,
+  "gcer": 0.3023255813953488,
+  "ref_words": 20,
+  "word_edits": 11,
+  "wer": 0.55,
+  "ref_chars_nopunct": 127,
+  "cer_nopunct": 0.2755905511811024,
+  "word_edits_nopunct": 9,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 0.45
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 1
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-i3-004__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-i3-004__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [
+   {
+    "text": "take after food",
+    "negated": false,
+    "evidence": {
+     "span_text": "ಊಟದ ನಂತರ",
+     "char_start": 107,
+     "char_end": 115,
+     "audio_start": 10.52,
+     "audio_end": 12.8
+    },
+    "speaker": "unknown"
+   }
+  ],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-i3-004__v7audio__white_snr10",
+  "source_transcript_id": "m1-i3-004__v7audio__white_snr10",
+  "events": [
+   {
+    "rule": "phrase",
+    "pattern": "ADV-AFTER-FOOD",
+    "negated": false
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: salbutamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.dose_value",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "salbutamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

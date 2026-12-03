@@ -1,0 +1,198 @@
+{
+ "input": {
+  "id": "m1-c3-007__mms_kan_base__clean",
+  "conversation": "m1-c3-007",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-c3-007.wav",
+  "audio_sha256": "adf8f5b8999b4c4ee8c75991e020fffc6a25a4315b71c5561ee81b72726fb0c6",
+  "reference_file": "data/transcripts/gold/m1-c3-007__gold.json",
+  "reference_sha256": "ae72c729ded394c2ad9976d4a99fecaaf48f4763b1ad7730e9861cfd331209ab",
+  "original_audio_sha256": "adf8f5b8999b4c4ee8c75991e020fffc6a25a4315b71c5561ee81b72726fb0c6"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-c3-007__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಅಮಾಕ್ ಚಿಕ್ಯಾವ್ ಎಲ್ಲಾ ಮುಗಿಸಿದೆಯಾ ಇಲ್ಲಾರು ಉಳಿದ ಮಾತ್ರೆ ಬೇಯವರಿಗೆ ಕೊಡಕೂಡರು",
+  "words": [
+   {
+    "w": "ಅಮಾಕ್",
+    "char_start": 0,
+    "char_end": 5,
+    "start": 0.0,
+    "end": 0.88,
+    "conf": 0.9045291543006897
+   },
+   {
+    "w": "ಚಿಕ್ಯಾವ್",
+    "char_start": 6,
+    "char_end": 14,
+    "start": 0.88,
+    "end": 1.76,
+    "conf": 0.9125765200172152
+   },
+   {
+    "w": "ಎಲ್ಲಾ",
+    "char_start": 15,
+    "char_end": 20,
+    "start": 1.76,
+    "end": 2.42,
+    "conf": 0.9566308193736606
+   },
+   {
+    "w": "ಮುಗಿಸಿದೆಯಾ",
+    "char_start": 21,
+    "char_end": 31,
+    "start": 2.42,
+    "end": 3.8,
+    "conf": 0.9427942901849746
+   },
+   {
+    "w": "ಇಲ್ಲಾರು",
+    "char_start": 32,
+    "char_end": 39,
+    "start": 3.8,
+    "end": 6.0,
+    "conf": 0.9741314878830543
+   },
+   {
+    "w": "ಉಳಿದ",
+    "char_start": 40,
+    "char_end": 44,
+    "start": 6.0,
+    "end": 6.72,
+    "conf": 0.9898811280727386
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 45,
+    "char_end": 51,
+    "start": 6.72,
+    "end": 7.48,
+    "conf": 0.9717057834972035
+   },
+   {
+    "w": "ಬೇಯವರಿಗೆ",
+    "char_start": 52,
+    "char_end": 60,
+    "start": 7.48,
+    "end": 8.68,
+    "conf": 0.9305737540125847
+   },
+   {
+    "w": "ಕೊಡಕೂಡರು",
+    "char_start": 61,
+    "char_end": 69,
+    "start": 8.68,
+    "end": 9.44,
+    "conf": 0.9390206597745419
+   }
+  ],
+  "latency_ms": 7646.9,
+  "audio_duration_s": 9.8,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T13:50:15Z"
+ },
+ "reference_text": "ಅಮಾಕ್ಸಿಕ್ಲಾವ್ ಎಲ್ಲ ಮುಗಿಸಿದಿರಾ?\nಇಲ್ಲಾ.\nಉಳಿದ ಮಾತ್ರೆ ಬೇರೆಯವರಿಗೆ ಕೊಡಕೂಡದು.",
+ "metrics": {
+  "ref_chars": 70,
+  "char_edits": 13,
+  "cer": 0.18571428571428572,
+  "ref_graphemes": 45,
+  "grapheme_edits": 11,
+  "gcer": 0.24444444444444444,
+  "ref_words": 8,
+  "word_edits": 7,
+  "wer": 0.875,
+  "ref_chars_nopunct": 67,
+  "cer_nopunct": 0.16417910447761194,
+  "word_edits_nopunct": 7,
+  "ref_words_nopunct": 8,
+  "wer_nopunct": 0.875
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-c3-007__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-c3-007__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-c3-007__mms_kan_base__clean",
+  "source_transcript_id": "m1-c3-007__mms_kan_base__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "amoxicillin-clavulanate.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "amoxicillin-clavulanate.status",
+   "reference": "stopped_early",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: amoxicillin-clavulanate",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

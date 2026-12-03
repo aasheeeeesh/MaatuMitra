@@ -1,0 +1,262 @@
+{
+ "input": {
+  "id": "m1-f4-006__v7audio__clean",
+  "conversation": "m1-f4-006",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-f4-006.wav",
+  "audio_sha256": "a72683b1a0add560b2cf574bfa7a8f585a0990009c12ae5bf3e9f1b12927517d",
+  "reference_file": "data/transcripts/gold/m1-f4-006__gold.json",
+  "reference_sha256": "03486b6623c4c31168f7653af741566312b79734b53e60aae9a0a1e4c6382d7d"
+ },
+ "config": "protected_lm_a05_b05_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam, regions replaced by LM-fused beam unless critical (negation/number/unit)",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.5,
+  "beta": 0.5,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-f4-006__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಕೆಮ್ಮು ಮೈಕೈ ನೋವು ವಾಂತಿ ಇದೆಯಾ ಕೆಮ್ಮುಗಿದೆ ಮೈಕೈ ನೋವು ಇಲ್ಲ ವಾಂತಿ ಇದೆ",
+  "words": [
+   {
+    "w": "ಕೆಮ್ಮು",
+    "char_start": 0,
+    "char_end": 6,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೈಕೈ",
+    "char_start": 7,
+    "char_end": 11,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನೋವು",
+    "char_start": 12,
+    "char_end": 16,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವಾಂತಿ",
+    "char_start": 17,
+    "char_end": 22,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೆಯಾ",
+    "char_start": 23,
+    "char_end": 28,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೆಮ್ಮುಗಿದೆ",
+    "char_start": 29,
+    "char_end": 39,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೈಕೈ",
+    "char_start": 40,
+    "char_end": 44,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನೋವು",
+    "char_start": 45,
+    "char_end": 49,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 50,
+    "char_end": 54,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವಾಂತಿ",
+    "char_start": 55,
+    "char_end": 60,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 61,
+    "char_end": 64,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 418.5,
+  "audio_duration_s": 8.196,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:05:31Z"
+ },
+ "reference_text": "ಕೆಮ್ಮು, ಮೈಕೈನೋವು, ವಾಂತಿ ಇದೆಯಾ?\nಕೆಮ್ಮು ಇದೆ, ಮೈಕೈನೋವು ಇಲ್ಲ, ವಾಂತಿ ಇದೆ.",
+ "metrics": {
+  "ref_chars": 68,
+  "char_edits": 10,
+  "cer": 0.14705882352941177,
+  "ref_graphemes": 43,
+  "grapheme_edits": 10,
+  "gcer": 0.23255813953488372,
+  "ref_words": 10,
+  "word_edits": 9,
+  "wer": 0.9,
+  "ref_chars_nopunct": 62,
+  "cer_nopunct": 0.06451612903225806,
+  "word_edits_nopunct": 5,
+  "ref_words_nopunct": 10,
+  "wer_nopunct": 0.5
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-f4-006__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-f4-006__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cough",
+    "present": false,
+    "evidence": {
+     "span_text": "ಕೆಮ್ಮು ಮೈಕೈ ನೋವು ವಾಂತಿ ಇದೆಯಾ ಕೆಮ್ಮುಗಿದೆ ಮೈಕೈ ನೋವು ಇಲ್ಲ",
+     "char_start": 0,
+     "char_end": 54,
+     "audio_start": null,
+     "audio_end": null
+    }
+   },
+   {
+    "name": "pain",
+    "present": false,
+    "evidence": {
+     "span_text": "ನೋವು ಇಲ್ಲ",
+     "char_start": 45,
+     "char_end": 54,
+     "audio_start": null,
+     "audio_end": null
+    }
+   },
+   {
+    "name": "vomiting",
+    "present": false,
+    "evidence": {
+     "span_text": "ಇಲ್ಲ ವಾಂತಿ",
+     "char_start": 50,
+     "char_end": 60,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-f4-006__v7audio__clean",
+  "source_transcript_id": "m1-f4-006__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: body ache",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cough",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  },
+  {
+   "field": "symptom: pain",
+   "reference": null,
+   "output": false,
+   "comparison": "extra"
+  },
+  {
+   "field": "symptom: vomiting",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 0,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

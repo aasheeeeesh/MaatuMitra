@@ -1,0 +1,63 @@
+{
+  "model": "vaani_whisper_small",
+  "registry": {
+    "kind": "hf_whisper_to_ct2",
+    "repo": "ARTPARK-IISc/whisper-small-vaani-kannada",
+    "revision": "65a803da247c0727bbd254b3c421046a60dd140b",
+    "licence": "Apache-2.0",
+    "patterns": [
+      "config.json",
+      "model.safetensors",
+      "preprocessor_config.json",
+      "tokenizer_config.json",
+      "vocab.json",
+      "merges.txt",
+      "added_tokens.json",
+      "special_tokens_map.json",
+      "normalizer.json",
+      "generation_config.json"
+    ],
+    "kannada": "Whisper small fine-tuned on Kannada (Vaani); data and quality UNVERIFIED"
+  },
+  "directory": "/Users/vipulkhokhar/Documents/Codex/2026-11-14/maatumitra-your-kannada-speech-friend-for/work/runtime/models/vaani-ct2",
+  "files": {
+    "config.json": {
+      "sha256": "707bcfea9f540464f702957e4c974a262cd378df563f25c96da0778e3b9f7b84",
+      "bytes": 2348
+    },
+    "model.bin": {
+      "sha256": "343aa6aac2f75bef478324115684fd51a67ea85e7f0a5795901ad4d4bf2fec9a",
+      "bytes": 248203797
+    },
+    "tokenizer.json": {
+      "sha256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+      "bytes": 2203239
+    },
+    "vocabulary.json": {
+      "sha256": "5ad28279db5e546349708b9a74736e2c018737ac5a600f1048f1f26c99b85b47",
+      "bytes": 1068103
+    }
+  },
+  "packages": {
+    "faster-whisper": "1.2.1",
+    "ctranslate2": "4.8.5",
+    "sherpa-onnx": "2.0.1",
+    "onnx-asr": "0.12.0",
+    "onnxruntime": "1.31.1",
+    "numpy": "2.4.6"
+  },
+  "python": "3.11.15",
+  "machine": "arm64",
+  "source_hashes": {
+    "integration/experiment1.py": "57be6943fc3618f209407b62bc4602b45522e6fbf26db6d01817445500adc647",
+    "m7_eval/asr_metrics.py": "76f0620a289e2a8118f552099ecc4bf04b8584c3c025bad9b005844480254b1f",
+    "m7_eval/textnorm.py": "ede4cc8294e2fcd75a6ea25e46ada20e6ddecc0903af716005b2026eb368e431",
+    "m2_asr/asr/base.py": "d038d73392ea3b7ceef388a7c5a3e8c089036b7177ae7ee1d2c3b42b35950668",
+    "m2_asr/asr/whisper_ct2.py": "36842898a38025ab97eae1e5d994b2dc46f6de46a96dfaa6df955432bb40ca07",
+    "m2_asr/asr/conformer.py": "9e37da5ec7a3e7a7ba5036a5bfd0389143fd9b2726c52cc45f6ce9ad75dd862e",
+    "m2_asr/asr/fastconformer.py": "e915158dd8684f6d733da28b8017ccb11449a74b9e0b804e291249c973dfaa5d",
+    "m2_asr/asr/models.py": "cd607b5cf95a66a4570241b36ce10deb538e5e38321187f9d3f108cf1a898372"
+  },
+  "batch_size": 1,
+  "vocabulary_bias": false
+}

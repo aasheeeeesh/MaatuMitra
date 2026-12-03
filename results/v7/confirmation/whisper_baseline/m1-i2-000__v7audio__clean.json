@@ -1,0 +1,285 @@
+{
+ "input": {
+  "id": "m1-i2-000__v7audio__clean",
+  "conversation": "m1-i2-000",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-i2-000.wav",
+  "audio_sha256": "1b1e935e0cc4bce4ceb7b36cba7b285578be3a1ad3dc22b18496d90915b1be72",
+  "reference_file": "data/transcripts/gold/m1-i2-000__gold.json",
+  "reference_sha256": "e3bcd68387d847e4b38334d52659fbe36a2ced477c21ce5abc215774f2b26e45"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-i2-000__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಲೈಕ್ಯೋಸೆನ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಮೂರು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಆಸ್ಪತ್ರೆ ಅಲ್ಲಿ ಇದೆಯಾ ಹೌದು ಅಲ್ಲಿಗಿದೆ ಎಲ್ಲ ಮಾತೆ ಮುಗಿಸಿ",
+  "words": [
+   {
+    "w": "ಲೈಕ್ಯೋಸೆನ",
+    "char_start": 0,
+    "char_end": 9,
+    "start": 0.0,
+    "end": 1.26,
+    "conf": 0.9353591308874243
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 10,
+    "char_end": 14,
+    "start": 1.26,
+    "end": 2.14,
+    "conf": 0.960687443614006
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 15,
+    "char_end": 21,
+    "start": 2.14,
+    "end": 2.54,
+    "conf": 0.9800449447198347
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 22,
+    "char_end": 29,
+    "start": 2.54,
+    "end": 3.14,
+    "conf": 0.9913406738868127
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 30,
+    "char_end": 34,
+    "start": 3.14,
+    "end": 3.66,
+    "conf": 0.9827456846833229
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 35,
+    "char_end": 39,
+    "start": 3.66,
+    "end": 4.34,
+    "conf": 0.9938442632555962
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 40,
+    "char_end": 44,
+    "start": 4.34,
+    "end": 4.96,
+    "conf": 0.9970177486538887
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 45,
+    "char_end": 48,
+    "start": 4.96,
+    "end": 5.18,
+    "conf": 0.9975173473358154
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 49,
+    "char_end": 61,
+    "start": 5.18,
+    "end": 6.06,
+    "conf": 0.9886254745980968
+   },
+   {
+    "w": "ಆಸ್ಪತ್ರೆ",
+    "char_start": 62,
+    "char_end": 70,
+    "start": 6.06,
+    "end": 8.1,
+    "conf": 0.9985901841095516
+   },
+   {
+    "w": "ಅಲ್ಲಿ",
+    "char_start": 71,
+    "char_end": 76,
+    "start": 8.1,
+    "end": 8.5,
+    "conf": 0.9910809199015299
+   },
+   {
+    "w": "ಇದೆಯಾ",
+    "char_start": 77,
+    "char_end": 82,
+    "start": 8.5,
+    "end": 9.44,
+    "conf": 0.9923343122005462
+   },
+   {
+    "w": "ಹೌದು",
+    "char_start": 83,
+    "char_end": 87,
+    "start": 9.44,
+    "end": 10.86,
+    "conf": 0.9895039424300194
+   },
+   {
+    "w": "ಅಲ್ಲಿಗಿದೆ",
+    "char_start": 88,
+    "char_end": 97,
+    "start": 10.86,
+    "end": 11.56,
+    "conf": 0.9857476949691772
+   },
+   {
+    "w": "ಎಲ್ಲ",
+    "char_start": 98,
+    "char_end": 102,
+    "start": 11.56,
+    "end": 12.2,
+    "conf": 0.991257905960083
+   },
+   {
+    "w": "ಮಾತೆ",
+    "char_start": 103,
+    "char_end": 107,
+    "start": 12.2,
+    "end": 12.7,
+    "conf": 0.9146790876984596
+   },
+   {
+    "w": "ಮುಗಿಸಿ",
+    "char_start": 108,
+    "char_end": 114,
+    "start": 12.7,
+    "end": 13.26,
+    "conf": 0.9954476803541183
+   }
+  ],
+  "latency_ms": 7461.9,
+  "audio_duration_s": 13.56,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:21:53Z"
+ },
+ "reference_text": "diclofenac ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಮೂರು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.\nಆಸ್ಪತ್ರೆ ಅಲ್ಲಿ ಇದೆಯಾ?\nಹೌದು, ಅಲ್ಲಿ ಇದೆ. ಎಲ್ಲ ಮಾತ್ರೆ ಮುಗಿಸಿ.",
+ "metrics": {
+  "ref_chars": 122,
+  "char_edits": 19,
+  "cer": 0.1557377049180328,
+  "ref_graphemes": 83,
+  "grapheme_edits": 19,
+  "gcer": 0.2289156626506024,
+  "ref_words": 18,
+  "word_edits": 8,
+  "wer": 0.4444444444444444,
+  "ref_chars_nopunct": 117,
+  "cer_nopunct": 0.11965811965811966,
+  "word_edits_nopunct": 4,
+  "ref_words_nopunct": 18,
+  "wer_nopunct": 0.2222222222222222
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-i2-000__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-i2-000__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-i2-000__v7audio__clean",
+  "source_transcript_id": "m1-i2-000__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "diclofenac.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.duration_days",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "diclofenac.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: diclofenac",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+source,candidate,baseline,n_common_utterances,mean_cer_diff_candidate_minus_baseline,boot_lo,boot_hi,ci_excludes_zero,seed
+tts,whisper-small-vaani-kannada,faster-whisper-small,8,-0.6866,-0.8538,-0.4944,True,20261109

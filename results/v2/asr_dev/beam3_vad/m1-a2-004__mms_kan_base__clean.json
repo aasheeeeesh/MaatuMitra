@@ -1,0 +1,104 @@
+{
+ "schema_version": "transcript.v1",
+ "audio_id": "m1-a2-004__mms_kan_base__clean",
+ "source": "tts",
+ "model": {
+  "name": "whisper-small-vaani-kannada",
+  "revision": "65a803da247c0727bbd254b3c421046a60dd140b+ct2-int8"
+ },
+ "text": "ಮಗುವಿಗೆ ಕೆಮ್ಮುಗಿದೆಯಾ ಎಷ್ಟು ದಿನದಿಲಾ ಹೌದು ಕೆಮ್ಮು ಐದು ದಿನದಿಂದ ಇದೆ ಜ್ವರ ಇದೆ",
+ "words": [
+  {
+   "w": "ಮಗುವಿಗೆ",
+   "char_start": 0,
+   "char_end": 7,
+   "start": 0.05,
+   "end": 1.11,
+   "conf": 0.9956604966095516
+  },
+  {
+   "w": "ಕೆಮ್ಮುಗಿದೆಯಾ",
+   "char_start": 8,
+   "char_end": 20,
+   "start": 1.11,
+   "end": 2.21,
+   "conf": 0.976113075795381
+  },
+  {
+   "w": "ಎಷ್ಟು",
+   "char_start": 21,
+   "char_end": 26,
+   "start": 2.21,
+   "end": 3.05,
+   "conf": 0.9823546409606934
+  },
+  {
+   "w": "ದಿನದಿಲಾ",
+   "char_start": 27,
+   "char_end": 34,
+   "start": 3.05,
+   "end": 3.77,
+   "conf": 0.9310161098837852
+  },
+  {
+   "w": "ಹೌದು",
+   "char_start": 35,
+   "char_end": 39,
+   "start": 3.77,
+   "end": 5.47,
+   "conf": 0.9879892319440842
+  },
+  {
+   "w": "ಕೆಮ್ಮು",
+   "char_start": 40,
+   "char_end": 46,
+   "start": 5.47,
+   "end": 6.07,
+   "conf": 0.997617098418149
+  },
+  {
+   "w": "ಐದು",
+   "char_start": 47,
+   "char_end": 50,
+   "start": 6.07,
+   "end": 6.55,
+   "conf": 0.9863199690977732
+  },
+  {
+   "w": "ದಿನದಿಂದ",
+   "char_start": 51,
+   "char_end": 58,
+   "start": 6.55,
+   "end": 7.17,
+   "conf": 0.9960812500544957
+  },
+  {
+   "w": "ಇದೆ",
+   "char_start": 59,
+   "char_end": 62,
+   "start": 7.17,
+   "end": 7.71,
+   "conf": 0.9480763177076975
+  },
+  {
+   "w": "ಜ್ವರ",
+   "char_start": 63,
+   "char_end": 67,
+   "start": 7.71,
+   "end": 8.49,
+   "conf": 0.9951399905341012
+  },
+  {
+   "w": "ಇದೆ",
+   "char_start": 68,
+   "char_end": 71,
+   "start": 8.49,
+   "end": 8.95,
+   "conf": 0.9836257994174957
+  }
+ ],
+ "latency_ms": 7459.3,
+ "audio_duration_s": 9.3,
+ "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+ "created_at": "2026-11-15T11:38:02Z"
+}

@@ -1,0 +1,270 @@
+{
+  "seed": 20261124,
+  "selection": "one random clean development recording per family, before listening outcomes",
+  "entries": [
+    {
+      "clip_id": "clip-01",
+      "audio_id": "m1-c4-004__mms_kan_base__clean",
+      "conversation": "m1-c4-004",
+      "family": "c_stopped_early__f2",
+      "variant": "clean",
+      "voice": "mms_kan_base",
+      "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-c4-004.wav",
+      "audio_sha256": "77b860786cea01c637fd813240b0706dae97905eb646417d2bc220796ec34cca",
+      "duration_s": 13.784,
+      "reference_file": "data/transcripts/gold/m1-c4-004__gold.json",
+      "reference_sha256": "76e71669e6fed50d13729297c165f93ccb2159d8c545aad54ea9aa74f1be3715",
+      "gold_file": "data/gold_v2/m1-c4-004.json",
+      "gold_sha256": "6f13129c67a38a54f1d67630acff3bbb5c188833d688e815605b9d7bd4526c6a",
+      "reference_original": "ಜ್ವರ ಕಡಿಮೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದಿರಿ?\nಲೆವೊಫ್ಲೋಕ್ಸಾಸಿನ್ 500 mg ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ.\nಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳಕೂಡದು.",
+      "reference_tts": "ಜ್ವರ ಕಡಿಮೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದಿರಿ? ಲೆವೊಫ್ಲೋಕ್ಸಾಸಿನ್ 500 ಮಿಲಿಗ್ರಾಂ ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ. ಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳಕೂಡದು.",
+      "tts_input": [
+        "ಜ್ವರ ಕಡಿಮೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದಿರಿ?",
+        "ಲೆವೊಫ್ಲೋಕ್ಸಾಸಿನ್ 500 ಮಿಲಿಗ್ರಾಂ ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ.",
+        "ಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳಕೂಡದು."
+      ]
+    },
+    {
+      "clip_id": "clip-02",
+      "audio_id": "m1-e5-015__mms_kan_base__clean",
+      "conversation": "m1-e5-015",
+      "family": "e_pharmacist__f2",
+      "variant": "clean",
+      "voice": "mms_kan_base",
+      "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-e5-015.wav",
+      "audio_sha256": "3646bef5c30e2d7d1fee02cc93b0dd1880c359d96e5b2fdede8ad101158ec61a",
+      "duration_s": 14.888,
+      "reference_file": "data/transcripts/gold/m1-e5-015__gold.json",
+      "reference_sha256": "580a76f34c8386165138680190330bcb559791e06198d408faf5fd8e8378c4e9",
+      "gold_file": "data/gold_v2/m1-e5-015.json",
+      "gold_sha256": "2861fc0a19183a207efc895423227879c0c4f83441ab75aeed28a6d5ec888c4c",
+      "reference_original": "ಡೆಕ್ಸಾ 0.5 mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ.\nಇದು ಜಿಂಕ್ ಮಾತ್ರೆನಾ?\nಇದು ಜಿಂಕ್ ಅಲ್ಲ, ನಾನು ಹೇಳಿದ ಮಾತ್ರೆ ಬೇರೆ.",
+      "reference_tts": "ಡೆಕ್ಸಾ 0.5 ಮಿಲಿಗ್ರಾಂ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ. ಇದು ಜಿಂಕ್ ಮಾತ್ರೆನಾ? ಇದು ಜಿಂಕ್ ಅಲ್ಲ, ನಾನು ಹೇಳಿದ ಮಾತ್ರೆ ಬೇರೆ.",
+      "tts_input": [
+        "ಡೆಕ್ಸಾ 0.5 ಮಿಲಿಗ್ರಾಂ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ.",
+        "ಇದು ಜಿಂಕ್ ಮಾತ್ರೆನಾ?",
+        "ಇದು ಜಿಂಕ್ ಅಲ್ಲ, ನಾನು ಹೇಳಿದ ಮಾತ್ರೆ ಬೇರೆ."
+      ]
+    },
+    {
+      "clip_id": "clip-03",
+      "audio_id": "m1-e7-004__mms_kan_base__clean",
+      "conversation": "m1-e7-004",
+      "family": "e_pharmacist__f3",
+      "variant": "clean",
+      "voice": "mms_kan_base",
+      "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-e7-004.wav",
+      "audio_sha256": "49afa57249a05199362b82e24509ab18941a3c66c2da521929333305ef930821",
+      "duration_s": 17.176,
+      "reference_file": "data/transcripts/gold/m1-e7-004__gold.json",
+      "reference_sha256": "c3ee3d5d1709d4486dd735a40f0c20963511db285de884e71c8bbf75cc981dde",
+      "gold_file": "data/gold_v2/m1-e7-004.json",
+      "gold_sha256": "9307f5273564f0c2e8451b9f2ec7874460be1d15617407c8bf9cc5ee1c38a66a",
+      "reference_original": "ಮಗುವಿಗೆ ಅತಿಸಾರ ಇದೆ.\nಓ.ಆರ್.ಎಸ್ ಆಗಾಗ ಕುಡಿಸಿ. ಜಿಂಕ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹದಿನಾಲ್ಕು ದಿವಸ ಕೊಡಿ.\nಮಗು ಕುಡಿಯದಿದ್ದರೆ ಆಸ್ಪತ್ರೆಗೆ ಕರೆದುಕೊಂಡು ಬನ್ನಿ.",
+      "reference_tts": "ಮಗುವಿಗೆ ಅತಿಸಾರ ಇದೆ. ಓ.ಆರ್.ಎಸ್ ಆಗಾಗ ಕುಡಿಸಿ. ಜಿಂಕ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹದಿನಾಲ್ಕು ದಿವಸ ಕೊಡಿ. ಮಗು ಕುಡಿಯದಿದ್ದರೆ ಆಸ್ಪತ್ರೆಗೆ ಕರೆದುಕೊಂಡು ಬನ್ನಿ.",
+      "tts_input": [
+        "ಮಗುವಿಗೆ ಅತಿಸಾರ ಇದೆ.",
+        "ಓ.ಆರ್.ಎಸ್ ಆಗಾಗ ಕುಡಿಸಿ. ಜಿಂಕ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹದಿನಾಲ್ಕು ದಿವಸ ಕೊಡಿ.",
+        "ಮಗು ಕುಡಿಯದಿದ್ದರೆ ಆಸ್ಪತ್ರೆಗೆ ಕರೆದುಕೊಂಡು ಬನ್ನಿ."
+      ]
+    },
+    {
+      "clip_id": "clip-04",
+      "audio_id": "m1-b3-000__mms_kan_base__clean",
+      "conversation": "m1-b3-000",
+      "family": "b_cross_turn__f2",
+      "variant": "clean",
+      "voice": "mms_kan_base",
+      "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-b3-000.wav",
+      "audio_sha256": "c957cf1eaa955a11ec15eea43a55a2dc7491bbed24e5070c88bb62d470c1ae24",
+      "duration_s": 10.38,
+      "reference_file": "data/transcripts/gold/m1-b3-000__gold.json",
+      "reference_sha256": "adfe55b9b29e8f2f81206bcd65ab32af5ef389d8e4efdc293ba5908849940cb9",
+      "gold_file": "data/gold_v2/m1-b3-000.json",
+      "gold_sha256": "4d2565c4235e04b8fefc2df3cb86d6da8a1cd74616cc80546f92c3ae94659a52",
+      "reference_original": "ಈ ವಾರ ಪ್ಯಾರಸಿಟಮಾಲ್ ತೆಗೆದುಕೊಂಡಿದ್ದೀರಾ?\nಇಲ್ಲ.\nತಲೆನೋವು ಇದೆಯಾ?\nಇಲ್ಲ.",
+      "reference_tts": "ಈ ವಾರ ಪ್ಯಾರಸಿಟಮಾಲ್ ತೆಗೆದುಕೊಂಡಿದ್ದೀರಾ? ಇಲ್ಲ. ತಲೆನೋವು ಇದೆಯಾ? ಇಲ್ಲ.",
+      "tts_input": [
+        "ಈ ವಾರ ಪ್ಯಾರಸಿಟಮಾಲ್ ತೆಗೆದುಕೊಂಡಿದ್ದೀರಾ?",
+        "ಇಲ್ಲ.",
+        "ತಲೆನೋವು ಇದೆಯಾ?",
+        "ಇಲ್ಲ."
+      ]
+    },
+    {
+      "clip_id": "clip-05",
+      "audio_id": "m1-b7-003__mms_kan_base__clean",
+      "conversation": "m1-b7-003",
+      "family": "b_cross_turn__f4",
+      "variant": "clean",
+      "voice": "mms_kan_base",
+      "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-b7-003.wav",
+      "audio_sha256": "c2b062921b40b4de1a868867505b21993624d2637dace5cc44d81b5d231f0dd0",
+      "duration_s": 12.072,
+      "reference_file": "data/transcripts/gold/m1-b7-003__gold.json",
+      "reference_sha256": "90f4e5d43cdd484e0a663ab4150927647c39452a1ad4408dbed00526d56f2fad",
+      "gold_file": "data/gold_v2/m1-b7-003.json",
+      "gold_sha256": "8e83f105e351e27718674a887d2d5d766a7ec89d83118517645714132eb70b1a",
+      "reference_original": "ಮಗು ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯಾ?\nಮೆಟ್ರೋನಿಡಜೋಲ್ ಮಾತ್ರೆ ಮಗು ತಿನ್ನುವುದಿಲ್ಲ.\nವೈದ್ಯರನ್ನು ಕೇಳಿ ಸಿರಪ್ ತೆಗೆದುಕೊಳ್ಳಿ.",
+      "reference_tts": "ಮಗು ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯಾ? ಮೆಟ್ರೋನಿಡಜೋಲ್ ಮಾತ್ರೆ ಮಗು ತಿನ್ನುವುದಿಲ್ಲ. ವೈದ್ಯರನ್ನು ಕೇಳಿ ಸಿರಪ್ ತೆಗೆದುಕೊಳ್ಳಿ.",
+      "tts_input": [
+        "ಮಗು ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯಾ?",
+        "ಮೆಟ್ರೋನಿಡಜೋಲ್ ಮಾತ್ರೆ ಮಗು ತಿನ್ನುವುದಿಲ್ಲ.",
+        "ವೈದ್ಯರನ್ನು ಕೇಳಿ ಸಿರಪ್ ತೆಗೆದುಕೊಳ್ಳಿ."
+      ]
+    },
+    {
+      "clip_id": "clip-06",
+      "audio_id": "m1-d1-004__mms_kan_base__clean",
+      "conversation": "m1-d1-004",
+      "family": "d_no_antibiotic__f1",
+      "variant": "clean",
+      "voice": "mms_kan_base",
+      "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-d1-004.wav",
+      "audio_sha256": "33d1d0395550e8bbf4462dff005abca851696d481f734ec336edb95b4d6babce",
+      "duration_s": 19.528,
+      "reference_file": "data/transcripts/gold/m1-d1-004__gold.json",
+      "reference_sha256": "5a031417a9677dcff8875f31169dc5357765854a9e3558b1d070bd5d48237fe9",
+      "gold_file": "data/gold_v2/m1-d1-004.json",
+      "gold_sha256": "cdd0eb3cd23b08810000c7329c8293a8aa77acd20e3080e25ed027cb6d86a3cf",
+      "reference_original": "ನೆಗಡಿ ಮತ್ತು ಕೆಮ್ಮು ನಾಲ್ಕು ದಿನದಿಂದ ಇದೆ, ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ.\nನೆಗಡಿಗೆ ಆಂಟಿಬಯಾಟಿಕ್ ತೆಗೆದುಕೊಳ್ಳಬಾರದು.\nparacetamol ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ.",
+      "reference_tts": "ನೆಗಡಿ ಮತ್ತು ಕೆಮ್ಮು ನಾಲ್ಕು ದಿನದಿಂದ ಇದೆ, ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ. ನೆಗಡಿಗೆ ಆಂಟಿಬಯಾಟಿಕ್ ತೆಗೆದುಕೊಳ್ಳಬಾರದು. ಪ್ಯಾರಸಿಟಮಾಲ್ ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ.",
+      "tts_input": [
+        "ನೆಗಡಿ ಮತ್ತು ಕೆಮ್ಮು ನಾಲ್ಕು ದಿನದಿಂದ ಇದೆ, ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ.",
+        "ನೆಗಡಿಗೆ ಆಂಟಿಬಯಾಟಿಕ್ ತೆಗೆದುಕೊಳ್ಳಬಾರದು.",
+        "ಪ್ಯಾರಸಿಟಮಾಲ್ ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ."
+      ]
+    },
+    {
+      "clip_id": "clip-07",
+      "audio_id": "m1-i3-006__mms_kan_base__clean",
+      "conversation": "m1-i3-006",
+      "family": "i_traps__f1",
+      "variant": "clean",
+      "voice": "mms_kan_base",
+      "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-i3-006.wav",
+      "audio_sha256": "fe2d4e108c185e2febd2a00ca515b1602da9fdf59d141b21df15d6fe512dbff3",
+      "duration_s": 15.804,
+      "reference_file": "data/transcripts/gold/m1-i3-006__gold.json",
+      "reference_sha256": "9b281292f315664e6bfc3300f2367700dd4ab4f7642bf7c208d58960f917f21c",
+      "gold_file": "data/gold_v2/m1-i3-006.json",
+      "gold_sha256": "770ebfc6e1a45686dbc3cfdcc82ae15e486b9edd5ce5d6780c64a40964545853",
+      "reference_original": "ಈ ಮಾತ್ರೆಗೆ ತುಂಬಾ ಬೇಡಿಕೆ ಇದೆ.\nಜಿಂಕ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹದಿನಾಲ್ಕು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.\nಊಟದ ನಂತರ ತೆಗೆದುಕೊಳ್ಳಬೇಕು, ಅಲ್ವ?\nಹೌದು.",
+      "reference_tts": "ಈ ಮಾತ್ರೆಗೆ ತುಂಬಾ ಬೇಡಿಕೆ ಇದೆ. ಜಿಂಕ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹದಿನಾಲ್ಕು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ. ಊಟದ ನಂತರ ತೆಗೆದುಕೊಳ್ಳಬೇಕು, ಅಲ್ವ? ಹೌದು.",
+      "tts_input": [
+        "ಈ ಮಾತ್ರೆಗೆ ತುಂಬಾ ಬೇಡಿಕೆ ಇದೆ.",
+        "ಜಿಂಕ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹದಿನಾಲ್ಕು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.",
+        "ಊಟದ ನಂತರ ತೆಗೆದುಕೊಳ್ಳಬೇಕು, ಅಲ್ವ?",
+        "ಹೌದು."
+      ]
+    },
+    {
+      "clip_id": "clip-08",
+      "audio_id": "m1-h6-005__mms_kan_base__clean",
+      "conversation": "m1-h6-005",
+      "family": "h_followup__f2",
+      "variant": "clean",
+      "voice": "mms_kan_base",
+      "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-h6-005.wav",
+      "audio_sha256": "d6d6e0066c8805089e81c33816bba0ca74c0b975dc03bd1a5016d6ab1f2fc79f",
+      "duration_s": 11.892,
+      "reference_file": "data/transcripts/gold/m1-h6-005__gold.json",
+      "reference_sha256": "71404d9bdb9660f34c03a1d1da99d33722b1b43427f79713076b5a3ea3822fc8",
+      "gold_file": "data/gold_v2/m1-h6-005.json",
+      "gold_sha256": "06fa0f5947df4638523524cbedbe7cdb6691f22ef94c2502ee5c90ff349cfd55",
+      "reference_original": "ಮೆಟ್ರೋನಿಡಜೋಲ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.\nಲಕ್ಷಣಗಳು ಮುಂದುವರಿದರೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+      "reference_tts": "ಮೆಟ್ರೋನಿಡಜೋಲ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ. ಲಕ್ಷಣಗಳು ಮುಂದುವರಿದರೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+      "tts_input": [
+        "ಮೆಟ್ರೋನಿಡಜೋಲ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.",
+        "ಲಕ್ಷಣಗಳು ಮುಂದುವರಿದರೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ."
+      ]
+    },
+    {
+      "clip_id": "clip-09",
+      "audio_id": "m1-f4-001__mms_kan_base__clean",
+      "conversation": "m1-f4-001",
+      "family": "f_nurse_symptoms__f1",
+      "variant": "clean",
+      "voice": "mms_kan_base",
+      "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-f4-001.wav",
+      "audio_sha256": "80549e1baf76b69dd3949fc620a525e4e0c128fb663f3b488ede1a77c22a1077",
+      "duration_s": 7.14,
+      "reference_file": "data/transcripts/gold/m1-f4-001__gold.json",
+      "reference_sha256": "2de7e4f3fdb6c45b2dd5e97c5d9e420ff14ebe62f44b39af40dede3cdd6eb870",
+      "gold_file": "data/gold_v2/m1-f4-001.json",
+      "gold_sha256": "364ee68b9d315a914ac3d6fe4d6300f3fd5915fa5585cbb38d50020013cf7e87",
+      "reference_original": "ನೆಗಡಿ, ಚಳಿ, ಸುಸ್ತು ಇದೆಯಾ?\nನೆಗಡಿ ಇಲ್ಲಾ, ಚಳಿ ಇಲ್ಲಾ, ಸುಸ್ತು ಇದೆ.",
+      "reference_tts": "ನೆಗಡಿ, ಚಳಿ, ಸುಸ್ತು ಇದೆಯಾ? ನೆಗಡಿ ಇಲ್ಲಾ, ಚಳಿ ಇಲ್ಲಾ, ಸುಸ್ತು ಇದೆ.",
+      "tts_input": [
+        "ನೆಗಡಿ, ಚಳಿ, ಸುಸ್ತು ಇದೆಯಾ?",
+        "ನೆಗಡಿ ಇಲ್ಲಾ, ಚಳಿ ಇಲ್ಲಾ, ಸುಸ್ತು ಇದೆ."
+      ]
+    },
+    {
+      "clip_id": "clip-10",
+      "audio_id": "m1-g6-012__mms_kan_base__clean",
+      "conversation": "m1-g6-012",
+      "family": "g_physician_english__f2",
+      "variant": "clean",
+      "voice": "mms_kan_base",
+      "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-g6-012.wav",
+      "audio_sha256": "5f677ee4e0f19d96ae5621a4217ae381d2a374db03bba285ba6374ec0e06334c",
+      "duration_s": 19.624,
+      "reference_file": "data/transcripts/gold/m1-g6-012__gold.json",
+      "reference_sha256": "f439b22ef2d276f8beca1ad6c31008840f2f213741d32d201b000bea382f664a",
+      "gold_file": "data/gold_v2/m1-g6-012.json",
+      "gold_sha256": "35b403297f3a39d9454763ac70d193c611041eb0c994bfd0b8b1195b0b1d035a",
+      "reference_original": "ಕೆಮ್ಮು ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ?\nನಾಲ್ಕು ದಿನದಿಂದ, ವಾಂತಿ ಇದೆ.\nOK. Cefixime 400 mg ದಿನಕ್ಕೆ ಎರಡು ಸಾರಿ ಏಳು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ. paracetamol ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿವಸ ಕೂಡ.",
+      "reference_tts": "ಕೆಮ್ಮು ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ? ನಾಲ್ಕು ದಿನದಿಂದ, ವಾಂತಿ ಇದೆ. ಓಕೆ. ಸೆಫಿಕ್ಸಿಮ್ 400 ಮಿಲಿಗ್ರಾಂ ದಿನಕ್ಕೆ ಎರಡು ಸಾರಿ ಏಳು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ. ಪ್ಯಾರಸಿಟಮಾಲ್ ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿವಸ ಕೂಡ.",
+      "tts_input": [
+        "ಕೆಮ್ಮು ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ?",
+        "ನಾಲ್ಕು ದಿನದಿಂದ, ವಾಂತಿ ಇದೆ.",
+        "ಓಕೆ. ಸೆಫಿಕ್ಸಿಮ್ 400 ಮಿಲಿಗ್ರಾಂ ದಿನಕ್ಕೆ ಎರಡು ಸಾರಿ ಏಳು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ. ಪ್ಯಾರಸಿಟಮಾಲ್ ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿವಸ ಕೂಡ."
+      ]
+    },
+    {
+      "clip_id": "clip-11",
+      "audio_id": "m1-a2-000__mms_kan_base__clean",
+      "conversation": "m1-a2-000",
+      "family": "a_fever_cough__f1",
+      "variant": "clean",
+      "voice": "mms_kan_base",
+      "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-a2-000.wav",
+      "audio_sha256": "d3aa75076b9920773dc2ccaa346392771861f78fd9e4e494eabd6ec64caa1c98",
+      "duration_s": 9.268,
+      "reference_file": "data/transcripts/gold/m1-a2-000__gold.json",
+      "reference_sha256": "8be37668c50108b7d0571633b973977ab8bba0e56e513e692b94482bb9687207",
+      "gold_file": "data/gold_v2/m1-a2-000.json",
+      "gold_sha256": "5bebfedb43b4dbb524d7b2686114f7b551c992ae9566f6d7c782dcd06382c304",
+      "reference_original": "ಮಗುವಿಗೆ ಕೆಮ್ಮು ಇದೆಯಾ? ಎಷ್ಟು ದಿನದಿಂದ?\nಹೌದು, ಕೆಮ್ಮು ನಾಲ್ಕು ದಿನದಿಂದ ಇದೆ, ನೆಗಡಿ ಇಲ್ಲ.",
+      "reference_tts": "ಮಗುವಿಗೆ ಕೆಮ್ಮು ಇದೆಯಾ? ಎಷ್ಟು ದಿನದಿಂದ? ಹೌದು, ಕೆಮ್ಮು ನಾಲ್ಕು ದಿನದಿಂದ ಇದೆ, ನೆಗಡಿ ಇಲ್ಲ.",
+      "tts_input": [
+        "ಮಗುವಿಗೆ ಕೆಮ್ಮು ಇದೆಯಾ? ಎಷ್ಟು ದಿನದಿಂದ?",
+        "ಹೌದು, ಕೆಮ್ಮು ನಾಲ್ಕು ದಿನದಿಂದ ಇದೆ, ನೆಗಡಿ ಇಲ್ಲ."
+      ]
+    },
+    {
+      "clip_id": "clip-12",
+      "audio_id": "m1-a3-000__mms_kan_base__clean",
+      "conversation": "m1-a3-000",
+      "family": "a_fever_cough__f2",
+      "variant": "clean",
+      "voice": "mms_kan_base",
+      "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-a3-000.wav",
+      "audio_sha256": "ff23c0b7ace879ca342bbbbd869bd9ce9426eaa5a25caadaf4b54d174299445b",
+      "duration_s": 13.084,
+      "reference_file": "data/transcripts/gold/m1-a3-000__gold.json",
+      "reference_sha256": "40b79e51ded0828808933a1096ac7b3c079e3e549595c817116d4a924fab7842",
+      "gold_file": "data/gold_v2/m1-a3-000.json",
+      "gold_sha256": "a2ddb24bd119a8ca6181b5c2659fe1c9c21b2f48b38cc8dc0ce30556132bb8e1",
+      "reference_original": "ಜ್ವರ ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ?\nಜ್ವರ ಮೂರು ದಿನದಿಂದ ಇದೆ. ನಿನ್ನೆ ರಾತ್ರಿ ಪ್ಯಾರಸಿಟಮಾಲ್ ಸಿರಪ್ ಕೊಟ್ಟೆ.\nನೆಗಡಿ ಇದೆಯಾ?\nಹೌದು.",
+      "reference_tts": "ಜ್ವರ ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ? ಜ್ವರ ಮೂರು ದಿನದಿಂದ ಇದೆ. ನಿನ್ನೆ ರಾತ್ರಿ ಪ್ಯಾರಸಿಟಮಾಲ್ ಸಿರಪ್ ಕೊಟ್ಟೆ. ನೆಗಡಿ ಇದೆಯಾ? ಹೌದು.",
+      "tts_input": [
+        "ಜ್ವರ ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ?",
+        "ಜ್ವರ ಮೂರು ದಿನದಿಂದ ಇದೆ. ನಿನ್ನೆ ರಾತ್ರಿ ಪ್ಯಾರಸಿಟಮಾಲ್ ಸಿರಪ್ ಕೊಟ್ಟೆ.",
+        "ನೆಗಡಿ ಇದೆಯಾ?",
+        "ಹೌದು."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+ "input": {
+  "id": "m1-i5-005__v7audio__clean",
+  "conversation": "m1-i5-005",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-i5-005.wav",
+  "audio_sha256": "5faf5b3568b5fb68d7a4642c14a45ef5ca637c358260b34dd4851b4d2d836fe3",
+  "reference_file": "data/transcripts/gold/m1-i5-005__gold.json",
+  "reference_sha256": "8d04fffa7f0580798d8abdc0bda2ee6be678949cf999352c4e17610da3ab146d"
+ },
+ "config": "protected_lm_a08_b10_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam, regions replaced by LM-fused beam unless critical (negation/number/unit)",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.8,
+  "beta": 1.0,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-i5-005__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಮಗುವಿಗೆ ಜ್ವರ ಬಂದ ಜ್ವರ ಇದ್ದರೆ ಮಾತ್ರ ಪ್ಯಾರಸಿಟಮಾಲ್ ಸಿರಪ್ ಎರಡೂವರೆ ಎನ್ನೆಲ್ಕೊಡಿ",
+  "words": [
+   {
+    "w": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 8,
+    "char_end": 12,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಂದ",
+    "char_start": 13,
+    "char_end": 16,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 17,
+    "char_end": 21,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದ್ದರೆ",
+    "char_start": 22,
+    "char_end": 28,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 29,
+    "char_end": 34,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಪ್ಯಾರಸಿಟಮಾಲ್",
+    "char_start": 35,
+    "char_end": 47,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಿರಪ್",
+    "char_start": 48,
+    "char_end": 53,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎರಡೂವರೆ",
+    "char_start": 54,
+    "char_end": 61,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎನ್ನೆಲ್ಕೊಡಿ",
+    "char_start": 62,
+    "char_end": 73,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 201.7,
+  "audio_duration_s": 8.004,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:25:08Z"
+ },
+ "reference_text": "ಮಗುವಿಗೆ ಜ್ವರ ಬಂದಿದೆ.\nಜ್ವರ ಇದ್ದರೆ ಮಾತ್ರ ಪ್ಯಾರಸಿಟಮಾಲ್ ಸಿರಪ್ ಎರಡೂವರೆ ಎಂ.ಎಲ್ ಕೊಡಿ.",
+ "metrics": {
+  "ref_chars": 78,
+  "char_edits": 10,
+  "cer": 0.1282051282051282,
+  "ref_graphemes": 53,
+  "grapheme_edits": 8,
+  "gcer": 0.1509433962264151,
+  "ref_words": 11,
+  "word_edits": 3,
+  "wer": 0.2727272727272727,
+  "ref_chars_nopunct": 76,
+  "cer_nopunct": 0.10526315789473684,
+  "word_edits_nopunct": 4,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 0.3333333333333333
+ },
+ "critical": {
+  "drug": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-i5-005__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-i5-005__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [
+   {
+    "drug": "paracetamol",
+    "dose_value": null,
+    "dose_unit": null,
+    "frequency_per_day": null,
+    "duration_days": null,
+    "negated": false,
+    "evidence": {
+     "span_text": "ಪ್ಯಾರಸಿಟಮಾಲ್",
+     "char_start": 35,
+     "char_end": 47,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "route": "oral",
+    "strength_value": null,
+    "strength_unit": null,
+    "formulation": "syrup",
+    "as_needed": true,
+    "food_timing": null,
+    "status": "unknown",
+    "speaker": "unknown",
+    "field_evidence": {
+     "route": {
+      "span_text": "ಸಿರಪ್",
+      "char_start": 48,
+      "char_end": 53,
+      "audio_start": null,
+      "audio_end": null
+     },
+     "formulation": {
+      "span_text": "ಸಿರಪ್",
+      "char_start": 48,
+      "char_end": 53,
+      "audio_start": null,
+      "audio_end": null
+     },
+     "as_needed": {
+      "span_text": "ಜ್ವರ ಇದ್ದರೆ ಮಾತ್ರ",
+      "char_start": 17,
+      "char_end": 34,
+      "audio_start": null,
+      "audio_end": null
+     }
+    }
+   }
+  ],
+  "advice": [
+   {
+    "text": "only if there is fever",
+    "negated": false,
+    "evidence": {
+     "span_text": "ಜ್ವರ ಇದ್ದರೆ ಮಾತ್ರ",
+     "char_start": 17,
+     "char_end": 34,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "speaker": "unknown"
+   }
+  ],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "audio_start": null,
+    "audio_end": null
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-i5-005__v7audio__clean",
+  "source_transcript_id": "m1-i5-005__v7audio__clean",
+  "events": [
+   {
+    "rule": "drug_match",
+    "drug": "paracetamol",
+    "match_type": "exact",
+    "form": "ಪ್ಯಾರಸಿಟಮಾಲ್",
+    "char_start": 35
+   },
+   {
+    "rule": "symptom_skipped_conditional",
+    "item": "fever",
+    "char_start": 8
+   },
+   {
+    "rule": "symptom_skipped_conditional",
+    "item": "fever",
+    "char_start": 17
+   },
+   {
+    "rule": "phrase",
+    "pattern": "ADV-ONLY-IF-FEVER",
+    "negated": false
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": "entry exists",
+   "comparison": "match"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "ml",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 2.5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": "unknown",
+   "comparison": "different"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 0,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

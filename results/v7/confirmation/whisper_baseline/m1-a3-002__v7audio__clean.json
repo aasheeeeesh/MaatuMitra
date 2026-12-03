@@ -1,0 +1,296 @@
+{
+ "input": {
+  "id": "m1-a3-002__v7audio__clean",
+  "conversation": "m1-a3-002",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-a3-002.wav",
+  "audio_sha256": "ed961cdc834db61f31aa2d17b22ab7b7736238a90b1da6bd2e3f43519cdfff64",
+  "reference_file": "data/transcripts/gold/m1-a3-002__gold.json",
+  "reference_sha256": "c17b395d72df7cd09a148563a40a74359e35ec3d499011a348b03156c4b85b9d"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-a3-002__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಜ್ವರ ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ ಜ್ವರ ಎರಡು ದಿನದಿಂದ ಇದೆ ನಿನ್ನೆ ರಾತ್ರಿ ತಿಯಾರಸಿ ತಮ್ಮನ ಸೆರಪ್ ಕೊಟ್ಟೆ ಕೆಮ್ಮು ಇದೆಯಾ ಇಲ್ಲಾ",
+  "words": [
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": 0.0,
+    "end": 0.68,
+    "conf": 0.9959690485681806
+   },
+   {
+    "w": "ಎಷ್ಟು",
+    "char_start": 5,
+    "char_end": 10,
+    "start": 0.68,
+    "end": 1.3,
+    "conf": 0.9934207730823092
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 11,
+    "char_end": 18,
+    "start": 1.3,
+    "end": 1.78,
+    "conf": 0.9966194416795459
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 19,
+    "char_end": 22,
+    "start": 1.78,
+    "end": 2.66,
+    "conf": 0.9811837871869405
+   },
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 23,
+    "char_end": 27,
+    "start": 2.66,
+    "end": 3.86,
+    "conf": 0.9893785885402134
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 28,
+    "char_end": 32,
+    "start": 3.86,
+    "end": 4.36,
+    "conf": 0.9921137318015099
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 33,
+    "char_end": 40,
+    "start": 4.36,
+    "end": 4.84,
+    "conf": 0.9983228955950055
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 41,
+    "char_end": 44,
+    "start": 4.84,
+    "end": 5.54,
+    "conf": 0.9835827052593231
+   },
+   {
+    "w": "ನಿನ್ನೆ",
+    "char_start": 45,
+    "char_end": 51,
+    "start": 5.54,
+    "end": 6.28,
+    "conf": 0.9918021288785067
+   },
+   {
+    "w": "ರಾತ್ರಿ",
+    "char_start": 52,
+    "char_end": 58,
+    "start": 6.28,
+    "end": 7.08,
+    "conf": 0.9990106983618303
+   },
+   {
+    "w": "ತಿಯಾರಸಿ",
+    "char_start": 59,
+    "char_end": 66,
+    "start": 7.08,
+    "end": 8.28,
+    "conf": 0.8878275794642312
+   },
+   {
+    "w": "ತಮ್ಮನ",
+    "char_start": 67,
+    "char_end": 72,
+    "start": 8.28,
+    "end": 8.58,
+    "conf": 0.8736136754353842
+   },
+   {
+    "w": "ಸೆರಪ್",
+    "char_start": 73,
+    "char_end": 78,
+    "start": 8.58,
+    "end": 8.94,
+    "conf": 0.8041642540031009
+   },
+   {
+    "w": "ಕೊಟ್ಟೆ",
+    "char_start": 79,
+    "char_end": 85,
+    "start": 8.94,
+    "end": 9.34,
+    "conf": 0.9859383431347933
+   },
+   {
+    "w": "ಕೆಮ್ಮು",
+    "char_start": 86,
+    "char_end": 92,
+    "start": 9.34,
+    "end": 11.08,
+    "conf": 0.9671384529633955
+   },
+   {
+    "w": "ಇದೆಯಾ",
+    "char_start": 93,
+    "char_end": 98,
+    "start": 11.08,
+    "end": 12.1,
+    "conf": 0.989660108089447
+   },
+   {
+    "w": "ಇಲ್ಲಾ",
+    "char_start": 99,
+    "char_end": 104,
+    "start": 12.1,
+    "end": 13.22,
+    "conf": 0.9865406884087456
+   }
+  ],
+  "latency_ms": 22500.5,
+  "audio_duration_s": 13.58,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:05:18Z"
+ },
+ "reference_text": "ಜ್ವರ ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ?\nಜ್ವರ ಎರಡು ದಿನದಿಂದ ಇದೆ. ನಿನ್ನೆ ರಾತ್ರಿ ಪ್ಯಾರಸಿಟಮಾಲ್ ಸಿರಪ್ ಕೊಟ್ಟೆ.\nಕೆಮ್ಮು ಇದೆಯಾ?\nಇಲ್ಲ.",
+ "metrics": {
+  "ref_chars": 107,
+  "char_edits": 13,
+  "cer": 0.12149532710280374,
+  "ref_graphemes": 72,
+  "grapheme_edits": 13,
+  "gcer": 0.18055555555555555,
+  "ref_words": 16,
+  "word_edits": 8,
+  "wer": 0.5,
+  "ref_chars_nopunct": 102,
+  "cer_nopunct": 0.08823529411764706,
+  "word_edits_nopunct": 4,
+  "ref_words_nopunct": 16,
+  "wer_nopunct": 0.25
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-a3-002__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-a3-002__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "fever",
+    "present": false,
+    "evidence": {
+     "span_text": "ಜ್ವರ ಎರಡು ದಿನದಿಂದ ಇದೆ ನಿನ್ನೆ ರಾತ್ರಿ ತಿಯಾರಸಿ ತಮ್ಮನ ಸೆರಪ್ ಕೊಟ್ಟೆ ಕೆಮ್ಮು ಇದೆಯಾ ಇಲ್ಲಾ",
+     "char_start": 23,
+     "char_end": 104,
+     "audio_start": 2.66,
+     "audio_end": 13.22
+    }
+   },
+   {
+    "name": "cough",
+    "present": false,
+    "evidence": {
+     "span_text": "ಕೆಮ್ಮು ಇದೆಯಾ ಇಲ್ಲಾ",
+     "char_start": 86,
+     "char_end": 104,
+     "audio_start": 9.34,
+     "audio_end": 13.22
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-a3-002__v7audio__clean",
+  "source_transcript_id": "m1-a3-002__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "already_taken",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cough",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ]
+}

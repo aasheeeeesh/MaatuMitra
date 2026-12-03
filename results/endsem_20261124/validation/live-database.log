@@ -1,0 +1,135 @@
+2026-11-24 17:06:03.294 python[68876:4735245] 2026-11-24 17:06:03.293948 [W:onnxruntime:Default, telemetry_1ds.cc:600 operator()] Failed to persist telemetry device ID; using an in-memory identifier
+2026-11-24 17:06:04.451 python[68876:4735569] NetworkStorageDB:_openDBReadConnections: failed to open read connection to DB @ /Users/vipulkhokhar/Library/Caches/python/Cache.db.  Error=14. Cause=unable to open database file
+2026-11-24 17:06:04.451 python[68876:4735569] The read-connection to the DB=/Users/vipulkhokhar/Library/Caches/python/Cache.db is NOT valid.  Unable to determine schema version.
+2026-11-24 17:06:04.451 python[68876:4735569] NetworkStorageDB:_openDBWriteConnections: failed to open write connection to DB @ /Users/vipulkhokhar/Library/Caches/python/Cache.db.  Error=14. Cause=unable to open database file
+2026-11-24 17:06:04.453 python[68876:4735569] DEBUG: there is no SQL cache DB located at /Users/vipulkhokhar/Library/Caches/python/Cache.db.
+2026-11-24 17:06:04.453 python[68876:4735569] DEBUG: there is no SQL cache DB located at /Users/vipulkhokhar/Library/Caches/python/Cache.db-shm.
+2026-11-24 17:06:04.454 python[68876:4735569] DEBUG: there is no SQL cache DB located at /Users/vipulkhokhar/Library/Caches/python/Cache.db-wal.
+2026-11-24 17:06:06.696 python[68876:4735569] writeDBwithCachedResponse-ERROR: (_dbWriteConnection=0xb87174e00) insert SQL stmnt. is nil for storage: /Users/vipulkhokhar/Library/Caches/python
+{"source": "data/audio/tts/dev/mms_kan_base/clean/m1-c4-001.wav", "actual_asr": true, "model": {"name": "whisper-small-vaani-kannada", "revision": "65a803da247c0727bbd254b3c421046a60dd140b+ct2-int8"}, "latency_ms": 48009.6, "draft_before_approval": true, "n_flags": 1, "saved_after_simulated_explicit_review": true, "unauthenticated_upload_denied": true, "unauthorized_role_upload_denied": true, "other_facility_audio_and_transcript_denied": true, "label": "automated software workflow test; no human/clinical validation"}
+.FF
+=================================== FAILURES ===================================
+_ test_real_audio_to_draft_review_and_database_save[indicconformer-kannada-int8-sherpa_onnx-indicconformer-kannada-int8] _
+
+tmp_path = PosixPath('/private/var/folders/qj/5z90vry94c13csbnhxxzfzdr0000gn/T/pytest-of-vipulkhokhar/pytest-89/test_real_audio_to_draft_revie1')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x109968710>
+model_name = 'indicconformer-kannada-int8', package = 'sherpa_onnx'
+directory = 'indicconformer-kannada-int8'
+
+    @pytest.mark.parametrize("model_name,package,directory", [
+        ("whisper-small-vaani-kannada", "faster_whisper", "vaani-ct2"),
+        ("indicconformer-kannada-int8", "sherpa_onnx", "indicconformer-kannada-int8"),
+        ("vaani-fastconformer-kannada-int8", "onnx_asr", "vaani-fastconformer-kannada-int8"),
+    ])
+    def test_real_audio_to_draft_review_and_database_save(
+        tmp_path, monkeypatch, model_name, package, directory
+    ):
+        settings = load_settings()
+        ready, reason = probe(settings)
+        if not ready:
+            pytest.skip(reason)
+        model_dir = ROOT.parent / "runtime/models" / directory
+        if not (model_dir / MODELS[model_name].get("weights", "model.bin")).is_file() or not (
+            importlib.util.find_spec(package)
+        ):
+            pytest.skip("local Kannada model/ASR extra unavailable")
+        monkeypatch.setenv("MAATUMITRA_ASR_MODEL", model_name)
+        monkeypatch.setenv("MAATUMITRA_ASR_MODEL_DIR", str(model_dir))
+        speech_adapter.cache_clear()
+        monkeypatch.setattr("integration.live_app.speech_adapter", speech_adapter)
+        wav = ROOT / "data/audio/tts/dev/mms_kan_base/clean/m1-c4-001.wav"
+        if not wav.is_file():
+            pytest.skip("synthetic DEV smoke WAV unavailable")
+        env = prepare_test_database(settings, "maatumitra_audio_test", tmp_path / "audio")
+        app = create_app(env.settings, env.api_db, env.directory, env.audio_dir, verifier=verify_record)
+        attach_audio_pipeline(app, env.settings, speech_adapter)
+        raw = wav.read_bytes()
+        with TestClient(app) as client:
+    
+            def headers(key):
+                return {
+                    "Authorization": "Bearer " + issue_token(env.settings, env.directory.by_key(key))
+                }
+    
+            patients = client.get("/patients", headers=headers("P1")).json()
+            patient = patients[0]["id"]
+            path = f"/pipeline/audio?patient_id={patient}&synthetic=true"
+            assert client.post(path, content=raw).status_code == 401
+            assert client.post(path, content=raw, headers=headers("R1")).status_code == 403
+            assert client.post(path, content=raw, headers=headers("Ph1")).status_code == 403
+            assert client.post(path, content=raw, headers=headers("P3")).status_code == 404
+            uploaded = client.post(path, content=raw, headers=headers("P1"))
+            assert uploaded.status_code == 201, uploaded.text
+            out = uploaded.json()
+            assert out["requires_human_review"] and out["status"] == "draft"
+>           assert out["transcript"]["model"]["name"] == "whisper-small-vaani-kannada"
+E           AssertionError: assert 'indicconformer-kannada-int8' == 'whisper-small-vaani-kannada'
+E             
+E             - whisper-small-vaani-kannada
+E             + indicconformer-kannada-int8
+
+integration/tests/test_live_audio_database.py:69: AssertionError
+_ test_real_audio_to_draft_review_and_database_save[vaani-fastconformer-kannada-int8-onnx_asr-vaani-fastconformer-kannada-int8] _
+
+tmp_path = PosixPath('/private/var/folders/qj/5z90vry94c13csbnhxxzfzdr0000gn/T/pytest-of-vipulkhokhar/pytest-89/test_real_audio_to_draft_revie2')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1099683d0>
+model_name = 'vaani-fastconformer-kannada-int8', package = 'onnx_asr'
+directory = 'vaani-fastconformer-kannada-int8'
+
+    @pytest.mark.parametrize("model_name,package,directory", [
+        ("whisper-small-vaani-kannada", "faster_whisper", "vaani-ct2"),
+        ("indicconformer-kannada-int8", "sherpa_onnx", "indicconformer-kannada-int8"),
+        ("vaani-fastconformer-kannada-int8", "onnx_asr", "vaani-fastconformer-kannada-int8"),
+    ])
+    def test_real_audio_to_draft_review_and_database_save(
+        tmp_path, monkeypatch, model_name, package, directory
+    ):
+        settings = load_settings()
+        ready, reason = probe(settings)
+        if not ready:
+            pytest.skip(reason)
+        model_dir = ROOT.parent / "runtime/models" / directory
+        if not (model_dir / MODELS[model_name].get("weights", "model.bin")).is_file() or not (
+            importlib.util.find_spec(package)
+        ):
+            pytest.skip("local Kannada model/ASR extra unavailable")
+        monkeypatch.setenv("MAATUMITRA_ASR_MODEL", model_name)
+        monkeypatch.setenv("MAATUMITRA_ASR_MODEL_DIR", str(model_dir))
+        speech_adapter.cache_clear()
+        monkeypatch.setattr("integration.live_app.speech_adapter", speech_adapter)
+        wav = ROOT / "data/audio/tts/dev/mms_kan_base/clean/m1-c4-001.wav"
+        if not wav.is_file():
+            pytest.skip("synthetic DEV smoke WAV unavailable")
+        env = prepare_test_database(settings, "maatumitra_audio_test", tmp_path / "audio")
+        app = create_app(env.settings, env.api_db, env.directory, env.audio_dir, verifier=verify_record)
+        attach_audio_pipeline(app, env.settings, speech_adapter)
+        raw = wav.read_bytes()
+        with TestClient(app) as client:
+    
+            def headers(key):
+                return {
+                    "Authorization": "Bearer " + issue_token(env.settings, env.directory.by_key(key))
+                }
+    
+            patients = client.get("/patients", headers=headers("P1")).json()
+            patient = patients[0]["id"]
+            path = f"/pipeline/audio?patient_id={patient}&synthetic=true"
+            assert client.post(path, content=raw).status_code == 401
+            assert client.post(path, content=raw, headers=headers("R1")).status_code == 403
+            assert client.post(path, content=raw, headers=headers("Ph1")).status_code == 403
+            assert client.post(path, content=raw, headers=headers("P3")).status_code == 404
+            uploaded = client.post(path, content=raw, headers=headers("P1"))
+            assert uploaded.status_code == 201, uploaded.text
+            out = uploaded.json()
+            assert out["requires_human_review"] and out["status"] == "draft"
+>           assert out["transcript"]["model"]["name"] == "whisper-small-vaani-kannada"
+E           AssertionError: assert 'vaani-fastco...-kannada-int8' == 'whisper-small-vaani-kannada'
+E             
+E             - whisper-small-vaani-kannada
+E             + vaani-fastconformer-kannada-int8
+
+integration/tests/test_live_audio_database.py:69: AssertionError
+=========================== short test summary info ============================
+FAILED integration/tests/test_live_audio_database.py::test_real_audio_to_draft_review_and_database_save[indicconformer-kannada-int8-sherpa_onnx-indicconformer-kannada-int8]
+FAILED integration/tests/test_live_audio_database.py::test_real_audio_to_draft_review_and_database_save[vaani-fastconformer-kannada-int8-onnx_asr-vaani-fastconformer-kannada-int8]
+2 failed, 1 passed in 88.06s (0:01:28)

@@ -1,0 +1,18 @@
+// GitHub Codespaces / VS Code Dev Containers: runs the real app in the cloud.
+// Code -> Codespaces -> Create codespace on main. The app starts by itself and opens in a new
+// browser tab (port 3000). The first start downloads the Kannada speech model (~660 MB); the
+// yellow bar on the page shows progress. No keys or secrets are needed.
+{
+  "name": "MaatuMitra Voice",
+  "build": { "dockerfile": "../Dockerfile", "context": ".." },
+  // keep the image's own command (the web server) instead of an idle shell
+  "overrideCommand": false,
+  "mounts": ["source=maatumitra-data,target=/data,type=volume"],
+  "containerEnv": { "MAATUMITRA_THREADS": "2" },
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": { "label": "MaatuMitra Voice", "onAutoForward": "openBrowser" }
+  },
+  "hostRequirements": { "cpus": 2, "memory": "8gb" },
+  "remoteUser": "app"
+}

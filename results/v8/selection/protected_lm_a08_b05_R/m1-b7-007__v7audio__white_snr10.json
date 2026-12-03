@@ -1,0 +1,247 @@
+{
+ "input": {
+  "id": "m1-b7-007__v7audio__white_snr10",
+  "conversation": "m1-b7-007",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-b7-007.wav",
+  "audio_sha256": "ff33f7bff399a5d391127caa8f96f04a4d173221b04e3ac6422a598fbfd8bc66",
+  "reference_file": "data/transcripts/gold/m1-b7-007__gold.json",
+  "reference_sha256": "3f782e00494212dfcd19627673bfe18958d7b78efe93ff9c81fc9aae6daccb49"
+ },
+ "config": "protected_lm_a08_b05_R",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam, regions replaced by LM-fused beam unless critical (negation/number/unit)",
+  "fix_a": true,
+  "repair": true,
+  "written_form": false,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.8,
+  "beta": 0.5,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b7-007__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಮಗು ಮಾತ್ರರೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯೇ ಸಿ ಪ್ರೋಸೋಕ್ತ ಸಿ ಮಾತ್ರೆ ಮಗು ತಿನ್ನುವುದಿಲ್ಲ ವೈದ್ಯರನ್ನು ಕೇಳಿ ಸ್ಥಿರ ತೆಗೆದುಕೊಳ್ಳಿ",
+  "words": [
+   {
+    "w": "ಮಗು",
+    "char_start": 0,
+    "char_end": 3,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರರೆ",
+    "char_start": 4,
+    "char_end": 11,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯೇ",
+    "char_start": 12,
+    "char_end": 32,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಿ",
+    "char_start": 33,
+    "char_end": 35,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಪ್ರೋಸೋಕ್ತ",
+    "char_start": 36,
+    "char_end": 45,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಿ",
+    "char_start": 46,
+    "char_end": 48,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 49,
+    "char_end": 55,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಗು",
+    "char_start": 56,
+    "char_end": 59,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತಿನ್ನುವುದಿಲ್ಲ",
+    "char_start": 60,
+    "char_end": 73,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವೈದ್ಯರನ್ನು",
+    "char_start": 74,
+    "char_end": 84,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೇಳಿ",
+    "char_start": 85,
+    "char_end": 89,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸ್ಥಿರ",
+    "char_start": 90,
+    "char_end": 95,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 96,
+    "char_end": 108,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 1192.7,
+  "audio_duration_s": 12.664,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:08:08Z"
+ },
+ "reference_text": "ಮಗು ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯಾ?\nಸಿಪ್ರೊಫ್ಲೋಕ್ಸಾಸಿನ್ ಮಾತ್ರೆ ಮಗು ತಿನ್ನುವುದಿಲ್ಲ.\nವೈದ್ಯರನ್ನು ಕೇಳಿ ಸಿರಪ್ ತೆಗೆದುಕೊಳ್ಳಿ.",
+ "metrics": {
+  "ref_chars": 113,
+  "char_edits": 18,
+  "cer": 0.1592920353982301,
+  "ref_graphemes": 66,
+  "grapheme_edits": 15,
+  "gcer": 0.22727272727272727,
+  "ref_words": 11,
+  "word_edits": 8,
+  "wer": 0.7272727272727273,
+  "ref_chars_nopunct": 110,
+  "cer_nopunct": 0.13636363636363635,
+  "word_edits_nopunct": 6,
+  "ref_words_nopunct": 11,
+  "wer_nopunct": 0.5454545454545454
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b7-007__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b7-007__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗು",
+    "char_start": 0,
+    "char_end": 3,
+    "audio_start": null,
+    "audio_end": null
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b7-007__v7audio__white_snr10",
+  "source_transcript_id": "m1-b7-007__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "ciprofloxacin.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.status",
+   "reference": "not_taken",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ciprofloxacin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

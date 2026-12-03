@@ -1,0 +1,27 @@
+{
+ "note": "POST-HOC check (not a pre-registered metric): how many negation misses are only the",
+ "variants": {
+  "ಇಲ್ಲಾ": "ಇಲ್ಲ"
+ },
+ "whisper_baseline": {
+  "mentions": 64,
+  "exact_found": 29,
+  "exact_extra": 19,
+  "variant_aware_found": 37,
+  "variant_aware_extra": 11
+ },
+ "v6_text": {
+  "mentions": 64,
+  "exact_found": 31,
+  "exact_extra": 19,
+  "variant_aware_found": 44,
+  "variant_aware_extra": 6
+ },
+ "protected_lm_a05_b05_RW": {
+  "mentions": 64,
+  "exact_found": 31,
+  "exact_extra": 19,
+  "variant_aware_found": 44,
+  "variant_aware_extra": 6
+ }
+}

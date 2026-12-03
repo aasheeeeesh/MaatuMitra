@@ -1,0 +1,393 @@
+{
+ "input": {
+  "id": "m1-e6-005__v7audio__clean",
+  "conversation": "m1-e6-005",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-e6-005.wav",
+  "audio_sha256": "dba3d20fd9a57c1d70b97cc0cab91dad7e0269efbd5fe95a18af1a9e222b25a4",
+  "reference_file": "data/transcripts/gold/m1-e6-005__gold.json",
+  "reference_sha256": "a605f5c02fa24db967a956edc80ad8cfb5bba8566c8a8576ed16e40038f79b31"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e6-005__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಜಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳಿ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಅಲ್ವಾ ಹೌದು ಸೆಫಾ ನಾಟ್ ಸಿಲ್ಕ್ ಐನೂರು ಮಿಲಿಗ್ರಾಂ ಆದರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಒಂದು ವಾರ ಕೂಡ ತೆಗೆದುಕೊಳ್ಳಿ",
+  "words": [
+   {
+    "w": "ಜಿನ್",
+    "char_start": 0,
+    "char_end": 4,
+    "start": 0.0,
+    "end": 0.88,
+    "conf": 0.9673383661678859
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 5,
+    "char_end": 9,
+    "start": 0.88,
+    "end": 1.34,
+    "conf": 0.9911966547369957
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 10,
+    "char_end": 16,
+    "start": 1.34,
+    "end": 1.88,
+    "conf": 0.9965421665798534
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 17,
+    "char_end": 24,
+    "start": 1.88,
+    "end": 2.58,
+    "conf": 0.9939551307604864
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 25,
+    "char_end": 29,
+    "start": 2.58,
+    "end": 3.2,
+    "conf": 0.9989123493432999
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 30,
+    "char_end": 34,
+    "start": 3.2,
+    "end": 3.64,
+    "conf": 0.9872687682509422
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 35,
+    "char_end": 40,
+    "start": 3.64,
+    "end": 4.42,
+    "conf": 0.9774889151255289
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 41,
+    "char_end": 53,
+    "start": 4.42,
+    "end": 5.7,
+    "conf": 0.9873613974322444
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 54,
+    "char_end": 61,
+    "start": 5.7,
+    "end": 7.62,
+    "conf": 0.9918682621075556
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 62,
+    "char_end": 66,
+    "start": 7.62,
+    "end": 8.32,
+    "conf": 0.9975326135754585
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 67,
+    "char_end": 71,
+    "start": 8.32,
+    "end": 8.8,
+    "conf": 0.9899390861392021
+   },
+   {
+    "w": "ಅಲ್ವಾ",
+    "char_start": 72,
+    "char_end": 77,
+    "start": 8.8,
+    "end": 9.78,
+    "conf": 0.931464155515035
+   },
+   {
+    "w": "ಹೌದು",
+    "char_start": 78,
+    "char_end": 82,
+    "start": 9.78,
+    "end": 11.78,
+    "conf": 0.9928009659051895
+   },
+   {
+    "w": "ಸೆಫಾ",
+    "char_start": 83,
+    "char_end": 87,
+    "start": 11.78,
+    "end": 12.4,
+    "conf": 0.8711473122239113
+   },
+   {
+    "w": "ನಾಟ್",
+    "char_start": 88,
+    "char_end": 92,
+    "start": 12.4,
+    "end": 12.76,
+    "conf": 0.7591379497732434
+   },
+   {
+    "w": "ಸಿಲ್ಕ್",
+    "char_start": 93,
+    "char_end": 99,
+    "start": 12.76,
+    "end": 13.08,
+    "conf": 0.8852633148431778
+   },
+   {
+    "w": "ಐನೂರು",
+    "char_start": 100,
+    "char_end": 105,
+    "start": 13.08,
+    "end": 13.66,
+    "conf": 0.9808525025844574
+   },
+   {
+    "w": "ಮಿಲಿಗ್ರಾಂ",
+    "char_start": 106,
+    "char_end": 115,
+    "start": 13.66,
+    "end": 14.16,
+    "conf": 0.9721111865604625
+   },
+   {
+    "w": "ಆದರೆ",
+    "char_start": 116,
+    "char_end": 120,
+    "start": 14.16,
+    "end": 14.82,
+    "conf": 0.8521030507981777
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 121,
+    "char_end": 128,
+    "start": 14.82,
+    "end": 15.54,
+    "conf": 0.996975458585299
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 129,
+    "char_end": 133,
+    "start": 15.54,
+    "end": 15.92,
+    "conf": 0.9847013726830482
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 134,
+    "char_end": 138,
+    "start": 15.92,
+    "end": 16.34,
+    "conf": 0.9986383095383644
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 139,
+    "char_end": 143,
+    "start": 16.34,
+    "end": 17.32,
+    "conf": 0.9941582977771759
+   },
+   {
+    "w": "ವಾರ",
+    "char_start": 144,
+    "char_end": 147,
+    "start": 17.32,
+    "end": 17.64,
+    "conf": 0.9977868398030599
+   },
+   {
+    "w": "ಕೂಡ",
+    "char_start": 148,
+    "char_end": 151,
+    "start": 17.64,
+    "end": 18.04,
+    "conf": 0.9213830431302389
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 152,
+    "char_end": 164,
+    "start": 18.04,
+    "end": 18.82,
+    "conf": 0.9673502756201703
+   }
+  ],
+  "latency_ms": 10421.2,
+  "audio_duration_s": 19.272,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:09:04Z"
+ },
+ "reference_text": "ಜಿಂಕ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳಿ.\nದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ, ಅಲ್ವಾ?\nಹೌದು. ಸೆಫಾಡ್ರಾಕ್ಸಿಲ್ 500 mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಒಂದು ವಾರ ಕೂಡ ತೆಗೆದುಕೊಳ್ಳಿ.",
+ "metrics": {
+  "ref_chars": 161,
+  "char_edits": 30,
+  "cer": 0.18633540372670807,
+  "ref_graphemes": 101,
+  "grapheme_edits": 21,
+  "gcer": 0.2079207920792079,
+  "ref_words": 24,
+  "word_edits": 12,
+  "wer": 0.5,
+  "ref_chars_nopunct": 156,
+  "cer_nopunct": 0.16025641025641027,
+  "word_edits_nopunct": 7,
+  "ref_words_nopunct": 24,
+  "wer_nopunct": 0.2916666666666667
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 5,
+   "reference_mentions": 6,
+   "extra": 1
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 3,
+   "extra": 1
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e6-005__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e6-005__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e6-005__v7audio__clean",
+  "source_transcript_id": "m1-e6-005__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cefadroxil.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.dose_value",
+   "reference": 500,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefadroxil",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: zinc",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

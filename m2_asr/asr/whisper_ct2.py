@@ -58,12 +58,21 @@ class FasterWhisperAdapter(ASRAdapter):
         beam_size: int = 1,
         compute_type: str = "int8",
         cpu_threads: int = 8,
+        word_timestamps: bool = False,
+        initial_prompt: str | None = None,
+        vad_filter: bool = False,
+        non_speech_guard: bool = False,
+        hotwords: str | None = None,
     ):
         from faster_whisper import WhisperModel  # lazy: mock mode needs no package
 
         self.name, self.revision = name, revision
         self.language, self.beam_size = language, beam_size
         self.compute_type, self.cpu_threads = compute_type, cpu_threads
+        self.word_timestamps, self.initial_prompt = word_timestamps, initial_prompt
+        self.vad_filter = vad_filter
+        self.non_speech_guard = non_speech_guard
+        self.hotwords = hotwords
         self.hardware = hardware_string(compute_type, cpu_threads)
         self.model = WhisperModel(
             str(model_dir), device="cpu", compute_type=compute_type, cpu_threads=cpu_threads
@@ -75,15 +84,36 @@ class FasterWhisperAdapter(ASRAdapter):
             "beam_size": self.beam_size,
             "temperature": 0.0,
             "condition_on_previous_text": False,
-            "vad_filter": False,
+            "vad_filter": self.vad_filter,
             "task": "transcribe",
             "compute_type": self.compute_type,
             "cpu_threads": self.cpu_threads,
+            "word_timestamps": self.word_timestamps,
+            "initial_prompt": self.initial_prompt,
+            "non_speech_guard": self.non_speech_guard,
+            "hotwords": self.hotwords,
         }
 
     def transcribe(self, audio_path, audio_id=None, source="tts"):
         p = Path(audio_path)
         t0 = time.perf_counter()
+        if self.non_speech_guard:
+            from faster_whisper.audio import decode_audio
+            from faster_whisper.vad import get_speech_timestamps
+
+            # Reject all-non-speech inputs, but never trim an accepted recording:
+            # DEV showed that speech trimming can lose clinical token context.
+            if not get_speech_timestamps(decode_audio(str(p), sampling_rate=16000)):
+                return build_transcript(
+                    audio_id or p.stem,
+                    source,
+                    self.name,
+                    self.revision,
+                    "",
+                    (time.perf_counter() - t0) * 1000,
+                    wav_duration_s(p),
+                    self.hardware,
+                )
         segs, _info = self.model.transcribe(
             str(p),
             language=self.language,
@@ -91,11 +121,15 @@ class FasterWhisperAdapter(ASRAdapter):
             beam_size=self.beam_size,
             temperature=0.0,
             condition_on_previous_text=False,
-            vad_filter=False,
+            vad_filter=self.vad_filter,
+            word_timestamps=self.word_timestamps,
+            initial_prompt=self.initial_prompt,
+            hotwords=self.hotwords,
         )
-        text = " ".join(s.text.strip() for s in segs)  # generator: decoding happens here
+        segments = list(segs)  # generator: decoding happens here
+        text = " ".join(s.text.strip() for s in segments)
         lat = (time.perf_counter() - t0) * 1000
-        return build_transcript(
+        transcript = build_transcript(
             audio_id or p.stem,
             source,
             self.name,
@@ -105,3 +139,13 @@ class FasterWhisperAdapter(ASRAdapter):
             wav_duration_s(p),
             self.hardware,
         )
+        if self.word_timestamps:
+            from .alignment import align_words
+
+            words = [
+                {"word": w.word, "start": w.start, "end": w.end, "probability": w.probability}
+                for segment in segments
+                for w in segment.words or []
+            ]
+            align_words(transcript, words)
+        return transcript

@@ -1,0 +1,144 @@
+{
+ "schema_version": "transcript.v1",
+ "audio_id": "m1-c4-001__mms_kan_base__clean",
+ "source": "tts",
+ "model": {
+  "name": "whisper-small-vaani-kannada",
+  "revision": "65a803da247c0727bbd254b3c421046a60dd140b+ct2-int8"
+ },
+ "text": "ಜ್ವರ ಕಡಿನೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದೀವಿ ಸತ್ಯುರಾಕ್ಸಿನ್ ತರ ಮೇಲಿಗಾನ್ ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ ಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳ ಕೂಡಲು",
+ "words": [
+  {
+   "w": "ಜ್ವರ",
+   "char_start": 0,
+   "char_end": 4,
+   "start": 0.0,
+   "end": 0.9,
+   "conf": 0.9975207958902631
+  },
+  {
+   "w": "ಕಡಿನೆ",
+   "char_start": 5,
+   "char_end": 10,
+   "start": 0.9,
+   "end": 1.48,
+   "conf": 0.9800635874271393
+  },
+  {
+   "w": "ಆದ",
+   "char_start": 11,
+   "char_end": 13,
+   "start": 1.48,
+   "end": 1.84,
+   "conf": 0.9885412305593491
+  },
+  {
+   "w": "ಮೇಲೆ",
+   "char_start": 14,
+   "char_end": 18,
+   "start": 1.84,
+   "end": 2.42,
+   "conf": 0.9320338219404221
+  },
+  {
+   "w": "ಏನು",
+   "char_start": 19,
+   "char_end": 22,
+   "start": 2.42,
+   "end": 2.86,
+   "conf": 0.9898267885049185
+  },
+  {
+   "w": "ಮಾಡಿದೀವಿ",
+   "char_start": 23,
+   "char_end": 31,
+   "start": null,
+   "end": null,
+   "conf": null
+  },
+  {
+   "w": "ಸತ್ಯುರಾಕ್ಸಿನ್",
+   "char_start": 32,
+   "char_end": 45,
+   "start": null,
+   "end": null,
+   "conf": null
+  },
+  {
+   "w": "ತರ",
+   "char_start": 46,
+   "char_end": 48,
+   "start": 6.18,
+   "end": 6.72,
+   "conf": 0.8007144182920456
+  },
+  {
+   "w": "ಮೇಲಿಗಾನ್",
+   "char_start": 49,
+   "char_end": 57,
+   "start": 6.72,
+   "end": 7.84,
+   "conf": 0.9295158147811889
+  },
+  {
+   "w": "ಮಾತ್ರೆ",
+   "char_start": 58,
+   "char_end": 64,
+   "start": 7.84,
+   "end": 8.28,
+   "conf": 0.9675925915891473
+  },
+  {
+   "w": "ತೆಗೆದುಕೊಳ್ಳದೆ",
+   "char_start": 65,
+   "char_end": 78,
+   "start": 8.28,
+   "end": 9.28,
+   "conf": 0.9856641960144042
+  },
+  {
+   "w": "ಬಿಟ್ಟೆ",
+   "char_start": 79,
+   "char_end": 85,
+   "start": null,
+   "end": null,
+   "conf": null
+  },
+  {
+   "w": "ಉಳಿದ",
+   "char_start": 86,
+   "char_end": 90,
+   "start": null,
+   "end": null,
+   "conf": null
+  },
+  {
+   "w": "ಮಾತ್ರೆ",
+   "char_start": 91,
+   "char_end": 97,
+   "start": 11.46,
+   "end": 12.2,
+   "conf": 0.9909862821752374
+  },
+  {
+   "w": "ಹಂಚಿಕೊಳ್ಳ",
+   "char_start": 98,
+   "char_end": 107,
+   "start": 12.2,
+   "end": 13.12,
+   "conf": 0.9937241848777322
+  },
+  {
+   "w": "ಕೂಡಲು",
+   "char_start": 108,
+   "char_end": 113,
+   "start": 13.12,
+   "end": 13.68,
+   "conf": 0.9834051728248596
+  }
+ ],
+ "latency_ms": 7491.7,
+ "audio_duration_s": 14.056,
+ "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+ "created_at": "2026-11-15T11:19:46Z"
+}

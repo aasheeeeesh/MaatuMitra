@@ -1,0 +1,196 @@
+{
+ "input": {
+  "id": "m1-b3-006__v7audio__clean",
+  "conversation": "m1-b3-006",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-b3-006.wav",
+  "audio_sha256": "5456f5ce93f2116c8fe97784a30fc6671fde67aff25511c71c4e81dde28fdb91",
+  "reference_file": "data/transcripts/gold/m1-b3-006__gold.json",
+  "reference_sha256": "7e310f2d6ecb59141260d978aac897a4879cbc4a1f63de482225c30dedd5065a"
+ },
+ "config": "lm_a05_b05_R",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "lm",
+  "fix_a": true,
+  "repair": true,
+  "written_form": false,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.5,
+  "beta": 0.5,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b3-006__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಈ ವಾರ ಅಮಾತ್ಸಕ್ಕ ತೆಗೆದುಕೊಂಡಿದ್ದ ಇಲ್ಲ ವಾಂತಿಗಿದೆಯ ಲ",
+  "words": [
+   {
+    "w": "ಈ",
+    "char_start": 0,
+    "char_end": 1,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವಾರ",
+    "char_start": 2,
+    "char_end": 5,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಅಮಾತ್ಸಕ್ಕ",
+    "char_start": 6,
+    "char_end": 15,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಂಡಿದ್ದ",
+    "char_start": 16,
+    "char_end": 30,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 31,
+    "char_end": 35,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವಾಂತಿಗಿದೆಯ",
+    "char_start": 36,
+    "char_end": 46,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಲ",
+    "char_start": 47,
+    "char_end": 48,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 566.5,
+  "audio_duration_s": 8.7,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:33:54Z"
+ },
+ "reference_text": "ಈ ವಾರ amoxicillin-clavulanate ತೆಗೆದುಕೊಂಡಿದ್ದೀರಾ?\nಇಲ್ಲ.\nವಾಂತಿ ಇದೆಯಾ?\nಹೌದು.",
+ "metrics": {
+  "ref_chars": 73,
+  "char_edits": 37,
+  "cer": 0.5068493150684932,
+  "ref_graphemes": 55,
+  "grapheme_edits": 34,
+  "gcer": 0.6181818181818182,
+  "ref_words": 8,
+  "word_edits": 6,
+  "wer": 0.75,
+  "ref_chars_nopunct": 69,
+  "cer_nopunct": 0.4782608695652174,
+  "word_edits_nopunct": 6,
+  "ref_words_nopunct": 9,
+  "wer_nopunct": 0.6666666666666666
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b3-006__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b3-006__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b3-006__v7audio__clean",
+  "source_transcript_id": "m1-b3-006__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "amoxicillin-clavulanate.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "amoxicillin-clavulanate.status",
+   "reference": "not_taken",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: amoxicillin-clavulanate",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: vomiting",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

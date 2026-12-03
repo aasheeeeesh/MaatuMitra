@@ -1,0 +1,301 @@
+{
+ "scope": "Exploratory DEV audit; exact script-token alignment, not clinical truth",
+ "word_probability": "uncalibrated model proxy, not probability of clinical correctness",
+ "confidence": {
+  "greedy": {
+   "reference_critical_tokens": 90,
+   "unmatched_reference_critical_tokens": 53,
+   "predicted_critical_tokens": 42,
+   "predicted_critical_tokens_missing_confidence": 1,
+   "grid": [
+    {
+     "threshold": 0.2,
+     "wrong_predicted_tokens_flagged": 0,
+     "wrong_predicted_tokens_with_confidence": 4,
+     "correct_predicted_tokens_flagged": 0,
+     "correct_predicted_tokens_with_confidence": 37,
+     "reference_omissions_or_substitutions_not_scoreable_by_confidence": 53
+    },
+    {
+     "threshold": 0.4,
+     "wrong_predicted_tokens_flagged": 0,
+     "wrong_predicted_tokens_with_confidence": 4,
+     "correct_predicted_tokens_flagged": 0,
+     "correct_predicted_tokens_with_confidence": 37,
+     "reference_omissions_or_substitutions_not_scoreable_by_confidence": 53
+    },
+    {
+     "threshold": 0.6,
+     "wrong_predicted_tokens_flagged": 0,
+     "wrong_predicted_tokens_with_confidence": 4,
+     "correct_predicted_tokens_flagged": 0,
+     "correct_predicted_tokens_with_confidence": 37,
+     "reference_omissions_or_substitutions_not_scoreable_by_confidence": 53
+    },
+    {
+     "threshold": 0.8,
+     "wrong_predicted_tokens_flagged": 0,
+     "wrong_predicted_tokens_with_confidence": 4,
+     "correct_predicted_tokens_flagged": 0,
+     "correct_predicted_tokens_with_confidence": 37,
+     "reference_omissions_or_substitutions_not_scoreable_by_confidence": 53
+    },
+    {
+     "threshold": 0.9,
+     "wrong_predicted_tokens_flagged": 0,
+     "wrong_predicted_tokens_with_confidence": 4,
+     "correct_predicted_tokens_flagged": 0,
+     "correct_predicted_tokens_with_confidence": 37,
+     "reference_omissions_or_substitutions_not_scoreable_by_confidence": 53
+    }
+   ]
+  },
+  "beam3": {
+   "reference_critical_tokens": 90,
+   "unmatched_reference_critical_tokens": 52,
+   "predicted_critical_tokens": 42,
+   "predicted_critical_tokens_missing_confidence": 1,
+   "grid": [
+    {
+     "threshold": 0.2,
+     "wrong_predicted_tokens_flagged": 0,
+     "wrong_predicted_tokens_with_confidence": 3,
+     "correct_predicted_tokens_flagged": 0,
+     "correct_predicted_tokens_with_confidence": 38,
+     "reference_omissions_or_substitutions_not_scoreable_by_confidence": 52
+    },
+    {
+     "threshold": 0.4,
+     "wrong_predicted_tokens_flagged": 0,
+     "wrong_predicted_tokens_with_confidence": 3,
+     "correct_predicted_tokens_flagged": 0,
+     "correct_predicted_tokens_with_confidence": 38,
+     "reference_omissions_or_substitutions_not_scoreable_by_confidence": 52
+    },
+    {
+     "threshold": 0.6,
+     "wrong_predicted_tokens_flagged": 0,
+     "wrong_predicted_tokens_with_confidence": 3,
+     "correct_predicted_tokens_flagged": 0,
+     "correct_predicted_tokens_with_confidence": 38,
+     "reference_omissions_or_substitutions_not_scoreable_by_confidence": 52
+    },
+    {
+     "threshold": 0.8,
+     "wrong_predicted_tokens_flagged": 0,
+     "wrong_predicted_tokens_with_confidence": 3,
+     "correct_predicted_tokens_flagged": 0,
+     "correct_predicted_tokens_with_confidence": 38,
+     "reference_omissions_or_substitutions_not_scoreable_by_confidence": 52
+    },
+    {
+     "threshold": 0.9,
+     "wrong_predicted_tokens_flagged": 0,
+     "wrong_predicted_tokens_with_confidence": 3,
+     "correct_predicted_tokens_flagged": 0,
+     "correct_predicted_tokens_with_confidence": 38,
+     "reference_omissions_or_substitutions_not_scoreable_by_confidence": 52
+    }
+   ]
+  },
+  "beam3_glossary": {
+   "reference_critical_tokens": 90,
+   "unmatched_reference_critical_tokens": 64,
+   "predicted_critical_tokens": 27,
+   "predicted_critical_tokens_missing_confidence": 0,
+   "grid": [
+    {
+     "threshold": 0.2,
+     "wrong_predicted_tokens_flagged": 0,
+     "wrong_predicted_tokens_with_confidence": 1,
+     "correct_predicted_tokens_flagged": 0,
+     "correct_predicted_tokens_with_confidence": 26,
+     "reference_omissions_or_substitutions_not_scoreable_by_confidence": 64
+    },
+    {
+     "threshold": 0.4,
+     "wrong_predicted_tokens_flagged": 0,
+     "wrong_predicted_tokens_with_confidence": 1,
+     "correct_predicted_tokens_flagged": 0,
+     "correct_predicted_tokens_with_confidence": 26,
+     "reference_omissions_or_substitutions_not_scoreable_by_confidence": 64
+    },
+    {
+     "threshold": 0.6,
+     "wrong_predicted_tokens_flagged": 0,
+     "wrong_predicted_tokens_with_confidence": 1,
+     "correct_predicted_tokens_flagged": 0,
+     "correct_predicted_tokens_with_confidence": 26,
+     "reference_omissions_or_substitutions_not_scoreable_by_confidence": 64
+    },
+    {
+     "threshold": 0.8,
+     "wrong_predicted_tokens_flagged": 0,
+     "wrong_predicted_tokens_with_confidence": 1,
+     "correct_predicted_tokens_flagged": 0,
+     "correct_predicted_tokens_with_confidence": 26,
+     "reference_omissions_or_substitutions_not_scoreable_by_confidence": 64
+    },
+    {
+     "threshold": 0.9,
+     "wrong_predicted_tokens_flagged": 0,
+     "wrong_predicted_tokens_with_confidence": 1,
+     "correct_predicted_tokens_flagged": 0,
+     "correct_predicted_tokens_with_confidence": 26,
+     "reference_omissions_or_substitutions_not_scoreable_by_confidence": 64
+    }
+   ]
+  },
+  "beam3_vad": {
+   "reference_critical_tokens": 90,
+   "unmatched_reference_critical_tokens": 54,
+   "predicted_critical_tokens": 40,
+   "predicted_critical_tokens_missing_confidence": 1,
+   "grid": [
+    {
+     "threshold": 0.2,
+     "wrong_predicted_tokens_flagged": 0,
+     "wrong_predicted_tokens_with_confidence": 3,
+     "correct_predicted_tokens_flagged": 0,
+     "correct_predicted_tokens_with_confidence": 36,
+     "reference_omissions_or_substitutions_not_scoreable_by_confidence": 54
+    },
+    {
+     "threshold": 0.4,
+     "wrong_predicted_tokens_flagged": 0,
+     "wrong_predicted_tokens_with_confidence": 3,
+     "correct_predicted_tokens_flagged": 0,
+     "correct_predicted_tokens_with_confidence": 36,
+     "reference_omissions_or_substitutions_not_scoreable_by_confidence": 54
+    },
+    {
+     "threshold": 0.6,
+     "wrong_predicted_tokens_flagged": 0,
+     "wrong_predicted_tokens_with_confidence": 3,
+     "correct_predicted_tokens_flagged": 0,
+     "correct_predicted_tokens_with_confidence": 36,
+     "reference_omissions_or_substitutions_not_scoreable_by_confidence": 54
+    },
+    {
+     "threshold": 0.8,
+     "wrong_predicted_tokens_flagged": 0,
+     "wrong_predicted_tokens_with_confidence": 3,
+     "correct_predicted_tokens_flagged": 0,
+     "correct_predicted_tokens_with_confidence": 36,
+     "reference_omissions_or_substitutions_not_scoreable_by_confidence": 54
+    },
+    {
+     "threshold": 0.9,
+     "wrong_predicted_tokens_flagged": 0,
+     "wrong_predicted_tokens_with_confidence": 3,
+     "correct_predicted_tokens_flagged": 0,
+     "correct_predicted_tokens_with_confidence": 36,
+     "reference_omissions_or_substitutions_not_scoreable_by_confidence": 54
+    }
+   ]
+  }
+ },
+ "reject_only_speech_guard": [
+  {
+   "id": "m1-a2-004__mms_kan_base__clean",
+   "kind": "speech",
+   "accepted": true
+  },
+  {
+   "id": "m1-a2-004__mms_kan_base__white_snr10",
+   "kind": "speech",
+   "accepted": true
+  },
+  {
+   "id": "m1-b3-000__mms_kan_base__clean",
+   "kind": "speech",
+   "accepted": true
+  },
+  {
+   "id": "m1-b3-000__mms_kan_base__white_snr10",
+   "kind": "speech",
+   "accepted": true
+  },
+  {
+   "id": "m1-c4-001__mms_kan_base__clean",
+   "kind": "speech",
+   "accepted": true
+  },
+  {
+   "id": "m1-c4-001__mms_kan_base__white_snr10",
+   "kind": "speech",
+   "accepted": true
+  },
+  {
+   "id": "m1-d2-004__mms_kan_base__clean",
+   "kind": "speech",
+   "accepted": true
+  },
+  {
+   "id": "m1-d2-004__mms_kan_base__white_snr10",
+   "kind": "speech",
+   "accepted": true
+  },
+  {
+   "id": "m1-e5-008__mms_kan_base__clean",
+   "kind": "speech",
+   "accepted": true
+  },
+  {
+   "id": "m1-e5-008__mms_kan_base__white_snr10",
+   "kind": "speech",
+   "accepted": true
+  },
+  {
+   "id": "m1-f3-002__mms_kan_base__clean",
+   "kind": "speech",
+   "accepted": true
+  },
+  {
+   "id": "m1-f3-002__mms_kan_base__white_snr10",
+   "kind": "speech",
+   "accepted": true
+  },
+  {
+   "id": "m1-g5-012__mms_kan_base__clean",
+   "kind": "speech",
+   "accepted": true
+  },
+  {
+   "id": "m1-g5-012__mms_kan_base__white_snr10",
+   "kind": "speech",
+   "accepted": true
+  },
+  {
+   "id": "m1-h6-006__mms_kan_base__clean",
+   "kind": "speech",
+   "accepted": true
+  },
+  {
+   "id": "m1-h6-006__mms_kan_base__white_snr10",
+   "kind": "speech",
+   "accepted": true
+  },
+  {
+   "id": "m1-i5-002__mms_kan_base__clean",
+   "kind": "speech",
+   "accepted": true
+  },
+  {
+   "id": "m1-i5-002__mms_kan_base__white_snr10",
+   "kind": "speech",
+   "accepted": true
+  },
+  {
+   "id": "noise",
+   "kind": "non_speech",
+   "accepted": false
+  },
+  {
+   "id": "silence",
+   "kind": "non_speech",
+   "accepted": false
+  }
+ ],
+ "decision": "Keep 0.6 as an explicitly UNTUNED heuristic. Missing/deleted speech has no usable model confidence; neither this study nor the proxy certifies clinical safety. Use beam3 without trimming, reject wholly undetected speech, and require human audio review."
+}

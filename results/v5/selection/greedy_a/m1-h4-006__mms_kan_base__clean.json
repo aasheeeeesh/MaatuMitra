@@ -1,0 +1,382 @@
+{
+ "input": {
+  "id": "m1-h4-006__mms_kan_base__clean",
+  "conversation": "m1-h4-006",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-h4-006.wav",
+  "audio_sha256": "d118f7ab09a15b07215d14d64df451afa91493a5f300fb4daf695160aabb0021",
+  "reference_file": "data/transcripts/gold/m1-h4-006__gold.json",
+  "reference_sha256": "dd03dfeb1088a500456d4ae95a018d9133fafb4d6aac020a321c0605ba119616",
+  "original_audio_sha256": "d118f7ab09a15b07215d14d64df451afa91493a5f300fb4daf695160aabb0021"
+ },
+ "config": "greedy_a",
+ "settings": {
+  "language": "kn",
+  "features": "onnx_asr 0.12.0 NemoPreprocessorNumpy('nemo80')",
+  "decoder": "greedy",
+  "vocabulary": null,
+  "hotword_weight": null,
+  "fix_a_rejoin_before_vowel_sign": true,
+  "fix_b_min_grapheme_clusters": null,
+  "non_speech_guard": true,
+  "vad_trimming": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-h4-006__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಮೈ ಕೈ ನೋವು ಇದಿರ್ಯಾ ಹ್ೂ ಸೇಟಿರಿಜಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಎರಡು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ",
+  "words": [
+   {
+    "w": "ಮೈ",
+    "char_start": 0,
+    "char_end": 2,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೈ",
+    "char_start": 3,
+    "char_end": 5,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನೋವು",
+    "char_start": 6,
+    "char_end": 10,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದಿರ್ಯಾ",
+    "char_start": 11,
+    "char_end": 18,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಹ್ೂ",
+    "char_start": 19,
+    "char_end": 22,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸೇಟಿರಿಜಿನ್",
+    "char_start": 23,
+    "char_end": 33,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 34,
+    "char_end": 38,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 39,
+    "char_end": 45,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 46,
+    "char_end": 53,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 54,
+    "char_end": 58,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 59,
+    "char_end": 63,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 64,
+    "char_end": 67,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 68,
+    "char_end": 71,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 72,
+    "char_end": 84,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 85,
+    "char_end": 89,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನದಲ್ಲಿ",
+    "char_start": 90,
+    "char_end": 98,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸುಧಾರಿಸದಿದ್ದರೆ",
+    "char_start": 99,
+    "char_end": 113,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮತ್ತೆ",
+    "char_start": 114,
+    "char_end": 119,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬನ್ನಿ",
+    "char_start": 120,
+    "char_end": 125,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 2620.1,
+  "audio_duration_s": 16.108,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-16T14:09:59Z"
+ },
+ "reference_text": "ಮೈಕೈನೋವು ಇದೆಯಾ?\nಹೌದು.\nಸೇಟಿರಿಜಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.\nಎರಡು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ.",
+ "metrics": {
+  "ref_chars": 126,
+  "char_edits": 12,
+  "cer": 0.09523809523809523,
+  "ref_graphemes": 79,
+  "grapheme_edits": 10,
+  "gcer": 0.12658227848101267,
+  "ref_words": 17,
+  "word_edits": 7,
+  "wer": 0.4117647058823529,
+  "ref_chars_nopunct": 122,
+  "cer_nopunct": 0.06557377049180328,
+  "word_edits_nopunct": 5,
+  "ref_words_nopunct": 17,
+  "wer_nopunct": 0.29411764705882354
+ },
+ "critical": {
+  "drug": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 4,
+   "reference_mentions": 4,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-h4-006__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-h4-006__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [
+   {
+    "drug": "cetirizine",
+    "dose_value": 1,
+    "dose_unit": "tablet",
+    "frequency_per_day": 1,
+    "duration_days": 5,
+    "negated": false,
+    "evidence": {
+     "span_text": "ಸೇಟಿರಿಜಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿನ",
+     "char_start": 23,
+     "char_end": 71,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "route": "oral",
+    "strength_value": null,
+    "strength_unit": null,
+    "formulation": "tablet",
+    "as_needed": null,
+    "food_timing": null,
+    "status": "prescribed",
+    "speaker": "unknown",
+    "field_evidence": {
+     "route": {
+      "span_text": "ಮಾತ್ರೆ",
+      "char_start": 39,
+      "char_end": 45,
+      "audio_start": null,
+      "audio_end": null
+     },
+     "formulation": {
+      "span_text": "ಮಾತ್ರೆ",
+      "char_start": 39,
+      "char_end": 45,
+      "audio_start": null,
+      "audio_end": null
+     },
+     "status": {
+      "span_text": "ತೆಗೆದುಕೊಳ್ಳಿ",
+      "char_start": 72,
+      "char_end": 84,
+      "audio_start": null,
+      "audio_end": null
+     }
+    }
+   }
+  ],
+  "advice": [],
+  "follow_up": {
+   "text": "[untranslated] ಮೈ ಕೈ ನೋವು ಇದಿರ್ಯಾ ಹ್ೂ ಸೇಟಿರಿಜಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಎರಡು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ",
+   "evidence": {
+    "span_text": "ಮೈ ಕೈ ನೋವು ಇದಿರ್ಯಾ ಹ್ೂ ಸೇಟಿರಿಜಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಎರಡು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ",
+    "char_start": 0,
+    "char_end": 125,
+    "audio_start": null,
+    "audio_end": null
+   }
+  },
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-h4-006__mms_kan_base__clean",
+  "source_transcript_id": "m1-h4-006__mms_kan_base__clean",
+  "events": [
+   {
+    "rule": "drug_match",
+    "drug": "cetirizine",
+    "match_type": "variant",
+    "form": "ಸೇಟಿರಿಜಿನ್",
+    "char_start": 23
+   },
+   {
+    "rule": "symptom_skipped_conditional",
+    "item": "pain",
+    "char_start": 6
+   },
+   {
+    "rule": "advice_skipped_drug_clause",
+    "pattern": "FU-IMPROVE-N-DAYS"
+   },
+   {
+    "rule": "follow_up_fallback",
+    "char_start": 0
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "cetirizine.dose_unit",
+   "reference": "tablet",
+   "output": "tablet",
+   "comparison": "match"
+  },
+  {
+   "field": "cetirizine.dose_value",
+   "reference": 1,
+   "output": 1,
+   "comparison": "match"
+  },
+  {
+   "field": "cetirizine.duration_days",
+   "reference": 5,
+   "output": 5,
+   "comparison": "match"
+  },
+  {
+   "field": "cetirizine.frequency_per_day",
+   "reference": 1,
+   "output": 1,
+   "comparison": "match"
+  },
+  {
+   "field": "cetirizine.negated",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  },
+  {
+   "field": "cetirizine.status",
+   "reference": "prescribed",
+   "output": "prescribed",
+   "comparison": "match"
+  },
+  {
+   "field": "medication entry: cetirizine",
+   "reference": "entry exists",
+   "output": "entry exists",
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: body ache",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

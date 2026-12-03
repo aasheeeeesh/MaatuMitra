@@ -1,0 +1,122 @@
+{
+ "schema_version": "record.v2",
+ "record_id": "rules-m1-g3-001",
+ "patient_ref": "pt-m1-g3-001",
+ "encounter_type": "physician_consult",
+ "source_transcript_id": "m1-g3-001",
+ "extractor": {
+  "name": "m3-rules",
+  "version": "0.2.0+negtable-v2+drugs.csv"
+ },
+ "status": "draft",
+ "symptoms": [],
+ "medications": [
+  {
+   "drug": "cephalexin",
+   "dose_value": 250,
+   "dose_unit": "mg",
+   "frequency_per_day": 4,
+   "duration_days": 7,
+   "negated": false,
+   "evidence": {
+    "span_text": "Cephalexin ೨೫೦ mg ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಒಂದು ವಾರ",
+    "char_start": 0,
+    "char_end": 46,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": null,
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": null,
+   "as_needed": null,
+   "food_timing": null,
+   "status": "prescribed",
+   "speaker": "unknown",
+   "field_evidence": {
+    "status": {
+     "span_text": "ತೆಗೆದುಕೊಳ್ಳಿ",
+     "char_start": 47,
+     "char_end": 59,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  },
+  {
+   "drug": "diclofenac",
+   "dose_value": null,
+   "dose_unit": null,
+   "frequency_per_day": null,
+   "duration_days": null,
+   "negated": true,
+   "evidence": {
+    "span_text": "Diclofenac ತೆಗೆದುಕೊಳ್ಳ ಬಾರದು",
+    "char_start": 61,
+    "char_end": 89,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": null,
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": null,
+   "as_needed": null,
+   "food_timing": null,
+   "status": "advised_against",
+   "speaker": "unknown",
+   "field_evidence": {
+    "status": {
+     "span_text": "ಬಾರದು",
+     "char_start": 84,
+     "char_end": 89,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  },
+  {
+   "drug": "metformin",
+   "dose_value": 1,
+   "dose_unit": "tablet",
+   "frequency_per_day": 2,
+   "duration_days": null,
+   "negated": false,
+   "evidence": {
+    "span_text": "metformin ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ",
+    "char_start": 91,
+    "char_end": 130,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": "oral",
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": "tablet",
+   "as_needed": null,
+   "food_timing": null,
+   "status": "unknown",
+   "speaker": "unknown",
+   "field_evidence": {
+    "route": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 106,
+     "char_end": 112,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "formulation": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 106,
+     "char_end": 112,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  }
+ ],
+ "advice": [],
+ "follow_up": null,
+ "patient_age_band": null,
+ "weight_kg": null
+}

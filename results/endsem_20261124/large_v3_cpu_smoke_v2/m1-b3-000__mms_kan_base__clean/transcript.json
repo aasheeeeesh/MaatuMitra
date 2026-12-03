@@ -1,0 +1,43 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "/Users/vipulkhokhar/Documents/Codex/2026-11-14/maatumitra-your-kannada-speech-friend-for/work/runtime/whisper-cpp-qualification/ggml-large-v3-q5_0.bin",
+		"language": "kn",
+		"translate": false
+	},
+	"result": {
+		"language": "kn"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:10,080"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 10080
+			},
+			"text": " ಇವಾರಾ ಕ್ಯಾರ ಸಿತಮ್ಮಾಲ್ ತೆಗೆದು ಕೊಂಡಿದ್ದಿಯೆ? ಇಲ್ಲಾ. ತಲೆನೋವು ಇದೆಯಾ? ಇಲ್ಲಾ."
+		}
+	]
+}

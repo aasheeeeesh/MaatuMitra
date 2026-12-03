@@ -1,0 +1,273 @@
+{
+ "input": {
+  "id": "m1-h6-002__v7audio__white_snr10",
+  "conversation": "m1-h6-002",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-h6-002.wav",
+  "audio_sha256": "7df714aee85bb67fd43b6d47ce2f14c103ffff7c7b646ff133f0f164595d0392",
+  "reference_file": "data/transcripts/gold/m1-h6-002__gold.json",
+  "reference_sha256": "103f5393a1996cbfb929b8d2431b941e53005e234a9c51a0f9741be1b3f65c50"
+ },
+ "config": "protected_lm_a05_b05_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam, regions replaced by LM-fused beam unless critical (negation/number/unit)",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.5,
+  "beta": 0.5,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-h6-002__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ರಿಥಮೈಸಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಏಳು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ ಲಕ್ಷಣಗಳು ಮುಂದುವರೆದರೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ",
+  "words": [
+   {
+    "w": "ರಿಥಮೈಸಿನ್",
+    "char_start": 0,
+    "char_end": 9,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 10,
+    "char_end": 14,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 15,
+    "char_end": 21,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 22,
+    "char_end": 29,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 30,
+    "char_end": 34,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 35,
+    "char_end": 39,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಏಳು",
+    "char_start": 40,
+    "char_end": 43,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿವಸ",
+    "char_start": 44,
+    "char_end": 48,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 49,
+    "char_end": 61,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಲಕ್ಷಣಗಳು",
+    "char_start": 62,
+    "char_end": 70,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮುಂದುವರೆದರೆ",
+    "char_start": 71,
+    "char_end": 82,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವೈದ್ಯರನ್ನು",
+    "char_start": 83,
+    "char_end": 93,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಂಪರ್ಕಿಸಿ",
+    "char_start": 94,
+    "char_end": 103,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 690.1,
+  "audio_duration_s": 12.164,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:32:00Z"
+ },
+ "reference_text": "ಎರಿಥ್ರೊಮೈಸಿನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಏಳು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ.\nಲಕ್ಷಣಗಳು ಮುಂದುವರಿದರೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+ "metrics": {
+  "ref_chars": 109,
+  "char_edits": 7,
+  "cer": 0.06422018348623854,
+  "ref_graphemes": 69,
+  "grapheme_edits": 6,
+  "gcer": 0.08695652173913043,
+  "ref_words": 13,
+  "word_edits": 4,
+  "wer": 0.3076923076923077,
+  "ref_chars_nopunct": 107,
+  "cer_nopunct": 0.04672897196261682,
+  "word_edits_nopunct": 2,
+  "ref_words_nopunct": 13,
+  "wer_nopunct": 0.15384615384615385
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-h6-002__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-h6-002__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-h6-002__v7audio__white_snr10",
+  "source_transcript_id": "m1-h6-002__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "erythromycin.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "erythromycin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: erythromycin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "erythromycin",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 0,
+    "end": 9,
+    "text": "ರಿಥಮೈಸಿನ್"
+   },
+   "biased_text": "ಎರಿಥ್ರೋಮೈಸಿನ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 1,
+  "correct": 1,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

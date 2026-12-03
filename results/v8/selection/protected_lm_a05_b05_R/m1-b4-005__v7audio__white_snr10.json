@@ -1,0 +1,180 @@
+{
+ "input": {
+  "id": "m1-b4-005__v7audio__white_snr10",
+  "conversation": "m1-b4-005",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-b4-005.wav",
+  "audio_sha256": "7bf82291025c89a92a85d8407de505fa92696d58a977e049b3bca2d05e937d45",
+  "reference_file": "data/transcripts/gold/m1-b4-005__gold.json",
+  "reference_sha256": "5b57e448e0c37b65aab2f4fa6cb2884e64bee5fef24f5c4336210a3176284bc5"
+ },
+ "config": "protected_lm_a05_b05_R",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam, regions replaced by LM-fused beam unless critical (negation/number/unit)",
+  "fix_a": true,
+  "repair": true,
+  "written_form": false,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.5,
+  "beta": 0.5,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b4-005__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ವಾಂತಿಯ ಇಲ್ಲ ನೆಗಡಿ ಇದೆಯಾ ಇಲ್ಲಾ",
+  "words": [
+   {
+    "w": "ವಾಂತಿಯ",
+    "char_start": 0,
+    "char_end": 6,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 7,
+    "char_end": 11,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 12,
+    "char_end": 17,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೆಯಾ",
+    "char_start": 18,
+    "char_end": 23,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲಾ",
+    "char_start": 24,
+    "char_end": 29,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 1334.1,
+  "audio_duration_s": 7.42,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:58:48Z"
+ },
+ "reference_text": "ವಾಂತಿ ಇದೆಯಾ?\nಇಲ್ಲಾ.\nನೆಗಡಿ ಇದೆಯಾ?\nಇಲ್ಲಾ.",
+ "metrics": {
+  "ref_chars": 39,
+  "char_edits": 10,
+  "cer": 0.2564102564102564,
+  "ref_graphemes": 26,
+  "grapheme_edits": 9,
+  "gcer": 0.34615384615384615,
+  "ref_words": 6,
+  "word_edits": 5,
+  "wer": 0.8333333333333334,
+  "ref_chars_nopunct": 35,
+  "cer_nopunct": 0.17142857142857143,
+  "word_edits_nopunct": 3,
+  "ref_words_nopunct": 6,
+  "wer_nopunct": 0.5
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b4-005__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b4-005__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cold",
+    "present": false,
+    "evidence": {
+     "span_text": "ಇಲ್ಲ ನೆಗಡಿ ಇದೆಯಾ ಇಲ್ಲಾ",
+     "char_start": 7,
+     "char_end": 29,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b4-005__v7audio__white_snr10",
+  "source_transcript_id": "m1-b4-005__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: cold",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: vomiting",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 0,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

@@ -1,0 +1,547 @@
+{
+ "input": {
+  "id": "m1-e4-010__mms_kan_base__white_snr10",
+  "conversation": "m1-e4-010",
+  "phase": "evaluation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-e4-010.wav",
+  "audio_sha256": "8bf1bdad0b4905ba125a9fd32ba855ae59966129717ec83b73f9ba73ecb5289f",
+  "reference_file": "data/transcripts/gold/m1-e4-010__gold.json",
+  "reference_sha256": "cffca4d661a4ec2eca2cd0be04aebdb9fc4f4edb59a9519678933a89651896eb",
+  "original_audio_sha256": "8bf1bdad0b4905ba125a9fd32ba855ae59966129717ec83b73f9ba73ecb5289f"
+ },
+ "config": "v6",
+ "settings": {
+  "text": {
+   "language": "kn",
+   "features": "onnx_asr 0.12.0 NemoPreprocessorNumpy('nemo80')",
+   "decoder": "greedy",
+   "vocabulary": null,
+   "hotword_weight": null,
+   "fix_a_rejoin_before_vowel_sign": true,
+   "fix_b_min_grapheme_clusters": null,
+   "non_speech_guard": true,
+   "vad_trimming": false
+  },
+  "suggestions_from": {
+   "language": "kn",
+   "features": "onnx_asr 0.12.0 NemoPreprocessorNumpy('nemo80')",
+   "decoder": "beam",
+   "ctc_beam_decoder": "0.2.0",
+   "beam_width": 128,
+   "token_min_logp": -12.0,
+   "beam_prune_logp": -15.0,
+   "vocabulary": "v34",
+   "hotword_weight": 20.0,
+   "fix_a_rejoin_before_vowel_sign": true,
+   "fix_b_min_grapheme_clusters": null,
+   "non_speech_guard": true,
+   "vad_trimming": false
+  },
+  "suggestion_rule": "difflib word alignment; drug names in the biased decode absent from the aligned plain words; never written into text or record"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e4-010__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಗಡಾಸ್ಟರ್ ಚೀಟಿ ಇಲ್ಲಿದೆ ಕ್ಯಾರಸಿಟ ಮಾಲ್ ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿಯರ್ ನೈಟ್ರೋಪ್ಯೂರಾನ್ಟಿಪ್ ಸಗ ಮಿಲಿಗ್ರಾಮಂ್ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಏಳು ದಿಯರ್ ಚಿಟೋಫ್ಲಾಟ ಸಿಲ್ಸರ್ ಎಲ್ಲಿಿ ಮಾತ್ರ ದಿನಕ್ಕೆ ಎರಡು ಸಾರಿ ಐದು ದಿನ ಊಟದ ನ",
+  "words": [
+   {
+    "w": "ಗಡಾಸ್ಟರ್",
+    "char_start": 0,
+    "char_end": 8,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಚೀಟಿ",
+    "char_start": 9,
+    "char_end": 13,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲಿದೆ",
+    "char_start": 14,
+    "char_end": 21,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕ್ಯಾರಸಿಟ",
+    "char_start": 22,
+    "char_end": 30,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾಲ್",
+    "char_start": 31,
+    "char_end": 35,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 36,
+    "char_end": 40,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 41,
+    "char_end": 47,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 48,
+    "char_end": 55,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 56,
+    "char_end": 60,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 61,
+    "char_end": 65,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 66,
+    "char_end": 70,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿಯರ್",
+    "char_start": 71,
+    "char_end": 76,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನೈಟ್ರೋಪ್ಯೂರಾನ್ಟಿಪ್",
+    "char_start": 77,
+    "char_end": 95,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಗ",
+    "char_start": 96,
+    "char_end": 98,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಿಲಿಗ್ರಾಮಂ್",
+    "char_start": 99,
+    "char_end": 110,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 111,
+    "char_end": 117,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 118,
+    "char_end": 125,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 126,
+    "char_end": 132,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 133,
+    "char_end": 137,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಏಳು",
+    "char_start": 138,
+    "char_end": 141,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿಯರ್",
+    "char_start": 142,
+    "char_end": 147,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಚಿಟೋಫ್ಲಾಟ",
+    "char_start": 148,
+    "char_end": 157,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಿಲ್ಸರ್",
+    "char_start": 158,
+    "char_end": 165,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎಲ್ಲಿಿ",
+    "char_start": 166,
+    "char_end": 172,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 173,
+    "char_end": 178,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 179,
+    "char_end": 186,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 187,
+    "char_end": 191,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಾರಿ",
+    "char_start": 192,
+    "char_end": 196,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 197,
+    "char_end": 200,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 201,
+    "char_end": 204,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಊಟದ",
+    "char_start": 205,
+    "char_end": 208,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನ",
+    "char_start": 209,
+    "char_end": 210,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 5748.6,
+  "audio_duration_s": 24.332,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-16T14:44:30Z"
+ },
+ "reference_text": "ಡಾಕ್ಟರ್ ಚೀಟಿ ಇಲ್ಲಿ ಇದೆ.\nಪ್ಯಾರಸಿಟಮಾಲ್ ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿನ.\nನೈಟ್ರೋಫ್ಯುರಾಂಟಿನ್ 100 mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಏಳು ದಿನ.\nಸಿಪ್ರೋಫ್ಲಾಕ್ಸಾಸಿನ್ 250 ಎಂ.ಜಿ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಸಾರಿ ಐದು ದಿನ, ಊಟದ ನಂತರ.",
+ "metrics": {
+  "ref_chars": 210,
+  "char_edits": 55,
+  "cer": 0.2619047619047619,
+  "ref_graphemes": 138,
+  "grapheme_edits": 43,
+  "gcer": 0.3115942028985507,
+  "ref_words": 32,
+  "word_edits": 15,
+  "wer": 0.46875,
+  "ref_chars_nopunct": 205,
+  "cer_nopunct": 0.25365853658536586,
+  "word_edits_nopunct": 15,
+  "ref_words_nopunct": 33,
+  "wer_nopunct": 0.45454545454545453
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "number": {
+   "hits": 7,
+   "reference_mentions": 9,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 5,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e4-010__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e4-010__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e4-010__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-e4-010__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "ciprofloxacin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.dose_value",
+   "reference": 250,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ciprofloxacin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: nitrofurantoin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.dose_value",
+   "reference": 100,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.duration_days",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "biased_text_not_used_in_record": "ಜಿಂಕ್ ಚೀಟಿ ಇಲ್ಲಿದೆ ಪ್ಯಾರಸಿಟಮಾಲ್ ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿಯರ್ ನೈಟ್ರೋಫ್ಯುರಾಂಟ ಆ ಮಿಲಿಗ್ರಾಮ್ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ಏಳು ಬಿಯರ್ ಸಿಪ್ರೋಫ್ಲಾಕ್ಸಾಸಿನ್ ಆಸಿಡ್ ಎಲ್ಲಿಿ ಮಾತ್ರರೆ ದಿನಕ್ಕೆ ಎರಡು ಸಾರಿ ಐದು ದಿನ ಊಟದ ನ",
+ "suggestions": [
+  {
+   "drug": "zinc",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 0,
+    "end": 8,
+    "text": "ಗಡಾಸ್ಟರ್"
+   },
+   "biased_text": "ಜಿಂಕ್"
+  },
+  {
+   "drug": "paracetamol",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 22,
+    "end": 35,
+    "text": "ಕ್ಯಾರಸಿಟ ಮಾಲ್"
+   },
+   "biased_text": "ಪ್ಯಾರಸಿಟಮಾಲ್"
+  },
+  {
+   "drug": "ciprofloxacin",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 142,
+    "end": 165,
+    "text": "ದಿಯರ್ ಚಿಟೋಫ್ಲಾಟ ಸಿಲ್ಸರ್"
+   },
+   "biased_text": "ಬಿಯರ್ ಸಿಪ್ರೋಫ್ಲಾಕ್ಸಾಸಿನ್ ಆಸಿಡ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 3,
+  "suggestions": 3,
+  "correct": 2,
+  "wrong": 1,
+  "wrong_drugs": [
+   "zinc"
+  ]
+ }
+}

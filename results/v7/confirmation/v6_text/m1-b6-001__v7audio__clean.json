@@ -1,0 +1,242 @@
+{
+ "input": {
+  "id": "m1-b6-001__v7audio__clean",
+  "conversation": "m1-b6-001",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-b6-001.wav",
+  "audio_sha256": "88155530fbd9000e2683c73638c51246db082b42fc84fe31f4dc88729fd10053",
+  "reference_file": "data/transcripts/gold/m1-b6-001__gold.json",
+  "reference_sha256": "253e34f79cecebeeecf461427e8679633ee859a9b71879281f0916d9a5564dac"
+ },
+ "config": "v6_text",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "greedy",
+  "fix_a": true,
+  "repair": false,
+  "written_form": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b6-001__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಮಗುವಿಗೆ ಔಷದಿ ಕೊಡುತ್ತಿದ್ದೀಯರು ಕೊಡುತ್ತೇವೆ ಆದರೆ ಮಗು ಸೆಟ್ಟಿರಿಜಿನ್ ಸಿರಪ್ ಕುಡಿಯಲಿಲ್ಲ ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಕೊಡಿಸಿ",
+  "words": [
+   {
+    "w": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಔಷದಿ",
+    "char_start": 8,
+    "char_end": 12,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡುತ್ತಿದ್ದೀಯರು",
+    "char_start": 13,
+    "char_end": 28,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡುತ್ತೇವೆ",
+    "char_start": 29,
+    "char_end": 39,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆದರೆ",
+    "char_start": 40,
+    "char_end": 44,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಗು",
+    "char_start": 45,
+    "char_end": 48,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸೆಟ್ಟಿರಿಜಿನ್",
+    "char_start": 49,
+    "char_end": 61,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಿರಪ್",
+    "char_start": 62,
+    "char_end": 67,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕುಡಿಯಲಿಲ್ಲ",
+    "char_start": 68,
+    "char_end": 78,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸ್ವಲ್ಪ",
+    "char_start": 79,
+    "char_end": 85,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸ್ವಲ್ಪ",
+    "char_start": 86,
+    "char_end": 92,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡಿಸಿ",
+    "char_start": 93,
+    "char_end": 99,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 221.5,
+  "audio_duration_s": 11.464,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:49:15Z"
+ },
+ "reference_text": "ಮಗುವಿಗೆ ಔಷಧಿ ಕೊಡುತ್ತಿದ್ದೀರಾ?\nಕೊಡುತ್ತೇವೆ, ಆದರೆ ಮಗು ಸೆಟಿರಿಜಿನ್ ಸಿರಪ್ ಕುಡಿಯಲಿಲ್ಲ.\nಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಕುಡಿಸಿ.",
+ "metrics": {
+  "ref_chars": 100,
+  "char_edits": 10,
+  "cer": 0.1,
+  "ref_graphemes": 64,
+  "grapheme_edits": 8,
+  "gcer": 0.125,
+  "ref_words": 12,
+  "word_edits": 6,
+  "wer": 0.5,
+  "ref_chars_nopunct": 96,
+  "cer_nopunct": 0.0625,
+  "word_edits_nopunct": 4,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 0.3333333333333333
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b6-001__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b6-001__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "audio_start": null,
+    "audio_end": null
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b6-001__v7audio__clean",
+  "source_transcript_id": "m1-b6-001__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cetirizine.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cetirizine.status",
+   "reference": "not_taken",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cetirizine",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "cetirizine",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 49,
+    "end": 61,
+    "text": "ಸೆಟ್ಟಿರಿಜಿನ್"
+   },
+   "biased_text": "ಸೆಟಿರಿಜಿನ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 1,
+  "correct": 1,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

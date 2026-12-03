@@ -143,7 +143,13 @@ def prepare_test_database(s: Settings, dbname: str, audio_dir: Path) -> DbEnv:
     from m5_backend.app.export import run_export
     from m5_backend.app.main import create_app
 
-    s = s.replace(pg_db=dbname, audio_dir=str(audio_dir))
+    # Tests must not inherit a live installation's transcript location/verifier.
+    s = s.replace(
+        pg_db=dbname,
+        audio_dir=str(audio_dir),
+        transcript_dir=str(audio_dir / "transcripts"),
+        verifier_spec=None,
+    )
     bootstrap_roles(s)
     recreate_database(s, dbname)
     migrate(s, dbname)

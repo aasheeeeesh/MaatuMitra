@@ -1,0 +1,157 @@
+{
+ "schema_version": "record.v2",
+ "record_id": "rules-m1-e3-005",
+ "patient_ref": "pt-m1-e3-005",
+ "encounter_type": "pharmacist_dispensing",
+ "source_transcript_id": "m1-e3-005",
+ "extractor": {
+  "name": "m3-rules",
+  "version": "0.2.0+negtable-v2+drugs.csv"
+ },
+ "status": "draft",
+ "symptoms": [],
+ "medications": [
+  {
+   "drug": "azithromycin",
+   "dose_value": 500,
+   "dose_unit": "mg",
+   "frequency_per_day": 1,
+   "duration_days": 5,
+   "negated": false,
+   "evidence": {
+    "span_text": "Azithromycin 500 mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿವಸ",
+    "char_start": 0,
+    "char_end": 53,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": "oral",
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": "tablet",
+   "as_needed": null,
+   "food_timing": null,
+   "status": "prescribed",
+   "speaker": "unknown",
+   "field_evidence": {
+    "route": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 20,
+     "char_end": 26,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "formulation": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 20,
+     "char_end": 26,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "status": {
+     "span_text": "ತೆಗೆದುಕೊಳ್ಳಿ",
+     "char_start": 54,
+     "char_end": 66,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  },
+  {
+   "drug": "levofloxacin",
+   "dose_value": 750,
+   "dose_unit": "mg",
+   "frequency_per_day": 1,
+   "duration_days": 5,
+   "negated": false,
+   "evidence": {
+    "span_text": "ಲೆವೊಫ್ಲೋಕ್ಸಾಸಿನ್ ೭೫೦ mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿನ",
+    "char_start": 68,
+    "char_end": 124,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": "oral",
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": "tablet",
+   "as_needed": null,
+   "food_timing": null,
+   "status": "prescribed",
+   "speaker": "unknown",
+   "field_evidence": {
+    "route": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 92,
+     "char_end": 98,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "formulation": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 92,
+     "char_end": 98,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "status": {
+     "span_text": "ತೆಗೆದುಕೊಳ್ಳಿ",
+     "char_start": 125,
+     "char_end": 137,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  },
+  {
+   "drug": "ciprofloxacin",
+   "dose_value": 500,
+   "dose_unit": "mg",
+   "frequency_per_day": 2,
+   "duration_days": 5,
+   "negated": false,
+   "evidence": {
+    "span_text": "ಸಿಪ್ರೋಫ್ಲಾಕ್ಸಾಸಿನ್ ೫೦೦ mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿವಸ",
+    "char_start": 139,
+    "char_end": 198,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": "oral",
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": "tablet",
+   "as_needed": null,
+   "food_timing": null,
+   "status": "prescribed",
+   "speaker": "unknown",
+   "field_evidence": {
+    "route": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 165,
+     "char_end": 171,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "formulation": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 165,
+     "char_end": 171,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "status": {
+     "span_text": "ತೆಗೆದುಕೊಳ್ಳಿ",
+     "char_start": 199,
+     "char_end": 211,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  }
+ ],
+ "advice": [],
+ "follow_up": null,
+ "patient_age_band": null,
+ "weight_kg": null
+}

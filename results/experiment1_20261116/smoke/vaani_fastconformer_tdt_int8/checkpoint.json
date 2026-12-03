@@ -1,0 +1,124 @@
+{
+  "model": "vaani_fastconformer_tdt_int8",
+  "registry": {
+    "kind": "onnx_tdt",
+    "repo": "OpenVoiceOS/artpark-iisc-vaani-fastconformer-kn-onnx",
+    "revision": "0f0f0080ea1e3da6e18eb6fbbbf1a4d0340b29b2",
+    "licence": "MIT",
+    "patterns": [
+      "README.md",
+      "config.json",
+      "encoder-model.int8.onnx",
+      "decoder_joint-model.int8.onnx",
+      "vocab.txt"
+    ],
+    "weights": "encoder-model.int8.onnx",
+    "sha256": "b253e7db1da04e5bdb81ded429aa913d9cd811b5c6c78dd45a7c7fd041de41bc",
+    "additional_sha256": {
+      "decoder_joint-model.int8.onnx": "cdda4692333a2b2fa0bec70724e14212fb3c424d09ba07ac58ecb8b7e379602a"
+    },
+    "base_model": "ARTPARK-IISc/Vaani-FastConformer-Kannada",
+    "kannada": "Community ONNX int8 export of IISc Kannada-specific FastConformer TDT"
+  },
+  "directory": "/Users/vipulkhokhar/Documents/Codex/2026-11-14/maatumitra-your-kannada-speech-friend-for/work/runtime/models/vaani-fastconformer-kannada-int8",
+  "files": {
+    ".cache/huggingface/.gitignore": {
+      "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+      "bytes": 1
+    },
+    ".cache/huggingface/CACHEDIR.TAG": {
+      "sha256": "f6572428f6d5e1575e73a1502895a8731f10757dfbb634909c6e154b849af91d",
+      "bytes": 191
+    },
+    ".cache/huggingface/download/README.md.lock": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    ".cache/huggingface/download/README.md.metadata": {
+      "sha256": "6be4251325ac45ff425dbe78531026c154b8cea1e9374e9a66d53b20e6c2524d",
+      "bytes": 100
+    },
+    ".cache/huggingface/download/config.json.lock": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    ".cache/huggingface/download/config.json.metadata": {
+      "sha256": "0f8b6e53e58f6ac250bfebb9e30a4d5ead3cd36cbe37654f98242cd507cd04dc",
+      "bytes": 100
+    },
+    ".cache/huggingface/download/decoder_joint-model.int8.onnx.lock": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    ".cache/huggingface/download/decoder_joint-model.int8.onnx.metadata": {
+      "sha256": "12a464d74b07e21206c140dcb806cc2ad2898448eac13e950c63bb716581f78d",
+      "bytes": 124
+    },
+    ".cache/huggingface/download/encoder-model.int8.onnx.lock": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    ".cache/huggingface/download/encoder-model.int8.onnx.metadata": {
+      "sha256": "2cc09e54791b42c277ae99ed4e58a6a521507589caeadd869cc2237a26984c84",
+      "bytes": 124
+    },
+    ".cache/huggingface/download/vocab.txt.lock": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    ".cache/huggingface/download/vocab.txt.metadata": {
+      "sha256": "f35a82fc24d8dd0d630543d1dd58672fe2b0e1c18c0fa32dc0f1fde29f643182",
+      "bytes": 101
+    },
+    ".cache/huggingface/trees/0f0f0080ea1e3da6e18eb6fbbbf1a4d0340b29b2.json": {
+      "sha256": "1f57e27675721c1965f57f33d6e6f28812186ca471526f63d14993ed9c6b0e00",
+      "bytes": 2270
+    },
+    "README.md": {
+      "sha256": "a31320d24b42ac26bef72aca813c849db7cca86c5e619c8fdef7a8a4b82b2437",
+      "bytes": 767
+    },
+    "config.json": {
+      "sha256": "d51be81274f26192984c20c34be84f4c6213769ee16068da1d077ca5fb019f56",
+      "bytes": 120
+    },
+    "decoder_joint-model.int8.onnx": {
+      "sha256": "cdda4692333a2b2fa0bec70724e14212fb3c424d09ba07ac58ecb8b7e379602a",
+      "bytes": 5407965
+    },
+    "encoder-model.int8.onnx": {
+      "sha256": "b253e7db1da04e5bdb81ded429aa913d9cd811b5c6c78dd45a7c7fd041de41bc",
+      "bytes": 476464263
+    },
+    "provenance.json": {
+      "sha256": "827385d2a066ee7224228c86bda7626a2492f8b19397005dde196228b2fa789c",
+      "bytes": 348
+    },
+    "vocab.txt": {
+      "sha256": "af387dc4c87fe96a12cbed1a253d17c2aca478b4564b25c6f4e14152cf30c6e1",
+      "bytes": 8934
+    }
+  },
+  "packages": {
+    "faster-whisper": "1.2.1",
+    "ctranslate2": "4.8.5",
+    "sherpa-onnx": "2.0.1",
+    "onnx-asr": "0.12.0",
+    "onnxruntime": "1.31.1",
+    "numpy": "2.4.6"
+  },
+  "python": "3.11.15",
+  "machine": "arm64",
+  "source_hashes": {
+    "integration/experiment1.py": "aca8504ade8e85c2f6e26a3898b1ed02b70cfc71bd7cc529d5647285bd4fe94f",
+    "m7_eval/asr_metrics.py": "76f0620a289e2a8118f552099ecc4bf04b8584c3c025bad9b005844480254b1f",
+    "m7_eval/textnorm.py": "ede4cc8294e2fcd75a6ea25e46ada20e6ddecc0903af716005b2026eb368e431",
+    "m2_asr/asr/base.py": "d038d73392ea3b7ceef388a7c5a3e8c089036b7177ae7ee1d2c3b42b35950668",
+    "m2_asr/asr/whisper_ct2.py": "36842898a38025ab97eae1e5d994b2dc46f6de46a96dfaa6df955432bb40ca07",
+    "m2_asr/asr/conformer.py": "9e37da5ec7a3e7a7ba5036a5bfd0389143fd9b2726c52cc45f6ce9ad75dd862e",
+    "m2_asr/asr/fastconformer.py": "e915158dd8684f6d733da28b8017ccb11449a74b9e0b804e291249c973dfaa5d",
+    "m2_asr/asr/models.py": "cd607b5cf95a66a4570241b36ce10deb538e5e38321187f9d3f108cf1a898372"
+  },
+  "batch_size": 1,
+  "vocabulary_bias": false
+}

@@ -1,0 +1,239 @@
+{
+ "input": {
+  "id": "m1-h5-003__v7audio__clean",
+  "conversation": "m1-h5-003",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-h5-003.wav",
+  "audio_sha256": "44c47a7a735450d0ba1baa7f332707ec048e0d174124904910084104da3c9cbd",
+  "reference_file": "data/transcripts/gold/m1-h5-003__gold.json",
+  "reference_sha256": "413148566b433759697c54bac1d7b0672f168485f2baf0cb8ec91c86f4b96e0d"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-h5-003__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಮಾಂತಿ ಮತ್ತು ಅತಿಸಾರ ಇದೀರಿ ಓಆಗ್ಯಸ್ ಆಗಾಗ ಕುಡಿ ಮಾಂತಿ ನೆಲ್ಲದಿದ್ದರೆ ತಕ್ಷಣ ಬನ್ನೆ ಹ್ಞೂ",
+  "words": [
+   {
+    "w": "ಮಾಂತಿ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": 0.0,
+    "end": 0.96,
+    "conf": 0.9656867802143096
+   },
+   {
+    "w": "ಮತ್ತು",
+    "char_start": 6,
+    "char_end": 11,
+    "start": 0.96,
+    "end": 1.48,
+    "conf": 0.9944407807456123
+   },
+   {
+    "w": "ಅತಿಸಾರ",
+    "char_start": 12,
+    "char_end": 18,
+    "start": 1.48,
+    "end": 2.24,
+    "conf": 0.9529482573270798
+   },
+   {
+    "w": "ಇದೀರಿ",
+    "char_start": 19,
+    "char_end": 24,
+    "start": 2.24,
+    "end": 3.42,
+    "conf": 0.908919632434845
+   },
+   {
+    "w": "ಓಆಗ್ಯಸ್",
+    "char_start": 25,
+    "char_end": 32,
+    "start": 3.42,
+    "end": 4.6,
+    "conf": 0.7526255870858828
+   },
+   {
+    "w": "ಆಗಾಗ",
+    "char_start": 33,
+    "char_end": 37,
+    "start": 4.6,
+    "end": 5.12,
+    "conf": 0.9805859699845314
+   },
+   {
+    "w": "ಕುಡಿ",
+    "char_start": 38,
+    "char_end": 42,
+    "start": 5.12,
+    "end": 5.9,
+    "conf": 0.9825573191046715
+   },
+   {
+    "w": "ಮಾಂತಿ",
+    "char_start": 43,
+    "char_end": 48,
+    "start": 5.9,
+    "end": 8.28,
+    "conf": 0.9886910617351532
+   },
+   {
+    "w": "ನೆಲ್ಲದಿದ್ದರೆ",
+    "char_start": 49,
+    "char_end": 61,
+    "start": 8.28,
+    "end": 9.66,
+    "conf": 0.9778264923529192
+   },
+   {
+    "w": "ತಕ್ಷಣ",
+    "char_start": 62,
+    "char_end": 67,
+    "start": 9.66,
+    "end": 10.34,
+    "conf": 0.9940804176860385
+   },
+   {
+    "w": "ಬನ್ನೆ",
+    "char_start": 68,
+    "char_end": 73,
+    "start": 10.34,
+    "end": 10.84,
+    "conf": 0.8991126418113708
+   },
+   {
+    "w": "ಹ್ಞೂ",
+    "char_start": 74,
+    "char_end": 78,
+    "start": 10.84,
+    "end": 11.06,
+    "conf": 0.9901076129504612
+   }
+  ],
+  "latency_ms": 7806.2,
+  "audio_duration_s": 11.272,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:21:01Z"
+ },
+ "reference_text": "ವಾಂತಿ ಮತ್ತು ಅತಿಸಾರ ಇದೆ.\nors ಆಗಾಗ ಕುಡಿಯಿರಿ.\nವಾಂತಿ ನಿಲ್ಲದಿದ್ದರೆ ತಕ್ಷಣ ಬನ್ನಿ.",
+ "metrics": {
+  "ref_chars": 74,
+  "char_edits": 24,
+  "cer": 0.32432432432432434,
+  "ref_graphemes": 50,
+  "grapheme_edits": 17,
+  "gcer": 0.34,
+  "ref_words": 11,
+  "word_edits": 8,
+  "wer": 0.7272727272727273,
+  "ref_chars_nopunct": 71,
+  "cer_nopunct": 0.323943661971831,
+  "word_edits_nopunct": 8,
+  "ref_words_nopunct": 11,
+  "wer_nopunct": 0.7272727272727273
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-h5-003__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-h5-003__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-h5-003__v7audio__clean",
+  "source_transcript_id": "m1-h5-003__v7audio__clean",
+  "events": [
+   {
+    "rule": "symptom_skipped_conditional",
+    "item": "diarrhoea",
+    "char_start": 12
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: ors",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ors.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ors.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: diarrhoea",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: vomiting",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

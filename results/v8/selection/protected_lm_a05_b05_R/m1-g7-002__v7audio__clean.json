@@ -1,0 +1,417 @@
+{
+ "input": {
+  "id": "m1-g7-002__v7audio__clean",
+  "conversation": "m1-g7-002",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-g7-002.wav",
+  "audio_sha256": "20bcad25355d2443ab506ecbb3eb6e8f1a523a8abc8348d6ea661f9764f22f7d",
+  "reference_file": "data/transcripts/gold/m1-g7-002__gold.json",
+  "reference_sha256": "8cadddadf705f0b9d6d5d7ab65b8fa34dd3e9421f8996e31029045c048dad4fc"
+ },
+ "config": "protected_lm_a05_b05_R",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam, regions replaced by LM-fused beam unless critical (negation/number/unit)",
+  "fix_a": true,
+  "repair": true,
+  "written_form": false,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.5,
+  "beta": 0.5,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g7-002__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಸೆಫಾಜೋಲಿನ್ ಸಾವಿರ ಮಿಲಿಗ್ರಾಂ ಇಂಜೆಕ್ಷನ್ ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ ಐದು ದಿನ ಕೊಡುತ್ತೇವೆ ಯ ರಸಿಕ ಮಾಲ್ ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ ಸರಿ ಡಾ",
+  "words": [
+   {
+    "w": "ಸೆಫಾಜೋಲಿನ್",
+    "char_start": 0,
+    "char_end": 10,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಾವಿರ",
+    "char_start": 11,
+    "char_end": 16,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಿಲಿಗ್ರಾಂ",
+    "char_start": 17,
+    "char_end": 26,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಂಜೆಕ್ಷನ್",
+    "char_start": 27,
+    "char_end": 36,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 37,
+    "char_end": 44,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 45,
+    "char_end": 49,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಾರಿ",
+    "char_start": 50,
+    "char_end": 54,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 55,
+    "char_end": 58,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 59,
+    "char_end": 62,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡುತ್ತೇವೆ",
+    "char_start": 63,
+    "char_end": 73,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಯ",
+    "char_start": 74,
+    "char_end": 75,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ರಸಿಕ",
+    "char_start": 76,
+    "char_end": 80,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾಲ್",
+    "char_start": 81,
+    "char_end": 85,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 86,
+    "char_end": 90,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 91,
+    "char_end": 97,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 98,
+    "char_end": 105,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 106,
+    "char_end": 110,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 111,
+    "char_end": 115,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 116,
+    "char_end": 128,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸರಿ",
+    "char_start": 129,
+    "char_end": 132,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಡಾ",
+    "char_start": 133,
+    "char_end": 135,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 591.5,
+  "audio_duration_s": 16.12,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:01:50Z"
+ },
+ "reference_text": "Cefazolin 1000 mg injection ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ ಐದು ದಿನ ಕೊಡುತ್ತೇವೆ.\nparacetamol ಎರಡು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ.\nಸರಿ ಡಾಕ್ಟರ್.",
+ "metrics": {
+  "ref_chars": 134,
+  "char_edits": 52,
+  "cer": 0.3880597014925373,
+  "ref_graphemes": 99,
+  "grapheme_edits": 42,
+  "gcer": 0.42424242424242425,
+  "ref_words": 19,
+  "word_edits": 10,
+  "wer": 0.5263157894736842,
+  "ref_chars_nopunct": 131,
+  "cer_nopunct": 0.37404580152671757,
+  "word_edits_nopunct": 8,
+  "ref_words_nopunct": 19,
+  "wer_nopunct": 0.42105263157894735
+ },
+ "critical": {
+  "drug": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 4,
+   "reference_mentions": 5,
+   "extra": 1
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 1
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g7-002__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g7-002__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [
+   {
+    "drug": "cefazolin",
+    "dose_value": 2,
+    "dose_unit": "tablet",
+    "frequency_per_day": 3,
+    "duration_days": 5,
+    "negated": false,
+    "evidence": {
+     "span_text": "ಸೆಫಾಜೋಲಿನ್ ಸಾವಿರ ಮಿಲಿಗ್ರಾಂ ಇಂಜೆಕ್ಷನ್ ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ ಐದು ದಿನ ಕೊಡುತ್ತೇವೆ ಯ ರಸಿಕ ಮಾಲ್ ಎರಡು ಮಾತ್ರೆ",
+     "char_start": 0,
+     "char_end": 97,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "route": "injection_unspecified",
+    "strength_value": null,
+    "strength_unit": null,
+    "formulation": "injection",
+    "as_needed": null,
+    "food_timing": null,
+    "status": "prescribed",
+    "speaker": "unknown",
+    "field_evidence": {
+     "route": {
+      "span_text": "ಇಂಜೆಕ್ಷನ್",
+      "char_start": 27,
+      "char_end": 36,
+      "audio_start": null,
+      "audio_end": null
+     },
+     "formulation": {
+      "span_text": "ಇಂಜೆಕ್ಷನ್",
+      "char_start": 27,
+      "char_end": 36,
+      "audio_start": null,
+      "audio_end": null
+     },
+     "status": {
+      "span_text": "ಕೊಡುತ್ತೇವೆ",
+      "char_start": 63,
+      "char_end": 73,
+      "audio_start": null,
+      "audio_end": null
+     }
+    }
+   }
+  ],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g7-002__v7audio__clean",
+  "source_transcript_id": "m1-g7-002__v7audio__clean",
+  "events": [
+   {
+    "rule": "drug_match",
+    "drug": "cefazolin",
+    "match_type": "exact",
+    "form": "ಸೆಫಾಜೋಲಿನ್",
+    "char_start": 0
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "cefazolin.dose_unit",
+   "reference": "mg",
+   "output": "tablet",
+   "comparison": "different"
+  },
+  {
+   "field": "cefazolin.dose_value",
+   "reference": 1000,
+   "output": 2,
+   "comparison": "different"
+  },
+  {
+   "field": "cefazolin.duration_days",
+   "reference": 5,
+   "output": 5,
+   "comparison": "match"
+  },
+  {
+   "field": "cefazolin.frequency_per_day",
+   "reference": 3,
+   "output": 3,
+   "comparison": "match"
+  },
+  {
+   "field": "cefazolin.negated",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  },
+  {
+   "field": "cefazolin.status",
+   "reference": "prescribed",
+   "output": "prescribed",
+   "comparison": "match"
+  },
+  {
+   "field": "medication entry: cefazolin",
+   "reference": "entry exists",
+   "output": "entry exists",
+   "comparison": "match"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

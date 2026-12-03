@@ -1,0 +1,378 @@
+{
+ "input": {
+  "id": "m1-g7-000__mms_kan_base__clean",
+  "conversation": "m1-g7-000",
+  "phase": "evaluation",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-g7-000.wav",
+  "audio_sha256": "18a296d027b58998e4701882efcc28bd66205d08bcb686a334af2a0c66d60905",
+  "reference_file": "data/transcripts/gold/m1-g7-000__gold.json",
+  "reference_sha256": "3275e02b3a4d0f6b522e0340abca7922bc98551b6da2e15e93823ffaad644918",
+  "original_audio_sha256": "18a296d027b58998e4701882efcc28bd66205d08bcb686a334af2a0c66d60905"
+ },
+ "config": "v6",
+ "settings": {
+  "text": {
+   "language": "kn",
+   "features": "onnx_asr 0.12.0 NemoPreprocessorNumpy('nemo80')",
+   "decoder": "greedy",
+   "vocabulary": null,
+   "hotword_weight": null,
+   "fix_a_rejoin_before_vowel_sign": true,
+   "fix_b_min_grapheme_clusters": null,
+   "non_speech_guard": true,
+   "vad_trimming": false
+  },
+  "suggestions_from": {
+   "language": "kn",
+   "features": "onnx_asr 0.12.0 NemoPreprocessorNumpy('nemo80')",
+   "decoder": "beam",
+   "ctc_beam_decoder": "0.2.0",
+   "beam_width": 128,
+   "token_min_logp": -12.0,
+   "beam_prune_logp": -15.0,
+   "vocabulary": "v34",
+   "hotword_weight": 20.0,
+   "fix_a_rejoin_before_vowel_sign": true,
+   "fix_b_min_grapheme_clusters": null,
+   "non_speech_guard": true,
+   "vad_trimming": false
+  },
+  "suggestion_rule": "difflib word alignment; drug names in the biased decode absent from the aligned plain words; never written into text or record"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g7-000__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಸೆಟ್ಟ ಳಿಯಾಸೋನ್ ಪ್ರೊಸಾರ ಎನ್ಜೀ ಇಂಜೆಕ್ಷನ್ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿವಸ ಕೊಡುತ್ತೇವೆ ಯಾರಸಟ ಮಾಾಲು ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ ಸರಿ ಡಾಕ್ತ",
+  "words": [
+   {
+    "w": "ಸೆಟ್ಟ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಳಿಯಾಸೋನ್",
+    "char_start": 6,
+    "char_end": 14,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಪ್ರೊಸಾರ",
+    "char_start": 15,
+    "char_end": 22,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎನ್ಜೀ",
+    "char_start": 23,
+    "char_end": 28,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಂಜೆಕ್ಷನ್",
+    "char_start": 29,
+    "char_end": 38,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 39,
+    "char_end": 46,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 47,
+    "char_end": 51,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 52,
+    "char_end": 56,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 57,
+    "char_end": 60,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿವಸ",
+    "char_start": 61,
+    "char_end": 65,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡುತ್ತೇವೆ",
+    "char_start": 66,
+    "char_end": 76,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಯಾರಸಟ",
+    "char_start": 77,
+    "char_end": 82,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾಾಲು",
+    "char_start": 83,
+    "char_end": 88,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 89,
+    "char_end": 93,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 94,
+    "char_end": 100,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 101,
+    "char_end": 108,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 109,
+    "char_end": 113,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 114,
+    "char_end": 118,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 119,
+    "char_end": 131,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸರಿ",
+    "char_start": 132,
+    "char_end": 135,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಡಾಕ್ತ",
+    "char_start": 136,
+    "char_end": 141,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 3296.8,
+  "audio_duration_s": 18.024,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-16T14:46:08Z"
+ },
+ "reference_text": "ceftriaxone 1000 ಎಂ.ಜಿ injection ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿವಸ ಕೊಡುತ್ತೇವೆ.\nparacetamol ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ.\nಸರಿ ಡಾಕ್ಟರ್.",
+ "metrics": {
+  "ref_chars": 140,
+  "char_edits": 50,
+  "cer": 0.35714285714285715,
+  "ref_graphemes": 102,
+  "grapheme_edits": 43,
+  "gcer": 0.4215686274509804,
+  "ref_words": 19,
+  "word_edits": 10,
+  "wer": 0.5263157894736842,
+  "ref_chars_nopunct": 137,
+  "cer_nopunct": 0.34306569343065696,
+  "word_edits_nopunct": 8,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 0.4
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 4,
+   "reference_mentions": 5,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g7-000__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g7-000__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g7-000__mms_kan_base__clean",
+  "source_transcript_id": "m1-g7-000__mms_kan_base__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "ceftriaxone.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ceftriaxone.dose_value",
+   "reference": 1000,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ceftriaxone.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ceftriaxone.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ceftriaxone.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ceftriaxone.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ceftriaxone",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "biased_text_not_used_in_record": "ಸೆಟ್ಟ ಳಿಯಾಕ್ಸೋನ್ ಪ್ರೊಸಾರ ಎನ್ಜೀ ಇಂಜೆಕ್ಷನ್ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿವಸ ಕೊಡುತ್ತೇವೆ ಯಾರಸಟ ಮಾಾಲು ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ ಸರಿ ಡಾಕ್ತ",
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 2,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

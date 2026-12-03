@@ -1,0 +1,13 @@
+{
+  "settings": {
+    "language": "kn",
+    "decoder": "tdt",
+    "compute_type": "int8",
+    "cpu_threads": 2,
+    "non_speech_guard": true,
+    "vad_trimming": false,
+    "word_timestamps": false,
+    "word_confidence": false
+  },
+  "model_load_s": 1.7027486670049257
+}

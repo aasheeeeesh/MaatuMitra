@@ -1,0 +1,254 @@
+{
+ "input": {
+  "id": "m1-f4-006__mms_kan_base__clean",
+  "conversation": "m1-f4-006",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-f4-006.wav",
+  "audio_sha256": "b57108ee7e24b7ee5539113d3feb39b75025dcf7c6fc3da860dec9a14aeabd60",
+  "reference_file": "data/transcripts/gold/m1-f4-006__gold.json",
+  "reference_sha256": "03486b6623c4c31168f7653af741566312b79734b53e60aae9a0a1e4c6382d7d",
+  "original_audio_sha256": "b57108ee7e24b7ee5539113d3feb39b75025dcf7c6fc3da860dec9a14aeabd60"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-f4-006__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಕೆಮ್ಮು ಮೈಕೈ ನೋವು ವಾಂತಿ ಇದೆಯಾ ಕೆಮ್ಮುಗಿದೆ ಮೈಕೈ ನೋವು ಇಲ್ಲಾ ವಾಂತಿ ಇದೆ",
+  "words": [
+   {
+    "w": "ಕೆಮ್ಮು",
+    "char_start": 0,
+    "char_end": 6,
+    "start": 0.0,
+    "end": 0.84,
+    "conf": 0.9742033806714144
+   },
+   {
+    "w": "ಮೈಕೈ",
+    "char_start": 7,
+    "char_end": 11,
+    "start": 0.84,
+    "end": 1.28,
+    "conf": 0.9552874714136124
+   },
+   {
+    "w": "ನೋವು",
+    "char_start": 12,
+    "char_end": 16,
+    "start": 1.28,
+    "end": 1.82,
+    "conf": 0.9187803752720356
+   },
+   {
+    "w": "ವಾಂತಿ",
+    "char_start": 17,
+    "char_end": 22,
+    "start": 1.82,
+    "end": 2.56,
+    "conf": 0.9943088591098785
+   },
+   {
+    "w": "ಇದೆಯಾ",
+    "char_start": 23,
+    "char_end": 28,
+    "start": 2.56,
+    "end": 3.44,
+    "conf": 0.9809750080108642
+   },
+   {
+    "w": "ಕೆಮ್ಮುಗಿದೆ",
+    "char_start": 29,
+    "char_end": 39,
+    "start": 3.44,
+    "end": 5.28,
+    "conf": 0.9804523869564659
+   },
+   {
+    "w": "ಮೈಕೈ",
+    "char_start": 40,
+    "char_end": 44,
+    "start": 5.28,
+    "end": 5.78,
+    "conf": 0.9954796209931374
+   },
+   {
+    "w": "ನೋವು",
+    "char_start": 45,
+    "char_end": 49,
+    "start": 5.78,
+    "end": 6.38,
+    "conf": 0.9852307289838791
+   },
+   {
+    "w": "ಇಲ್ಲಾ",
+    "char_start": 50,
+    "char_end": 55,
+    "start": 6.38,
+    "end": 6.8,
+    "conf": 0.9339078532324897
+   },
+   {
+    "w": "ವಾಂತಿ",
+    "char_start": 56,
+    "char_end": 61,
+    "start": 6.8,
+    "end": 7.48,
+    "conf": 0.9952753722667694
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 62,
+    "char_end": 65,
+    "start": 7.48,
+    "end": 7.9,
+    "conf": 0.9291556676228842
+   }
+  ],
+  "latency_ms": 6492.9,
+  "audio_duration_s": 8.196,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T13:53:27Z"
+ },
+ "reference_text": "ಕೆಮ್ಮು, ಮೈಕೈನೋವು, ವಾಂತಿ ಇದೆಯಾ?\nಕೆಮ್ಮು ಇದೆ, ಮೈಕೈನೋವು ಇಲ್ಲ, ವಾಂತಿ ಇದೆ.",
+ "metrics": {
+  "ref_chars": 68,
+  "char_edits": 10,
+  "cer": 0.14705882352941177,
+  "ref_graphemes": 43,
+  "grapheme_edits": 11,
+  "gcer": 0.2558139534883721,
+  "ref_words": 10,
+  "word_edits": 9,
+  "wer": 0.9,
+  "ref_chars_nopunct": 62,
+  "cer_nopunct": 0.08064516129032258,
+  "word_edits_nopunct": 6,
+  "ref_words_nopunct": 10,
+  "wer_nopunct": 0.6
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-f4-006__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-f4-006__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cough",
+    "present": false,
+    "evidence": {
+     "span_text": "ಕೆಮ್ಮು ಮೈಕೈ ನೋವು ವಾಂತಿ ಇದೆಯಾ ಕೆಮ್ಮುಗಿದೆ ಮೈಕೈ ನೋವು ಇಲ್ಲಾ",
+     "char_start": 0,
+     "char_end": 55,
+     "audio_start": 0.0,
+     "audio_end": 6.8
+    }
+   },
+   {
+    "name": "pain",
+    "present": false,
+    "evidence": {
+     "span_text": "ನೋವು ಇಲ್ಲಾ",
+     "char_start": 45,
+     "char_end": 55,
+     "audio_start": 5.78,
+     "audio_end": 6.8
+    }
+   },
+   {
+    "name": "vomiting",
+    "present": false,
+    "evidence": {
+     "span_text": "ಇಲ್ಲಾ ವಾಂತಿ",
+     "char_start": 50,
+     "char_end": 61,
+     "audio_start": 6.38,
+     "audio_end": 7.48
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-f4-006__mms_kan_base__clean",
+  "source_transcript_id": "m1-f4-006__mms_kan_base__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: body ache",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cough",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  },
+  {
+   "field": "symptom: pain",
+   "reference": null,
+   "output": false,
+   "comparison": "extra"
+  },
+  {
+   "field": "symptom: vomiting",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ]
+}

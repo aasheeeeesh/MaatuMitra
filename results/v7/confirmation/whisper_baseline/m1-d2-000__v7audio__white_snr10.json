@@ -1,0 +1,375 @@
+{
+ "input": {
+  "id": "m1-d2-000__v7audio__white_snr10",
+  "conversation": "m1-d2-000",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-d2-000.wav",
+  "audio_sha256": "9244d05df16eb36d7b18a91f76cbf40ca8e3c06939f706a3b50fd6d1d96f0737",
+  "reference_file": "data/transcripts/gold/m1-d2-000__gold.json",
+  "reference_sha256": "0d6f3db5c3abd7980653bd5cf9dee455373a9c43e4863677250f6aa355dd331f"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-d2-000__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ನೆಗಡಿ ಇದೆ ಆಂತಿಬಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಸೆಫರ್ಡಾಕ್ ತಿಳಿದೆಯಾ ವೈದ್ಯರ ಚೀಟಿ ಇಲ್ಲದೆ ಆಂತಿಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ ಹ್ಞೂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹ್ಞೂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": 0.0,
+    "end": 0.88,
+    "conf": 0.9986288249492645
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 6,
+    "char_end": 9,
+    "start": 0.88,
+    "end": 1.7,
+    "conf": 0.9431485931078593
+   },
+   {
+    "w": "ಆಂತಿಬಯಾಟಿಕ್",
+    "char_start": 10,
+    "char_end": 21,
+    "start": 1.7,
+    "end": 3.24,
+    "conf": 0.9512444691998618
+   },
+   {
+    "w": "ಕೊಡಿ",
+    "char_start": 22,
+    "char_end": 26,
+    "start": 3.24,
+    "end": 3.48,
+    "conf": 0.9935074970126152
+   },
+   {
+    "w": "ನೆಗಡಿಗೆ",
+    "char_start": 27,
+    "char_end": 34,
+    "start": 3.48,
+    "end": 5.44,
+    "conf": 0.993954564843859
+   },
+   {
+    "w": "ಸೆಫರ್ಡಾಕ್",
+    "char_start": 35,
+    "char_end": 44,
+    "start": 5.44,
+    "end": 6.38,
+    "conf": 0.8282874561846256
+   },
+   {
+    "w": "ತಿಳಿದೆಯಾ",
+    "char_start": 45,
+    "char_end": 53,
+    "start": 6.38,
+    "end": 7.32,
+    "conf": 0.93050841614604
+   },
+   {
+    "w": "ವೈದ್ಯರ",
+    "char_start": 54,
+    "char_end": 60,
+    "start": 7.32,
+    "end": 8.84,
+    "conf": 0.9964558482170105
+   },
+   {
+    "w": "ಚೀಟಿ",
+    "char_start": 61,
+    "char_end": 65,
+    "start": 8.84,
+    "end": 9.52,
+    "conf": 0.9836627244949341
+   },
+   {
+    "w": "ಇಲ್ಲದೆ",
+    "char_start": 66,
+    "char_end": 72,
+    "start": 9.52,
+    "end": 10.22,
+    "conf": 0.9899697737260298
+   },
+   {
+    "w": "ಆಂತಿಬಯಾಟಿಕ್",
+    "char_start": 73,
+    "char_end": 84,
+    "start": 10.22,
+    "end": 11.7,
+    "conf": 0.997722205661592
+   },
+   {
+    "w": "ಕೊಡುವಂತಿಲ್ಲ",
+    "char_start": 85,
+    "char_end": 96,
+    "start": 11.7,
+    "end": 12.64,
+    "conf": 0.9995546936988831
+   },
+   {
+    "w": "ಹ್ಞೂ",
+    "char_start": 97,
+    "char_end": 101,
+    "start": 12.64,
+    "end": 12.68,
+    "conf": 0.8092486390045711
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 102,
+    "char_end": 105,
+    "start": 12.68,
+    "end": 12.86,
+    "conf": 0.7513921161492666
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 106,
+    "char_end": 109,
+    "start": 12.86,
+    "end": 12.98,
+    "conf": 0.9242151280244192
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 110,
+    "char_end": 113,
+    "start": 12.98,
+    "end": 13.02,
+    "conf": 0.9451603392759959
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 114,
+    "char_end": 117,
+    "start": 13.02,
+    "end": 13.02,
+    "conf": 0.9399929245313009
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 118,
+    "char_end": 121,
+    "start": 13.02,
+    "end": 13.02,
+    "conf": 0.9452739953994751
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 122,
+    "char_end": 125,
+    "start": 13.02,
+    "end": 13.02,
+    "conf": 0.93984987338384
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 126,
+    "char_end": 129,
+    "start": 13.02,
+    "end": 13.02,
+    "conf": 0.9599353869756063
+   },
+   {
+    "w": "ಹ್ಞೂ",
+    "char_start": 130,
+    "char_end": 134,
+    "start": 13.02,
+    "end": 13.02,
+    "conf": 0.7902043844972338
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 135,
+    "char_end": 138,
+    "start": 13.02,
+    "end": 13.02,
+    "conf": 0.6661660671234131
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 139,
+    "char_end": 142,
+    "start": 13.02,
+    "end": 13.02,
+    "conf": 0.8755966126918793
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 143,
+    "char_end": 146,
+    "start": 13.02,
+    "end": 13.04,
+    "conf": 0.926161934932073
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 147,
+    "char_end": 150,
+    "start": 13.04,
+    "end": 13.04,
+    "conf": 0.9359254638353983
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 151,
+    "char_end": 154,
+    "start": 13.04,
+    "end": 13.04,
+    "conf": 0.911602795124054
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 155,
+    "char_end": 158,
+    "start": 13.04,
+    "end": 13.04,
+    "conf": 0.920172909895579
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 159,
+    "char_end": 162,
+    "start": 13.04,
+    "end": 13.04,
+    "conf": 0.9323464234670004
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 163,
+    "char_end": 166,
+    "start": 13.04,
+    "end": 13.04,
+    "conf": 0.9304974575837454
+   }
+  ],
+  "latency_ms": 21179.3,
+  "audio_duration_s": 13.064,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:12:33Z"
+ },
+ "reference_text": "ನೆಗಡಿ ಇದೆ, ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ.\nನೆಗಡಿಗೆ ಸೆಫಡ್ರೋಕ್ಸಿಲ್ ಬೇಡ.\nವೈದ್ಯರ ಚೀಟಿ ಇಲ್ಲದೆ ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ.",
+ "metrics": {
+  "ref_chars": 99,
+  "char_edits": 86,
+  "cer": 0.8686868686868687,
+  "ref_graphemes": 63,
+  "grapheme_edits": 48,
+  "gcer": 0.7619047619047619,
+  "ref_words": 12,
+  "word_edits": 24,
+  "wer": 2.0,
+  "ref_chars_nopunct": 95,
+  "cer_nopunct": 0.8736842105263158,
+  "word_edits_nopunct": 21,
+  "ref_words_nopunct": 12,
+  "wer_nopunct": 1.75
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-d2-000__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-d2-000__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cold",
+    "present": false,
+    "evidence": {
+     "span_text": "ನೆಗಡಿ ಇದೆ ಆಂತಿಬಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಸೆಫರ್ಡಾಕ್ ತಿಳಿದೆಯಾ ವೈದ್ಯರ ಚೀಟಿ ಇಲ್ಲದೆ ಆಂತಿಬಯಾಟಿಕ್ ಕೊಡುವಂತಿಲ್ಲ",
+     "char_start": 0,
+     "char_end": 96,
+     "audio_start": 0.0,
+     "audio_end": 12.64
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-d2-000__v7audio__white_snr10",
+  "source_transcript_id": "m1-d2-000__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cefadroxil.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.status",
+   "reference": "advised_against",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefadroxil",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cold",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ]
+}

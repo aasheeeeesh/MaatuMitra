@@ -1,0 +1,265 @@
+{
+ "input": {
+  "id": "m1-b7-004__mms_kan_base__clean",
+  "conversation": "m1-b7-004",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-b7-004.wav",
+  "audio_sha256": "7f15df5a696ae11d7b20a550674ec218daa158df8ceaea481e24300855a6f493",
+  "reference_file": "data/transcripts/gold/m1-b7-004__gold.json",
+  "reference_sha256": "25cc2e2857613d56c9d3b4cba6fd1c6befcc43fed1d32bf12d1989ec76b4a43e",
+  "original_audio_sha256": "7f15df5a696ae11d7b20a550674ec218daa158df8ceaea481e24300855a6f493"
+ },
+ "config": "v34_w20_a",
+ "settings": {
+  "language": "kn",
+  "features": "onnx_asr 0.12.0 NemoPreprocessorNumpy('nemo80')",
+  "decoder": "beam",
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "vocabulary": "v34",
+  "hotword_weight": 20.0,
+  "fix_a_rejoin_before_vowel_sign": true,
+  "fix_b_min_grapheme_clusters": null,
+  "non_speech_guard": true,
+  "vad_trimming": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b7-004__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಮಗು ಮಾತ್ರರೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯೇ ಎರಿಥ್ರೋಮೈಸಿನ್ ಮಾಾತ್ರರೆ ಮಗು ತಿನ್ನಲ್ಲ ವೈದ್ಯರನ್ನು ಕೇಳಿ ಸಿಿರ ತೆಗೆದುಕೊಳ್ಳಿ",
+  "words": [
+   {
+    "w": "ಮಗು",
+    "char_start": 0,
+    "char_end": 3,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರರೆ",
+    "char_start": 4,
+    "char_end": 11,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯೇ",
+    "char_start": 12,
+    "char_end": 32,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎರಿಥ್ರೋಮೈಸಿನ್",
+    "char_start": 33,
+    "char_end": 46,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾಾತ್ರರೆ",
+    "char_start": 47,
+    "char_end": 55,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಗು",
+    "char_start": 56,
+    "char_end": 59,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತಿನ್ನಲ್ಲ",
+    "char_start": 60,
+    "char_end": 68,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವೈದ್ಯರನ್ನು",
+    "char_start": 69,
+    "char_end": 79,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೇಳಿ",
+    "char_start": 80,
+    "char_end": 84,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಿಿರ",
+    "char_start": 85,
+    "char_end": 89,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 90,
+    "char_end": 102,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 4186.9,
+  "audio_duration_s": 11.848,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-16T14:08:34Z"
+ },
+ "reference_text": "ಮಗು ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯಾ?\nಎರಿಥ್ರೋಮೈಸಿನ್ ಮಾತ್ರೆ ಮಗು ತಿನ್ನಲ್ಲ.\nವೈದ್ಯರನ್ನು ಕೇಳಿ ಸಿರಪ್ ತೆಗೆದುಕೊಳ್ಳಿ.",
+ "metrics": {
+  "ref_chars": 103,
+  "char_edits": 10,
+  "cer": 0.0970873786407767,
+  "ref_graphemes": 62,
+  "grapheme_edits": 9,
+  "gcer": 0.14516129032258066,
+  "ref_words": 11,
+  "word_edits": 6,
+  "wer": 0.5454545454545454,
+  "ref_chars_nopunct": 100,
+  "cer_nopunct": 0.07,
+  "word_edits_nopunct": 4,
+  "ref_words_nopunct": 11,
+  "wer_nopunct": 0.36363636363636365
+ },
+ "critical": {
+  "drug": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b7-004__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b7-004__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [
+   {
+    "drug": "erythromycin",
+    "dose_value": null,
+    "dose_unit": null,
+    "frequency_per_day": null,
+    "duration_days": null,
+    "negated": true,
+    "evidence": {
+     "span_text": "ಎರಿಥ್ರೋಮೈಸಿನ್ ಮಾಾತ್ರರೆ ಮಗು ತಿನ್ನಲ್ಲ",
+     "char_start": 33,
+     "char_end": 68,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "route": null,
+    "strength_value": null,
+    "strength_unit": null,
+    "formulation": null,
+    "as_needed": null,
+    "food_timing": null,
+    "status": "not_taken",
+    "speaker": "unknown",
+    "field_evidence": {
+     "status": {
+      "span_text": "ತಿನ್ನಲ್ಲ",
+      "char_start": 60,
+      "char_end": 68,
+      "audio_start": null,
+      "audio_end": null
+     }
+    }
+   }
+  ],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗು",
+    "char_start": 0,
+    "char_end": 3,
+    "audio_start": null,
+    "audio_end": null
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b7-004__mms_kan_base__clean",
+  "source_transcript_id": "m1-b7-004__mms_kan_base__clean",
+  "events": [
+   {
+    "rule": "drug_match",
+    "drug": "erythromycin",
+    "match_type": "exact",
+    "form": "ಎರಿಥ್ರೋಮೈಸಿನ್",
+    "char_start": 33
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "erythromycin.negated",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  },
+  {
+   "field": "erythromycin.status",
+   "reference": "not_taken",
+   "output": "not_taken",
+   "comparison": "match"
+  },
+  {
+   "field": "medication entry: erythromycin",
+   "reference": "entry exists",
+   "output": "entry exists",
+   "comparison": "match"
+  }
+ ]
+}

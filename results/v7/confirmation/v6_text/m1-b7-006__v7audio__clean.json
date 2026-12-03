@@ -1,0 +1,242 @@
+{
+ "input": {
+  "id": "m1-b7-006__v7audio__clean",
+  "conversation": "m1-b7-006",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-b7-006.wav",
+  "audio_sha256": "95a176ffa7ef0410f34175b100a846936e180f8a9078d150c65849ba4e0d8dd3",
+  "reference_file": "data/transcripts/gold/m1-b7-006__gold.json",
+  "reference_sha256": "2147deb6b8caa85c633979a4b95ec82aa531bac66f32bfe4da2785033f8be06c"
+ },
+ "config": "v6_text",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "greedy",
+  "fix_a": true,
+  "repair": false,
+  "written_form": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b7-006__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಮಗು ಮಾತ್ರರೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯಾ ನೈಟೋತ್ಯ್ಯುರಾನ್ ಪವನ್ ಮಾತ್ರೆ ಮಗು ತಿನ್ನಲ್ಲ ವೈದ್ಯರನ್ನು ಕೇಳಿ ಸಿಿರ ತೆಗೆದುಕೊಳ್ಳಿ",
+  "words": [
+   {
+    "w": "ಮಗು",
+    "char_start": 0,
+    "char_end": 3,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರರೆ",
+    "char_start": 4,
+    "char_end": 11,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯಾ",
+    "char_start": 12,
+    "char_end": 32,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನೈಟೋತ್ಯ್ಯುರಾನ್",
+    "char_start": 33,
+    "char_end": 47,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಪವನ್",
+    "char_start": 48,
+    "char_end": 52,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 53,
+    "char_end": 59,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಗು",
+    "char_start": 60,
+    "char_end": 63,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತಿನ್ನಲ್ಲ",
+    "char_start": 64,
+    "char_end": 72,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವೈದ್ಯರನ್ನು",
+    "char_start": 73,
+    "char_end": 83,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೇಳಿ",
+    "char_start": 84,
+    "char_end": 88,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಿಿರ",
+    "char_start": 89,
+    "char_end": 93,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 94,
+    "char_end": 106,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 261.3,
+  "audio_duration_s": 11.688,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:49:17Z"
+ },
+ "reference_text": "ಮಗು ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯಾ?\nNitrofurantoin ಮಾತ್ರೆ ಮಗು ತಿನ್ನಲ್ಲ.\nವೈದ್ಯರನ್ನು ಕೇಳಿ ಸಿರಪ್ ತೆಗೆದುಕೊಳ್ಳಿ.",
+ "metrics": {
+  "ref_chars": 104,
+  "char_edits": 26,
+  "cer": 0.25,
+  "ref_graphemes": 69,
+  "grapheme_edits": 20,
+  "gcer": 0.2898550724637681,
+  "ref_words": 11,
+  "word_edits": 7,
+  "wer": 0.6363636363636364,
+  "ref_chars_nopunct": 101,
+  "cer_nopunct": 0.22772277227722773,
+  "word_edits_nopunct": 4,
+  "ref_words_nopunct": 11,
+  "wer_nopunct": 0.36363636363636365
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b7-006__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b7-006__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗು",
+    "char_start": 0,
+    "char_end": 3,
+    "audio_start": null,
+    "audio_end": null
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b7-006__v7audio__clean",
+  "source_transcript_id": "m1-b7-006__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: nitrofurantoin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.status",
+   "reference": "not_taken",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "nitrofurantoin",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 12,
+    "end": 52,
+    "text": "ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯಾ ನೈಟೋತ್ಯ್ಯುರಾನ್ ಪವನ್"
+   },
+   "biased_text": "ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯ ನೈಟ್ರೋಫ್ಯುರಾಂಟೋಯಿನ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 1,
+  "correct": 1,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

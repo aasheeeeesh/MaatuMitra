@@ -1,0 +1,377 @@
+{
+ "input": {
+  "id": "m1-a3-000__mms_kan_base__white_snr10",
+  "conversation": "m1-a3-000",
+  "phase": "evaluation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-a3-000.wav",
+  "audio_sha256": "650d7c82411c14f6b3d34a86faa224d66ea9c7bb814f5c9a3126f9a8b0156439",
+  "reference_file": "data/transcripts/gold/m1-a3-000__gold.json",
+  "reference_sha256": "40b79e51ded0828808933a1096ac7b3c079e3e549595c817116d4a924fab7842",
+  "original_audio_sha256": "650d7c82411c14f6b3d34a86faa224d66ea9c7bb814f5c9a3126f9a8b0156439"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-a3-000__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಜ್ವರ ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ ಜ್ವರ ಮೂರು ದಿನದಿಂದ ಇದೆ ನಿನ್ನೆ ರಾತ್ರಿ ಯಾರ ಸೀತಾ ಮಾಲ್ ಸಿರಪ್ ಕೊಟ್ಟೆ ನೆಗಡಿ ಇದೆಯಾ ಕರುವು ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": 0.0,
+    "end": 0.72,
+    "conf": 0.959401820387159
+   },
+   {
+    "w": "ಎಷ್ಟು",
+    "char_start": 5,
+    "char_end": 10,
+    "start": 0.72,
+    "end": 1.3,
+    "conf": 0.990433951218923
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 11,
+    "char_end": 18,
+    "start": 1.3,
+    "end": 1.78,
+    "conf": 0.9920903359140668
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 19,
+    "char_end": 22,
+    "start": 1.78,
+    "end": 2.26,
+    "conf": 0.9930281043052673
+   },
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 23,
+    "char_end": 27,
+    "start": 2.88,
+    "end": 3.9,
+    "conf": 0.9944653936794826
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 28,
+    "char_end": 32,
+    "start": 3.9,
+    "end": 4.36,
+    "conf": 0.9947700798511505
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 33,
+    "char_end": 40,
+    "start": 4.36,
+    "end": 4.98,
+    "conf": 0.99723910008158
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 41,
+    "char_end": 44,
+    "start": 4.98,
+    "end": 5.62,
+    "conf": 0.9985373914241791
+   },
+   {
+    "w": "ನಿನ್ನೆ",
+    "char_start": 45,
+    "char_end": 51,
+    "start": 5.62,
+    "end": 6.36,
+    "conf": 0.9628918387673118
+   },
+   {
+    "w": "ರಾತ್ರಿ",
+    "char_start": 52,
+    "char_end": 58,
+    "start": 6.36,
+    "end": 7.2,
+    "conf": 0.9991007609800859
+   },
+   {
+    "w": "ಯಾರ",
+    "char_start": 59,
+    "char_end": 62,
+    "start": 7.2,
+    "end": 7.82,
+    "conf": 0.979209691286087
+   },
+   {
+    "w": "ಸೀತಾ",
+    "char_start": 63,
+    "char_end": 67,
+    "start": 7.82,
+    "end": 8.28,
+    "conf": 0.829867597669363
+   },
+   {
+    "w": "ಮಾಲ್",
+    "char_start": 68,
+    "char_end": 72,
+    "start": 8.28,
+    "end": 8.52,
+    "conf": 0.9118610790797642
+   },
+   {
+    "w": "ಸಿರಪ್",
+    "char_start": 73,
+    "char_end": 78,
+    "start": 8.52,
+    "end": 8.9,
+    "conf": 0.933163563410441
+   },
+   {
+    "w": "ಕೊಟ್ಟೆ",
+    "char_start": 79,
+    "char_end": 85,
+    "start": 8.9,
+    "end": 9.24,
+    "conf": 0.963364758274772
+   },
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 86,
+    "char_end": 91,
+    "start": 9.24,
+    "end": 11.0,
+    "conf": 0.990725326538086
+   },
+   {
+    "w": "ಇದೆಯಾ",
+    "char_start": 92,
+    "char_end": 97,
+    "start": 11.0,
+    "end": 12.28,
+    "conf": 0.9819802880287171
+   },
+   {
+    "w": "ಕರುವು",
+    "char_start": 98,
+    "char_end": 103,
+    "start": 12.28,
+    "end": 12.82,
+    "conf": 0.959620475769043
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 104,
+    "char_end": 107,
+    "start": 12.82,
+    "end": 12.96,
+    "conf": 0.8442372779051462
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 108,
+    "char_end": 111,
+    "start": 12.96,
+    "end": 13.0,
+    "conf": 0.8798826038837433
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 112,
+    "char_end": 115,
+    "start": 13.0,
+    "end": 13.04,
+    "conf": 0.9183292190233866
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 116,
+    "char_end": 119,
+    "start": 13.04,
+    "end": 13.06,
+    "conf": 0.9140596886475881
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 120,
+    "char_end": 123,
+    "start": 13.06,
+    "end": 13.06,
+    "conf": 0.9228247304757436
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 124,
+    "char_end": 127,
+    "start": 13.06,
+    "end": 13.06,
+    "conf": 0.9292373061180115
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 128,
+    "char_end": 131,
+    "start": 13.06,
+    "end": 13.06,
+    "conf": 0.9376292824745178
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 132,
+    "char_end": 135,
+    "start": 13.06,
+    "end": 13.06,
+    "conf": 0.9371264080206553
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 136,
+    "char_end": 139,
+    "start": 13.06,
+    "end": 13.06,
+    "conf": 0.9394102493921915
+   }
+  ],
+  "latency_ms": 12076.0,
+  "audio_duration_s": 13.084,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:36:00Z"
+ },
+ "reference_text": "ಜ್ವರ ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ?\nಜ್ವರ ಮೂರು ದಿನದಿಂದ ಇದೆ. ನಿನ್ನೆ ರಾತ್ರಿ ಪ್ಯಾರಸಿಟಮಾಲ್ ಸಿರಪ್ ಕೊಟ್ಟೆ.\nನೆಗಡಿ ಇದೆಯಾ?\nಹೌದು.",
+ "metrics": {
+  "ref_chars": 106,
+  "char_edits": 50,
+  "cer": 0.4716981132075472,
+  "ref_graphemes": 70,
+  "grapheme_edits": 29,
+  "gcer": 0.4142857142857143,
+  "ref_words": 16,
+  "word_edits": 17,
+  "wer": 1.0625,
+  "ref_chars_nopunct": 101,
+  "cer_nopunct": 0.46534653465346537,
+  "word_edits_nopunct": 13,
+  "ref_words_nopunct": 16,
+  "wer_nopunct": 0.8125
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-a3-000__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-a3-000__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "fever",
+    "present": true,
+    "evidence": {
+     "span_text": "ಜ್ವರ",
+     "char_start": 23,
+     "char_end": 27,
+     "audio_start": 2.88,
+     "audio_end": 3.9
+    }
+   },
+   {
+    "name": "cold",
+    "present": true,
+    "evidence": {
+     "span_text": "ನೆಗಡಿ",
+     "char_start": 86,
+     "char_end": 91,
+     "audio_start": 9.24,
+     "audio_end": 11.0
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-a3-000__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-a3-000__mms_kan_base__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "already_taken",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cold",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+  "model": "indicconformer_ctc_int8",
+  "registry": {
+    "kind": "sherpa_ctc",
+    "repo": "Docglasses-AI/indic-conformer-600m-sherpa-onnx-int8",
+    "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1",
+    "licence": "MIT",
+    "patterns": [
+      "README.md",
+      "indicconformer-kn.int8.onnx",
+      "indicconformer-tokens.txt"
+    ],
+    "weights": "indicconformer-kn.int8.onnx",
+    "sha256": "cd402a375b7af0f64e3e3cb38d451535dfc1f9c053c67bc39232210e01f9e649",
+    "base_model": "ai4bharat/indic-conformer-600m-multilingual",
+    "kannada": "Community int8 CTC export with a fixed Kannada token mask; evaluate locally before selection"
+  },
+  "directory": "/Users/vipulkhokhar/Documents/Codex/2026-11-14/maatumitra-your-kannada-speech-friend-for/work/runtime/models/indicconformer-kannada-int8",
+  "files": {
+    ".cache/huggingface/.gitignore": {
+      "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+      "bytes": 1
+    },
+    ".cache/huggingface/CACHEDIR.TAG": {
+      "sha256": "f6572428f6d5e1575e73a1502895a8731f10757dfbb634909c6e154b849af91d",
+      "bytes": 191
+    },
+    ".cache/huggingface/download/README.md.lock": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    ".cache/huggingface/download/README.md.metadata": {
+      "sha256": "8fff05edefcab39ed0baa0a85663a212e90c3deaf5322f5edcca07fa380c00e8",
+      "bytes": 101
+    },
+    ".cache/huggingface/download/indicconformer-kn.int8.onnx.lock": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    ".cache/huggingface/download/indicconformer-kn.int8.onnx.metadata": {
+      "sha256": "13f4a96a1b7de9cc1a9e50f5a802f9aff922d96313b030751f437072a62d0fca",
+      "bytes": 124
+    },
+    ".cache/huggingface/download/indicconformer-tokens.txt.lock": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    ".cache/huggingface/download/indicconformer-tokens.txt.metadata": {
+      "sha256": "9467dc1553e2d256915440d5d48c1d8a13964ac07f3f7dfab7935dfc67eee656",
+      "bytes": 100
+    },
+    ".cache/huggingface/trees/9fa6d9a76a863c4449935086f56155d3bc3994c1.json": {
+      "sha256": "4a34b11faab10e1bf841eeb4898a94982eea6e7cd9866f4566a6107ef927d671",
+      "bytes": 7241
+    },
+    "README.md": {
+      "sha256": "2528e1bd42d7ffb98ac45c216c08d7b9367d45f42eca5f4485743ec83bc08a34",
+      "bytes": 3950
+    },
+    "indicconformer-kn.int8.onnx": {
+      "sha256": "cd402a375b7af0f64e3e3cb38d451535dfc1f9c053c67bc39232210e01f9e649",
+      "bytes": 658569148
+    },
+    "indicconformer-tokens.txt": {
+      "sha256": "d4130fcac3d8300b5c225070b01a23487087835465b6898ea5ebf7023e7e55b4",
+      "bytes": 68875
+    },
+    "provenance.json": {
+      "sha256": "6464c6a1ef90375c6d18e2f0f496140556bf4077c7632eb0e335ceffd29e41ef",
+      "bytes": 249
+    }
+  },
+  "packages": {
+    "faster-whisper": "1.2.1",
+    "ctranslate2": "4.8.5",
+    "sherpa-onnx": "2.0.1",
+    "onnx-asr": "0.12.0",
+    "onnxruntime": "1.31.1",
+    "numpy": "2.4.6"
+  },
+  "python": "3.11.15",
+  "machine": "arm64",
+  "source_hashes": {
+    "integration/experiment1.py": "57be6943fc3618f209407b62bc4602b45522e6fbf26db6d01817445500adc647",
+    "m7_eval/asr_metrics.py": "76f0620a289e2a8118f552099ecc4bf04b8584c3c025bad9b005844480254b1f",
+    "m7_eval/textnorm.py": "ede4cc8294e2fcd75a6ea25e46ada20e6ddecc0903af716005b2026eb368e431",
+    "m2_asr/asr/base.py": "d038d73392ea3b7ceef388a7c5a3e8c089036b7177ae7ee1d2c3b42b35950668",
+    "m2_asr/asr/whisper_ct2.py": "36842898a38025ab97eae1e5d994b2dc46f6de46a96dfaa6df955432bb40ca07",
+    "m2_asr/asr/conformer.py": "9e37da5ec7a3e7a7ba5036a5bfd0389143fd9b2726c52cc45f6ce9ad75dd862e",
+    "m2_asr/asr/fastconformer.py": "e915158dd8684f6d733da28b8017ccb11449a74b9e0b804e291249c973dfaa5d",
+    "m2_asr/asr/models.py": "cd607b5cf95a66a4570241b36ce10deb538e5e38321187f9d3f108cf1a898372"
+  },
+  "batch_size": 1,
+  "vocabulary_bias": false
+}

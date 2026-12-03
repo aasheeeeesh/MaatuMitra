@@ -1,0 +1,263 @@
+{
+ "input": {
+  "id": "m1-h5-006__v7audio__white_snr10",
+  "conversation": "m1-h5-006",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-h5-006.wav",
+  "audio_sha256": "a538692158602603cb91cc42f84456c34f7350e7476f325faabd01bfa851af6c",
+  "reference_file": "data/transcripts/gold/m1-h5-006__gold.json",
+  "reference_sha256": "9f1110abc6f39690124a6adae0a667da97dc7654758b692f10ca9e00f1e283b7"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-h5-006__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ವಾಂತಿ ಮತ್ತು ಗೊತ್ತಿ ಸಾರಂಧಿ ಊಹರ್ ದೇಶ್ ಆಗಾಗ ಕುಡಿಯಿನ್ ವಾಂತಿ ನಿಲ್ಲದಿದ್ದರೆ ಕಕ್ಷಣ ಬನ್ನೆ ಹ್ಞೂಂ",
+  "words": [
+   {
+    "w": "ವಾಂತಿ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": 0.0,
+    "end": 1.0,
+    "conf": 0.9751518070697784
+   },
+   {
+    "w": "ಮತ್ತು",
+    "char_start": 6,
+    "char_end": 11,
+    "start": 1.0,
+    "end": 1.4,
+    "conf": 0.9832077953550551
+   },
+   {
+    "w": "ಗೊತ್ತಿ",
+    "char_start": 12,
+    "char_end": 18,
+    "start": 1.4,
+    "end": 1.7,
+    "conf": 0.9030450988899578
+   },
+   {
+    "w": "ಸಾರಂಧಿ",
+    "char_start": 19,
+    "char_end": 25,
+    "start": 1.7,
+    "end": 2.38,
+    "conf": 0.9303282847007116
+   },
+   {
+    "w": "ಊಹರ್",
+    "char_start": 26,
+    "char_end": 30,
+    "start": 2.38,
+    "end": 4.04,
+    "conf": 0.8638803746019091
+   },
+   {
+    "w": "ದೇಶ್",
+    "char_start": 31,
+    "char_end": 35,
+    "start": 4.04,
+    "end": 4.34,
+    "conf": 0.9726512687546867
+   },
+   {
+    "w": "ಆಗಾಗ",
+    "char_start": 36,
+    "char_end": 40,
+    "start": 4.34,
+    "end": 4.88,
+    "conf": 0.9957759827375412
+   },
+   {
+    "w": "ಕುಡಿಯಿನ್",
+    "char_start": 41,
+    "char_end": 49,
+    "start": 4.88,
+    "end": 5.68,
+    "conf": 0.8456706245740254
+   },
+   {
+    "w": "ವಾಂತಿ",
+    "char_start": 50,
+    "char_end": 55,
+    "start": 5.68,
+    "end": 7.62,
+    "conf": 0.9981114149093628
+   },
+   {
+    "w": "ನಿಲ್ಲದಿದ್ದರೆ",
+    "char_start": 56,
+    "char_end": 68,
+    "start": 7.62,
+    "end": 9.32,
+    "conf": 0.9804729900576852
+   },
+   {
+    "w": "ಕಕ್ಷಣ",
+    "char_start": 69,
+    "char_end": 74,
+    "start": 9.32,
+    "end": 9.94,
+    "conf": 0.9131917688581679
+   },
+   {
+    "w": "ಬನ್ನೆ",
+    "char_start": 75,
+    "char_end": 80,
+    "start": 9.94,
+    "end": 10.34,
+    "conf": 0.9184209704399109
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 81,
+    "char_end": 86,
+    "start": 10.34,
+    "end": 10.54,
+    "conf": 0.9755788842837015
+   }
+  ],
+  "latency_ms": 8245.2,
+  "audio_duration_s": 10.824,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:21:45Z"
+ },
+ "reference_text": "ವಾಂತಿ ಮತ್ತು ಅತಿಸಾರ ಇದೆ.\nಓ.ಆರ್.ಎಸ್ ಆಗಾಗ ಕುಡಿಯಿರಿ.\nವಾಂತಿ ನಿಲ್ಲದಿದ್ದರೆ ತಕ್ಷಣ ಬನ್ನಿ.",
+ "metrics": {
+  "ref_chars": 80,
+  "char_edits": 28,
+  "cer": 0.35,
+  "ref_graphemes": 54,
+  "grapheme_edits": 20,
+  "gcer": 0.37037037037037035,
+  "ref_words": 11,
+  "word_edits": 8,
+  "wer": 0.7272727272727273,
+  "ref_chars_nopunct": 77,
+  "cer_nopunct": 0.3246753246753247,
+  "word_edits_nopunct": 9,
+  "ref_words_nopunct": 13,
+  "wer_nopunct": 0.6923076923076923
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-h5-006__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-h5-006__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "vomiting",
+    "present": true,
+    "evidence": {
+     "span_text": "ವಾಂತಿ",
+     "char_start": 0,
+     "char_end": 5,
+     "audio_start": 0.0,
+     "audio_end": 1.0
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-h5-006__v7audio__white_snr10",
+  "source_transcript_id": "m1-h5-006__v7audio__white_snr10",
+  "events": [
+   {
+    "rule": "coordination",
+    "item": "vomiting"
+   },
+   {
+    "rule": "symptom_skipped_conditional",
+    "item": "vomiting",
+    "char_start": 50
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: ors",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ors.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ors.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: diarrhoea",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: vomiting",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  }
+ ]
+}

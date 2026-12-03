@@ -259,3 +259,7 @@ with the required items (a)-(g) from PROJECT_BRIEF section 13 as placeholders.
 - [ ] Decide the oral-route convention: contracts/README.md says route null when only the formulation implies it, but data/gold_v2 sets "oral" on ಮಾತ್ರೆ/ಸಿರಪ್ spans. m4 accepts both (D-? oral route). Tell the architect which is right.
 - [ ] Make "strength drop" measurable: add a stated strength (e.g. "120 mg/5 ml") to some m1 syrup templates, regenerate gold_v2, then run `make m4-e4-v2-dev`.
 - [ ] Clinician check: is a stated regimen with no verb ("X 10 mg ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ") safe to read as "prescribed"? Is "prescribed vs already taken" really MAJOR (docs/severity.md) and not CRITICAL (double dosing)?
+
+## Current submission disposition (14 November 2026)
+
+The earlier sections are a historical backlog. Core local runtime, role/access tests, real-ASR upload flow, frozen text/verifier run and small paired held-out ASR comparison are now completed; see docs/final_report_draft.md and PROGRESS.md for exact scope. Future work: native Kannada and qualified clinical review (deferred by user), a consented real-user study, independent security/privacy/licence review, genuinely unseen helper questions and independent real speakers. The owners still choose the repository licence and whether/when to publish or run hosted CI. Speed-variant regeneration and the optional LLM comparison remain limitations; no failed test data hash was changed.

@@ -1,0 +1,15 @@
+{
+ "schema_version": "transcript.v1",
+ "audio_id": "dev-control-silence",
+ "source": "tts",
+ "model": {
+  "name": "whisper-small-vaani-kannada",
+  "revision": "65a803da247c0727bbd254b3c421046a60dd140b+ct2-int8"
+ },
+ "text": "",
+ "words": [],
+ "latency_ms": 32.1,
+ "audio_duration_s": 2.0,
+ "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+ "created_at": "2026-11-15T11:49:41Z"
+}

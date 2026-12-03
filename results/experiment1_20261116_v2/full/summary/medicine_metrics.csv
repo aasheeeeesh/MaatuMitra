@@ -1,0 +1,13 @@
+model,variant,reference,hits,missing,extra,reference_mentions,predicted_mentions,exact,precision,recall,exact_recording_accuracy
+vaani_whisper_small,clean,original,6,98,0,104,6,19,1.0,0.057692307692307696,0.2375
+vaani_whisper_small,clean,tts,6,97,0,103,6,19,1.0,0.05825242718446602,0.2375
+vaani_whisper_small,white_snr10,original,4,100,0,104,4,16,1.0,0.038461538461538464,0.2
+vaani_whisper_small,white_snr10,tts,4,99,0,103,4,16,1.0,0.038834951456310676,0.2
+indicconformer_ctc_int8,clean,original,7,97,1,104,8,21,0.875,0.0673076923076923,0.2625
+indicconformer_ctc_int8,clean,tts,7,96,1,103,8,21,0.875,0.06796116504854369,0.2625
+indicconformer_ctc_int8,white_snr10,original,6,98,0,104,6,20,1.0,0.057692307692307696,0.25
+indicconformer_ctc_int8,white_snr10,tts,6,97,0,103,6,20,1.0,0.05825242718446602,0.25
+vaani_fastconformer_tdt_int8,clean,original,6,98,0,104,6,18,1.0,0.057692307692307696,0.225
+vaani_fastconformer_tdt_int8,clean,tts,6,97,0,103,6,18,1.0,0.05825242718446602,0.225
+vaani_fastconformer_tdt_int8,white_snr10,original,6,98,0,104,6,18,1.0,0.057692307692307696,0.225
+vaani_fastconformer_tdt_int8,white_snr10,tts,6,97,0,103,6,18,1.0,0.05825242718446602,0.225

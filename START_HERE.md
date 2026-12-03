@@ -1,3 +1,5 @@
+> Updated 14 November 2026: the core local class prototype and frozen experiment are now implemented. Start with README.md and docs/final_report_draft.md. The snapshot guide below describes the older 13 November state and is retained as history.
+
 # MaatuMitra — start here
 
 Snapshot packaged on 2026-11-13. The project is **not finished**: Phase B is done, Phase C

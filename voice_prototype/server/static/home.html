@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MaatuMitra Voice</title>
+  <link rel="stylesheet" href="/static/style.css?v=6">
+  <style>
+    :root { --cross: #d64545; --sky: #e8f4f8; --nurse: #2b7a9e; }
+    @media (prefers-color-scheme: dark) { :root { --cross: #ef7b7b; --sky: #15262c; --nurse: #6fb6d6; } }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      padding: 10px 16px; background: var(--card); border-bottom: 3px solid var(--teal); }
+    .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.2rem; color: var(--ink); flex-wrap: wrap; }
+    .cross { width: 34px; height: 34px; position: relative; flex: none; }
+    .cross::before, .cross::after { content: ""; position: absolute; background: var(--cross); border-radius: 3px; }
+    .cross::before { left: 12px; top: 2px; width: 10px; height: 30px; }
+    .cross::after { left: 2px; top: 12px; width: 30px; height: 10px; }
+    .topbar .tagline { color: var(--muted); font-size: .95rem; font-weight: 400; }
+    .emergency { font-size: .85rem; color: var(--cross); font-weight: 700; }
+
+    .hero { background: linear-gradient(135deg, #136c62 0%, #2b7a9e 100%); color: #fff; padding: 40px 16px 48px; }
+    .hero-inner { max-width: 1040px; margin: 0 auto; display: grid; gap: 28px; grid-template-columns: 1.3fr 1fr; align-items: center; }
+    @media (max-width: 760px) { .hero-inner { grid-template-columns: 1fr; } .hero h1 { font-size: 1.8rem; } }
+    .pill { display: inline-block; background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.4);
+      border-radius: 99px; padding: 4px 12px; font-size: .9rem; margin-bottom: 12px; }
+    .hero h1 { font-size: 2.3rem; line-height: 1.15; margin: 0 0 10px; }
+    .hero .tag { font-size: 1.15rem; margin: 0 0 6px; opacity: .95; }
+    .hero .kn { font-size: 1.05rem; margin: 0 0 22px; opacity: .9; }
+    .cta { display: inline-block; background: #fff; color: #136c62; font-weight: 700; font-size: 1.1rem;
+      padding: 14px 22px; border-radius: 12px; text-decoration: none; margin: 0 10px 10px 0; box-shadow: 0 4px 14px rgba(0,0,0,.15); }
+    .cta.ghost { background: transparent; color: #fff; border: 2px solid #fff; box-shadow: none; }
+    .live { margin-top: 8px; font-size: .95rem; background: rgba(0,0,0,.18); display: inline-block; padding: 6px 12px; border-radius: 8px; }
+
+    .ward { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.3); border-radius: 20px; padding: 18px; }
+    .ward-title { font-weight: 700; margin-bottom: 10px; }
+    .chart { background: #fff; color: #163536; border-radius: 12px; padding: 12px 14px; font-size: .95rem; }
+    .chart .row2 { display: flex; justify-content: space-between; gap: 8px; border-bottom: 1px dashed #d6dcda; padding: 6px 0; }
+    .chart .row2:last-child { border-bottom: 0; }
+    .ok { color: #136c62; font-weight: 700; } .warn { color: #a74332; font-weight: 700; }
+    .team { font-size: 2.2rem; letter-spacing: 6px; text-align: center; margin-top: 12px; }
+
+    .stats { max-width: 1040px; margin: -24px auto 0; padding: 0 16px; display: grid; gap: 12px;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); position: relative; }
+    .stat { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; text-align: center;
+      box-shadow: 0 6px 16px rgba(0,0,0,.08); }
+    .stat .big { font-size: 1.6rem; } .stat b { display: block; font-size: 1.05rem; } .stat span { color: var(--muted); font-size: .88rem; }
+
+    .section { max-width: 1040px; margin: 0 auto; padding: 30px 16px 6px; }
+    .section h2 { margin: 0 0 14px; font-size: 1.45rem; display: flex; align-items: center; gap: 10px; }
+    .section h2 .ic { width: 40px; height: 40px; border-radius: 50%; background: var(--teal-soft); display: grid; place-items: center; font-size: 1.3rem; }
+    .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+    .box { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; border-top: 4px solid var(--teal); }
+    .box.red { border-top-color: var(--cross); } .box.blue { border-top-color: var(--nurse); }
+    .emoji { font-size: 2rem; line-height: 1; margin-bottom: 8px; }
+    .box h3 { margin: 0 0 6px; font-size: 1.05rem; color: var(--teal); }
+    .box p { margin: 0; font-size: .97rem; }
+    .step { display: inline-block; font-size: .8rem; font-weight: 700; color: #fff; background: #136c62; border-radius: 99px; padding: 2px 10px; margin-bottom: 8px; }
+    .say-list { margin: 0; padding-left: 0; list-style: none; }
+    .say-list li { margin: 6px 0; }
+    .kbd { background: var(--teal-soft); border-radius: 6px; padding: 1px 6px; }
+    .patients { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+    .patients li { background: var(--sky); border-radius: 10px; padding: 6px 10px; font-size: .93rem; }
+    .ecg { display: block; width: 100%; height: 40px; margin: 26px 0 0; }
+    .ecg path { stroke: var(--cross); }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="logo"><span class="cross" aria-hidden="true"></span> MaatuMitra Voice
+      <span class="tagline">· Clinic &amp; home-visit records</span></div>
+    <div class="emergency">🚑 Not for emergencies: call 108</div>
+  </div>
+
+  <div class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="pill">🏥 For health centres, ASHA workers, nurses and doctors</span>
+        <h1>🩺 Speak the patient visit.<br>Get a doctor-checked record.</h1>
+        <p class="tag">Nurses and health workers talk in Kannada; MaatuMitra writes down the medicines, doses and symptoms.</p>
+        <p class="kn">ಭೇಟಿಯನ್ನು ಮಾತನಾಡಿ — ವೈದ್ಯರು ಪರಿಶೀಲಿಸಿದ ದಾಖಲೆ ಪಡೆಯಿರಿ</p>
+        <a class="cta" href="/app">🎤 Start recording a visit</a>
+        <a class="cta ghost" href="/app#doctor">👨‍⚕️ Doctor review</a>
+        <div><span class="live" id="live">Checking the speech engine…</span></div>
+      </div>
+      <div class="ward" aria-label="Example visit record">
+        <div class="ward-title">📋 Example visit · Ramesh, 45, Malur</div>
+        <div class="chart">
+          <div class="row2"><span>🤒 Fever</span><span>3 days</span></div>
+          <div class="row2"><span>💉 Cefazolin 1000 mg</span><span class="ok">✓ confirmed</span></div>
+          <div class="row2"><span>💊 Paracetamol?</span><span class="warn">⚠ check name</span></div>
+          <div class="row2"><span>👨‍⚕️ Doctor</span><span>awaiting approval</span></div>
+        </div>
+        <div class="team" aria-hidden="true">👩‍⚕️🧑‍⚕️👨‍⚕️</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="big">🗣️</div><b>Voice first</b><span>no typing needed</span></div>
+    <div class="stat"><div class="big">🔒</div><b>Offline Kannada</b><span>speech stays on this computer</span></div>
+    <div class="stat"><div class="big">✅</div><b>Doctor approves</b><span>before anything is saved</span></div>
+    <div class="stat"><div class="big">🌐</div><b>3 languages</b><span>Kannada, Hindi, Tamil</span></div>
+  </div>
+
+  <div class="section">
+    <h2><span class="ic">👥</span> Who it is for</h2>
+    <div class="grid">
+      <div class="box"><div class="emoji">👩‍⚕️</div><h3>ASHA workers and nurses</h3><p>Record a home or ward visit by talking normally, in Kannada mixed with English drug names.</p></div>
+      <div class="box blue"><div class="emoji">👨‍⚕️</div><h3>Doctors</h3><p>Review a ready draft, listen to the exact words behind each item, and approve before it is saved.</p></div>
+      <div class="box red"><div class="emoji">👪</div><h3>Patients and families</h3><p>Records based on what was actually said, for example whether an antibiotic course was finished.</p></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2><span class="ic">🩺</span> How a visit works</h2>
+    <div class="grid">
+      <div class="box"><span class="step">Step 1</span><div class="emoji">🧑</div><h3>Say the patient</h3><p>“ರೋಗಿಯ ಹೆಸರು ರಮೇಶ್” → “Ramesh, 45, Malur. Start the visit?”</p></div>
+      <div class="box"><span class="step">Step 2</span><div class="emoji">🎤</div><h3>Record the visit</h3><p>Tap the mic, describe symptoms and medicines, tap again. One card appears per item.</p></div>
+      <div class="box"><span class="step">Step 3</span><div class="emoji">💊</div><h3>Confirm by voice</h3><p>Every drug, dose, number or “not” is read back: answer “ಹೌದು ಹೌದು” or “ಇಲ್ಲ ಇಲ್ಲ”.</p></div>
+      <div class="box"><span class="step">Step 4</span><div class="emoji">📋</div><h3>Doctor approves</h3><p>Nothing is saved until a doctor has checked every item. Every change is logged.</p></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2><span class="ic">🛡️</span> Patient safety built in</h2>
+    <div class="grid">
+      <div class="box red"><div class="emoji">❓💊</div><h3>Unsure drug names</h3><p>Shown only as “Possible drug: …? (unconfirmed)”, never written into the record.</p></div>
+      <div class="box red"><div class="emoji">⚠️💉</div><h3>Unusual doses</h3><p>A dose outside the usual range (like 5000 mg cefazolin) is flagged and read back.</p></div>
+      <div class="box blue"><div class="emoji">🔇</div><h3>Noise and silence</h3><p>Silence never fills a record; noisy recordings and unclear words are marked “Needs check”.</p></div>
+      <div class="box blue"><div class="emoji">🔐</div><h3>Private by design</h3><p>Kannada speech is recognized on this computer. No cloud, no API keys.</p></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2><span class="ic">⏱️</span> Try it in 2 minutes</h2>
+    <div class="grid">
+      <div class="box">
+        <h3>🗣️ What to say (Kannada)</h3>
+        <ul class="say-list">
+          <li>🧑 Patient: <span class="kbd">ರೋಗಿಯ ಹೆಸರು ರಮೇಶ್</span></li>
+          <li>✅ Yes: <span class="kbd">ಹೌದು ಹೌದು</span> or <span class="kbd">ಶುರು ಮಾಡಿ</span></li>
+          <li>❌ No: <span class="kbd">ಇಲ್ಲ ಇಲ್ಲ</span></li>
+          <li>🤒 Visit: <span class="kbd">ಜ್ವರ ಮೂರು ದಿನದಿಂದ ಇದೆ. ಸೆಫಾಜೋಲಿನ್ ಸಾವಿರ ಮಿಲಿಗ್ರಾಂ ಇಂಜೆಕ್ಷನ್ ಐದು ದಿನ</span></li>
+        </ul>
+        <p style="margin-top:10px">🎧 No microphone? Every step has sample recordings you can play instead.
+          👨‍⚕️ The doctor screen already has 5 demo records to review.</p>
+      </div>
+      <div class="box blue">
+        <h3>🏥 Demo patients (synthetic)</h3>
+        <ul class="patients" id="patients"></ul>
+      </div>
+    </div>
+    <svg class="ecg" viewBox="0 0 600 40" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 20 H200 L215 20 L225 4 L238 36 L250 12 L258 20 H600" fill="none" stroke-width="2.5"/>
+    </svg>
+  </div>
+
+  <footer>
+    ⚕️ Prototype with synthetic demo patients only; not for clinical use. Kannada speech: IndicConformer
+    (open model, runs offline). Hindi and Tamil use the browser's speech service.
+  </footer>
+  <script>
+    fetch("/api/status").then((r) => r.json()).then((s) => {
+      const sp = s.speech, el = document.getElementById("live");
+      el.textContent = sp.status === "ready" ? "🟢 Speech engine ready (Kannada, offline)"
+        : sp.status === "loading" ? "⏳ Preparing speech engine: " + sp.detail + " (first start only)"
+        : "🔴 Speech engine unavailable: " + sp.detail;
+    }).catch(() => {});
+    const face = (p) => (p.age < 13 ? "🧒" : p.age >= 55 ? "🧓" : "🧑");
+    fetch("/api/patients").then((r) => r.json()).then((ps) => {
+      document.getElementById("patients").innerHTML = ps.map((p) =>
+        `<li>${face(p)} ${p.names.kn} – ${p.names.en}, ${p.age}, ${p.village}</li>`).join("");
+    }).catch(() => {});
+  </script>
+</body>
+</html>

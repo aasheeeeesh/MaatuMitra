@@ -1,0 +1,124 @@
+{
+ "schema_version": "record.v2",
+ "record_id": "rules-m1-e2-014",
+ "patient_ref": "pt-m1-e2-014",
+ "encounter_type": "pharmacist_dispensing",
+ "source_transcript_id": "m1-e2-014",
+ "extractor": {
+  "name": "m3-rules",
+  "version": "0.2.0+negtable-v2+drugs.csv"
+ },
+ "status": "draft",
+ "symptoms": [],
+ "medications": [
+  {
+   "drug": "amoxicillin",
+   "dose_value": 1,
+   "dose_unit": "capsule",
+   "frequency_per_day": 2,
+   "duration_days": 5,
+   "negated": false,
+   "evidence": {
+    "span_text": "ಅಮಾಕ್ಸಿಸಿಲಿನ್ ಒಂದು ಕ್ಯಾಪ್ಸೂಲ್ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿನ",
+    "char_start": 0,
+    "char_end": 55,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": "oral",
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": "capsule",
+   "as_needed": null,
+   "food_timing": null,
+   "status": "prescribed",
+   "speaker": "unknown",
+   "field_evidence": {
+    "route": {
+     "span_text": "ಕ್ಯಾಪ್ಸೂಲ್",
+     "char_start": 19,
+     "char_end": 29,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "formulation": {
+     "span_text": "ಕ್ಯಾಪ್ಸೂಲ್",
+     "char_start": 19,
+     "char_end": 29,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "status": {
+     "span_text": "ತೆಗೆದುಕೊಳ್ಳಿ",
+     "char_start": 56,
+     "char_end": 68,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  },
+  {
+   "drug": "diclofenac",
+   "dose_value": 50,
+   "dose_unit": "mg",
+   "frequency_per_day": 2,
+   "duration_days": 3,
+   "negated": false,
+   "evidence": {
+    "span_text": "diclofenac 50 ಎಂ.ಜಿ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಮೂರು ದಿವಸ",
+    "char_start": 70,
+    "char_end": 124,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": "oral",
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": "tablet",
+   "as_needed": null,
+   "food_timing": null,
+   "status": "prescribed",
+   "speaker": "unknown",
+   "field_evidence": {
+    "route": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 90,
+     "char_end": 96,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "formulation": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 90,
+     "char_end": 96,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "status": {
+     "span_text": "ತೆಗೆದುಕೊಳ್ಳಿ",
+     "char_start": 125,
+     "char_end": 137,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  }
+ ],
+ "advice": [
+  {
+   "text": "take after food",
+   "negated": false,
+   "evidence": {
+    "span_text": "ಊಟದ ನಂತರ",
+    "char_start": 173,
+    "char_end": 181,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "speaker": "unknown"
+  }
+ ],
+ "follow_up": null,
+ "patient_age_band": null,
+ "weight_kg": null
+}

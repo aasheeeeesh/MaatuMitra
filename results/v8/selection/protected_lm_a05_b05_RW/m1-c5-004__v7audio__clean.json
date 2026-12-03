@@ -1,0 +1,259 @@
+{
+ "input": {
+  "id": "m1-c5-004__v7audio__clean",
+  "conversation": "m1-c5-004",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-c5-004.wav",
+  "audio_sha256": "f5076249664fe0fd9dd2935e827e0c20135336852498ae1600885142edab94e1",
+  "reference_file": "data/transcripts/gold/m1-c5-004__gold.json",
+  "reference_sha256": "bfb7ad55090cde3c0dba21701db2a354a52cbbd1ab5362657ff0dafe260e04e7"
+ },
+ "config": "protected_lm_a05_b05_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam, regions replaced by LM-fused beam unless critical (negation/number/unit)",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.5,
+  "beta": 0.5,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-c5-004__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ನನಗೆ ಜ್ವರ ಇದೇ ಮನೆಯಲ್ಲಿ ಇದ್ದ ಲೇವೋ್ಾಕ್ಸಾಸಿನ್ ತೆಗೆದುಕೊಳ್ಳಬಹುದ ಇಲ್ಲ ಸ್ವಯನುಕೋಷದಿ ಮಾಡದೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ",
+  "words": [
+   {
+    "w": "ನನಗೆ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 5,
+    "char_end": 9,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೇ",
+    "char_start": 10,
+    "char_end": 13,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮನೆಯಲ್ಲಿ",
+    "char_start": 14,
+    "char_end": 22,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದ್ದ",
+    "char_start": 23,
+    "char_end": 27,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಲೇವೋ್ಾಕ್ಸಾಸಿನ್",
+    "char_start": 28,
+    "char_end": 42,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಬಹುದ",
+    "char_start": 43,
+    "char_end": 58,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 59,
+    "char_end": 63,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸ್ವಯನುಕೋಷದಿ",
+    "char_start": 64,
+    "char_end": 75,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾಡದೆ",
+    "char_start": 76,
+    "char_end": 81,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವೈದ್ಯರನ್ನು",
+    "char_start": 82,
+    "char_end": 92,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಂಪರ್ಕಿಸಿ",
+    "char_start": 93,
+    "char_end": 102,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 748.9,
+  "audio_duration_s": 13.464,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:03:34Z"
+ },
+ "reference_text": "ನನಗೆ ಜ್ವರ ಇದೆ, ಮನೆಯಲ್ಲಿ ಇದ್ದ ಲೇವೋಫ್ಲಾಕ್ಸಾಸಿನ್ ತೆಗೆದುಕೊಳ್ಳಬಹುದಾ?\nಇಲ್ಲ.\nಸ್ವಯಂ ಔಷಧಿ ಮಾಡದೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+ "metrics": {
+  "ref_chars": 108,
+  "char_edits": 13,
+  "cer": 0.12037037037037036,
+  "ref_graphemes": 72,
+  "grapheme_edits": 13,
+  "gcer": 0.18055555555555555,
+  "ref_words": 13,
+  "word_edits": 7,
+  "wer": 0.5384615384615384,
+  "ref_chars_nopunct": 104,
+  "cer_nopunct": 0.08653846153846154,
+  "word_edits_nopunct": 5,
+  "ref_words_nopunct": 13,
+  "wer_nopunct": 0.38461538461538464
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-c5-004__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-c5-004__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "fever",
+    "present": false,
+    "evidence": {
+     "span_text": "ಜ್ವರ ಇದೇ ಮನೆಯಲ್ಲಿ ಇದ್ದ ಲೇವೋ್ಾಕ್ಸಾಸಿನ್ ತೆಗೆದುಕೊಳ್ಳಬಹುದ ಇಲ್ಲ ಸ್ವಯನುಕೋಷದಿ ಮಾಡದೆ",
+     "char_start": 5,
+     "char_end": 81,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-c5-004__v7audio__clean",
+  "source_transcript_id": "m1-c5-004__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "levofloxacin.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "levofloxacin.status",
+   "reference": "advised_against",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: levofloxacin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ],
+ "suggestions": [
+  {
+   "drug": "levofloxacin",
+   "status": "unconfirmed suggestion; check the audio",
+   "plain_span": {
+    "start": 28,
+    "end": 42,
+    "text": "ಲೇವೋ್ಾಕ್ಸಾಸಿನ್"
+   },
+   "biased_text": "ಲೇವೋಫ್ಲಾಕ್ಸಾಸಿನ್"
+  }
+ ],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 1,
+  "correct": 1,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

@@ -1,0 +1,291 @@
+{
+ "input": {
+  "id": "m1-c4-001__mms_kan_base__clean",
+  "conversation": "m1-c4-001",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-c4-001.wav",
+  "audio_sha256": "3ee47082cf8ab2d4919899ccf7d1e553c0415e38aea9f7dd6514200d4b754789",
+  "reference_file": "data/transcripts/gold/m1-c4-001__gold.json",
+  "reference_sha256": "0bd82212c57ba2130417880f5f048c79b9febcccf6f93e0df97bcb9764e6880c",
+  "original_audio_sha256": "3ee47082cf8ab2d4919899ccf7d1e553c0415e38aea9f7dd6514200d4b754789"
+ },
+ "config": "vaani_tdt",
+ "settings": {
+  "language": "kn",
+  "decoder": "tdt",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "non_speech_guard": true,
+  "vad_trimming": false,
+  "word_timestamps": false,
+  "word_confidence": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-c4-001__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "vaani-fastconformer-kannada-int8",
+   "revision": "0f0f0080ea1e3da6e18eb6fbbbf1a4d0340b29b2"
+  },
+  "text": "ಜ್ವರ ಕಡಿನೆ ಆದಮೇಲೆ ಏನು ಮಾಡಿದೆ ಸತ್ತಿಯೋರಾಕ್ಸಿನ್ ತಾಲ ಮೆಲಿಗಾನ್ ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ ಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳ ಕೂಡಲು",
+  "words": [
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕಡಿನೆ",
+    "char_start": 5,
+    "char_end": 10,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆದಮೇಲೆ",
+    "char_start": 11,
+    "char_end": 17,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಏನು",
+    "char_start": 18,
+    "char_end": 21,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾಡಿದೆ",
+    "char_start": 22,
+    "char_end": 28,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸತ್ತಿಯೋರಾಕ್ಸಿನ್",
+    "char_start": 29,
+    "char_end": 44,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತಾಲ",
+    "char_start": 45,
+    "char_end": 48,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೆಲಿಗಾನ್",
+    "char_start": 49,
+    "char_end": 57,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 58,
+    "char_end": 64,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳದೆ",
+    "char_start": 65,
+    "char_end": 78,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಿಟ್ಟೆ",
+    "char_start": 79,
+    "char_end": 85,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಉಳಿದ",
+    "char_start": 86,
+    "char_end": 90,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 91,
+    "char_end": 97,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಹಂಚಿಕೊಳ್ಳ",
+    "char_start": 98,
+    "char_end": 107,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೂಡಲು",
+    "char_start": 108,
+    "char_end": 113,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 2572.9,
+  "audio_duration_s": 14.056,
+  "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX TDT",
+  "created_at": "2026-11-15T19:15:51Z"
+ },
+ "reference_text": "ಜ್ವರ ಕಡಿಮೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದಿರಿ?\nಸೆಫ್ಯುರಾಕ್ಸಿಮ್ 500 mg ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ.\nಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳ ಕೂಡದು.",
+ "metrics": {
+  "ref_chars": 112,
+  "char_edits": 26,
+  "cer": 0.23214285714285715,
+  "ref_graphemes": 73,
+  "grapheme_edits": 20,
+  "gcer": 0.273972602739726,
+  "ref_words": 16,
+  "word_edits": 9,
+  "wer": 0.5625,
+  "ref_chars_nopunct": 109,
+  "cer_nopunct": 0.21100917431192662,
+  "word_edits_nopunct": 8,
+  "ref_words_nopunct": 16,
+  "wer_nopunct": 0.5
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-c4-001__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-c4-001__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "fever",
+    "present": false,
+    "evidence": {
+     "span_text": "ಜ್ವರ ಕಡಿನೆ ಆದಮೇಲೆ ಏನು ಮಾಡಿದೆ ಸತ್ತಿಯೋರಾಕ್ಸಿನ್ ತಾಲ ಮೆಲಿಗಾನ್ ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳದೆ",
+     "char_start": 0,
+     "char_end": 78,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [
+   {
+    "text": "do not share leftover tablets",
+    "negated": true,
+    "evidence": {
+     "span_text": "ಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳ ಕೂಡಲು",
+     "char_start": 86,
+     "char_end": 113,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "speaker": "unknown"
+   }
+  ],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-c4-001__mms_kan_base__clean",
+  "source_transcript_id": "m1-c4-001__mms_kan_base__clean",
+  "events": [
+   {
+    "rule": "phrase",
+    "pattern": "ADV-LEFTOVER-SHARE",
+    "negated": true
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "cefuroxime.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.dose_value",
+   "reference": 500,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.status",
+   "reference": "stopped_early",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefuroxime",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": null,
+   "output": false,
+   "comparison": "extra"
+  }
+ ]
+}

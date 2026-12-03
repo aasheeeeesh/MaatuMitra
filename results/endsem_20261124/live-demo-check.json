@@ -1,0 +1,15 @@
+{
+  "ui_url": "http://127.0.0.1:18501",
+  "api_url": "http://127.0.0.1:18000",
+  "record_id": "2449f555-8c0b-449d-8919-dafd9597230f",
+  "source_audio": "data/audio/tts/dev/mms_kan_base/clean/m1-c4-001.wav",
+  "model": {
+    "name": "indicconformer-kannada-int8",
+    "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "transcript": "ಜ್ವರ ಕಡಿಮೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದಿ ಸಥೊರಾಕ್ಸಿನ್ ತಾಲ ಮೆಲಿಗ್ರಾನ್ ಮಾತ್ರರೆ ತೆಗೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ ಉಳಿದ ಮಾತ್ರರೆ ಹಂಚಿಕೊಳ್ಳ ಕೂಡನು",
+  "latency_ms": 2840.7,
+  "status": "draft",
+  "requires_human_review": true,
+  "ui_health_status": 200
+}

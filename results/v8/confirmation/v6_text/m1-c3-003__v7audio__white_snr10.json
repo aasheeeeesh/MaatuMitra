@@ -1,0 +1,198 @@
+{
+ "input": {
+  "id": "m1-c3-003__v7audio__white_snr10",
+  "conversation": "m1-c3-003",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-c3-003.wav",
+  "audio_sha256": "6aba5131334bd7867073aaacaf7770b83a272a3c68a9e854473c520e6a249051",
+  "reference_file": "data/transcripts/gold/m1-c3-003__gold.json",
+  "reference_sha256": "e9885c5ae3963c6da5e4af7efa178d233402f97771c0879db382f63618084ac6"
+ },
+ "config": "v6_text",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "greedy",
+  "fix_a": true,
+  "repair": false,
+  "written_form": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-c3-003__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಸೆಫಲ್ ಆಕ್ಸೆಂ್ ಎಲ್ಲಾ ಮುಗಿಸ್ತಿದ್ದೀರಾ ಇಲ್ಲ ಉಳಿದ ಮಾತ ಬೇರೆಯವರಿಗೆ ಕೊಡಕೂಡದು",
+  "words": [
+   {
+    "w": "ಸೆಫಲ್",
+    "char_start": 0,
+    "char_end": 5,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆಕ್ಸೆಂ್",
+    "char_start": 6,
+    "char_end": 13,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಎಲ್ಲಾ",
+    "char_start": 14,
+    "char_end": 19,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮುಗಿಸ್ತಿದ್ದೀರಾ",
+    "char_start": 20,
+    "char_end": 34,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 35,
+    "char_end": 39,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಉಳಿದ",
+    "char_start": 40,
+    "char_end": 44,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ",
+    "char_start": 45,
+    "char_end": 48,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬೇರೆಯವರಿಗೆ",
+    "char_start": 49,
+    "char_end": 59,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೊಡಕೂಡದು",
+    "char_start": 60,
+    "char_end": 68,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 333.1,
+  "audio_duration_s": 8.968,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:29:23Z"
+ },
+ "reference_text": "ಸೆಫಲೆಕ್ಸಿನ್ ಎಲ್ಲ ಮುಗಿಸಿದಿರಾ?\nಇಲ್ಲಾ.\nಉಳಿದ ಮಾತ್ರೆ ಬೇರೆಯವರಿಗೆ ಕೊಡಕೂಡದು.",
+ "metrics": {
+  "ref_chars": 68,
+  "char_edits": 18,
+  "cer": 0.2647058823529412,
+  "ref_graphemes": 44,
+  "grapheme_edits": 16,
+  "gcer": 0.36363636363636365,
+  "ref_words": 8,
+  "word_edits": 7,
+  "wer": 0.875,
+  "ref_chars_nopunct": 65,
+  "cer_nopunct": 0.23076923076923078,
+  "word_edits_nopunct": 6,
+  "ref_words_nopunct": 8,
+  "wer_nopunct": 0.75
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-c3-003__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-c3-003__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-c3-003__v7audio__white_snr10",
+  "source_transcript_id": "m1-c3-003__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cephalexin.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cephalexin.status",
+   "reference": "stopped_early",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cephalexin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

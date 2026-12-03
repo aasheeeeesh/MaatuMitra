@@ -1,0 +1,192 @@
+{
+ "input": {
+  "id": "m1-b3-002__v7audio__white_snr10",
+  "conversation": "m1-b3-002",
+  "phase": "selection",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-b3-002.wav",
+  "audio_sha256": "05fe00d10b9b5f1c42643faa0e2475b99b73944a4a3b8aff0493a8c6e3d421d7",
+  "reference_file": "data/transcripts/gold/m1-b3-002__gold.json",
+  "reference_sha256": "68d045cc574bf1362333f0a736f78295003c945050496540320d259ef40a445b"
+ },
+ "config": "protected_lm_a08_b10_RW",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "beam, regions replaced by LM-fused beam unless critical (negation/number/unit)",
+  "fix_a": true,
+  "repair": true,
+  "written_form": true,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.8,
+  "beta": 1.0,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b3-002__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಈ ಸುತ್ತನ್ನು ತೆಗೆದುಕೊಂಡಿದ್ದ ಕೆಮ್ಮು ಇದೆಯಾ",
+  "words": [
+   {
+    "w": "ಈ",
+    "char_start": 0,
+    "char_end": 1,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸುತ್ತನ್ನು",
+    "char_start": 2,
+    "char_end": 11,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಂಡಿದ್ದ",
+    "char_start": 12,
+    "char_end": 26,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೆಮ್ಮು",
+    "char_start": 27,
+    "char_end": 33,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೆಯಾ",
+    "char_start": 34,
+    "char_end": 39,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 1464.4,
+  "audio_duration_s": 7.82,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T02:21:13Z"
+ },
+ "reference_text": "ಈ ವಾರ ಸೆಫ್ಯುರೋಕ್ಸಿಮ್ ತೆಗೆದುಕೊಂಡಿದ್ದೀರಾ?\nಹೌದು.\nಕೆಮ್ಮು ಇದೆಯಾ?\nಹೌದು.",
+ "metrics": {
+  "ref_chars": 65,
+  "char_edits": 32,
+  "cer": 0.49230769230769234,
+  "ref_graphemes": 39,
+  "grapheme_edits": 22,
+  "gcer": 0.5641025641025641,
+  "ref_words": 8,
+  "word_edits": 6,
+  "wer": 0.75,
+  "ref_chars_nopunct": 61,
+  "cer_nopunct": 0.45901639344262296,
+  "word_edits_nopunct": 5,
+  "ref_words_nopunct": 8,
+  "wer_nopunct": 0.625
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b3-002__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b3-002__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cough",
+    "present": true,
+    "evidence": {
+     "span_text": "ಕೆಮ್ಮು",
+     "char_start": 27,
+     "char_end": 33,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b3-002__v7audio__white_snr10",
+  "source_transcript_id": "m1-b3-002__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cefuroxime.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefuroxime.status",
+   "reference": "already_taken",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefuroxime",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cough",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 1,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

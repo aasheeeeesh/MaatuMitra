@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+server/data/
+.env
+!server/static/samples/*.wav

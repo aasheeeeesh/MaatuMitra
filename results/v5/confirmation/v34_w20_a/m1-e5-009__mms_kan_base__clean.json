@@ -1,0 +1,391 @@
+{
+ "input": {
+  "id": "m1-e5-009__mms_kan_base__clean",
+  "conversation": "m1-e5-009",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-e5-009.wav",
+  "audio_sha256": "1b3d17b4eb79599d104cbd81e8f27d41b9854d3e06ff007bea02e63db25c4385",
+  "reference_file": "data/transcripts/gold/m1-e5-009__gold.json",
+  "reference_sha256": "6055b618aded27a126eb6435aa0212aa090d028e486dc797ebd980e3fa1022d5",
+  "original_audio_sha256": "1b3d17b4eb79599d104cbd81e8f27d41b9854d3e06ff007bea02e63db25c4385"
+ },
+ "config": "v34_w20_a",
+ "settings": {
+  "language": "kn",
+  "features": "onnx_asr 0.12.0 NemoPreprocessorNumpy('nemo80')",
+  "decoder": "beam",
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "vocabulary": "v34",
+  "hotword_weight": 20.0,
+  "fix_a_rejoin_before_vowel_sign": true,
+  "fix_b_min_grapheme_clusters": null,
+  "non_speech_guard": true,
+  "vad_trimming": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e5-009__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಐರನ್ ಕ ಆಸಿಡ್ ತಗ ಮಿಲಿಗಾನ್ ಮಾತ್ರ ದಿನಕ್ಕೆ ಮೂರುೂ ಬಾರಿ ಮೂರು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಇದು ಸಿಪ್ರೋಫ್ಲಾಕ್ಸಾಸಿನ್ ಮಾತ್ರೇನಾ ಇದು ಸಿಪ್ರೋಫ್ಲಾಕ್ಸಾಸಿನ್ ಅಲ್ಲ ನಾನು ಹೇಳಿದ ಮಾತ್ರರೆ ಬೇ",
+  "words": [
+   {
+    "w": "ಐರನ್",
+    "char_start": 0,
+    "char_end": 4,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕ",
+    "char_start": 5,
+    "char_end": 6,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆಸಿಡ್",
+    "char_start": 7,
+    "char_end": 12,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತಗ",
+    "char_start": 13,
+    "char_end": 15,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಿಲಿಗಾನ್",
+    "char_start": 16,
+    "char_end": 24,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 25,
+    "char_end": 30,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 31,
+    "char_end": 38,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರುೂ",
+    "char_start": 39,
+    "char_end": 44,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 45,
+    "char_end": 49,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 50,
+    "char_end": 54,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 55,
+    "char_end": 58,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 59,
+    "char_end": 71,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದು",
+    "char_start": 72,
+    "char_end": 75,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಿಪ್ರೋಫ್ಲಾಕ್ಸಾಸಿನ್",
+    "char_start": 76,
+    "char_end": 94,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರೇನಾ",
+    "char_start": 95,
+    "char_end": 103,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದು",
+    "char_start": 104,
+    "char_end": 107,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಸಿಪ್ರೋಫ್ಲಾಕ್ಸಾಸಿನ್",
+    "char_start": 108,
+    "char_end": 126,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಅಲ್ಲ",
+    "char_start": 127,
+    "char_end": 131,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನಾನು",
+    "char_start": 132,
+    "char_end": 136,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಹೇಳಿದ",
+    "char_start": 137,
+    "char_end": 142,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಮಾತ್ರರೆ",
+    "char_start": 143,
+    "char_end": 150,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಬೇ",
+    "char_start": 151,
+    "char_end": 153,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 7554.7,
+  "audio_duration_s": 17.912,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-16T14:18:17Z"
+ },
+ "reference_text": "Ibuprofen 200 mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.\nಇದು ಸಿಪ್ರೋಫ್ಲಾಕ್ಸಾಸಿನ್ ಮಾತ್ರೆನಾ?\nಇದು ಸಿಪ್ರೋಫ್ಲಾಕ್ಸಾಸಿನ್ ಅಲ್ಲ, ನಾನು ಹೇಳಿದ ಮಾತ್ರೆ ಬೇರೆ.",
+ "metrics": {
+  "ref_chars": 150,
+  "char_edits": 33,
+  "cer": 0.22,
+  "ref_graphemes": 97,
+  "grapheme_edits": 25,
+  "gcer": 0.25773195876288657,
+  "ref_words": 20,
+  "word_edits": 12,
+  "wer": 0.6,
+  "ref_chars_nopunct": 146,
+  "cer_nopunct": 0.19863013698630136,
+  "word_edits_nopunct": 10,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 0.5
+ },
+ "critical": {
+  "drug": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "number": {
+   "hits": 1,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e5-009__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e5-009__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [
+   {
+    "drug": "ciprofloxacin",
+    "dose_value": null,
+    "dose_unit": null,
+    "frequency_per_day": null,
+    "duration_days": 3,
+    "negated": true,
+    "evidence": {
+     "span_text": "ಐರನ್ ಕ ಆಸಿಡ್ ತಗ ಮಿಲಿಗಾನ್ ಮಾತ್ರ ದಿನಕ್ಕೆ ಮೂರುೂ ಬಾರಿ ಮೂರು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಇದು ಸಿಪ್ರೋಫ್ಲಾಕ್ಸಾಸಿನ್ ಮಾತ್ರೇನಾ ಇದು ಸಿಪ್ರೋಫ್ಲಾಕ್ಸಾಸಿನ್ ಅಲ್ಲ",
+     "char_start": 0,
+     "char_end": 131,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "route": null,
+    "strength_value": null,
+    "strength_unit": null,
+    "formulation": null,
+    "as_needed": null,
+    "food_timing": null,
+    "status": "unknown",
+    "speaker": "unknown",
+    "field_evidence": {}
+   }
+  ],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e5-009__mms_kan_base__clean",
+  "source_transcript_id": "m1-e5-009__mms_kan_base__clean",
+  "events": [
+   {
+    "rule": "drug_match",
+    "drug": "ciprofloxacin",
+    "match_type": "exact",
+    "form": "ಸಿಪ್ರೋಫ್ಲಾಕ್ಸಾಸಿನ್",
+    "char_start": 76
+   },
+   {
+    "rule": "drug_match",
+    "drug": "ciprofloxacin",
+    "match_type": "exact",
+    "form": "ಸಿಪ್ರೋಫ್ಲಾಕ್ಸಾಸಿನ್",
+    "char_start": 108
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "ciprofloxacin.duration_days",
+   "reference": null,
+   "output": 3,
+   "comparison": "extra"
+  },
+  {
+   "field": "ciprofloxacin.negated",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  },
+  {
+   "field": "ciprofloxacin.status",
+   "reference": "unknown",
+   "output": "unknown",
+   "comparison": "match"
+  },
+  {
+   "field": "ibuprofen.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.dose_value",
+   "reference": 200,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.duration_days",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ciprofloxacin",
+   "reference": "entry exists",
+   "output": "entry exists",
+   "comparison": "match"
+  },
+  {
+   "field": "medication entry: ibuprofen",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

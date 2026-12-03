@@ -1,0 +1,465 @@
+{
+ "input": {
+  "id": "m1-g7-010__mms_kan_base__white_snr10",
+  "conversation": "m1-g7-010",
+  "phase": "evaluation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-g7-010.wav",
+  "audio_sha256": "1094c7aeb6f2f03e70c51bdfdf6edc1a628d5ac81150acf074c76e025aceeee4",
+  "reference_file": "data/transcripts/gold/m1-g7-010__gold.json",
+  "reference_sha256": "1a7f855b9c1d8099092654d930f849715794a68fa1f9791eb3398bd9eac613a5",
+  "original_audio_sha256": "1094c7aeb6f2f03e70c51bdfdf6edc1a628d5ac81150acf074c76e025aceeee4"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g7-010__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಸೆಫಾಜೋಲಿನ್ ಮಿಲಿಗ್ರಾಮ್ ಇಂಜೆಕ್ಷನ್ ತಿನ್ನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿವಸ ಕೊಡುತ್ತೇವೆ ಯಾರ ಸಿಟಮಾಲ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಭಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ ಸರಿ ಡಾಕ್ಟೆಂಟ್ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಸೆಫಾಜೋಲಿನ್",
+    "char_start": 0,
+    "char_end": 10,
+    "start": 0.0,
+    "end": 1.38,
+    "conf": 0.9654530129934612
+   },
+   {
+    "w": "ಮಿಲಿಗ್ರಾಮ್",
+    "char_start": 11,
+    "char_end": 21,
+    "start": 1.38,
+    "end": 2.6,
+    "conf": 0.967410726679696
+   },
+   {
+    "w": "ಇಂಜೆಕ್ಷನ್",
+    "char_start": 22,
+    "char_end": 31,
+    "start": 2.6,
+    "end": 3.44,
+    "conf": 0.9570274576544762
+   },
+   {
+    "w": "ತಿನ್ನಕ್ಕೆ",
+    "char_start": 32,
+    "char_end": 41,
+    "start": 3.44,
+    "end": 3.96,
+    "conf": 0.936774980276823
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 42,
+    "char_end": 46,
+    "start": 3.96,
+    "end": 4.44,
+    "conf": 0.9955497607588768
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 47,
+    "char_end": 51,
+    "start": 4.44,
+    "end": 4.88,
+    "conf": 0.9986061379313469
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 52,
+    "char_end": 55,
+    "start": 4.88,
+    "end": 5.64,
+    "conf": 0.9970076481501261
+   },
+   {
+    "w": "ದಿವಸ",
+    "char_start": 56,
+    "char_end": 60,
+    "start": 5.64,
+    "end": 6.0,
+    "conf": 0.9982814863324165
+   },
+   {
+    "w": "ಕೊಡುತ್ತೇವೆ",
+    "char_start": 61,
+    "char_end": 71,
+    "start": 6.0,
+    "end": 6.88,
+    "conf": 0.9968706055691368
+   },
+   {
+    "w": "ಯಾರ",
+    "char_start": 72,
+    "char_end": 75,
+    "start": 6.88,
+    "end": 8.36,
+    "conf": 0.9985692997773489
+   },
+   {
+    "w": "ಸಿಟಮಾಲ್",
+    "char_start": 76,
+    "char_end": 83,
+    "start": 8.36,
+    "end": 9.16,
+    "conf": 0.9472105457232549
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 84,
+    "char_end": 88,
+    "start": 9.16,
+    "end": 9.84,
+    "conf": 0.99347984790802
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 89,
+    "char_end": 95,
+    "start": 9.84,
+    "end": 10.32,
+    "conf": 0.987696804783561
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 96,
+    "char_end": 103,
+    "start": 10.32,
+    "end": 11.52,
+    "conf": 0.9972113645993747
+   },
+   {
+    "w": "ನಾಲ್ಕು",
+    "char_start": 104,
+    "char_end": 110,
+    "start": 11.52,
+    "end": 12.26,
+    "conf": 0.9505249641158364
+   },
+   {
+    "w": "ಭಾರಿ",
+    "char_start": 111,
+    "char_end": 115,
+    "start": 12.26,
+    "end": 12.68,
+    "conf": 0.9916546568274498
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 116,
+    "char_end": 128,
+    "start": 12.68,
+    "end": 13.32,
+    "conf": 0.964204640492149
+   },
+   {
+    "w": "ಸರಿ",
+    "char_start": 129,
+    "char_end": 132,
+    "start": 13.32,
+    "end": 15.1,
+    "conf": 0.9694047967592875
+   },
+   {
+    "w": "ಡಾಕ್ಟೆಂಟ್",
+    "char_start": 133,
+    "char_end": 142,
+    "start": 15.1,
+    "end": 16.02,
+    "conf": 0.8813838716596365
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 143,
+    "char_end": 146,
+    "start": 16.02,
+    "end": 16.04,
+    "conf": 0.8489638765652975
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 147,
+    "char_end": 150,
+    "start": 16.04,
+    "end": 16.04,
+    "conf": 0.8611327906449636
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 151,
+    "char_end": 154,
+    "start": 16.04,
+    "end": 16.06,
+    "conf": 0.9128790299097697
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 155,
+    "char_end": 158,
+    "start": 16.06,
+    "end": 16.06,
+    "conf": 0.925340493520101
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 159,
+    "char_end": 162,
+    "start": 16.06,
+    "end": 16.06,
+    "conf": 0.9156650503476461
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 163,
+    "char_end": 166,
+    "start": 16.06,
+    "end": 16.06,
+    "conf": 0.92784250775973
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 167,
+    "char_end": 170,
+    "start": 16.06,
+    "end": 16.06,
+    "conf": 0.9495245516300201
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 171,
+    "char_end": 174,
+    "start": 16.06,
+    "end": 16.06,
+    "conf": 0.9459220369656881
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 175,
+    "char_end": 178,
+    "start": 16.06,
+    "end": 16.1,
+    "conf": 0.9499241213003794
+   }
+  ],
+  "latency_ms": 14153.4,
+  "audio_duration_s": 16.12,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:42:56Z"
+ },
+ "reference_text": "Cefazolin ೧೦೦೦ mg injection ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿವಸ ಕೊಡುತ್ತೇವೆ.\nparacetmol ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ನಾಲ್ಕು ಬಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ.\nಸರಿ ಡಾಕ್ಟರ್.",
+ "metrics": {
+  "ref_chars": 136,
+  "char_edits": 85,
+  "cer": 0.625,
+  "ref_graphemes": 99,
+  "grapheme_edits": 60,
+  "gcer": 0.6060606060606061,
+  "ref_words": 19,
+  "word_edits": 20,
+  "wer": 1.0526315789473684,
+  "ref_chars_nopunct": 133,
+  "cer_nopunct": 0.6240601503759399,
+  "word_edits_nopunct": 18,
+  "ref_words_nopunct": 19,
+  "wer_nopunct": 0.9473684210526315
+ },
+ "critical": {
+  "drug": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 4,
+   "reference_mentions": 5,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g7-010__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g7-010__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [
+   {
+    "drug": "cefazolin",
+    "dose_value": 1,
+    "dose_unit": "tablet",
+    "frequency_per_day": null,
+    "duration_days": 5,
+    "negated": false,
+    "evidence": {
+     "span_text": "ಸೆಫಾಜೋಲಿನ್ ಮಿಲಿಗ್ರಾಮ್ ಇಂಜೆಕ್ಷನ್ ತಿನ್ನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿವಸ ಕೊಡುತ್ತೇವೆ ಯಾರ ಸಿಟಮಾಲ್ ಒಂದು ಮಾತ್ರೆ",
+     "char_start": 0,
+     "char_end": 95,
+     "audio_start": 0.0,
+     "audio_end": 10.32
+    },
+    "route": "injection_unspecified",
+    "strength_value": null,
+    "strength_unit": null,
+    "formulation": "injection",
+    "as_needed": null,
+    "food_timing": null,
+    "status": "prescribed",
+    "speaker": "unknown",
+    "field_evidence": {
+     "route": {
+      "span_text": "ಇಂಜೆಕ್ಷನ್",
+      "char_start": 22,
+      "char_end": 31,
+      "audio_start": 2.6,
+      "audio_end": 3.44
+     },
+     "formulation": {
+      "span_text": "ಇಂಜೆಕ್ಷನ್",
+      "char_start": 22,
+      "char_end": 31,
+      "audio_start": 2.6,
+      "audio_end": 3.44
+     },
+     "status": {
+      "span_text": "ಕೊಡುತ್ತೇವೆ",
+      "char_start": 61,
+      "char_end": 71,
+      "audio_start": 6.0,
+      "audio_end": 6.88
+     }
+    }
+   }
+  ],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g7-010__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-g7-010__mms_kan_base__white_snr10",
+  "events": [
+   {
+    "rule": "drug_match",
+    "drug": "cefazolin",
+    "match_type": "exact",
+    "form": "ಸೆಫಾಜೋಲಿನ್",
+    "char_start": 0
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "cefazolin.dose_unit",
+   "reference": "mg",
+   "output": "tablet",
+   "comparison": "different"
+  },
+  {
+   "field": "cefazolin.dose_value",
+   "reference": 1000,
+   "output": 1,
+   "comparison": "different"
+  },
+  {
+   "field": "cefazolin.duration_days",
+   "reference": 5,
+   "output": 5,
+   "comparison": "match"
+  },
+  {
+   "field": "cefazolin.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefazolin.negated",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  },
+  {
+   "field": "cefazolin.status",
+   "reference": "prescribed",
+   "output": "prescribed",
+   "comparison": "match"
+  },
+  {
+   "field": "medication entry: cefazolin",
+   "reference": "entry exists",
+   "output": "entry exists",
+   "comparison": "match"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 4,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

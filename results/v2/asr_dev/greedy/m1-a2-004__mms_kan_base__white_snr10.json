@@ -1,0 +1,104 @@
+{
+ "schema_version": "transcript.v1",
+ "audio_id": "m1-a2-004__mms_kan_base__white_snr10",
+ "source": "tts",
+ "model": {
+  "name": "whisper-small-vaani-kannada",
+  "revision": "65a803da247c0727bbd254b3c421046a60dd140b+ct2-int8"
+ },
+ "text": "ಮಗುವಿಗೆ ಕೆಮ್ಮುಗಿದೆಯಾ ಎಷ್ಟು ದಿನದಿಲ್ಲ ಹೌದು ಕೆಮ್ಮು ಐದು ದಿನದಿಂದ ಇದೆ ಜ್ವರ ಇದೆ",
+ "words": [
+  {
+   "w": "ಮಗುವಿಗೆ",
+   "char_start": 0,
+   "char_end": 7,
+   "start": 0.0,
+   "end": 1.14,
+   "conf": 0.9990515581199101
+  },
+  {
+   "w": "ಕೆಮ್ಮುಗಿದೆಯಾ",
+   "char_start": 8,
+   "char_end": 20,
+   "start": 1.14,
+   "end": 2.26,
+   "conf": 0.9928703023039777
+  },
+  {
+   "w": "ಎಷ್ಟು",
+   "char_start": 21,
+   "char_end": 26,
+   "start": 2.26,
+   "end": 3.06,
+   "conf": 0.9905511207050748
+  },
+  {
+   "w": "ದಿನದಿಲ್ಲ",
+   "char_start": 27,
+   "char_end": 35,
+   "start": 3.06,
+   "end": 3.68,
+   "conf": 0.9665516257286072
+  },
+  {
+   "w": "ಹೌದು",
+   "char_start": 36,
+   "char_end": 40,
+   "start": 3.68,
+   "end": 5.48,
+   "conf": 0.9459489583969116
+  },
+  {
+   "w": "ಕೆಮ್ಮು",
+   "char_start": 41,
+   "char_end": 47,
+   "start": 5.48,
+   "end": 6.06,
+   "conf": 0.9995245066556063
+  },
+  {
+   "w": "ಐದು",
+   "char_start": 48,
+   "char_end": 51,
+   "start": 6.06,
+   "end": 6.56,
+   "conf": 0.9985330402851105
+  },
+  {
+   "w": "ದಿನದಿಂದ",
+   "char_start": 52,
+   "char_end": 59,
+   "start": 6.56,
+   "end": 7.18,
+   "conf": 0.997872280223029
+  },
+  {
+   "w": "ಇದೆ",
+   "char_start": 60,
+   "char_end": 63,
+   "start": 7.18,
+   "end": 7.82,
+   "conf": 0.9748553136984507
+  },
+  {
+   "w": "ಜ್ವರ",
+   "char_start": 64,
+   "char_end": 68,
+   "start": 7.82,
+   "end": 8.5,
+   "conf": 0.9251972394330161
+  },
+  {
+   "w": "ಇದೆ",
+   "char_start": 69,
+   "char_end": 72,
+   "start": 8.5,
+   "end": 8.98,
+   "conf": 0.9973447124163309
+  }
+ ],
+ "latency_ms": 5849.9,
+ "audio_duration_s": 9.3,
+ "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+ "created_at": "2026-11-15T11:19:23Z"
+}

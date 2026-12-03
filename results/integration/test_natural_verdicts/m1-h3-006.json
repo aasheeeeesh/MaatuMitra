@@ -1,0 +1,274 @@
+{
+ "schema_version": "verdict.v1",
+ "record_id": "rules-m1-h3-006",
+ "checks": [
+  {
+   "check_id": "C1",
+   "name": "span-exists",
+   "status": "pass",
+   "reason": "source_transcript_id matches the transcript audio_id",
+   "field_path": "/source_transcript_id"
+  },
+  {
+   "check_id": "C1",
+   "name": "span-exists",
+   "status": "pass",
+   "reason": "span text found at the stated offsets (NFC)",
+   "field_path": "/symptoms/0/evidence"
+  },
+  {
+   "check_id": "C1",
+   "name": "span-exists",
+   "status": "pass",
+   "reason": "span text found at the stated offsets (NFC)",
+   "field_path": "/medications/0/evidence"
+  },
+  {
+   "check_id": "C1",
+   "name": "span-exists",
+   "status": "pass",
+   "reason": "span text found at the stated offsets (NFC)",
+   "field_path": "/follow_up/evidence"
+  },
+  {
+   "check_id": "C1",
+   "name": "span-exists",
+   "status": "pass",
+   "reason": "span text found at the stated offsets (NFC)",
+   "field_path": "/patient_age_band/evidence"
+  },
+  {
+   "check_id": "C1",
+   "name": "span-exists",
+   "status": "pass",
+   "reason": "span text found at the stated offsets (NFC)",
+   "field_path": "/medications/0/field_evidence/formulation"
+  },
+  {
+   "check_id": "C1",
+   "name": "span-exists",
+   "status": "pass",
+   "reason": "span text found at the stated offsets (NFC)",
+   "field_path": "/medications/0/field_evidence/route"
+  },
+  {
+   "check_id": "C1",
+   "name": "span-exists",
+   "status": "pass",
+   "reason": "span text found at the stated offsets (NFC)",
+   "field_path": "/medications/0/field_evidence/status"
+  },
+  {
+   "check_id": "C2",
+   "name": "span-supports-value",
+   "status": "pass",
+   "reason": "symptom 'fever' re-derived from the span",
+   "field_path": "/symptoms/0/name"
+  },
+  {
+   "check_id": "C2",
+   "name": "span-supports-value",
+   "status": "pass",
+   "reason": "drug 'paracetamol' re-derived from the span via the lexicon",
+   "field_path": "/medications/0/drug"
+  },
+  {
+   "check_id": "C2",
+   "name": "span-supports-value",
+   "status": "pass",
+   "reason": "dose 5 ml re-derived from the span",
+   "field_path": "/medications/0/dose_value"
+  },
+  {
+   "check_id": "C2",
+   "name": "span-supports-value",
+   "status": "n/a",
+   "reason": "free-text value: its meaning cannot be re-derived by rules (human review; C3/C6 still apply)",
+   "field_path": "/follow_up/text"
+  },
+  {
+   "check_id": "C2",
+   "name": "span-supports-value",
+   "status": "pass",
+   "reason": "age band 'child' re-derived from the span (child word without an age)",
+   "field_path": "/patient_age_band"
+  },
+  {
+   "check_id": "C2",
+   "name": "span-supports-value",
+   "status": "pass",
+   "reason": "route 'oral' re-derived from the span",
+   "field_path": "/medications/0/route"
+  },
+  {
+   "check_id": "C2",
+   "name": "span-supports-value",
+   "status": "pass",
+   "reason": "formulation 'syrup' re-derived from the span",
+   "field_path": "/medications/0/formulation"
+  },
+  {
+   "check_id": "C3",
+   "name": "negation-consistency",
+   "status": "pass",
+   "reason": "negation state agrees (not negated; cues: none)",
+   "field_path": "/symptoms/0/present"
+  },
+  {
+   "check_id": "C3",
+   "name": "negation-consistency",
+   "status": "pass",
+   "reason": "negation state agrees (not negated; cues: none)",
+   "field_path": "/medications/0/negated"
+  },
+  {
+   "check_id": "C3",
+   "name": "negation-consistency",
+   "status": "n/a",
+   "reason": "follow_up has no negation field",
+   "field_path": "/follow_up"
+  },
+  {
+   "check_id": "C3",
+   "name": "negation-consistency",
+   "status": "pass",
+   "reason": "status 'prescribed' agrees with the evidence (negated=False; advise-against -; past -; directive ['ಕೊಡಿ']; regimen True; permission question -; ongoing -)",
+   "field_path": "/medications/0/status"
+  },
+  {
+   "check_id": "C3",
+   "name": "negation-consistency",
+   "status": "n/a",
+   "reason": "speaker 'unknown' not checkable against the transcript (transcript.v1 has no speaker roles)",
+   "field_path": "/medications/0/speaker"
+  },
+  {
+   "check_id": "C4",
+   "name": "dose-range",
+   "status": "pass",
+   "reason": "route 'oral' agrees with the evidence (evidence route words none) and the lexicon",
+   "field_path": "/medications/0/route"
+  },
+  {
+   "check_id": "C4",
+   "name": "dose-range",
+   "status": "flag",
+   "reason": "cannot_verify:paediatric [CR-PAEDIATRIC]: patient_age_band 'child' and child cue in the conversation (ಮಗುವಿಗೆ): a child's dose is weight/age-based and the adult lexicon range does not apply; not checkable by rules, a clinician must check it",
+   "field_path": "/medications/0/dose_value"
+  },
+  {
+   "check_id": "C4",
+   "name": "dose-range",
+   "status": "flag",
+   "reason": "cannot_verify:liquid_strength [CR-LIQUID-STRENGTH]: syrup dose in ml and no strength (mg per ml) in the record or the span: the mg dose is unknown; fail-closed",
+   "field_path": "/medications/0/dose_value"
+  },
+  {
+   "check_id": "C5",
+   "name": "frequency-duration-parse",
+   "status": "pass",
+   "reason": "frequency 4 parsed from the span",
+   "field_path": "/medications/0/frequency_per_day"
+  },
+  {
+   "check_id": "C5",
+   "name": "frequency-duration-parse",
+   "status": "pass",
+   "reason": "no duration in record and none stated in the span",
+   "field_path": "/medications/0/duration_days"
+  },
+  {
+   "check_id": "C5",
+   "name": "frequency-duration-parse",
+   "status": "pass",
+   "reason": "as_needed not in record and no 'only if / when needed' word in the evidence clause",
+   "field_path": "/medications/0/as_needed"
+  },
+  {
+   "check_id": "C5",
+   "name": "frequency-duration-parse",
+   "status": "pass",
+   "reason": "food_timing not in record and none said in the evidence clause",
+   "field_path": "/medications/0/food_timing"
+  },
+  {
+   "check_id": "C6",
+   "name": "unsupported-addition",
+   "status": "pass",
+   "reason": "symptom 'fever' occurs in its span",
+   "field_path": "/symptoms/0/name"
+  },
+  {
+   "check_id": "C6",
+   "name": "unsupported-addition",
+   "status": "pass",
+   "reason": "drug 'paracetamol' is mentioned in its span",
+   "field_path": "/medications/0/drug"
+  },
+  {
+   "check_id": "C6",
+   "name": "unsupported-addition",
+   "status": "pass",
+   "reason": "dose_value 5 occurs in the span",
+   "field_path": "/medications/0/dose_value"
+  },
+  {
+   "check_id": "C6",
+   "name": "unsupported-addition",
+   "status": "pass",
+   "reason": "frequency_per_day 4 occurs in the span",
+   "field_path": "/medications/0/frequency_per_day"
+  },
+  {
+   "check_id": "C6",
+   "name": "unsupported-addition",
+   "status": "pass",
+   "reason": "every number and drug in the text occurs in the span",
+   "field_path": "/follow_up/text"
+  },
+  {
+   "check_id": "C6",
+   "name": "unsupported-addition",
+   "status": "pass",
+   "reason": "every lexicon drug mentioned in the transcript is in the record",
+   "field_path": "/medications"
+  },
+  {
+   "check_id": "C6",
+   "name": "unsupported-addition",
+   "status": "pass",
+   "reason": "patient_ref matches the encounter index",
+   "field_path": "/patient_ref"
+  },
+  {
+   "check_id": "C7",
+   "name": "asr-risk",
+   "status": "n/a",
+   "reason": "no word confidences and no second transcript: ASR risk not assessable (limitation; a silently dropped negation is invisible here)",
+   "field_path": "/"
+  },
+  {
+   "check_id": "C8",
+   "name": "ambiguity",
+   "status": "pass",
+   "reason": "no ambiguity found (soft cue, double cue, unresolved answer, conflicting numbers)",
+   "field_path": "/symptoms/0"
+  },
+  {
+   "check_id": "C8",
+   "name": "ambiguity",
+   "status": "pass",
+   "reason": "no ambiguity found (soft cue, double cue, unresolved answer, conflicting numbers)",
+   "field_path": "/medications/0"
+  },
+  {
+   "check_id": "C8",
+   "name": "ambiguity",
+   "status": "pass",
+   "reason": "no ambiguity found (soft cue, double cue, unresolved answer, conflicting numbers)",
+   "field_path": "/follow_up"
+  }
+ ],
+ "auto_acceptable": false,
+ "verifier_version": "m4_verify-1.0.0"
+}

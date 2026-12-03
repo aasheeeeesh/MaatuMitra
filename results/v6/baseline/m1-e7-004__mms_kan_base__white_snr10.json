@@ -1,0 +1,365 @@
+{
+ "input": {
+  "id": "m1-e7-004__mms_kan_base__white_snr10",
+  "conversation": "m1-e7-004",
+  "phase": "evaluation",
+  "variant": "white_snr10",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/white_snr10/m1-e7-004.wav",
+  "audio_sha256": "1a744b523a6a0842a48787521aafda76f846f0592cdb1e1d156a731400d6ba94",
+  "reference_file": "data/transcripts/gold/m1-e7-004__gold.json",
+  "reference_sha256": "c3ee3d5d1709d4486dd735a40f0c20963511db285de884e71c8bbf75cc981dde",
+  "original_audio_sha256": "1a744b523a6a0842a48787521aafda76f846f0592cdb1e1d156a731400d6ba94"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e7-004__mms_kan_base__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಮಗುವಿಗೆ ಅತಿ ಸಾರಾರಿನೇ ಓಪಲ್ಲಿಸ್ ಆಗ ಆಗ ಕುಡಿಸಿ ದಿಂಟು ಒಂದು ಮಾತ್ರ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹದಿನಾಲ್ಕು ದಿವಸ ಕುಡಿ ಮಗು ಕುಡಿಯದಿದ್ದರೆ ಆಸ್ಪತ್ರೆಗೆ ಕರೆದುಕೊಂ� ಬನ್ನಿ",
+  "words": [
+   {
+    "w": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 1.1,
+    "conf": 0.9993341181959424
+   },
+   {
+    "w": "ಅತಿ",
+    "char_start": 8,
+    "char_end": 11,
+    "start": 1.1,
+    "end": 1.48,
+    "conf": 0.9931450486183167
+   },
+   {
+    "w": "ಸಾರಾರಿನೇ",
+    "char_start": 12,
+    "char_end": 20,
+    "start": 1.48,
+    "end": 2.16,
+    "conf": 0.9122888762503862
+   },
+   {
+    "w": "ಓಪಲ್ಲಿಸ್",
+    "char_start": 21,
+    "char_end": 29,
+    "start": 2.16,
+    "end": 4.12,
+    "conf": 0.8689762087804931
+   },
+   {
+    "w": "ಆಗ",
+    "char_start": 30,
+    "char_end": 32,
+    "start": 4.12,
+    "end": 4.44,
+    "conf": 0.9941337257623672
+   },
+   {
+    "w": "ಆಗ",
+    "char_start": 33,
+    "char_end": 35,
+    "start": 4.44,
+    "end": 4.78,
+    "conf": 0.9223091900348663
+   },
+   {
+    "w": "ಕುಡಿಸಿ",
+    "char_start": 36,
+    "char_end": 42,
+    "start": 4.78,
+    "end": 5.9,
+    "conf": 0.9934770415226618
+   },
+   {
+    "w": "ದಿಂಟು",
+    "char_start": 43,
+    "char_end": 48,
+    "start": 5.9,
+    "end": 6.94,
+    "conf": 0.8660127088427544
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 49,
+    "char_end": 53,
+    "start": 6.94,
+    "end": 7.28,
+    "conf": 0.9977043569087982
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 54,
+    "char_end": 59,
+    "start": 7.28,
+    "end": 7.64,
+    "conf": 0.9997575812869601
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 60,
+    "char_end": 67,
+    "start": 7.64,
+    "end": 8.26,
+    "conf": 0.9987159508925217
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 68,
+    "char_end": 72,
+    "start": 8.26,
+    "end": 8.68,
+    "conf": 0.9996140375733376
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 73,
+    "char_end": 77,
+    "start": 8.68,
+    "end": 9.14,
+    "conf": 0.9971985220909119
+   },
+   {
+    "w": "ಹದಿನಾಲ್ಕು",
+    "char_start": 78,
+    "char_end": 87,
+    "start": 9.14,
+    "end": 10.3,
+    "conf": 0.9950858915553373
+   },
+   {
+    "w": "ದಿವಸ",
+    "char_start": 88,
+    "char_end": 92,
+    "start": 10.3,
+    "end": 10.72,
+    "conf": 0.9996413066983223
+   },
+   {
+    "w": "ಕುಡಿ",
+    "char_start": 93,
+    "char_end": 97,
+    "start": 10.72,
+    "end": 11.08,
+    "conf": 0.9542377069592476
+   },
+   {
+    "w": "ಮಗು",
+    "char_start": 98,
+    "char_end": 101,
+    "start": 11.08,
+    "end": 12.84,
+    "conf": 0.9794773856798807
+   },
+   {
+    "w": "ಕುಡಿಯದಿದ್ದರೆ",
+    "char_start": 102,
+    "char_end": 114,
+    "start": 12.84,
+    "end": 14.1,
+    "conf": 0.9804785484852998
+   },
+   {
+    "w": "ಆಸ್ಪತ್ರೆಗೆ",
+    "char_start": 115,
+    "char_end": 125,
+    "start": 14.1,
+    "end": 15.16,
+    "conf": 0.9988396896256341
+   },
+   {
+    "w": "ಕರೆದುಕೊಂ�",
+    "char_start": 126,
+    "char_end": 135,
+    "start": 15.16,
+    "end": 16.32,
+    "conf": 0.9919992019148434
+   },
+   {
+    "w": "ಬನ್ನಿ",
+    "char_start": 136,
+    "char_end": 141,
+    "start": 16.32,
+    "end": 16.78,
+    "conf": 0.9799376659923129
+   }
+  ],
+  "latency_ms": 7548.6,
+  "audio_duration_s": 17.176,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:39:46Z"
+ },
+ "reference_text": "ಮಗುವಿಗೆ ಅತಿಸಾರ ಇದೆ.\nಓ.ಆರ್.ಎಸ್ ಆಗಾಗ ಕುಡಿಸಿ. ಜಿಂಕ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹದಿನಾಲ್ಕು ದಿವಸ ಕೊಡಿ.\nಮಗು ಕುಡಿಯದಿದ್ದರೆ ಆಸ್ಪತ್ರೆಗೆ ಕರೆದುಕೊಂಡು ಬನ್ನಿ.",
+ "metrics": {
+  "ref_chars": 145,
+  "char_edits": 23,
+  "cer": 0.15862068965517243,
+  "ref_graphemes": 94,
+  "grapheme_edits": 22,
+  "gcer": 0.23404255319148937,
+  "ref_words": 20,
+  "word_edits": 11,
+  "wer": 0.55,
+  "ref_chars_nopunct": 141,
+  "cer_nopunct": 0.14184397163120568,
+  "word_edits_nopunct": 10,
+  "ref_words_nopunct": 22,
+  "wer_nopunct": 0.45454545454545453
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 2,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e7-004__mms_kan_base__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e7-004__mms_kan_base__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": {
+   "text": "[untranslated] ಮಗುವಿಗೆ ಅತಿ ಸಾರಾರಿನೇ ಓಪಲ್ಲಿಸ್ ಆಗ ಆಗ ಕುಡಿಸಿ ದಿಂಟು ಒಂದು ಮಾತ್ರ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹದಿನಾಲ್ಕು ದಿವಸ ಕುಡಿ ಮಗು ಕುಡಿಯದಿದ್ದರೆ ಆಸ್ಪತ್ರೆಗೆ ಕರೆದುಕೊಂ� ಬನ್ನಿ",
+   "evidence": {
+    "span_text": "ಮಗುವಿಗೆ ಅತಿ ಸಾರಾರಿನೇ ಓಪಲ್ಲಿಸ್ ಆಗ ಆಗ ಕುಡಿಸಿ ದಿಂಟು ಒಂದು ಮಾತ್ರ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹದಿನಾಲ್ಕು ದಿವಸ ಕುಡಿ ಮಗು ಕುಡಿಯದಿದ್ದರೆ ಆಸ್ಪತ್ರೆಗೆ ಕರೆದುಕೊಂ� ಬನ್ನಿ",
+    "char_start": 0,
+    "char_end": 141,
+    "audio_start": 0.0,
+    "audio_end": 16.78
+   }
+  },
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "audio_start": 0.0,
+    "audio_end": 1.1
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e7-004__mms_kan_base__white_snr10",
+  "source_transcript_id": "m1-e7-004__mms_kan_base__white_snr10",
+  "events": [
+   {
+    "rule": "follow_up_fallback",
+    "char_start": 0
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: ors",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: zinc",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ors.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ors.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: diarrhoea",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.duration_days",
+   "reference": 14,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

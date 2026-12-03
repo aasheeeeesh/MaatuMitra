@@ -1,0 +1,12 @@
+{
+  "expected": 4,
+  "completed": 2,
+  "failed_recordings": 2,
+  "missing_predictions": [],
+  "cpu_smoke_passed": false,
+  "metal_qualified": false,
+  "scope": "four already exposed synthetic development recordings; model execution qualification",
+  "median_process_wall_s": 49.519262375019025,
+  "timing_scope": "one new CLI process per recording, including model loading; baseline latency excludes model loading",
+  "max_child_peak_rss_bytes": 1424097280
+}

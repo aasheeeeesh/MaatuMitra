@@ -1,0 +1,59 @@
+{
+  "label": "Actual local model + database demonstration; draft remains unapproved, no native or clinical validation",
+  "selection": "DEV example chosen to show extracted evidence; not a random or representative accuracy sample",
+  "ui": "http://127.0.0.1:8501",
+  "account": "P1",
+  "denied_account": "P3",
+  "record_id": "afb34c26-7d84-455e-84a4-c8025ca4c131",
+  "encounter_id": "441be6ac-550f-4370-b3fb-bdbbdc1edd91",
+  "patient_id": "00fe7144-4636-4220-b06c-cbcb28ef4c7d",
+  "source": "data/audio/tts/dev/mms_kan_base/clean/m1-c4-001.wav",
+  "status": "draft",
+  "extracted_items": {
+    "symptoms": 1,
+    "medications": 0,
+    "advice": 1
+  },
+  "approved_by": null,
+  "model": {
+    "name": "whisper-small-vaani-kannada",
+    "revision": "65a803da247c0727bbd254b3c421046a60dd140b+ct2-int8"
+  },
+  "latency_ms": 15028.6,
+  "output_words": 26,
+  "timed_output_words": 26,
+  "mandatory_audio_review_flag": true,
+  "unresolved_save_status": 409,
+  "other_facility_denials": {
+    "record": 404,
+    "transcript": 404,
+    "audio": 404
+  },
+  "pharmacist_account": "Ph1",
+  "pharmacist_active_patient_id": "e6c4edef-e17d-40ff-8853-60b0cdda8e25",
+  "pharmacist_order_columns": [
+    "order_id",
+    "patient_ref",
+    "drug",
+    "dose_value",
+    "dose_unit",
+    "frequency_per_day",
+    "duration_days",
+    "status"
+  ],
+  "research_account": "R1",
+  "research_rows": 5,
+  "research_columns": [
+    "pseudonym",
+    "age_band",
+    "sex",
+    "encounter_type",
+    "encounter_month",
+    "record_status",
+    "symptoms_present",
+    "symptoms_absent",
+    "medications"
+  ],
+  "real_ui_opened_prepared_draft": true,
+  "real_ui_approval_disabled_without_review": true
+}

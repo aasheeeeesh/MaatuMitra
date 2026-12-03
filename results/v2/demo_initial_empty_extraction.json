@@ -1,0 +1,59 @@
+{
+  "label": "Actual local model + database demonstration; draft remains unapproved, no native or clinical validation",
+  "ui": "http://127.0.0.1:8501",
+  "account": "P1",
+  "denied_account": "P3",
+  "record_id": "38db4287-bae6-4580-8b2e-73db8f8ecba5",
+  "encounter_id": "141c8167-1d89-4931-983b-b5ecc214d804",
+  "patient_id": "01ec20b1-db3c-4649-896f-0216e1207229",
+  "source": "data/audio/tts/dev/mms_kan_base/clean/m1-i4-003.wav",
+  "status": "draft",
+  "approved_by": null,
+  "model": {
+    "name": "whisper-small-vaani-kannada",
+    "revision": "65a803da247c0727bbd254b3c421046a60dd140b+ct2-int8"
+  },
+  "latency_ms": 10151.2,
+  "output_words": 15,
+  "timed_output_words": 13,
+  "mandatory_audio_review_flag": true,
+  "unresolved_save_status": 409,
+  "other_facility_denials": {
+    "record": 404,
+    "transcript": 404,
+    "audio": 404
+  },
+  "pharmacist_account": "Ph1",
+  "pharmacist_active_patient_id": "e6c4edef-e17d-40ff-8853-60b0cdda8e25",
+  "pharmacist_order_columns": [
+    "order_id",
+    "patient_ref",
+    "drug",
+    "dose_value",
+    "dose_unit",
+    "frequency_per_day",
+    "duration_days",
+    "status"
+  ],
+  "research_account": "R1",
+  "research_rows": 5,
+  "research_columns": [
+    "pseudonym",
+    "age_band",
+    "sex",
+    "encounter_type",
+    "encounter_month",
+    "record_status",
+    "symptoms_present",
+    "symptoms_absent",
+    "medications"
+  ],
+  "real_ui_opened_prepared_draft": true,
+  "real_ui_approval_disabled_without_review": true,
+  "extracted_items": {
+    "symptoms": 0,
+    "medications": 0,
+    "advice": 0
+  },
+  "note": "Initial DEV workflow probe: valid draft flow but zero extracted items; retained as a failure example. Presentation uses a separately identified DEV case with fields."
+}

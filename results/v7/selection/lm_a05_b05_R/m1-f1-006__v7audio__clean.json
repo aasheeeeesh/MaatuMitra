@@ -1,0 +1,253 @@
+{
+ "input": {
+  "id": "m1-f1-006__v7audio__clean",
+  "conversation": "m1-f1-006",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-f1-006.wav",
+  "audio_sha256": "ab72ac75ea1025c7a3bed1b5c3e9edc15d55a795b05f9f39a8a77a5200ebcc47",
+  "reference_file": "data/transcripts/gold/m1-f1-006__gold.json",
+  "reference_sha256": "4dc16d3cce4144a3762bd44c8597ba9620d219cf61cf7b60ca67aa7086547fbd"
+ },
+ "config": "lm_a05_b05_R",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "lm",
+  "fix_a": true,
+  "repair": true,
+  "written_form": false,
+  "ctc_beam_decoder": "0.2.0",
+  "beam_width": 128,
+  "token_min_logp": -12.0,
+  "beam_prune_logp": -15.0,
+  "kenlm_arpa": "kn-wiki-3gram.arpa",
+  "alpha": 0.5,
+  "beta": 0.5,
+  "lm_source": "kn Wikipedia 20231101, sha256 48cf7050"
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-f1-006__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ತಲೆ ನೋವು ಇದೆಯಾ ವಾಂತಿ ಆಗುತ್ತಿದೆಯೇ ತಲೆನೋವು ಇದೇ ಆದರೆ ವಾಂತಿ ಆಗಿಲ್ಲ",
+  "words": [
+   {
+    "w": "ತಲೆ",
+    "char_start": 0,
+    "char_end": 3,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ನೋವು",
+    "char_start": 4,
+    "char_end": 8,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೆಯಾ",
+    "char_start": 9,
+    "char_end": 14,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವಾಂತಿ",
+    "char_start": 15,
+    "char_end": 20,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆಗುತ್ತಿದೆಯೇ",
+    "char_start": 21,
+    "char_end": 32,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತಲೆನೋವು",
+    "char_start": 33,
+    "char_end": 40,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೇ",
+    "char_start": 41,
+    "char_end": 44,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆದರೆ",
+    "char_start": 45,
+    "char_end": 49,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವಾಂತಿ",
+    "char_start": 50,
+    "char_end": 55,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಆಗಿಲ್ಲ",
+    "char_start": 56,
+    "char_end": 62,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 111.1,
+  "audio_duration_s": 8.276,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:35:16Z"
+ },
+ "reference_text": "ತಲೆನೋವು ಇದೆಯಾ? ವಾಂತಿ ಆಗುತ್ತಿದೆಯಾ?\nತಲೆನೋವು ಇದೆ, ಆದರೆ ವಾಂತಿ ಆಗಿಲ್ಲ.",
+ "metrics": {
+  "ref_chars": 65,
+  "char_edits": 7,
+  "cer": 0.1076923076923077,
+  "ref_graphemes": 42,
+  "grapheme_edits": 7,
+  "gcer": 0.16666666666666666,
+  "ref_words": 9,
+  "word_edits": 6,
+  "wer": 0.6666666666666666,
+  "ref_chars_nopunct": 61,
+  "cer_nopunct": 0.04918032786885246,
+  "word_edits_nopunct": 4,
+  "ref_words_nopunct": 9,
+  "wer_nopunct": 0.4444444444444444
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-f1-006__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-f1-006__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "pain",
+    "present": true,
+    "evidence": {
+     "span_text": "ನೋವು",
+     "char_start": 4,
+     "char_end": 8,
+     "audio_start": null,
+     "audio_end": null
+    }
+   },
+   {
+    "name": "vomiting",
+    "present": false,
+    "evidence": {
+     "span_text": "ವಾಂತಿ ಆಗಿಲ್ಲ",
+     "char_start": 50,
+     "char_end": 62,
+     "audio_start": null,
+     "audio_end": null
+    }
+   },
+   {
+    "name": "headache",
+    "present": true,
+    "evidence": {
+     "span_text": "ತಲೆನೋವು",
+     "char_start": 33,
+     "char_end": 40,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-f1-006__v7audio__clean",
+  "source_transcript_id": "m1-f1-006__v7audio__clean",
+  "events": [
+   {
+    "rule": "polarity_conflict",
+    "item": "vomiting"
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: headache",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: pain",
+   "reference": null,
+   "output": true,
+   "comparison": "extra"
+  },
+  {
+   "field": "symptom: vomiting",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 0,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

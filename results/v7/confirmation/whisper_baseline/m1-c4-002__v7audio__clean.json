@@ -1,0 +1,299 @@
+{
+ "input": {
+  "id": "m1-c4-002__v7audio__clean",
+  "conversation": "m1-c4-002",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-c4-002.wav",
+  "audio_sha256": "3b2edb25ccba3ae9530d878c937de23f532da24437bcbe1f493f1b108a08abda",
+  "reference_file": "data/transcripts/gold/m1-c4-002__gold.json",
+  "reference_sha256": "58336ca07b06531e6cbf54c28b27bac10445fbd54e1c9dae0360604bbef7e6e9"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-c4-002__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಜ್ವರ ಕಡಿಮೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದೆ ಹೇಳಿ ತ್ರಾರಿತ್ರೋಮೈಸಿನ್ ಇನ್ನೂರ ಐವತ್ತು ಎನ್ ಜಿ ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ ಉಳಿದ ಮಾತ್ಸೆ ಹಂಚಿಕೊಳ್ಳಕೂಳುವು",
+  "words": [
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": 0.0,
+    "end": 0.88,
+    "conf": 0.9948742049080985
+   },
+   {
+    "w": "ಕಡಿಮೆ",
+    "char_start": 5,
+    "char_end": 10,
+    "start": 0.88,
+    "end": 1.42,
+    "conf": 0.9963996946811676
+   },
+   {
+    "w": "ಆದ",
+    "char_start": 11,
+    "char_end": 13,
+    "start": 1.42,
+    "end": 1.84,
+    "conf": 0.9953152984380722
+   },
+   {
+    "w": "ಮೇಲೆ",
+    "char_start": 14,
+    "char_end": 18,
+    "start": 1.84,
+    "end": 2.44,
+    "conf": 0.9513392373919487
+   },
+   {
+    "w": "ಏನು",
+    "char_start": 19,
+    "char_end": 22,
+    "start": 2.44,
+    "end": 2.9,
+    "conf": 0.9871497849623362
+   },
+   {
+    "w": "ಮಾಡಿದೆ",
+    "char_start": 23,
+    "char_end": 29,
+    "start": 2.9,
+    "end": 3.32,
+    "conf": 0.9296611572305361
+   },
+   {
+    "w": "ಹೇಳಿ",
+    "char_start": 30,
+    "char_end": 34,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ತ್ರಾರಿತ್ರೋಮೈಸಿನ್",
+    "char_start": 35,
+    "char_end": 51,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇನ್ನೂರ",
+    "char_start": 52,
+    "char_end": 58,
+    "start": 6.68,
+    "end": 7.28,
+    "conf": 0.9892108061096885
+   },
+   {
+    "w": "ಐವತ್ತು",
+    "char_start": 59,
+    "char_end": 65,
+    "start": 7.28,
+    "end": 8.24,
+    "conf": 0.9545474485917524
+   },
+   {
+    "w": "ಎನ್",
+    "char_start": 66,
+    "char_end": 69,
+    "start": 8.24,
+    "end": 8.6,
+    "conf": 0.9024990916252136
+   },
+   {
+    "w": "ಜಿ",
+    "char_start": 70,
+    "char_end": 72,
+    "start": 8.6,
+    "end": 8.7,
+    "conf": 0.9499153047800064
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 73,
+    "char_end": 79,
+    "start": 8.7,
+    "end": 9.16,
+    "conf": 0.979251276363026
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳದೆ",
+    "char_start": 80,
+    "char_end": 93,
+    "start": 9.16,
+    "end": 10.16,
+    "conf": 0.9798879289627075
+   },
+   {
+    "w": "ಬಿಟ್ಟೆ",
+    "char_start": 94,
+    "char_end": 100,
+    "start": 10.16,
+    "end": 11.72,
+    "conf": 0.9832891225814819
+   },
+   {
+    "w": "ಉಳಿದ",
+    "char_start": 101,
+    "char_end": 105,
+    "start": 11.72,
+    "end": 12.78,
+    "conf": 0.992473229765892
+   },
+   {
+    "w": "ಮಾತ್ಸೆ",
+    "char_start": 106,
+    "char_end": 112,
+    "start": 12.78,
+    "end": 13.64,
+    "conf": 0.9918906959620389
+   },
+   {
+    "w": "ಹಂಚಿಕೊಳ್ಳಕೂಳುವು",
+    "char_start": 113,
+    "char_end": 128,
+    "start": 13.64,
+    "end": 15.04,
+    "conf": 0.9444461146305347
+   }
+  ],
+  "latency_ms": 10253.1,
+  "audio_duration_s": 15.416,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:08:34Z"
+ },
+ "reference_text": "ಜ್ವರ ಕಡಿಮೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದಿರಿ?\nಕ್ಲಾರಿಥ್ರೋಮೈಸಿನ್ 250 ಎಂ.ಜಿ ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ.\nಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳಕೂಡದು.",
+ "metrics": {
+  "ref_chars": 116,
+  "char_edits": 31,
+  "cer": 0.2672413793103448,
+  "ref_graphemes": 74,
+  "grapheme_edits": 24,
+  "gcer": 0.32432432432432434,
+  "ref_words": 15,
+  "word_edits": 10,
+  "wer": 0.6666666666666666,
+  "ref_chars_nopunct": 113,
+  "cer_nopunct": 0.23893805309734514,
+  "word_edits_nopunct": 8,
+  "ref_words_nopunct": 16,
+  "wer_nopunct": 0.5
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-c4-002__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-c4-002__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "fever",
+    "present": false,
+    "evidence": {
+     "span_text": "ಜ್ವರ ಕಡಿಮೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದೆ ಹೇಳಿ ತ್ರಾರಿತ್ರೋಮೈಸಿನ್ ಇನ್ನೂರ ಐವತ್ತು ಎನ್ ಜಿ ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳದೆ",
+     "char_start": 0,
+     "char_end": 93,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-c4-002__v7audio__clean",
+  "source_transcript_id": "m1-c4-002__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "clarithromycin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clarithromycin.dose_value",
+   "reference": 250,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clarithromycin.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "clarithromycin.status",
+   "reference": "stopped_early",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: clarithromycin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": null,
+   "output": false,
+   "comparison": "extra"
+  }
+ ]
+}

@@ -277,6 +277,109 @@ class HttpGate:
             return Loaded(False, result=self._refusal(r))
         return Loaded(True, data=r.json())
 
+    def records(self) -> Loaded:
+        r, err = self._call("GET", "/records")
+        if err:
+            return Loaded(False, result=err)
+        if r.status_code != 200:
+            return Loaded(False, result=self._refusal(r))
+        return Loaded(True, data=r.json().get("items", []))
+
+    def transcribe_audio(self, raw: bytes, patient_id: str) -> Loaded:
+        if not _uuid_ok(patient_id):
+            return Loaded(False, result=GateResult(False, 422, "refused_bad_request"))
+        try:
+            r = self._client.post(
+                "/pipeline/audio",
+                params={"patient_id": patient_id, "synthetic": "true"},
+                content=raw,
+                headers={"Authorization": f"Bearer {self._token}", "Content-Type": "audio/wav"},
+                timeout=300,
+            )
+        except httpx.HTTPError as e:
+            return Loaded(False, result=GateResult(False, 0, "error_network", type(e).__name__))
+        if r.status_code != 201:
+            return Loaded(False, result=self._refusal(r))
+        return Loaded(True, data=r.json())
+
+    def compare_transcript(self, record_id: str, reference_text: str) -> Loaded:
+        if not _uuid_ok(record_id):
+            return Loaded(False, result=GateResult(False, 422, "refused_bad_request"))
+        r, err = self._call(
+            "POST", f"/records/{record_id}/transcript/compare", {"reference_text": reference_text}
+        )
+        if err:
+            return Loaded(False, result=err)
+        if r.status_code != 200:
+            return Loaded(False, result=self._refusal(r))
+        return Loaded(True, data=r.json())
+
+    def ask_helper(self, question: str, demo: bool = False) -> Loaded:
+        r, err = self._call("POST", "/helper/ask", {"question": question, "demo": demo})
+        if err:
+            return Loaded(False, result=err)
+        if r.status_code != 200:
+            return Loaded(False, result=self._refusal(r))
+        return Loaded(True, data=r.json())
+
+    def activate_patient(self, patient_id: str) -> Loaded:
+        if not _uuid_ok(patient_id):
+            return Loaded(False, result=GateResult(False, 422, "refused_bad_request"))
+        r, err = self._call("POST", "/pharmacist/active-patient", {"patient_id": patient_id})
+        if err:
+            return Loaded(False, result=err)
+        if r.status_code != 200:
+            return Loaded(False, result=self._refusal(r))
+        return Loaded(True, data=r.json()["orders"])
+
+    def medication_orders(self) -> Loaded:
+        r, err = self._call("GET", "/pharmacist/orders")
+        if err:
+            return Loaded(False, result=err)
+        if r.status_code != 200:
+            return Loaded(False, result=self._refusal(r))
+        return Loaded(True, data=r.json())
+
+    def research_export(self) -> Loaded:
+        r, err = self._call("GET", "/research/encounters")
+        if err:
+            return Loaded(False, result=err)
+        if r.status_code != 200:
+            return Loaded(False, result=self._refusal(r))
+        return Loaded(True, data=r.json())
+
+    def transcript(self, record_id: str) -> Loaded:
+        r, err = self._call("GET", f"/records/{record_id}/transcript")
+        if err:
+            return Loaded(False, result=err)
+        if r.status_code != 200 or validate_doc("transcript.v1", r.json()):
+            return Loaded(False, result=self._refusal(r))
+        return Loaded(True, data=r.json())
+
+    def drug_suggestions(self, record_id: str) -> list[dict]:
+        """Unconfirmed drug-name suggestions (never part of the record). Empty on any error."""
+        r, err = self._call("GET", f"/records/{record_id}/drug-suggestions")
+        if err or r.status_code != 200:
+            return []
+        items = r.json().get("suggestions", [])
+        return [
+            s
+            for s in items
+            if isinstance(s, dict)
+            and isinstance(s.get("drug"), str)
+            and isinstance(s.get("plain_span"), dict)
+        ]
+
+    def record_audio(self, record_id: str) -> bytes | None:
+        r, err = self._call("GET", f"/records/{record_id}")
+        if err or r.status_code != 200:
+            return None
+        encounter_id = r.json().get("encounter_id")
+        if not _uuid_ok(encounter_id):
+            return None
+        r, err = self._call("GET", f"/encounters/{encounter_id}/audio")
+        return r.content if not err and r.status_code == 200 else None
+
     def _verify(self, record_id: str) -> Loaded:
         r, err = self._call("POST", f"/records/{record_id}/verify", {})
         if err:

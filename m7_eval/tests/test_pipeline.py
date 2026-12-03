@@ -158,6 +158,8 @@ def test_eval_test_path_works_on_fake_tree_after_logging(mock_tree, tmp_path, mo
 
 
 def test_cli_eval_test_refuses_on_real_repo_and_logs_nothing():
+    log = REPO / "results/test_access_log.md"
+    before = log.read_bytes() if log.exists() else None
     env = {k: v for k, v in os.environ.items() if k not in ("ALLOW_TEST", "PURPOSE")}
     r = subprocess.run(
         [
@@ -176,7 +178,7 @@ def test_cli_eval_test_refuses_on_real_repo_and_logs_nothing():
     )
     assert r.returncode == 3
     assert "REFUSED" in r.stderr
-    assert not (REPO / "results/test_access_log.md").exists()
+    assert (log.read_bytes() if log.exists() else None) == before
     assert not (REPO / "results/m7_eval/_refused").exists()
 
 
@@ -193,9 +195,17 @@ def test_real_dev_run_opens_no_test_file_and_matches_module_tables(tmp_path, mon
         (r["system"], r["subset"], r["severity"]): r
         for r in _read_csv(out / "tables/e2_extraction_severity.csv")
     }
-    full = sev[("rules", "full_dev", "critical")]
-    assert (full["errors"], full["n_fields"]) == ("0", "3624")
-    assert sev[("rules", "full_dev", "major")]["errors"] == "48"
+    independent = {
+        r["name"]: r
+        for r in _read_csv(REPO / "results/m3_extract/dev_scores_v2.csv")
+        if r["pipeline"] == "rules_v2" and r["scope"] == "all_fields" and r["kind"] == "severity"
+    }
+    for severity in ("critical", "major", "minor"):
+        row = sev[("rules", "full_dev", severity)]
+        assert (row["errors"], row["n_fields"]) == (
+            independent[severity]["errors"],
+            independent[severity]["n_fields"],
+        )
     # E4 recomputed from raw rows equals m4's own catch_rates.csv
     m4 = {
         (r["level"], r["condition"], r["type"]): r

@@ -82,6 +82,15 @@ def test_edited_span_that_no_longer_matches_is_flagged(clean_record):
     assert v["auto_acceptable"] is False and flagged(v)
 
 
+def test_live_asr_always_requires_explicit_audio_review(clean_record):
+    transcript = pipeline.mock_asr(CLEAN_ID)
+    transcript["model"] = {"name": "local-asr", "revision": "fixture"}
+    verdict = verify_record(clean_record, encounter_id="synthetic-encounter", transcript=transcript)
+    assert validate_doc("verdict.v1", verdict) == []
+    assert not verdict["auto_acceptable"]
+    assert any(c["reason"].startswith("manual_audio_review_required") for c in verdict["checks"])
+
+
 # ---- Phase C hook signature: fn(record, *, encounter_id, transcript) from the DATABASE encounter
 def test_hook_uses_the_transcript_m5_passes(clean_record):
     tr = pipeline.mock_asr(CLEAN_ID)

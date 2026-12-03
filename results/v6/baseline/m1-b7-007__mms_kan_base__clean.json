@@ -1,0 +1,327 @@
+{
+ "input": {
+  "id": "m1-b7-007__mms_kan_base__clean",
+  "conversation": "m1-b7-007",
+  "phase": "evaluation",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-b7-007.wav",
+  "audio_sha256": "ba5052c77ff3f45dc92a5e9726ec29bb6b5f13d63d5094ad1072a64e98d55553",
+  "reference_file": "data/transcripts/gold/m1-b7-007__gold.json",
+  "reference_sha256": "3f782e00494212dfcd19627673bfe18958d7b78efe93ff9c81fc9aae6daccb49",
+  "original_audio_sha256": "ba5052c77ff3f45dc92a5e9726ec29bb6b5f13d63d5094ad1072a64e98d55553"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b7-007__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಮಗು ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯಾ ಸಿಪ್ರೋಪ್ಥೋಕ್ ಸಾಸಿಂದ್ ಮಾತ್ರೆ ಮಗು ತಿನ್ನುವುದಿಲ್ಲಾ ವೈದ್ಯರನ್ನು ಕೇಳಿ ಸಿರಾ ತೆಗೆದುಕೊಳ್ಳಿ ಹ್ಞೂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಮಗು",
+    "char_start": 0,
+    "char_end": 3,
+    "start": 0.0,
+    "end": 0.76,
+    "conf": 0.9973565439383189
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 4,
+    "char_end": 10,
+    "start": 0.76,
+    "end": 1.54,
+    "conf": 0.9846525138074701
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯಾ",
+    "char_start": 11,
+    "char_end": 31,
+    "start": 1.54,
+    "end": 3.08,
+    "conf": 0.9737087033296886
+   },
+   {
+    "w": "ಸಿಪ್ರೋಪ್ಥೋಕ್",
+    "char_start": 32,
+    "char_end": 44,
+    "start": 3.08,
+    "end": 5.38,
+    "conf": 0.8072765781765893
+   },
+   {
+    "w": "ಸಾಸಿಂದ್",
+    "char_start": 45,
+    "char_end": 52,
+    "start": 5.38,
+    "end": 5.9,
+    "conf": 0.8824026447076064
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 53,
+    "char_end": 59,
+    "start": 5.9,
+    "end": 6.46,
+    "conf": 0.9937618699940768
+   },
+   {
+    "w": "ಮಗು",
+    "char_start": 60,
+    "char_end": 63,
+    "start": 6.46,
+    "end": 7.22,
+    "conf": 0.9960528711477915
+   },
+   {
+    "w": "ತಿನ್ನುವುದಿಲ್ಲಾ",
+    "char_start": 64,
+    "char_end": 78,
+    "start": 7.22,
+    "end": 8.4,
+    "conf": 0.9604531429134883
+   },
+   {
+    "w": "ವೈದ್ಯರನ್ನು",
+    "char_start": 79,
+    "char_end": 89,
+    "start": 8.4,
+    "end": 10.28,
+    "conf": 0.9898726774586571
+   },
+   {
+    "w": "ಕೇಳಿ",
+    "char_start": 90,
+    "char_end": 94,
+    "start": 10.28,
+    "end": 10.76,
+    "conf": 0.9948418289422989
+   },
+   {
+    "w": "ಸಿರಾ",
+    "char_start": 95,
+    "char_end": 99,
+    "start": 10.76,
+    "end": 11.5,
+    "conf": 0.8210352398455143
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 100,
+    "char_end": 112,
+    "start": 11.5,
+    "end": 12.26,
+    "conf": 0.976872672205386
+   },
+   {
+    "w": "ಹ್ಞೂ",
+    "char_start": 113,
+    "char_end": 117,
+    "start": 12.26,
+    "end": 12.26,
+    "conf": 0.913867746080671
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 118,
+    "char_end": 121,
+    "start": 12.26,
+    "end": 12.52,
+    "conf": 0.7070469011863073
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 122,
+    "char_end": 125,
+    "start": 12.52,
+    "end": 12.52,
+    "conf": 0.8996691107749939
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 126,
+    "char_end": 129,
+    "start": 12.52,
+    "end": 12.6,
+    "conf": 0.9580707848072052
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 130,
+    "char_end": 133,
+    "start": 12.6,
+    "end": 12.62,
+    "conf": 0.9568908214569092
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 134,
+    "char_end": 137,
+    "start": 12.62,
+    "end": 12.62,
+    "conf": 0.9539361695448557
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 138,
+    "char_end": 141,
+    "start": 12.62,
+    "end": 12.62,
+    "conf": 0.9558215041955312
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 142,
+    "char_end": 145,
+    "start": 12.62,
+    "end": 12.62,
+    "conf": 0.9646795888741811
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 146,
+    "char_end": 149,
+    "start": 12.62,
+    "end": 12.62,
+    "conf": 0.9609587589899699
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 150,
+    "char_end": 153,
+    "start": 12.62,
+    "end": 12.62,
+    "conf": 0.9713111023108164
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 154,
+    "char_end": 157,
+    "start": 12.62,
+    "end": 12.62,
+    "conf": 0.9711573223272959
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 158,
+    "char_end": 161,
+    "start": 12.62,
+    "end": 12.64,
+    "conf": 0.9683761994043986
+   }
+  ],
+  "latency_ms": 10597.5,
+  "audio_duration_s": 12.664,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:36:43Z"
+ },
+ "reference_text": "ಮಗು ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯಾ?\nಸಿಪ್ರೊಫ್ಲೋಕ್ಸಾಸಿನ್ ಮಾತ್ರೆ ಮಗು ತಿನ್ನುವುದಿಲ್ಲ.\nವೈದ್ಯರನ್ನು ಕೇಳಿ ಸಿರಪ್ ತೆಗೆದುಕೊಳ್ಳಿ.",
+ "metrics": {
+  "ref_chars": 113,
+  "char_edits": 59,
+  "cer": 0.5221238938053098,
+  "ref_graphemes": 66,
+  "grapheme_edits": 36,
+  "gcer": 0.5454545454545454,
+  "ref_words": 11,
+  "word_edits": 18,
+  "wer": 1.6363636363636365,
+  "ref_chars_nopunct": 110,
+  "cer_nopunct": 0.5272727272727272,
+  "word_edits_nopunct": 16,
+  "ref_words_nopunct": 11,
+  "wer_nopunct": 1.4545454545454546
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b7-007__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b7-007__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗು",
+    "char_start": 0,
+    "char_end": 3,
+    "audio_start": 0.0,
+    "audio_end": 0.76
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b7-007__mms_kan_base__clean",
+  "source_transcript_id": "m1-b7-007__mms_kan_base__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "ciprofloxacin.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.status",
+   "reference": "not_taken",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ciprofloxacin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

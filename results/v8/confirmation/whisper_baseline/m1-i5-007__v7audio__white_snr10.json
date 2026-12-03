@@ -1,0 +1,416 @@
+{
+ "input": {
+  "id": "m1-i5-007__v7audio__white_snr10",
+  "conversation": "m1-i5-007",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-i5-007.wav",
+  "audio_sha256": "8a00a519188bdfbe90c63744bf342c4643eefae1d3db79e2fe8db17648efbf43",
+  "reference_file": "data/transcripts/gold/m1-i5-007__gold.json",
+  "reference_sha256": "e9351c8f995fdee135d8161711aab4bffa1d43b06dbb83be9c492dd1deb87e02"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-i5-007__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಮಗುವಿಗೆ ದ್ವರ ಬಂದಿನೆ ದ್ವರ ಇದ್ದರೆ ಮಾತ್ರ ಪ್ಯಾರಸಿಕ ಮೋನ್ ಸಿರಪ್ ಹತ್ತು ಮಿಲಿತ ಕೊಡಿ ಹ್ಞೂಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 0.94,
+    "conf": 0.9980905268873487
+   },
+   {
+    "w": "ದ್ವರ",
+    "char_start": 8,
+    "char_end": 12,
+    "start": 0.94,
+    "end": 1.22,
+    "conf": 0.9877830999238151
+   },
+   {
+    "w": "ಬಂದಿನೆ",
+    "char_start": 13,
+    "char_end": 19,
+    "start": 1.22,
+    "end": 1.82,
+    "conf": 0.9575674186150233
+   },
+   {
+    "w": "ದ್ವರ",
+    "char_start": 20,
+    "char_end": 24,
+    "start": 1.82,
+    "end": 3.38,
+    "conf": 0.9980383345058986
+   },
+   {
+    "w": "ಇದ್ದರೆ",
+    "char_start": 25,
+    "char_end": 31,
+    "start": 3.38,
+    "end": 4.18,
+    "conf": 0.9950545050881126
+   },
+   {
+    "w": "ಮಾತ್ರ",
+    "char_start": 32,
+    "char_end": 37,
+    "start": 4.18,
+    "end": 4.9,
+    "conf": 0.9744556744893392
+   },
+   {
+    "w": "ಪ್ಯಾರಸಿಕ",
+    "char_start": 38,
+    "char_end": 46,
+    "start": 4.9,
+    "end": 5.62,
+    "conf": 0.8522132972876231
+   },
+   {
+    "w": "ಮೋನ್",
+    "char_start": 47,
+    "char_end": 51,
+    "start": 5.62,
+    "end": 6.1,
+    "conf": 0.8763171306678227
+   },
+   {
+    "w": "ಸಿರಪ್",
+    "char_start": 52,
+    "char_end": 57,
+    "start": 6.1,
+    "end": 6.44,
+    "conf": 0.8917410307460361
+   },
+   {
+    "w": "ಹತ್ತು",
+    "char_start": 58,
+    "char_end": 63,
+    "start": 6.44,
+    "end": 6.82,
+    "conf": 0.9967029359605577
+   },
+   {
+    "w": "ಮಿಲಿತ",
+    "char_start": 64,
+    "char_end": 69,
+    "start": 6.82,
+    "end": 7.34,
+    "conf": 0.7972088128328323
+   },
+   {
+    "w": "ಕೊಡಿ",
+    "char_start": 70,
+    "char_end": 74,
+    "start": 7.34,
+    "end": 7.94,
+    "conf": 0.9184457063674927
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 75,
+    "char_end": 80,
+    "start": 8.14,
+    "end": 8.18,
+    "conf": 0.8914025061660342
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 81,
+    "char_end": 84,
+    "start": 8.18,
+    "end": 8.2,
+    "conf": 0.7035757750272751
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 85,
+    "char_end": 88,
+    "start": 8.2,
+    "end": 8.22,
+    "conf": 0.9001198709011078
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 89,
+    "char_end": 92,
+    "start": 8.22,
+    "end": 8.22,
+    "conf": 0.9422010680039724
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 93,
+    "char_end": 96,
+    "start": 8.22,
+    "end": 8.22,
+    "conf": 0.945878932873408
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 97,
+    "char_end": 100,
+    "start": 8.22,
+    "end": 8.22,
+    "conf": 0.9444072842597961
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 101,
+    "char_end": 104,
+    "start": 8.22,
+    "end": 8.22,
+    "conf": 0.9490247766176859
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 105,
+    "char_end": 108,
+    "start": 8.22,
+    "end": 8.22,
+    "conf": 0.9468728800614675
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 109,
+    "char_end": 112,
+    "start": 8.22,
+    "end": 8.22,
+    "conf": 0.9543777902921041
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 113,
+    "char_end": 116,
+    "start": 8.22,
+    "end": 8.22,
+    "conf": 0.9587252338727316
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 117,
+    "char_end": 120,
+    "start": 8.22,
+    "end": 8.22,
+    "conf": 0.9608903129895529
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 121,
+    "char_end": 124,
+    "start": 8.22,
+    "end": 8.22,
+    "conf": 0.9670781095822653
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 125,
+    "char_end": 128,
+    "start": 8.22,
+    "end": 8.22,
+    "conf": 0.9611609876155853
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 129,
+    "char_end": 132,
+    "start": 8.22,
+    "end": 8.24,
+    "conf": 0.845315545797348
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 133,
+    "char_end": 136,
+    "start": 8.24,
+    "end": 8.24,
+    "conf": 0.8465444892644882
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 137,
+    "char_end": 140,
+    "start": 8.24,
+    "end": 8.26,
+    "conf": 0.9025055666764578
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 141,
+    "char_end": 144,
+    "start": 8.26,
+    "end": 8.26,
+    "conf": 0.9015374978383383
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 145,
+    "char_end": 148,
+    "start": 8.26,
+    "end": 8.26,
+    "conf": 0.9302390217781067
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 149,
+    "char_end": 152,
+    "start": 8.26,
+    "end": 8.26,
+    "conf": 0.9237647453943888
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 153,
+    "char_end": 156,
+    "start": 8.26,
+    "end": 8.26,
+    "conf": 0.9370063841342926
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 157,
+    "char_end": 160,
+    "start": 8.26,
+    "end": 8.26,
+    "conf": 0.9516767760117849
+   }
+  ],
+  "latency_ms": 11585.6,
+  "audio_duration_s": 8.292,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:14:33Z"
+ },
+ "reference_text": "ಮಗುವಿಗೆ ಜ್ವರ ಬಂದಿದೆ.\nಜ್ವರ ಇದ್ದರೆ ಮಾತ್ರ ಪ್ಯಾರಸಿಟಮೋಲ್ ಸಿರಪ್ 10 ml ಕೊಡಿ.",
+ "metrics": {
+  "ref_chars": 69,
+  "char_edits": 103,
+  "cer": 1.4927536231884058,
+  "ref_graphemes": 48,
+  "grapheme_edits": 56,
+  "gcer": 1.1666666666666667,
+  "ref_words": 11,
+  "word_edits": 29,
+  "wer": 2.6363636363636362,
+  "ref_chars_nopunct": 67,
+  "cer_nopunct": 1.5223880597014925,
+  "word_edits_nopunct": 28,
+  "ref_words_nopunct": 11,
+  "wer_nopunct": 2.5454545454545454
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 1
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-i5-007__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-i5-007__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗುವಿಗೆ",
+    "char_start": 0,
+    "char_end": 7,
+    "audio_start": 0.0,
+    "audio_end": 0.94
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-i5-007__v7audio__white_snr10",
+  "source_transcript_id": "m1-i5-007__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "ml",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 10,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

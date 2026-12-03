@@ -1,0 +1,373 @@
+{
+ "input": {
+  "id": "m1-d1-002__v7audio__white_snr10",
+  "conversation": "m1-d1-002",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-d1-002.wav",
+  "audio_sha256": "306167ea2890158c7e5ecd74b7043c4589cd9bef7f428168b2053b4b0c279fd1",
+  "reference_file": "data/transcripts/gold/m1-d1-002__gold.json",
+  "reference_sha256": "31f8ffee270d9e327254422d1aa9d997bfa06da04e824e317e41c1fd362c76d0"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-d1-002__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ನೆಗಡಿ ಮತ್ತು ಕೆಮ್ಮು ಎರಡು ದಿನದಿಂದ ಇದೆ ಆಂತಿ ಭಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಆಂತಿ ಭಯಾಟಿಕ್ ತೆಗೆದುಕೊಳ್ಳಬಾರದು ಕೆರಾರಿಸಿದ ಮಾಲು ಒಂದು ಮಾರ್ತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾಲಿ ಮೂರು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ",
+  "words": [
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 0,
+    "char_end": 5,
+    "start": 0.0,
+    "end": 0.84,
+    "conf": 0.998207551240921
+   },
+   {
+    "w": "ಮತ್ತು",
+    "char_start": 6,
+    "char_end": 11,
+    "start": 0.84,
+    "end": 1.72,
+    "conf": 0.9994961222012838
+   },
+   {
+    "w": "ಕೆಮ್ಮು",
+    "char_start": 12,
+    "char_end": 18,
+    "start": 1.72,
+    "end": 2.48,
+    "conf": 0.9995560050010681
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 19,
+    "char_end": 23,
+    "start": 2.48,
+    "end": 2.96,
+    "conf": 0.9990326687693596
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 24,
+    "char_end": 31,
+    "start": 2.96,
+    "end": 3.52,
+    "conf": 0.9995968639850616
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 32,
+    "char_end": 35,
+    "start": 3.52,
+    "end": 4.52,
+    "conf": 0.9721633493900299
+   },
+   {
+    "w": "ಆಂತಿ",
+    "char_start": 36,
+    "char_end": 40,
+    "start": 4.52,
+    "end": 5.2,
+    "conf": 0.9682138711214066
+   },
+   {
+    "w": "ಭಯಾಟಿಕ್",
+    "char_start": 41,
+    "char_end": 48,
+    "start": 5.2,
+    "end": 5.78,
+    "conf": 0.8739744975016668
+   },
+   {
+    "w": "ಕೊಡಿ",
+    "char_start": 49,
+    "char_end": 53,
+    "start": 5.78,
+    "end": 6.08,
+    "conf": 0.9941374659538269
+   },
+   {
+    "w": "ನೆಗಡಿಗೆ",
+    "char_start": 54,
+    "char_end": 61,
+    "start": 6.08,
+    "end": 8.34,
+    "conf": 0.9989244980471474
+   },
+   {
+    "w": "ಆಂತಿ",
+    "char_start": 62,
+    "char_end": 66,
+    "start": 8.34,
+    "end": 8.98,
+    "conf": 0.9987727999687195
+   },
+   {
+    "w": "ಭಯಾಟಿಕ್",
+    "char_start": 67,
+    "char_end": 74,
+    "start": 8.98,
+    "end": 9.68,
+    "conf": 0.9975600563562833
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಬಾರದು",
+    "char_start": 75,
+    "char_end": 91,
+    "start": 9.68,
+    "end": 11.16,
+    "conf": 0.9980979158032325
+   },
+   {
+    "w": "ಕೆರಾರಿಸಿದ",
+    "char_start": 92,
+    "char_end": 101,
+    "start": 11.16,
+    "end": 13.0,
+    "conf": 0.8991042706701491
+   },
+   {
+    "w": "ಮಾಲು",
+    "char_start": 102,
+    "char_end": 106,
+    "start": 13.0,
+    "end": 13.48,
+    "conf": 0.9745813757181168
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 107,
+    "char_end": 111,
+    "start": 13.48,
+    "end": 14.0,
+    "conf": 0.9864773005247116
+   },
+   {
+    "w": "ಮಾರ್ತ್ರೆ",
+    "char_start": 112,
+    "char_end": 120,
+    "start": 14.0,
+    "end": 14.62,
+    "conf": 0.9141291720526559
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 121,
+    "char_end": 128,
+    "start": 14.62,
+    "end": 15.52,
+    "conf": 0.997594572030581
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 129,
+    "char_end": 133,
+    "start": 15.52,
+    "end": 16.2,
+    "conf": 0.9929072856903076
+   },
+   {
+    "w": "ಬಾಲಿ",
+    "char_start": 134,
+    "char_end": 138,
+    "start": 16.2,
+    "end": 16.82,
+    "conf": 0.9061681032180786
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 139,
+    "char_end": 143,
+    "start": 16.82,
+    "end": 17.64,
+    "conf": 0.9943599998950958
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 144,
+    "char_end": 147,
+    "start": 17.64,
+    "end": 17.9,
+    "conf": 0.9990717073281606
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 148,
+    "char_end": 160,
+    "start": 17.9,
+    "end": 18.86,
+    "conf": 0.9679729601611262
+   }
+  ],
+  "latency_ms": 15594.0,
+  "audio_duration_s": 19.496,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:12:04Z"
+ },
+ "reference_text": "ನೆಗಡಿ ಮತ್ತು ಕೆಮ್ಮು ಎರಡು ದಿನದಿಂದ ಇದೆ, ಆಂಟಿಬಯಾಟಿಕ್ ಕೊಡಿ.\nನೆಗಡಿಗೆ antibiotic ತೆಗೆದುಕೊಳ್ಳ ಬಾರದು.\nಪ್ಯಾರಸಿಟಮಾಲ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.",
+ "metrics": {
+  "ref_chars": 158,
+  "char_edits": 30,
+  "cer": 0.189873417721519,
+  "ref_graphemes": 103,
+  "grapheme_edits": 26,
+  "gcer": 0.2524271844660194,
+  "ref_words": 21,
+  "word_edits": 12,
+  "wer": 0.5714285714285714,
+  "ref_chars_nopunct": 154,
+  "cer_nopunct": 0.16883116883116883,
+  "word_edits_nopunct": 9,
+  "ref_words_nopunct": 21,
+  "wer_nopunct": 0.42857142857142855
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 4,
+   "reference_mentions": 4,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 1
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-d1-002__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-d1-002__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cold",
+    "present": false,
+    "evidence": {
+     "span_text": "ನೆಗಡಿ ಮತ್ತು ಕೆಮ್ಮು ಎರಡು ದಿನದಿಂದ ಇದೆ ಆಂತಿ ಭಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಆಂತಿ ಭಯಾಟಿಕ್ ತೆಗೆದುಕೊಳ್ಳಬಾರದು",
+     "char_start": 0,
+     "char_end": 91,
+     "audio_start": 0.0,
+     "audio_end": 11.16
+    }
+   },
+   {
+    "name": "cough",
+    "present": false,
+    "evidence": {
+     "span_text": "ಕೆಮ್ಮು ಎರಡು ದಿನದಿಂದ ಇದೆ ಆಂತಿ ಭಯಾಟಿಕ್ ಕೊಡಿ ನೆಗಡಿಗೆ ಆಂತಿ ಭಯಾಟಿಕ್ ತೆಗೆದುಕೊಳ್ಳಬಾರದು",
+     "char_start": 12,
+     "char_end": 91,
+     "audio_start": 1.72,
+     "audio_end": 11.16
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-d1-002__v7audio__white_snr10",
+  "source_transcript_id": "m1-d1-002__v7audio__white_snr10",
+  "events": [
+   {
+    "rule": "coordination",
+    "item": "cold"
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.duration_days",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cold",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  },
+  {
+   "field": "symptom: cough",
+   "reference": true,
+   "output": false,
+   "comparison": "different"
+  }
+ ]
+}

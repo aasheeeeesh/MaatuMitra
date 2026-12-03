@@ -133,6 +133,12 @@ def e1_asr(ctx: Ctx) -> dict:
         meta = g.read_json(run / "run.json") if g.exists(run / "run.json") else {}
         for t in g.iter_jsonl(tp):
             aid, src = t["audio_id"], t["source"]
+            # The current project scope permits synthetic conversations only.
+            # Historic public speech remains in the snapshot for provenance,
+            # but must not enter newly generated evaluation results.
+            if src not in ctx.cfg.get("asr_allowed_sources", ["tts"]):
+                skipped["source_outside_scope"] += 1
+                continue
             if src == "public_real":
                 if fleurs is None:
                     fleurs = {}
@@ -141,7 +147,7 @@ def e1_asr(ctx: Ctx) -> dict:
                         if g.exists(fp):
                             for r in g.iter_jsonl(fp):
                                 if r.get("split") == ctx.split:  # other-split rows dropped
-                                    fleurs[Path(r["file_name"]).stem] = r["transcription"]
+                                    fleurs[r["audio_id"]] = r["transcription"]
                     except TestSplitRefusedError as e:
                         notes.append(f"public_real reference not readable in a DEV run: {e}")
                 ref = fleurs.get(aid)
@@ -527,7 +533,7 @@ def _e2_gallery(ctx: Ctx, scored) -> list[dict]:
             seen_codes[r.code] += 1
             out.append(
                 {
-                    "kind": "natural extraction error (m3 rules, DEV, in-sample)",
+                    "kind": f"natural extraction error (m3 rules, {ctx.split.upper()})",
                     "id": cid,
                     "family": fam,
                     "input": turn,
@@ -535,7 +541,7 @@ def _e2_gallery(ctx: Ctx, scored) -> list[dict]:
                     "correct": f"{r.field} = {r.gold!r}",
                     "code": r.code,
                     "dangerous": r.code.startswith("CR"),
-                    "slipped_through": "n/a (m4 not yet run on m3 output)",
+                    "slipped_through": "not assessed in this gallery; see natural-review analysis",
                     "cause": CAUSE.get(r.code, "see code")
                     + " (auto-suggested cause; a human should confirm)",
                 }
@@ -739,10 +745,14 @@ def e3_e4_verifier(ctx: Ctx, natural_critical: dict | None) -> dict:
                 if natural_critical
                 else {}
             ),
-            "note": "0 natural critical errors on dev means verifier recall on natural errors is "
-            "NOT MEASURABLE here (0/0), not 100%.",
+            "note": "Natural errors and planted errors have separate denominators. "
+            "A zero natural-error denominator means recall is not measurable, not 100%.",
         }
     ]
+    natural_path = ctx.inp.get("natural_verifier_summary")
+    if natural_path and ctx.guard.exists(natural_path):
+        measured = ctx.guard.read_json(natural_path)
+        natural = [{key: value for key, value in measured.items() if key != "errors"}]
     # H1 status on DEV (H1 itself is judged on test)
     h1 = []
     for lv, cond in (("transcript", "text_only"), ("record", "with_encounter_index")):
@@ -751,7 +761,7 @@ def e3_e4_verifier(ctx: Ctx, natural_critical: dict | None) -> dict:
         p = stats.proportion(k, n)
         h1.append(
             {
-                "hypothesis": "H1 (dev preview, planted errors)",
+                "hypothesis": f"H1 ({ctx.split.upper()}, planted errors)",
                 "level": lv,
                 "condition": cond,
                 "row_label": ROW_LABEL[(lv, cond)],
@@ -764,7 +774,12 @@ def e3_e4_verifier(ctx: Ctx, natural_critical: dict | None) -> dict:
                 **burden_cols,
                 "threshold_flag_rate": 0.20,
                 "meets_flag_rate": burden_any / n_fields <= 0.20 if n_fields else None,
-                "label": label + " Not the pre-registered test result.",
+                "label": label
+                + (
+                    " Not the pre-registered test result."
+                    if ctx.split == "dev"
+                    else " Frozen test result."
+                ),
             }
         )
     h1.append(
@@ -833,7 +848,7 @@ def _e4_gallery(ctx: Ctx, res, logs, m4) -> list[dict]:
         per_type[r["type"]] += 1
         out.append(
             {
-                "kind": "PLANTED transcript error that slipped through (m4 text-only, DEV)",
+                "kind": f"PLANTED transcript error that slipped through (m4 text-only, {ctx.split.upper()})",
                 "id": r["id"],
                 "family": ctx.family(cid),
                 "input": f"conversation {cid}: {lg.get('note', '')}"
@@ -951,7 +966,7 @@ def e6_helper(ctx: Ctx) -> dict:
                 ),
                 "label": "IN-SAMPLE: the similarity threshold was tuned on these dev questions (D-139)"
                 if ctx.split == "dev"
-                else "TEST",
+                else "TEST questions (exploratory: prior question inspection; see HELDOUT_PROTOCOL)",
             }
         )
         for r in ans + oos + unsafe:

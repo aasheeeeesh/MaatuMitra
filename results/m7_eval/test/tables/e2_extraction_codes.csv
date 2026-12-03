@@ -1,0 +1,9 @@
+system,subset,code,severity,errors,n_fields,per_1000,wilson_lo_per_1000,wilson_hi_per_1000,label
+rules,full_test,CR-DOSE,critical,6,6105,0.9828,0.4505,2.1427,TEST (out-of-sample)
+rules,full_test,CR-ROUTE,critical,4,6105,0.6552,0.2548,1.6836,TEST (out-of-sample)
+rules,full_test,MA-EXTRA-SYMPTOM,major,1,6105,0.1638,0.0289,0.9273,TEST (out-of-sample)
+rules,full_test,MA-MED-ATTRIBUTE,major,420,6105,68.7961,62.7144,75.4201,TEST (out-of-sample)
+rules,full_test,MA-MISSED-ADVICE,major,112,6105,18.3456,15.2697,22.0273,TEST (out-of-sample)
+rules,full_test,MA-MISSED-SYMPTOM,major,8,6105,1.3104,0.6642,2.5838,TEST (out-of-sample)
+rules,full_test,MA-STATUS,major,48,6105,7.8624,5.9356,10.4082,TEST (out-of-sample)
+rules,full_test,MA-WORDING-UNJUDGED,major,25,6105,4.095,2.7753,6.0383,TEST (out-of-sample)

@@ -13,6 +13,8 @@ import json
 import shutil
 from pathlib import Path
 
+import yaml
+
 DEV = ["fx-asha-001", "fx-asha-002", "fx-pharm-003", "fx-phys-004"]
 TEST = ["fx-nurse-005", "fx-trap-006"]
 
@@ -47,6 +49,13 @@ def build_mock_root(repo: Path, dst: Path) -> Path:
     fx = repo / "fixtures"
     for d in ("m7_eval/configs",):
         shutil.copytree(repo / d, dst / d, dirs_exist_ok=True)
+    # The mock tree contains the small v1 fixtures, not the development v2 corpus.
+    config_path = dst / "m7_eval/configs/eval.yaml"
+    config = yaml.safe_load(config_path.read_text(encoding="utf-8"))
+    config["inputs"]["dev"]["gold_dir"] = "data/gold"
+    config["inputs"]["test"]["gold_dir"] = "data/gold"
+    config["inputs"]["dev"]["m3_rules_dir"] = "results/m3_extract/rules"
+    config_path.write_text(yaml.safe_dump(config, allow_unicode=True), encoding="utf-8")
     neg = repo / ".claude/skills/kannada-nlp/negation_table.yaml"
     if neg.exists():
         _w(dst / ".claude/skills/kannada-nlp/negation_table.yaml", neg.read_text(encoding="utf-8"))

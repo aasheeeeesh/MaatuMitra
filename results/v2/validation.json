@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-15",
+  "source_commit": "fa67166f8a5407fd5a7cafc23ce19f3bebcd2c12",
+  "scope": "class prototype; synthetic data only; native and clinical validation are future work",
+  "full_suite": {
+    "command": ".venv/bin/python -m pytest -q",
+    "passed": 1504,
+    "failed": 0,
+    "skipped": 0,
+    "duration_s": 159.74,
+    "log": "MaatuMitra-v2-full-tests.txt"
+  },
+  "post_full_strengthened_actual_audio_test": {
+    "command": ".venv/bin/python -m pytest integration/tests/test_live_audio_database.py -q -s",
+    "passed": 1,
+    "duration_s": 20.48,
+    "checks": [
+      "actual nonempty extracted evidence",
+      "timed evidence",
+      "mandatory human audio review",
+      "unresolved save denied",
+      "save after simulated confirmations",
+      "role/facility denials"
+    ],
+    "clinical_validation": false
+  },
+  "style": {
+    "ruff_check": "passed",
+    "ruff_format": "580 files formatted",
+    "git_diff_check": "passed"
+  },
+  "contracts": {
+    "fixture_files": 113,
+    "result": "passed"
+  },
+  "role_ui": "2 real-backend AppTests passed; final P1 demo draft also opened with review/approval disabled",
+  "dataset": {
+    "gold_records_schema_and_evidence_valid": 592,
+    "split_id_overlap": 0,
+    "family_overlap": 0,
+    "exact_normalized_text_overlap": 0,
+    "indexed_audio_variants": 3360,
+    "missing_with_v2_mapping": 0,
+    "regenerated": 855,
+    "exact_original_hashes": 177,
+    "new_v2_hashes": 678,
+    "original_test_hash_failures": 0
+  },
+  "experiments": "DEV-only 4 decoder settings \u00d7 (18 speech + 2 non-speech controls); critical exact drug recall remained 0/20; no clinical safety claim",
+  "verification_corrections": [
+    {
+      "initial_run": "1376 passed, 127 skipped",
+      "reason": "reconnected sandbox lacked localhost permission; not accepted as complete verification"
+    },
+    {
+      "next_run": "1492 passed, 11 setup errors",
+      "reason": "test API could adopt occupied demo port; fixed occupied-port preflight and test port 18081"
+    },
+    {
+      "targeted_port_fix": "12 passed"
+    },
+    {
+      "final_run": "1504 passed, no skips"
+    }
+  ],
+  "original_release": "v0.1.0-class-prototype remains unchanged",
+  "publication": "local commit/package only; no remote push",
+  "secrets_scan": {
+    "tool": "gitleaks 8.30.1",
+    "history_commits": 51,
+    "leaks_found": 0,
+    "redacted": true,
+    "scope": "full history through source commit; final packaging scan also required"
+  }
+}

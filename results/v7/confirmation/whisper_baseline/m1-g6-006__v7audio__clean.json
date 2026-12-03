@@ -1,0 +1,514 @@
+{
+ "input": {
+  "id": "m1-g6-006__v7audio__clean",
+  "conversation": "m1-g6-006",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-g6-006.wav",
+  "audio_sha256": "23ce0319f95362cb1056adb4579b06dea9ddfae35e860dd230ffc578e27a88b0",
+  "reference_file": "data/transcripts/gold/m1-g6-006__gold.json",
+  "reference_sha256": "2292bf527d220a56f93bafa4fb247441736d52fed2e9bdd891231077d191b30e"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g6-006__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಜ್ವರ ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ ಮೂರು ದಿನದಿಂದ ಚಳಿ ಏ ಓಕೆ ಸಿಪೋಪ್ಲಾಕ್ಸಾಸಿನ್ ಇನ್ನೂರ ಐವತ್ತು ಏನ್ಜಿ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಒಂದು ವಾರ ತೆಗೆದುಕೊಳ್ಳಿ ತ್ಯಾರ ಸಿಕ್ಕಮಾ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರ� ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಜ್ವರ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": 0.0,
+    "end": 0.68,
+    "conf": 0.993479209286826
+   },
+   {
+    "w": "ಎಷ್ಟು",
+    "char_start": 5,
+    "char_end": 10,
+    "start": 0.68,
+    "end": 1.2,
+    "conf": 0.9940216077698601
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 11,
+    "char_end": 18,
+    "start": 1.2,
+    "end": 1.7,
+    "conf": 0.9970834808690208
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 19,
+    "char_end": 22,
+    "start": 1.7,
+    "end": 2.3,
+    "conf": 0.9821120500564575
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 23,
+    "char_end": 27,
+    "start": 2.3,
+    "end": 4.12,
+    "conf": 0.9708453267812729
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 28,
+    "char_end": 35,
+    "start": 4.12,
+    "end": 4.86,
+    "conf": 0.9974308780261448
+   },
+   {
+    "w": "ಚಳಿ",
+    "char_start": 36,
+    "char_end": 39,
+    "start": 4.86,
+    "end": 5.32,
+    "conf": 0.9888666272163391
+   },
+   {
+    "w": "ಏ",
+    "char_start": 40,
+    "char_end": 41,
+    "start": 5.32,
+    "end": 5.64,
+    "conf": 0.5879816561937332
+   },
+   {
+    "w": "ಓಕೆ",
+    "char_start": 42,
+    "char_end": 45,
+    "start": 5.64,
+    "end": 7.32,
+    "conf": 0.9585933685302734
+   },
+   {
+    "w": "ಸಿಪೋಪ್ಲಾಕ್ಸಾಸಿನ್",
+    "char_start": 46,
+    "char_end": 62,
+    "start": 7.32,
+    "end": 8.98,
+    "conf": 0.8791254758834839
+   },
+   {
+    "w": "ಇನ್ನೂರ",
+    "char_start": 63,
+    "char_end": 69,
+    "start": 8.98,
+    "end": 9.62,
+    "conf": 0.9873321435668252
+   },
+   {
+    "w": "ಐವತ್ತು",
+    "char_start": 70,
+    "char_end": 76,
+    "start": 9.62,
+    "end": 10.9,
+    "conf": 0.9848595261573792
+   },
+   {
+    "w": "ಏನ್ಜಿ",
+    "char_start": 77,
+    "char_end": 82,
+    "start": 10.9,
+    "end": 11.4,
+    "conf": 0.8719089362356398
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 83,
+    "char_end": 90,
+    "start": 11.4,
+    "end": 11.94,
+    "conf": 0.9833848705658546
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 91,
+    "char_end": 95,
+    "start": 11.94,
+    "end": 12.38,
+    "conf": 0.989046685397625
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 96,
+    "char_end": 100,
+    "start": 12.38,
+    "end": 12.92,
+    "conf": 0.9941704347729683
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 101,
+    "char_end": 105,
+    "start": 12.92,
+    "end": 13.9,
+    "conf": 0.9978350102901459
+   },
+   {
+    "w": "ವಾರ",
+    "char_start": 106,
+    "char_end": 109,
+    "start": 13.9,
+    "end": 14.16,
+    "conf": 0.9983506202697754
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 110,
+    "char_end": 122,
+    "start": 14.16,
+    "end": 14.82,
+    "conf": 0.9851421480593474
+   },
+   {
+    "w": "ತ್ಯಾರ",
+    "char_start": 123,
+    "char_end": 128,
+    "start": 14.82,
+    "end": 15.24,
+    "conf": 0.9207587970627679
+   },
+   {
+    "w": "ಸಿಕ್ಕಮಾ",
+    "char_start": 129,
+    "char_end": 136,
+    "start": 15.24,
+    "end": 15.78,
+    "conf": 0.8542969089287978
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 137,
+    "char_end": 141,
+    "start": 15.78,
+    "end": 16.24,
+    "conf": 0.9685992896556854
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 142,
+    "char_end": 148,
+    "start": 16.24,
+    "end": 16.7,
+    "conf": 0.9689962809736078
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 149,
+    "char_end": 156,
+    "start": 16.7,
+    "end": 17.68,
+    "conf": 0.998807627421159
+   },
+   {
+    "w": "ಮೂರ�",
+    "char_start": 157,
+    "char_end": 161,
+    "start": 17.68,
+    "end": 19.68,
+    "conf": 0.9967815620558602
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 162,
+    "char_end": 165,
+    "start": 19.68,
+    "end": 19.68,
+    "conf": 0.8530613481998444
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 166,
+    "char_end": 169,
+    "start": 19.68,
+    "end": 19.76,
+    "conf": 0.8814371625582377
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 170,
+    "char_end": 173,
+    "start": 19.76,
+    "end": 19.76,
+    "conf": 0.9341754416624705
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 174,
+    "char_end": 177,
+    "start": 19.76,
+    "end": 19.8,
+    "conf": 0.9438287814458212
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 178,
+    "char_end": 181,
+    "start": 19.8,
+    "end": 19.94,
+    "conf": 0.9554026325543722
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 182,
+    "char_end": 185,
+    "start": 19.94,
+    "end": 19.94,
+    "conf": 0.9535229702790579
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 186,
+    "char_end": 189,
+    "start": 19.94,
+    "end": 19.94,
+    "conf": 0.970079114039739
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 190,
+    "char_end": 193,
+    "start": 19.94,
+    "end": 19.96,
+    "conf": 0.9700115422407786
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 194,
+    "char_end": 197,
+    "start": 19.96,
+    "end": 19.96,
+    "conf": 0.9666581948598226
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 198,
+    "char_end": 201,
+    "start": 19.96,
+    "end": 19.96,
+    "conf": 0.9687049587567648
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 202,
+    "char_end": 205,
+    "start": 19.96,
+    "end": 19.96,
+    "conf": 0.9701313078403473
+   }
+  ],
+  "latency_ms": 24531.5,
+  "audio_duration_s": 19.992,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:20:11Z"
+ },
+ "reference_text": "ಜ್ವರ ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ?\nಮೂರು ದಿನದಿಂದ, ಚಳಿ ಇದೆ.\nOK. ciprofloxacin 250 ಎಂ.ಜಿ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಒಂದು ವಾರ ತೆಗೆದುಕೊಳ್ಳಿ. paracetamol ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ ಮೂರು ದಿನ ಕೂಡ.",
+ "metrics": {
+  "ref_chars": 171,
+  "char_edits": 93,
+  "cer": 0.543859649122807,
+  "ref_graphemes": 124,
+  "grapheme_edits": 59,
+  "gcer": 0.47580645161290325,
+  "ref_words": 27,
+  "word_edits": 23,
+  "wer": 0.8518518518518519,
+  "ref_chars_nopunct": 165,
+  "cer_nopunct": 0.5272727272727272,
+  "word_edits_nopunct": 20,
+  "ref_words_nopunct": 28,
+  "wer_nopunct": 0.7142857142857143
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 4,
+   "reference_mentions": 7,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 1,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g6-006__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g6-006__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "fever",
+    "present": true,
+    "evidence": {
+     "span_text": "ಜ್ವರ",
+     "char_start": 0,
+     "char_end": 4,
+     "audio_start": 0.0,
+     "audio_end": 0.68
+    }
+   },
+   {
+    "name": "chills",
+    "present": true,
+    "evidence": {
+     "span_text": "ಚಳಿ",
+     "char_start": 36,
+     "char_end": 39,
+     "audio_start": 4.86,
+     "audio_end": 5.32
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g6-006__v7audio__clean",
+  "source_transcript_id": "m1-g6-006__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "ciprofloxacin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.dose_value",
+   "reference": 250,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ciprofloxacin.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ciprofloxacin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_unit",
+   "reference": "tablet",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.dose_value",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.duration_days",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: chills",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": true,
+   "comparison": "match"
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "label": "post-hoc saved-output analysis; no model/rule/threshold changed",
+ "critical_errors": 10,
+ "fields_routed_to_review": 3,
+ "n_fields": 6105,
+ "critical_fields_not_routed": 7,
+ "escaped_wilson95_per_1000": [
+  0.5555312494531539,
+  2.365064906362499
+ ],
+ "wilson95": [
+  0.10779126655639398,
+  0.6032218546540291
+ ],
+ "unmapped_errors": 0,
+ "note": "Field-routing counts broad/cannot-verify flags; it does not prove a specific error was detected. Gold-text extraction, not the full ASR pipeline.",
+ "errors": [
+  {
+   "conversation_id": "m1-c2-001",
+   "code": "CR-ROUTE",
+   "field": "route",
+   "paths": [
+    "/medications/0/route"
+   ],
+   "routed_to_review": false,
+   "check_ids": []
+  },
+  {
+   "conversation_id": "m1-c2-003",
+   "code": "CR-ROUTE",
+   "field": "route",
+   "paths": [
+    "/medications/0/route"
+   ],
+   "routed_to_review": false,
+   "check_ids": []
+  },
+  {
+   "conversation_id": "m1-c2-006",
+   "code": "CR-ROUTE",
+   "field": "route",
+   "paths": [
+    "/medications/0/route"
+   ],
+   "routed_to_review": false,
+   "check_ids": []
+  },
+  {
+   "conversation_id": "m1-c2-007",
+   "code": "CR-ROUTE",
+   "field": "route",
+   "paths": [
+    "/medications/0/route"
+   ],
+   "routed_to_review": false,
+   "check_ids": []
+  },
+  {
+   "conversation_id": "m1-h2-001",
+   "code": "CR-DOSE",
+   "field": "dose_value",
+   "paths": [
+    "/medications/0/dose_value"
+   ],
+   "routed_to_review": true,
+   "check_ids": [
+    "C2"
+   ]
+  },
+  {
+   "conversation_id": "m1-h2-001",
+   "code": "CR-DOSE",
+   "field": "dose_unit",
+   "paths": [
+    "/medications/0/dose_unit"
+   ],
+   "routed_to_review": false,
+   "check_ids": []
+  },
+  {
+   "conversation_id": "m1-h2-003",
+   "code": "CR-DOSE",
+   "field": "dose_value",
+   "paths": [
+    "/medications/0/dose_value"
+   ],
+   "routed_to_review": true,
+   "check_ids": [
+    "C2"
+   ]
+  },
+  {
+   "conversation_id": "m1-h2-003",
+   "code": "CR-DOSE",
+   "field": "dose_unit",
+   "paths": [
+    "/medications/0/dose_unit"
+   ],
+   "routed_to_review": false,
+   "check_ids": []
+  },
+  {
+   "conversation_id": "m1-h3-003",
+   "code": "CR-DOSE",
+   "field": "dose_value",
+   "paths": [
+    "/medications/0/dose_value"
+   ],
+   "routed_to_review": true,
+   "check_ids": [
+    "C2"
+   ]
+  },
+  {
+   "conversation_id": "m1-h3-003",
+   "code": "CR-DOSE",
+   "field": "dose_unit",
+   "paths": [
+    "/medications/0/dose_unit"
+   ],
+   "routed_to_review": false,
+   "check_ids": []
+  }
+ ]
+}

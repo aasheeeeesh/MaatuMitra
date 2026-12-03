@@ -1,0 +1,122 @@
+........................................................................ [  4%]
+........................................................................ [  9%]
+........................................................................ [ 14%]
+........................................................................ [ 18%]
+........................................................................ [ 23%]
+........................................................................ [ 28%]
+........................................................................ [ 32%]
+........................................................................ [ 37%]
+........................................................................ [ 42%]
+........................................................................ [ 46%]
+........................................................................ [ 51%]
+........................................................................ [ 56%]
+........................................................................ [ 60%]
+........................................................................ [ 65%]
+ssssssssssssssssssssssssssssssssssssss........................ssssssssss [ 70%]
+ssssss....ssssssss............ssss...sssssss............................ [ 74%]
+ssssssssssssssssssssssssssssssssssss.................................... [ 79%]
+........................................................................ [ 84%]
+.......sss.............................................................. [ 89%]
+........................................................................ [ 93%]
+................s............sssssssssss..................s...ss........ [ 98%]
+.........................                                                [100%]
+=========================== short test summary info ============================
+SKIPPED [1] m5_backend/tests/test_access_matrix.py:13: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_api.py:28: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_api.py:49: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_api.py:59: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_api.py:67: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_api.py:79: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_api.py:114: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_api.py:148: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_api.py:161: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [15] m5_backend/tests/test_audit_log.py:28: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [5] m5_backend/tests/test_audit_log.py:36: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [3] m5_backend/tests/test_audit_log.py:45: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [3] m5_backend/tests/test_audit_log.py:52: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_audit_log.py:59: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_audit_log.py:72: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_audit_log.py:80: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_db_security.py:20: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_db_security.py:34: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_db_security.py:45: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_db_security.py:56: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_db_security.py:69: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_db_security.py:81: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_db_security.py:93: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_db_security.py:111: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_db_security.py:129: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_db_security.py:138: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_db_security.py:156: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_db_security.py:163: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_db_security.py:178: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_db_security.py:198: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_db_security.py:215: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_db_security.py:226: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_followups.py:43: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_followups.py:56: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_followups.py:72: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_followups.py:85: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [2] m5_backend/tests/test_followups.py:99: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_followups.py:108: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_followups.py:125: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_followups.py:183: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_followups.py:196: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_followups.py:211: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_followups.py:222: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_hardening.py:67: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_hardening.py:93: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_hardening.py:131: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_hardening.py:139: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_hardening.py:168: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_hardening.py:196: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_hardening.py:223: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_phase_c_fixes.py:61: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_phase_c_fixes.py:70: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_phase_c_fixes.py:83: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_phase_c_fixes.py:97: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_phase_c_fixes.py:120: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_phase_c_fixes.py:141: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_phase_c_fixes.py:163: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [2] m5_backend/tests/test_phase_c_fixes.py:192: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_phase_c_fixes.py:212: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_research_export_db.py:67: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_research_export_db.py:94: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_research_export_db.py:129: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_research_export_db.py:142: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_save_gate.py:60: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_save_gate.py:75: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [6] m5_backend/tests/test_save_gate.py:82: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_save_gate.py:99: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_save_gate.py:113: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_save_gate.py:134: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_save_gate.py:170: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_save_gate.py:181: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_save_gate.py:189: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_save_gate.py:195: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_save_gate.py:204: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_save_gate.py:215: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_save_gate.py:242: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_save_gate.py:260: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_save_gate.py:276: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_save_gate.py:294: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m5_backend/tests/test_save_gate.py:332: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start it with `bash m5_backend/scripts/db_up.sh` (or the CI postgres:16 service).
+SKIPPED [1] m6_ui/tests/test_live_m5.py:74: no m5 API on 127.0.0.1:8000 (UNVERIFIED live)
+SKIPPED [1] m6_ui/tests/test_live_m5.py:83: no m5 API on 127.0.0.1:8000 (UNVERIFIED live)
+SKIPPED [1] m6_ui/tests/test_live_m5.py:106: no m5 API on 127.0.0.1:8000 (UNVERIFIED live)
+SKIPPED [1] m8_helper/tests/test_helper.py:215: Ollama not running on 127.0.0.1:11434
+SKIPPED [1] integration/tests/test_e2e.py:35: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start: bash m5_backend/scripts/db_up.sh
+SKIPPED [1] integration/tests/test_e2e.py:41: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start: bash m5_backend/scripts/db_up.sh
+SKIPPED [1] integration/tests/test_e2e.py:47: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start: bash m5_backend/scripts/db_up.sh
+SKIPPED [1] integration/tests/test_e2e.py:52: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start: bash m5_backend/scripts/db_up.sh
+SKIPPED [1] integration/tests/test_e2e.py:58: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start: bash m5_backend/scripts/db_up.sh
+SKIPPED [1] integration/tests/test_e2e.py:68: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start: bash m5_backend/scripts/db_up.sh
+SKIPPED [1] integration/tests/test_e2e.py:74: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start: bash m5_backend/scripts/db_up.sh
+SKIPPED [1] integration/tests/test_e2e.py:79: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start: bash m5_backend/scripts/db_up.sh
+SKIPPED [1] integration/tests/test_e2e.py:85: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start: bash m5_backend/scripts/db_up.sh
+SKIPPED [1] integration/tests/test_e2e.py:91: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start: bash m5_backend/scripts/db_up.sh
+SKIPPED [1] integration/tests/test_e2e.py:97: needs_db: PostgreSQL 16 not reachable (OperationalError connecting to 127.0.0.1:54329). Start: bash m5_backend/scripts/db_up.sh
+SKIPPED [1] integration/tests/test_live_audio_database.py:26: OperationalError connecting to 127.0.0.1:54329
+SKIPPED [1] integration/tests/test_role_workspaces.py:41: live API unavailable
+SKIPPED [1] integration/tests/test_role_workspaces.py:51: live API unavailable
+1410 passed, 127 skipped in 109.99s (0:01:49)

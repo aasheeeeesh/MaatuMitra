@@ -859,7 +859,11 @@ def c7_asr_risk(ctx: Ctx) -> list[Result]:
             pol = span_polarity(ctx.analysis, cs, ce)
             crit += [(c.start, c.end, f"negation cue {c.token}") for c in pol.cues]
             low = []
+            unknown = []
             for a, b, label in crit:
+                overlapping = [w for w in words if w["char_start"] < b and a < w["char_end"]]
+                if not overlapping or any(w.get("conf") is None for w in overlapping):
+                    unknown.append(label)
                 for w in words:
                     if (
                         w["char_start"] < b
@@ -876,11 +880,21 @@ def c7_asr_risk(ctx: Ctx) -> list[Result]:
                         path,
                     )
                 )
+            elif unknown:
+                out.append(
+                    (
+                        "n/a",
+                        "critical confidence missing: "
+                        + "; ".join(dict.fromkeys(unknown))
+                        + ". Unknown confidence is not a pass; omitted speech is not assessable.",
+                        path,
+                    )
+                )
             else:
                 out.append(
                     (
                         "pass",
-                        f"all critical tokens in the span have confidence >= {thr} or unknown [{ctx.config.c7_threshold_status}]",
+                        f"all observed critical tokens in the span have confidence >= {thr} [{ctx.config.c7_threshold_status}]; omitted speech is not assessable",
                         path,
                     )
                 )

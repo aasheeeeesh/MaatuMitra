@@ -1,0 +1,10 @@
+MaatuMitra listening review
+
+These are 12 synthetic conversations, one from each development family.
+A fluent Kannada listener completes reviewer-A.csv. A second listener independently completes reviewer-B.csv.
+Use reviewer codes instead of names. Listen before looking at any reference text, model transcript, or another reviewer’s answer.
+Write exactly what you hear, including repetitions and unclear spans. Do not repair a drug name using medical expectations.
+Record medicines, negation and its target, and doses/units as heard. Flag pronunciation concerns separately.
+Time the review in seconds. Leave uncertain fields explicitly marked unclear. Save as UTF-8 CSV.
+An adjudicator compares the completed reviews and replays disputed passages. Retain unresolved disagreements.
+Completing this packet audits synthetic pronunciation and reference quality. It does not supply independent human-speaker recordings.

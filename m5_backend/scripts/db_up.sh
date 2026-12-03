@@ -47,7 +47,7 @@ else
 fi
 "$PG_BIN/pg_isready$EXE" -h 127.0.0.1 -p "$PORT"
 
-export UV_PROJECT_ENVIRONMENT="${UV_PROJECT_ENVIRONMENT:-$USERPROFILE/.venvs/maatumitra}"
+export UV_PROJECT_ENVIRONMENT="${UV_PROJECT_ENVIRONMENT:-$(pwd)/.venv}"
 if [ "${1:-}" != "--no-reset" ]; then
   uv run --no-sync python -m m5_backend.scripts.dbtool all
 fi

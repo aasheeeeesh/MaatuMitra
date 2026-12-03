@@ -1,0 +1,347 @@
+{
+ "input": {
+  "id": "m1-c5-003__v7audio__clean",
+  "conversation": "m1-c5-003",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-c5-003.wav",
+  "audio_sha256": "1e79376e156e26031c1c0637c54fd96f2f839afe559286a14b6c9578fef41baf",
+  "reference_file": "data/transcripts/gold/m1-c5-003__gold.json",
+  "reference_sha256": "785ec2d27158b61f9c5096834de078b49c2200876d147365f839936e8fef9c82"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-c5-003__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ನನಗೆ ದ್ವರ ಇದೆ ಮನೆಯಲ್ಲಿ ಇದ್ದ ಅಜಿತ್ರೋಮನಿಸಿನ ತೆಗೆದುಕೊಳ್ಳಬಹುದು ಇಲ್ಲಾ ಸ್ವಯನ್ ಕೋಶದಿ ಮಾಡದೆ ವೈದ್ಯರನ್ನು ಸಂಪಕಿಸಿ ಹ್ಞೂಂ ಹ್ಞೂಂ ಹ್ಞೂಂ ಹ್ಞೂಂ ಹ್ಞೂಂ ಹ್ಞೂಂ ಹ್ಞೂಂ ಹ್ಞೂಂ ಹ್ಞೂಂ ಹ್ಞೂಂ ಹ್ಞೂಂ ಹ್ಞೂಂ ಹ್ಞೂಂ ಹ್ಞೂಂ",
+  "words": [
+   {
+    "w": "ನನಗೆ",
+    "char_start": 0,
+    "char_end": 4,
+    "start": 0.0,
+    "end": 0.9,
+    "conf": 0.9840402752161026
+   },
+   {
+    "w": "ದ್ವರ",
+    "char_start": 5,
+    "char_end": 9,
+    "start": 0.9,
+    "end": 1.22,
+    "conf": 0.9592744026865277
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 10,
+    "char_end": 13,
+    "start": 1.22,
+    "end": 1.78,
+    "conf": 0.9659729301929474
+   },
+   {
+    "w": "ಮನೆಯಲ್ಲಿ",
+    "char_start": 14,
+    "char_end": 22,
+    "start": 1.78,
+    "end": 2.8,
+    "conf": 0.994658100605011
+   },
+   {
+    "w": "ಇದ್ದ",
+    "char_start": 23,
+    "char_end": 27,
+    "start": 2.8,
+    "end": 3.22,
+    "conf": 0.9890544073922294
+   },
+   {
+    "w": "ಅಜಿತ್ರೋಮನಿಸಿನ",
+    "char_start": 28,
+    "char_end": 41,
+    "start": 3.22,
+    "end": 4.34,
+    "conf": 0.938260053396225
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಬಹುದು",
+    "char_start": 42,
+    "char_end": 58,
+    "start": 4.34,
+    "end": 6.68,
+    "conf": 0.9451536074761422
+   },
+   {
+    "w": "ಇಲ್ಲಾ",
+    "char_start": 59,
+    "char_end": 64,
+    "start": 6.68,
+    "end": 7.88,
+    "conf": 0.9206056594848633
+   },
+   {
+    "w": "ಸ್ವಯನ್",
+    "char_start": 65,
+    "char_end": 71,
+    "start": 7.88,
+    "end": 9.32,
+    "conf": 0.959890216588974
+   },
+   {
+    "w": "ಕೋಶದಿ",
+    "char_start": 72,
+    "char_end": 77,
+    "start": 9.32,
+    "end": 9.86,
+    "conf": 0.9021326899528503
+   },
+   {
+    "w": "ಮಾಡದೆ",
+    "char_start": 78,
+    "char_end": 83,
+    "start": 9.86,
+    "end": 10.56,
+    "conf": 0.9580414712429046
+   },
+   {
+    "w": "ವೈದ್ಯರನ್ನು",
+    "char_start": 84,
+    "char_end": 94,
+    "start": 10.56,
+    "end": 11.66,
+    "conf": 0.9938577347331576
+   },
+   {
+    "w": "ಸಂಪಕಿಸಿ",
+    "char_start": 95,
+    "char_end": 102,
+    "start": 11.66,
+    "end": 12.56,
+    "conf": 0.9948341378143856
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 103,
+    "char_end": 108,
+    "start": 12.56,
+    "end": 12.58,
+    "conf": 0.9024473892317878
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 109,
+    "char_end": 114,
+    "start": 12.58,
+    "end": 12.84,
+    "conf": 0.8455880516105228
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 115,
+    "char_end": 120,
+    "start": 12.84,
+    "end": 12.84,
+    "conf": 0.9091292487250434
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 121,
+    "char_end": 126,
+    "start": 12.84,
+    "end": 12.84,
+    "conf": 0.93064503537284
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 127,
+    "char_end": 132,
+    "start": 12.84,
+    "end": 12.88,
+    "conf": 0.946569906340705
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 133,
+    "char_end": 138,
+    "start": 12.88,
+    "end": 12.88,
+    "conf": 0.957180380821228
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 139,
+    "char_end": 144,
+    "start": 12.88,
+    "end": 12.88,
+    "conf": 0.9564171102311876
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 145,
+    "char_end": 150,
+    "start": 12.88,
+    "end": 12.88,
+    "conf": 0.9526784287558662
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 151,
+    "char_end": 156,
+    "start": 12.88,
+    "end": 12.88,
+    "conf": 0.9646549224853516
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 157,
+    "char_end": 162,
+    "start": 12.88,
+    "end": 12.88,
+    "conf": 0.9610822995503744
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 163,
+    "char_end": 168,
+    "start": 12.88,
+    "end": 12.88,
+    "conf": 0.963361832830641
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 169,
+    "char_end": 174,
+    "start": 12.88,
+    "end": 12.88,
+    "conf": 0.9531315432654487
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 175,
+    "char_end": 180,
+    "start": 12.88,
+    "end": 12.88,
+    "conf": 0.9616706106397841
+   },
+   {
+    "w": "ಹ್ಞೂಂ",
+    "char_start": 181,
+    "char_end": 186,
+    "start": 12.88,
+    "end": 12.88,
+    "conf": 0.9569088286823697
+   }
+  ],
+  "latency_ms": 10932.5,
+  "audio_duration_s": 12.904,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:06:37Z"
+ },
+ "reference_text": "ನನಗೆ ಜ್ವರ ಇದೆ, ಮನೆಯಲ್ಲಿ ಇದ್ದ ಅಜಿತ್ರೋಮೈಸಿನ್ ತೆಗೆದುಕೊಳ್ಳಬಹುದಾ?\nಇಲ್ಲಾ.\nಸ್ವಯಂ ಔಷಧಿ ಮಾಡದೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+ "metrics": {
+  "ref_chars": 106,
+  "char_edits": 100,
+  "cer": 0.9433962264150944,
+  "ref_graphemes": 71,
+  "grapheme_edits": 56,
+  "gcer": 0.7887323943661971,
+  "ref_words": 13,
+  "word_edits": 22,
+  "wer": 1.6923076923076923,
+  "ref_chars_nopunct": 102,
+  "cer_nopunct": 0.9509803921568627,
+  "word_edits_nopunct": 20,
+  "ref_words_nopunct": 13,
+  "wer_nopunct": 1.5384615384615385
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-c5-003__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-c5-003__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-c5-003__v7audio__clean",
+  "source_transcript_id": "m1-c5-003__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "azithromycin.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "azithromycin.status",
+   "reference": "advised_against",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: azithromycin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

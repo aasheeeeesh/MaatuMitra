@@ -10,7 +10,7 @@ disabled: []
 # C7 ASR-confidence cutoff for critical tokens (drug, number, unit, negation cue).
 # MUST be tuned on DEV only (uv run python -m m4_verify tune-c7 ...). 0.6 is a PLACEHOLDER.
 c7_conf_threshold: 0.6
-c7_threshold_status: "UNTUNED placeholder (no DEV ASR run yet)"
+c7_threshold_status: "UNTUNED heuristic (DEV proxy audit does not establish clinical calibration)"
 
 # Allowed dose units per drug (clinical review M4-M3; fix pass 2026-11-11). The lexicon CSV has no
 # unit column (contract gap). Order: this table -> the dosage form named in the lexicon's

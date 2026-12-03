@@ -1,0 +1,360 @@
+{
+ "input": {
+  "id": "m1-e5-015__mms_kan_base__clean",
+  "conversation": "m1-e5-015",
+  "phase": "evaluation",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-e5-015.wav",
+  "audio_sha256": "3646bef5c30e2d7d1fee02cc93b0dd1880c359d96e5b2fdede8ad101158ec61a",
+  "reference_file": "data/transcripts/gold/m1-e5-015__gold.json",
+  "reference_sha256": "580a76f34c8386165138680190330bcb559791e06198d408faf5fd8e8378c4e9",
+  "original_audio_sha256": "3646bef5c30e2d7d1fee02cc93b0dd1880c359d96e5b2fdede8ad101158ec61a"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e5-015__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಇಡಕ್ಸಾ ಮೇಲಿಗ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ ಇದು ಜಿಂಕ ಮಾತ್ರೆನು ಇದು ಜಿಂಕ ಅಲ್ಲ ನಾನು ಹೇಳಿದ ಮಾತ್ರೆ ಬೇ ಹ್ಯಾಂಗ ಅಂದ್ರೆ ನಾವು ನೋಡಬಹುದು ಅಂದ್ರೆ",
+  "words": [
+   {
+    "w": "ಇಡಕ್ಸಾ",
+    "char_start": 0,
+    "char_end": 6,
+    "start": 0.0,
+    "end": 1.0,
+    "conf": 0.829439027742906
+   },
+   {
+    "w": "ಮೇಲಿಗ",
+    "char_start": 7,
+    "char_end": 12,
+    "start": 1.0,
+    "end": 1.98,
+    "conf": 0.92053302526474
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 13,
+    "char_end": 19,
+    "start": 1.98,
+    "end": 2.74,
+    "conf": 0.9334507882595062
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 20,
+    "char_end": 27,
+    "start": 2.74,
+    "end": 3.56,
+    "conf": 0.9900772663263174
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 28,
+    "char_end": 32,
+    "start": 3.56,
+    "end": 4.34,
+    "conf": 0.9952498748898506
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 33,
+    "char_end": 37,
+    "start": 4.34,
+    "end": 4.76,
+    "conf": 0.9909784719347954
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 38,
+    "char_end": 41,
+    "start": 4.76,
+    "end": 5.74,
+    "conf": 0.9819515546162924
+   },
+   {
+    "w": "ದಿವಸ",
+    "char_start": 42,
+    "char_end": 46,
+    "start": 5.74,
+    "end": 6.14,
+    "conf": 0.9983769655227661
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 47,
+    "char_end": 59,
+    "start": 6.14,
+    "end": 7.1,
+    "conf": 0.9720993871274202
+   },
+   {
+    "w": "ಇದು",
+    "char_start": 60,
+    "char_end": 63,
+    "start": 7.1,
+    "end": 8.74,
+    "conf": 0.9960318406422933
+   },
+   {
+    "w": "ಜಿಂಕ",
+    "char_start": 64,
+    "char_end": 68,
+    "start": 8.74,
+    "end": 9.16,
+    "conf": 0.8891931623220444
+   },
+   {
+    "w": "ಮಾತ್ರೆನು",
+    "char_start": 69,
+    "char_end": 77,
+    "start": 9.16,
+    "end": 10.02,
+    "conf": 0.9499577522277832
+   },
+   {
+    "w": "ಇದು",
+    "char_start": 78,
+    "char_end": 81,
+    "start": 10.02,
+    "end": 11.46,
+    "conf": 0.9970689614613851
+   },
+   {
+    "w": "ಜಿಂಕ",
+    "char_start": 82,
+    "char_end": 86,
+    "start": 11.46,
+    "end": 11.84,
+    "conf": 0.99380062520504
+   },
+   {
+    "w": "ಅಲ್ಲ",
+    "char_start": 87,
+    "char_end": 91,
+    "start": 11.84,
+    "end": 12.26,
+    "conf": 0.990431913307735
+   },
+   {
+    "w": "ನಾನು",
+    "char_start": 92,
+    "char_end": 96,
+    "start": 12.26,
+    "end": 13.28,
+    "conf": 0.9743468761444092
+   },
+   {
+    "w": "ಹೇಳಿದ",
+    "char_start": 97,
+    "char_end": 102,
+    "start": 13.28,
+    "end": 13.68,
+    "conf": 0.998498123884201
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 103,
+    "char_end": 109,
+    "start": 13.68,
+    "end": 14.18,
+    "conf": 0.99684677882628
+   },
+   {
+    "w": "ಬೇ",
+    "char_start": 110,
+    "char_end": 112,
+    "start": 14.18,
+    "end": 14.48,
+    "conf": 0.9826221913099289
+   },
+   {
+    "w": "ಹ್ಯಾಂಗ",
+    "char_start": 113,
+    "char_end": 119,
+    "start": 14.48,
+    "end": 14.72,
+    "conf": 0.7356199310584501
+   },
+   {
+    "w": "ಅಂದ್ರೆ",
+    "char_start": 120,
+    "char_end": 126,
+    "start": 14.72,
+    "end": 14.86,
+    "conf": 0.7177840166471221
+   },
+   {
+    "w": "ನಾವು",
+    "char_start": 127,
+    "char_end": 131,
+    "start": 14.86,
+    "end": 14.86,
+    "conf": 0.6863449960947037
+   },
+   {
+    "w": "ನೋಡಬಹುದು",
+    "char_start": 132,
+    "char_end": 140,
+    "start": 14.86,
+    "end": 14.86,
+    "conf": 0.8195910276845098
+   },
+   {
+    "w": "ಅಂದ್ರೆ",
+    "char_start": 141,
+    "char_end": 147,
+    "start": 14.86,
+    "end": 14.86,
+    "conf": 0.8048778379505331
+   }
+  ],
+  "latency_ms": 9382.6,
+  "audio_duration_s": 14.888,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:38:20Z"
+ },
+ "reference_text": "ಡೆಕ್ಸಾ 0.5 mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಐದು ದಿವಸ ತೆಗೆದುಕೊಳ್ಳಿ.\nಇದು ಜಿಂಕ್ ಮಾತ್ರೆನಾ?\nಇದು ಜಿಂಕ್ ಅಲ್ಲ, ನಾನು ಹೇಳಿದ ಮಾತ್ರೆ ಬೇರೆ.",
+ "metrics": {
+  "ref_chars": 121,
+  "char_edits": 47,
+  "cer": 0.3884297520661157,
+  "ref_graphemes": 78,
+  "grapheme_edits": 34,
+  "gcer": 0.4358974358974359,
+  "ref_words": 20,
+  "word_edits": 14,
+  "wer": 0.7,
+  "ref_chars_nopunct": 117,
+  "cer_nopunct": 0.37606837606837606,
+  "word_edits_nopunct": 13,
+  "ref_words_nopunct": 21,
+  "wer_nopunct": 0.6190476190476191
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "number": {
+   "hits": 2,
+   "reference_mentions": 4,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e5-015__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e5-015__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e5-015__mms_kan_base__clean",
+  "source_transcript_id": "m1-e5-015__mms_kan_base__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "dexamethasone.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "dexamethasone.dose_value",
+   "reference": 0.5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "dexamethasone.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "dexamethasone.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "dexamethasone.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "dexamethasone.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: dexamethasone",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: zinc",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "zinc.status",
+   "reference": "unknown",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

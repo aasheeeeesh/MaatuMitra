@@ -1,0 +1,249 @@
+{
+ "input": {
+  "id": "m1-b7-006__v7audio__clean",
+  "conversation": "m1-b7-006",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-b7-006.wav",
+  "audio_sha256": "95a176ffa7ef0410f34175b100a846936e180f8a9078d150c65849ba4e0d8dd3",
+  "reference_file": "data/transcripts/gold/m1-b7-006__gold.json",
+  "reference_sha256": "2147deb6b8caa85c633979a4b95ec82aa531bac66f32bfe4da2785033f8be06c"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-b7-006__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಮಗು ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯಾ ನೈಟ್ ತ್ಯುರಾಂಟವಿನ್ ಮಾತ್ರೆ ಮಗು ತಿನ್ನಲ್ಲ ವೈದ್ಯರನ್ನು ಕೇಳಿ ಸಿರಪ್ ತೆಗೆದುಕೊಳ್ಳಿ",
+  "words": [
+   {
+    "w": "ಮಗು",
+    "char_start": 0,
+    "char_end": 3,
+    "start": 0.0,
+    "end": 0.8,
+    "conf": 0.9990718762079874
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 4,
+    "char_end": 10,
+    "start": 0.8,
+    "end": 1.46,
+    "conf": 0.9952280738136985
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯಾ",
+    "char_start": 11,
+    "char_end": 31,
+    "start": 1.46,
+    "end": 3.5,
+    "conf": 0.9817943855335838
+   },
+   {
+    "w": "ನೈಟ್",
+    "char_start": 32,
+    "char_end": 36,
+    "start": 3.5,
+    "end": 4.82,
+    "conf": 0.9721485887254987
+   },
+   {
+    "w": "ತ್ಯುರಾಂಟವಿನ್",
+    "char_start": 37,
+    "char_end": 49,
+    "start": 4.82,
+    "end": 5.9,
+    "conf": 0.8598584844307466
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 50,
+    "char_end": 56,
+    "start": 5.9,
+    "end": 6.42,
+    "conf": 0.9838945486328818
+   },
+   {
+    "w": "ಮಗು",
+    "char_start": 57,
+    "char_end": 60,
+    "start": 6.42,
+    "end": 6.78,
+    "conf": 0.998438427845637
+   },
+   {
+    "w": "ತಿನ್ನಲ್ಲ",
+    "char_start": 61,
+    "char_end": 69,
+    "start": 6.78,
+    "end": 7.9,
+    "conf": 0.9937406395162854
+   },
+   {
+    "w": "ವೈದ್ಯರನ್ನು",
+    "char_start": 70,
+    "char_end": 80,
+    "start": 7.9,
+    "end": 9.46,
+    "conf": 0.985459566116333
+   },
+   {
+    "w": "ಕೇಳಿ",
+    "char_start": 81,
+    "char_end": 85,
+    "start": 9.46,
+    "end": 9.88,
+    "conf": 0.9956596568226814
+   },
+   {
+    "w": "ಸಿರಪ್",
+    "char_start": 86,
+    "char_end": 91,
+    "start": 9.88,
+    "end": 10.52,
+    "conf": 0.9871845973862542
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 92,
+    "char_end": 104,
+    "start": 10.52,
+    "end": 11.24,
+    "conf": 0.9603278248206429
+   }
+  ],
+  "latency_ms": 8981.1,
+  "audio_duration_s": 11.688,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:07:58Z"
+ },
+ "reference_text": "ಮಗು ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆಯಾ?\nNitrofurantoin ಮಾತ್ರೆ ಮಗು ತಿನ್ನಲ್ಲ.\nವೈದ್ಯರನ್ನು ಕೇಳಿ ಸಿರಪ್ ತೆಗೆದುಕೊಳ್ಳಿ.",
+ "metrics": {
+  "ref_chars": 104,
+  "char_edits": 20,
+  "cer": 0.19230769230769232,
+  "ref_graphemes": 69,
+  "grapheme_edits": 17,
+  "gcer": 0.2463768115942029,
+  "ref_words": 11,
+  "word_edits": 5,
+  "wer": 0.45454545454545453,
+  "ref_chars_nopunct": 101,
+  "cer_nopunct": 0.16831683168316833,
+  "word_edits_nopunct": 2,
+  "ref_words_nopunct": 11,
+  "wer_nopunct": 0.18181818181818182
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-b7-006__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-b7-006__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [
+   {
+    "text": "ask the doctor and do not take a syrup",
+    "negated": true,
+    "evidence": {
+     "span_text": "ವೈದ್ಯರನ್ನು ಕೇಳಿ ಸಿರಪ್ ತೆಗೆದುಕೊಳ್ಳಿ",
+     "char_start": 70,
+     "char_end": 104,
+     "audio_start": 7.9,
+     "audio_end": 11.24
+    },
+    "speaker": "unknown"
+   }
+  ],
+  "follow_up": null,
+  "patient_age_band": {
+   "band": "child",
+   "evidence": {
+    "span_text": "ಮಗು",
+    "char_start": 0,
+    "char_end": 3,
+    "audio_start": 0.0,
+    "audio_end": 0.8
+   }
+  },
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-b7-006__v7audio__clean",
+  "source_transcript_id": "m1-b7-006__v7audio__clean",
+  "events": [
+   {
+    "rule": "phrase",
+    "pattern": "ADV-ASK-DOCTOR-SYRUP",
+    "negated": true
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: nitrofurantoin",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "nitrofurantoin.status",
+   "reference": "not_taken",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

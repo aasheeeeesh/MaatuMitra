@@ -1,0 +1,232 @@
+{
+ "schema_version": "transcript.v1",
+ "audio_id": "m1-i5-002__mms_kan_base__white_snr10",
+ "source": "tts",
+ "model": {
+  "name": "whisper-small-vaani-kannada",
+  "revision": "65a803da247c0727bbd254b3c421046a60dd140b+ct2-int8"
+ },
+ "text": "ಮಗುವಿಗೆ ದ್ವರ ಬಂದಿದೆ ದ್ವರ ಇದ್ದರೆ ಮಾತ್ರ ಪ್ಯಾರಸಿತ ಮೋಲ್ ಸಿರಪ್ ಎರಡುವರೆ ಎನ್ಲೈ ಕೊಡಿ ಹ್ಞೂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+ "words": [
+  {
+   "w": "ಮಗುವಿಗೆ",
+   "char_start": 0,
+   "char_end": 7,
+   "start": 0.02,
+   "end": 1.04,
+   "conf": 0.9961606647287097
+  },
+  {
+   "w": "ದ್ವರ",
+   "char_start": 8,
+   "char_end": 12,
+   "start": 1.04,
+   "end": 1.3,
+   "conf": 0.9677236335618156
+  },
+  {
+   "w": "ಬಂದಿದೆ",
+   "char_start": 13,
+   "char_end": 19,
+   "start": 1.3,
+   "end": 1.96,
+   "conf": 0.9933076103528341
+  },
+  {
+   "w": "ದ್ವರ",
+   "char_start": 20,
+   "char_end": 24,
+   "start": 1.96,
+   "end": 3.52,
+   "conf": 0.9983693616730827
+  },
+  {
+   "w": "ಇದ್ದರೆ",
+   "char_start": 25,
+   "char_end": 31,
+   "start": 3.52,
+   "end": 4.04,
+   "conf": 0.9928447170691057
+  },
+  {
+   "w": "ಮಾತ್ರ",
+   "char_start": 32,
+   "char_end": 37,
+   "start": 4.04,
+   "end": 4.52,
+   "conf": 0.9961822761429681
+  },
+  {
+   "w": "ಪ್ಯಾರಸಿತ",
+   "char_start": 38,
+   "char_end": 46,
+   "start": 4.52,
+   "end": 5.26,
+   "conf": 0.919771687189738
+  },
+  {
+   "w": "ಮೋಲ್",
+   "char_start": 47,
+   "char_end": 51,
+   "start": 5.26,
+   "end": 5.76,
+   "conf": 0.8739031553268433
+  },
+  {
+   "w": "ಸಿರಪ್",
+   "char_start": 52,
+   "char_end": 57,
+   "start": 5.76,
+   "end": 6.12,
+   "conf": 0.8358561197916666
+  },
+  {
+   "w": "ಎರಡುವರೆ",
+   "char_start": 58,
+   "char_end": 65,
+   "start": 6.12,
+   "end": 6.96,
+   "conf": 0.958212354353496
+  },
+  {
+   "w": "ಎನ್ಲೈ",
+   "char_start": 66,
+   "char_end": 71,
+   "start": 6.96,
+   "end": 7.4,
+   "conf": 0.8902794586287605
+  },
+  {
+   "w": "ಕೊಡಿ",
+   "char_start": 72,
+   "char_end": 76,
+   "start": 7.4,
+   "end": 7.72,
+   "conf": 0.9634639695286751
+  },
+  {
+   "w": "ಹ್ಞೂ",
+   "char_start": 77,
+   "char_end": 81,
+   "start": 7.72,
+   "end": 7.9,
+   "conf": 0.9230507271630424
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 82,
+   "char_end": 85,
+   "start": 7.9,
+   "end": 8.08,
+   "conf": 0.7343947291374207
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 86,
+   "char_end": 89,
+   "start": 8.08,
+   "end": 8.08,
+   "conf": 0.8828927278518677
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 90,
+   "char_end": 93,
+   "start": 8.08,
+   "end": 8.08,
+   "conf": 0.9333956042925516
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 94,
+   "char_end": 97,
+   "start": 8.08,
+   "end": 8.08,
+   "conf": 0.9504463175932566
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 98,
+   "char_end": 101,
+   "start": 8.08,
+   "end": 8.08,
+   "conf": 0.9500127633412679
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 102,
+   "char_end": 105,
+   "start": 8.08,
+   "end": 8.08,
+   "conf": 0.948901762564977
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 106,
+   "char_end": 109,
+   "start": 8.08,
+   "end": 8.08,
+   "conf": 0.9524449507395426
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 110,
+   "char_end": 113,
+   "start": 8.08,
+   "end": 8.08,
+   "conf": 0.9539982279141744
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 114,
+   "char_end": 117,
+   "start": 8.08,
+   "end": 8.08,
+   "conf": 0.9641880293687185
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 118,
+   "char_end": 121,
+   "start": 8.08,
+   "end": 8.08,
+   "conf": 0.956124504407247
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 122,
+   "char_end": 125,
+   "start": 8.08,
+   "end": 8.08,
+   "conf": 0.9546429117520651
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 126,
+   "char_end": 129,
+   "start": 8.08,
+   "end": 8.08,
+   "conf": 0.9625771741072336
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 130,
+   "char_end": 133,
+   "start": 8.08,
+   "end": 8.08,
+   "conf": 0.9718309640884399
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 134,
+   "char_end": 137,
+   "start": 8.08,
+   "end": 8.08,
+   "conf": 0.9713530838489532
+  }
+ ],
+ "latency_ms": 16044.1,
+ "audio_duration_s": 8.1,
+ "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+ "created_at": "2026-11-15T11:49:41Z"
+}

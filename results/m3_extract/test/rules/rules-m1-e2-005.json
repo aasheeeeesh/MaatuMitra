@@ -1,0 +1,124 @@
+{
+ "schema_version": "record.v2",
+ "record_id": "rules-m1-e2-005",
+ "patient_ref": "pt-m1-e2-005",
+ "encounter_type": "pharmacist_dispensing",
+ "source_transcript_id": "m1-e2-005",
+ "extractor": {
+  "name": "m3-rules",
+  "version": "0.2.0+negtable-v2+drugs.csv"
+ },
+ "status": "draft",
+ "symptoms": [],
+ "medications": [
+  {
+   "drug": "cefadroxil",
+   "dose_value": 1,
+   "dose_unit": "tablet",
+   "frequency_per_day": 2,
+   "duration_days": 7,
+   "negated": false,
+   "evidence": {
+    "span_text": "ಸೆಫಾಡ್ರಾಕ್ಸಿಲ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಒಂದು ವಾರ",
+    "char_start": 0,
+    "char_end": 53,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": "oral",
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": "tablet",
+   "as_needed": null,
+   "food_timing": null,
+   "status": "prescribed",
+   "speaker": "unknown",
+   "field_evidence": {
+    "route": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 20,
+     "char_end": 26,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "formulation": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 20,
+     "char_end": 26,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "status": {
+     "span_text": "ತೆಗೆದುಕೊಳ್ಳಿ",
+     "char_start": 54,
+     "char_end": 66,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  },
+  {
+   "drug": "ibuprofen",
+   "dose_value": 1,
+   "dose_unit": "tablet",
+   "frequency_per_day": 3,
+   "duration_days": 3,
+   "negated": false,
+   "evidence": {
+    "span_text": "ಐಬ್ಯುಪ್ರೋಫೆನ್ ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮೂರು ದಿನ",
+    "char_start": 68,
+    "char_end": 120,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": "oral",
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": "tablet",
+   "as_needed": null,
+   "food_timing": null,
+   "status": "prescribed",
+   "speaker": "unknown",
+   "field_evidence": {
+    "route": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 87,
+     "char_end": 93,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "formulation": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 87,
+     "char_end": 93,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "status": {
+     "span_text": "ತೆಗೆದುಕೊಳ್ಳಿ",
+     "char_start": 121,
+     "char_end": 133,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  }
+ ],
+ "advice": [
+  {
+   "text": "take after food",
+   "negated": false,
+   "evidence": {
+    "span_text": "ಊಟದ ನಂತರ",
+    "char_start": 169,
+    "char_end": 177,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "speaker": "unknown"
+  }
+ ],
+ "follow_up": null,
+ "patient_age_band": null,
+ "weight_kg": null
+}

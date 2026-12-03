@@ -1,30 +1,25 @@
-# PROGRESS
+# MaatuMitra progress — 14 November 2026
 
-NEXT STEP (2026-11-12, STOPPED by user): m4 v2 committed d8f22cb. m3 record.v2 migration (unverified) is on branch wip/m3-record-v2 (pushed to GitHub) - verify (pytest m3_extract, validate record.v2 on dev outputs, no-test-words test, ruff) before merging into main. m2 test-run command (m2-eval-test, dry run only) NOT done (agent stalled, stopped). Then: m7 fix ('file' vs 'file_name') + scorer v2 + E1/E2 refresh + LLM comparison rerun; integration boundary check for v2; C2 final audits; fresh-clone make eval; C3 make eval-test ONCE; C4 report; Phase D. Auto-resume cron deleted.
+Core synthetic-data class prototype: completed. Scientific safety/rarity targets: not met. Native Kannada/clinical validation and a real user study: future work by user decision.
+Unfinished m3 record.v2 migration (unverified): branch wip/m3-record-v2 - verify before merging.
 
-NOTE: on Windows set `export UV_PROJECT_ENVIRONMENT=$USERPROFILE/.venvs/maatumitra` before `uv run` (path-length limit, D-3). Use `mingw32-make` for make.
-MODEL POLICY (D-65, user request 2026-11-10): Sonnet for kannada-language-reviewer, clinical-reviewer and fix passes (except m4); Opus for m4_verify work, scientific-integrity-auditor, security-auditor.
+| Work | Status | Verification |
+|---|---|---|
+| record.v2 migration and boundaries | done | 328 DEV records validated; boundary checks pass |
+| Live synthetic audio upload, actual local ASR, draft/review/save | done | real ASR + PostgreSQL workflow test; approval simulated only for software testing |
+| PostgreSQL access/save/audit controls | done | 180 backend tests; fresh E5 1,757 cases, 0/1,642 unauthorized successes |
+| Existing end-to-end integration | done | 11 tests passed |
+| Live login and account picker | done | actual Streamlit P1 login verified; password authentication retained |
+| Live counselling route | done | normal mode refuses unreviewed cards; draft demo mode explicit |
+| Frozen experiment | done with stated limits | all 264 text cases; same eight clean synthetic ASR files/model; infrastructure continuation logged; no tuning |
+| Held-out audio regeneration | partial limitation | 2,112 clean/noise hashes verified; speed mismatch preserved, not accepted |
+| Full release verification | done | 1,491 tests passed, 0 skipped; lint/format passed; dependency audit clear; secret scan clear after exact widget-key false-positive exceptions |
+| Fresh-checkout DEV reproduction | done | locked dependencies installed; make eval completed, 0 test files opened |
+| Final report / five-minute script / source package | done | docs/final_report_draft.md, docs/DEMO_SCRIPT.md; outputs supplied to user |
+| Native Kannada / clinical / real-user study | future work | no native/clinical review or clinical-impact claim |
+| Optional local-LLM comparison | future work | stale outputs not scored as current |
+| Hosted CI and repository licence | owner follow-up | CI configured but hosted run unverified; licence not selected |
 
+Experiment source checkpoints: bfeedef (initial test run), c84e3e0 (infrastructure-only ASR continuation). Test access and continuation are logged in results/test_access_log.md. Subsequent changes correct report labels, add a labelled post-hoc routing appendix and improve login; model/rule/threshold settings were not tuned on the test results.
 
-Status values: todo / in-progress / done / blocked.
-
-| # | Phase | Task | Status | Date | Commit |
-|---|-------|------|--------|------|--------|
-| 0 | - | Resume check; save PROJECT_BRIEF.md; git init (branch main); hardware probe | done | 2026-11-09 | (pre-commit) |
-| A1 | A | Architect: feasibility, layout, lockfile, contracts+fixtures+validator, CI, docs (severity/metrics/hypothesis), agents+skills | done | 2026-11-09 | ef3a288 |
-| A2 | A | Seed PROGRESS/HUMAN_TODO/DECISIONS; commit | done | 2026-11-09 | ef3a288 |
-| B1a | B | m1 text data: lexicon, templates, generator, split, lock | done (test split frozen; REFREEZE-1 D-109) | 2026-11-10 | 9a3faf8 |
-| B1b | B | m1 audio: TTS + public real speech + manifest | done (344 convs MMS + pitch-shifted test voice; clean on disk, variants on demand; FLEURS 250) | 2026-11-12 | a7ba312 |
-| B1r | B | m1 reviews + fixes + gate | done (3 reviews D-90,D-91,D-93; fix pass + REFREEZE-1 D-104..D-110) | 2026-11-10 | 66ff51a |
-| B4 | B | m4_verify build + reviews + gate | done (fix pass D-111..D-116; M4-1 guard fixed; E4 dev rerun) | 2026-11-11 | 36d203a |
-| B2 | B | m2_asr build + reviews + gate | done on dev (2 models; test-run command pending) | 2026-11-12 | ffc4a3d |
-| B3 | B | m3_extract build + reviews + gate | done (fix pass D-117..D-121; clinical review D-122 -> record.v2 in Phase C) | 2026-11-11 | 18bb537 |
-| B5 | B | m5_backend build + reviews + gate | done (fix pass verified D-103; open: m4 wiring + m6 adapt in Phase C) | 2026-11-10 | 4f3c5ad |
-| B6 | B | m6_ui build + reviews + gate | done (reviews D-123 security, D-124 kannada; fixes in the Phase C m6 pass) | 2026-11-11 | 6440bbd |
-| B7 | B | m7_eval build + reviews + gate | built (make eval on dev; E1 waits for m2; LLM comparison stale) reviews in C2 | 2026-11-12 | 38e4034 |
-| B8 | B | m8_helper build + reviews + gate | built (H4 not met; D-138..) reviews pending | 2026-11-12 | c7d1cba |
-| C1 | C | Integration boundaries + e2e + fresh-clone make eval | in-progress (m4 wired into m5, 10/10 dev e2e, 0 contract mismatches; m5 fix + v2 migration pending; fresh clone pending) | 2026-11-12 | 4ae68f9 |
-| C2 | C | Final audits (integrity, security) + fixes | todo | | |
-| C3 | C | make eval-test once (ALLOW_TEST=1) + log | todo | | |
-| C4 | C | docs/final_report_draft.md + demo script | todo | | |
-| D1 | D | Package: STRUCTURE.md, gitleaks/pip-audit, fresh-clone repro, tag v1.0-submission | todo | | |
+The earlier progress log is preserved at docs/PROGRESS_HISTORY_PRE_RELEASE.md.

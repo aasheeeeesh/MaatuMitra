@@ -1,0 +1,168 @@
+{
+ "input": {
+  "id": "m1-f3-001__v7audio__clean",
+  "conversation": "m1-f3-001",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-f3-001.wav",
+  "audio_sha256": "40af878a37c479d3433a35fb4b0385347b579273bbb326e4678594ad20ad3687",
+  "reference_file": "data/transcripts/gold/m1-f3-001__gold.json",
+  "reference_sha256": "909b004b6ae517f432ddc7662d6eeef98be35ad65771d2bde126a17fa444b67c"
+ },
+ "config": "v6_text",
+ "settings": {
+  "acoustic": "IndicConformer 600M Kannada CTC int8 (same as v6)",
+  "decoder": "greedy",
+  "fix_a": true,
+  "repair": false,
+  "written_form": false
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-f3-001__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "indicconformer-kannada-int8",
+   "revision": "9fa6d9a76a863c4449935086f56155d3bc3994c1"
+  },
+  "text": "ಈಗ ರೇಗಿದೆ ಕೆಮ್ಮೊ ಇದೆ ಹಾಗೂ ವಾಂತಿಗಿದೆ",
+  "words": [
+   {
+    "w": "ಈಗ",
+    "char_start": 0,
+    "char_end": 2,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ರೇಗಿದೆ",
+    "char_start": 3,
+    "char_end": 9,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಕೆಮ್ಮೊ",
+    "char_start": 10,
+    "char_end": 16,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 17,
+    "char_end": 20,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ಹಾಗೂ",
+    "char_start": 21,
+    "char_end": 25,
+    "start": null,
+    "end": null,
+    "conf": null
+   },
+   {
+    "w": "ವಾಂತಿಗಿದೆ",
+    "char_start": 26,
+    "char_end": 35,
+    "start": null,
+    "end": null,
+    "conf": null
+   }
+  ],
+  "latency_ms": 67.8,
+  "audio_duration_s": 5.124,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8 ONNX",
+  "created_at": "2026-11-21T01:57:42Z"
+ },
+ "reference_text": "ಈಗ ಹೇಗಿದೆ?\nಕೆಮ್ಮು ಇದೆ ಹಾಗೂ ವಾಂತಿ ಇದೆ.",
+ "metrics": {
+  "ref_chars": 37,
+  "char_edits": 6,
+  "cer": 0.16216216216216217,
+  "ref_graphemes": 24,
+  "grapheme_edits": 6,
+  "gcer": 0.25,
+  "ref_words": 7,
+  "word_edits": 4,
+  "wer": 0.5714285714285714,
+  "ref_chars_nopunct": 35,
+  "cer_nopunct": 0.11428571428571428,
+  "word_edits_nopunct": 4,
+  "ref_words_nopunct": 7,
+  "wer_nopunct": 0.5714285714285714
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-f3-001__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-f3-001__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-f3-001__v7audio__clean",
+  "source_transcript_id": "m1-f3-001__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: cough",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: vomiting",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ],
+ "suggestions": [],
+ "suggestion_score": {
+  "missed_mentions": 0,
+  "suggestions": 0,
+  "correct": 0,
+  "wrong": 0,
+  "wrong_drugs": []
+ }
+}

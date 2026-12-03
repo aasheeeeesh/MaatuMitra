@@ -1,0 +1,312 @@
+{
+ "input": {
+  "id": "m1-e5-008__mms_kan_base__clean",
+  "conversation": "m1-e5-008",
+  "phase": "selection",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-e5-008.wav",
+  "audio_sha256": "5cef521a2f845792b374975005c673635eab81b115298bd57dafb52c1c839158",
+  "reference_file": "data/transcripts/gold/m1-e5-008__gold.json",
+  "reference_sha256": "bb6e7fb471a9aeefbd9b7ab53408be63a06daf633f2b3b24ed8c98590ce7bc6f",
+  "original_audio_sha256": "5cef521a2f845792b374975005c673635eab81b115298bd57dafb52c1c839158"
+ },
+ "config": "medium_beam3",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-e5-008__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-kannada-medium-ct2",
+   "revision": "9f22e66da7869fd9e7a967017ce0345452f08aec"
+  },
+  "text": "ಸಿಲ್ಪರ್ ಮಿಲಿಗರ್ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಒಂದು ವಾರ ತೆಗೆದುಕೊಳ್ಳಿ ಇದು ತ್ಯಾರಾಸಿತಮಾಲ್ ಮಾತ್ರೆನ್ನು ಇದು ಅಲ್ಲ ನಾನು ಹೇಳಿದ ಮಾತ್ರೆ ಬೇರೆ",
+  "words": [
+   {
+    "w": "ಸಿಲ್ಪರ್",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 2.52,
+    "conf": 0.6703958312670389
+   },
+   {
+    "w": "ಮಿಲಿಗರ್",
+    "char_start": 8,
+    "char_end": 15,
+    "start": 2.52,
+    "end": 3.3,
+    "conf": 0.8461030721664429
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 16,
+    "char_end": 22,
+    "start": 3.3,
+    "end": 4.12,
+    "conf": 0.957177687775005
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 23,
+    "char_end": 30,
+    "start": 4.12,
+    "end": 4.86,
+    "conf": 0.9998554633213923
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 31,
+    "char_end": 35,
+    "start": 4.86,
+    "end": 5.3,
+    "conf": 0.999967023730278
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 36,
+    "char_end": 40,
+    "start": 5.3,
+    "end": 6.14,
+    "conf": 0.9986795112490654
+   },
+   {
+    "w": "ಒಂದು",
+    "char_start": 41,
+    "char_end": 45,
+    "start": 6.14,
+    "end": 6.7,
+    "conf": 0.9995917677879333
+   },
+   {
+    "w": "ವಾರ",
+    "char_start": 46,
+    "char_end": 49,
+    "start": 6.7,
+    "end": 7.06,
+    "conf": 0.9890248775482178
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 50,
+    "char_end": 62,
+    "start": 7.06,
+    "end": 9.16,
+    "conf": 0.9984431966491367
+   },
+   {
+    "w": "ಇದು",
+    "char_start": 63,
+    "char_end": 66,
+    "start": 9.16,
+    "end": 9.66,
+    "conf": 0.998277356227239
+   },
+   {
+    "w": "ತ್ಯಾರಾಸಿತಮಾಲ್",
+    "char_start": 67,
+    "char_end": 80,
+    "start": 9.66,
+    "end": 10.72,
+    "conf": 0.8487544481952985
+   },
+   {
+    "w": "ಮಾತ್ರೆನ್ನು",
+    "char_start": 81,
+    "char_end": 91,
+    "start": 10.72,
+    "end": 12.6,
+    "conf": 0.9508798619111379
+   },
+   {
+    "w": "ಇದು",
+    "char_start": 92,
+    "char_end": 95,
+    "start": 12.6,
+    "end": 13.08,
+    "conf": 0.9231219093004862
+   },
+   {
+    "w": "ಅಲ್ಲ",
+    "char_start": 96,
+    "char_end": 100,
+    "start": 13.08,
+    "end": 14.84,
+    "conf": 0.8913191684654781
+   },
+   {
+    "w": "ನಾನು",
+    "char_start": 101,
+    "char_end": 105,
+    "start": 14.84,
+    "end": 15.52,
+    "conf": 0.9967093244194984
+   },
+   {
+    "w": "ಹೇಳಿದ",
+    "char_start": 106,
+    "char_end": 111,
+    "start": 15.52,
+    "end": 16.02,
+    "conf": 0.9997361183166504
+   },
+   {
+    "w": "ಮಾತ್ರೆ",
+    "char_start": 112,
+    "char_end": 118,
+    "start": 16.02,
+    "end": 16.76,
+    "conf": 0.9656077948483553
+   },
+   {
+    "w": "ಬೇರೆ",
+    "char_start": 119,
+    "char_end": 123,
+    "start": 16.76,
+    "end": 17.68,
+    "conf": 0.9936809837818146
+   }
+  ],
+  "latency_ms": 73896.4,
+  "audio_duration_s": 17.704,
+  "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-15T19:23:34Z"
+ },
+ "reference_text": "ಸೆಫಾಡ್ರಾಕ್ಸಿಲ್ 500 mg ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಒಂದು ವಾರ ತೆಗೆದುಕೊಳ್ಳಿ.\nಇದು ಪ್ಯಾರಾಸಿಟಮಾಲ್ ಮಾತ್ರೆನಾ?\nಇದು ಪ್ಯಾರಾಸಿಟಮಾಲ್ ಅಲ್ಲ, ನಾನು ಹೇಳಿದ ಮಾತ್ರೆ ಬೇರೆ.",
+ "metrics": {
+  "ref_chars": 145,
+  "char_edits": 39,
+  "cer": 0.2689655172413793,
+  "ref_graphemes": 91,
+  "grapheme_edits": 27,
+  "gcer": 0.2967032967032967,
+  "ref_words": 20,
+  "word_edits": 9,
+  "wer": 0.45,
+  "ref_chars_nopunct": 141,
+  "cer_nopunct": 0.2553191489361702,
+  "word_edits_nopunct": 6,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 0.3
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "number": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 2,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-e5-008__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-e5-008__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-e5-008__mms_kan_base__clean",
+  "source_transcript_id": "m1-e5-008__mms_kan_base__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cefadroxil.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.dose_value",
+   "reference": 500,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.duration_days",
+   "reference": 7,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.frequency_per_day",
+   "reference": 1,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefadroxil.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefadroxil",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "unknown",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

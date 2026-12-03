@@ -1,0 +1,337 @@
+{
+ "input": {
+  "id": "m1-g5-006__v7audio__clean",
+  "conversation": "m1-g5-006",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "results/v7/audio/clean/m1-g5-006.wav",
+  "audio_sha256": "edd36dd37a4835993ebf19e07c3ce0bf8fe3300912fddf9d3bb8612dcc0e7de5",
+  "reference_file": "data/transcripts/gold/m1-g5-006__gold.json",
+  "reference_sha256": "bbd68b2abbb73dba420498b80ae90a9958a58c9b4a79c3ace7715ffc9d2290ab"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-g5-006__v7audio__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಟ್ಯಾಬ್ಲೆಟ್ ಸೆಪಿಕ್ಸಿನ್ ನಾನ್ನೂರು ಮಿಲಿಗ್ರಾನ್ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದುದೇ ಐದು ಪ್ರೋಫೈನ್ ಇನ್ನೂರು ಮಿಲಿಗ್ರಾನ್ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮಾತ್ತರ ತೀವ ಇದ್ದರೆ ಮಾತ್�",
+  "words": [
+   {
+    "w": "ಟ್ಯಾಬ್ಲೆಟ್",
+    "char_start": 0,
+    "char_end": 10,
+    "start": 0.0,
+    "end": 0.8,
+    "conf": 0.9149537840310265
+   },
+   {
+    "w": "ಸೆಪಿಕ್ಸಿನ್",
+    "char_start": 11,
+    "char_end": 21,
+    "start": 0.8,
+    "end": 1.64,
+    "conf": 0.936320016781489
+   },
+   {
+    "w": "ನಾನ್ನೂರು",
+    "char_start": 22,
+    "char_end": 30,
+    "start": 1.64,
+    "end": 2.4,
+    "conf": 0.9603314359982809
+   },
+   {
+    "w": "ಮಿಲಿಗ್ರಾನ್",
+    "char_start": 31,
+    "char_end": 41,
+    "start": 2.4,
+    "end": 3.0,
+    "conf": 0.9650482866499159
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 42,
+    "char_end": 49,
+    "start": 3.0,
+    "end": 3.5,
+    "conf": 0.9906837344169617
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 50,
+    "char_end": 54,
+    "start": 3.5,
+    "end": 3.98,
+    "conf": 0.9938056096434593
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 55,
+    "char_end": 59,
+    "start": 3.98,
+    "end": 4.46,
+    "conf": 0.9923235103487968
+   },
+   {
+    "w": "ಐದುದೇ",
+    "char_start": 60,
+    "char_end": 65,
+    "start": 4.46,
+    "end": 5.8,
+    "conf": 0.9010631144046783
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 66,
+    "char_end": 69,
+    "start": 5.8,
+    "end": 7.04,
+    "conf": 0.9795162777105967
+   },
+   {
+    "w": "ಪ್ರೋಫೈನ್",
+    "char_start": 70,
+    "char_end": 78,
+    "start": 7.04,
+    "end": 7.72,
+    "conf": 0.9332305235522134
+   },
+   {
+    "w": "ಇನ್ನೂರು",
+    "char_start": 79,
+    "char_end": 86,
+    "start": 7.72,
+    "end": 8.3,
+    "conf": 0.9966820661838238
+   },
+   {
+    "w": "ಮಿಲಿಗ್ರಾನ್",
+    "char_start": 87,
+    "char_end": 97,
+    "start": 8.3,
+    "end": 9.1,
+    "conf": 0.9944937527179718
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 98,
+    "char_end": 105,
+    "start": 9.1,
+    "end": 10.16,
+    "conf": 0.9981780969179593
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 106,
+    "char_end": 110,
+    "start": 10.16,
+    "end": 10.8,
+    "conf": 0.995094396173954
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 111,
+    "char_end": 115,
+    "start": 10.8,
+    "end": 11.24,
+    "conf": 0.9990111887454987
+   },
+   {
+    "w": "ಮಾತ್ತರ",
+    "char_start": 116,
+    "char_end": 122,
+    "start": 11.24,
+    "end": 12.0,
+    "conf": 0.9454348412427035
+   },
+   {
+    "w": "ತೀವ",
+    "char_start": 123,
+    "char_end": 126,
+    "start": 12.0,
+    "end": 13.0,
+    "conf": 0.9146815041700999
+   },
+   {
+    "w": "ಇದ್ದರೆ",
+    "char_start": 127,
+    "char_end": 133,
+    "start": 13.0,
+    "end": 13.82,
+    "conf": 0.9574281681667675
+   },
+   {
+    "w": "ಮಾತ್�",
+    "char_start": 134,
+    "char_end": 139,
+    "start": 13.82,
+    "end": 16.18,
+    "conf": 0.9697576239705086
+   }
+  ],
+  "latency_ms": 14393.2,
+  "audio_duration_s": 16.2,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T01:18:17Z"
+ },
+ "reference_text": "Tablet Cefixime 400 mg ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿನ.\nIbuprofen ೨೦೦ mg ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಮಾತ್ರ, fever ಇದ್ದರೆ ಮಾತ್ರ.\nಸರಿ.",
+ "metrics": {
+  "ref_chars": 116,
+  "char_edits": 82,
+  "cer": 0.7068965517241379,
+  "ref_graphemes": 94,
+  "grapheme_edits": 54,
+  "gcer": 0.574468085106383,
+  "ref_words": 20,
+  "word_edits": 13,
+  "wer": 0.65,
+  "ref_chars_nopunct": 112,
+  "cer_nopunct": 0.7053571428571429,
+  "word_edits_nopunct": 13,
+  "ref_words_nopunct": 20,
+  "wer_nopunct": 0.65
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 2,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 5,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 3,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-g5-006__v7audio__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-g5-006__v7audio__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-g5-006__v7audio__clean",
+  "source_transcript_id": "m1-g5-006__v7audio__clean",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "cefixime.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.dose_value",
+   "reference": 400,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.duration_days",
+   "reference": 5,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.frequency_per_day",
+   "reference": 2,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "cefixime.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.dose_value",
+   "reference": 200,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.frequency_per_day",
+   "reference": 3,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "ibuprofen.status",
+   "reference": "prescribed",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: cefixime",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "medication entry: ibuprofen",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

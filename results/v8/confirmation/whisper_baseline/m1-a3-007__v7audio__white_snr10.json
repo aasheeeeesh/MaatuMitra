@@ -1,0 +1,409 @@
+{
+ "input": {
+  "id": "m1-a3-007__v7audio__white_snr10",
+  "conversation": "m1-a3-007",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-a3-007.wav",
+  "audio_sha256": "899e2436393eafa9b42592953610878edfdeb614310edb67abf74d25276a7d92",
+  "reference_file": "data/transcripts/gold/m1-a3-007__gold.json",
+  "reference_sha256": "4fe1dc1e65ba990113b8ff5ad43561c938d2407b983c7d4543e29827ac61cca5"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-a3-007__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಸರ ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ ದ್ವರ ಎರಡು ದಿನದಿಂದ ಇದೆ ನಿನ್ನೆ ರಾತ್ರಿ ಯಾರ ಸೀತಮಾನ್ ತಿಲಪ್ ಕೊಟ್ಟೆ ಕೆನ್ನು ಇದೆಯಾ ಈಲಾ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಸರ",
+    "char_start": 0,
+    "char_end": 2,
+    "start": 0.0,
+    "end": 0.78,
+    "conf": 0.9148438572883606
+   },
+   {
+    "w": "ಎಷ್ಟು",
+    "char_start": 3,
+    "char_end": 8,
+    "start": 0.78,
+    "end": 1.42,
+    "conf": 0.9863803651597765
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 9,
+    "char_end": 16,
+    "start": 1.42,
+    "end": 1.96,
+    "conf": 0.9958964884281158
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 17,
+    "char_end": 20,
+    "start": 1.96,
+    "end": 2.52,
+    "conf": 0.9916742642720541
+   },
+   {
+    "w": "ದ್ವರ",
+    "char_start": 21,
+    "char_end": 25,
+    "start": 2.52,
+    "end": 4.1,
+    "conf": 0.9083470957619804
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 26,
+    "char_end": 30,
+    "start": 4.1,
+    "end": 4.6,
+    "conf": 0.9977990239858627
+   },
+   {
+    "w": "ದಿನದಿಂದ",
+    "char_start": 31,
+    "char_end": 38,
+    "start": 4.6,
+    "end": 5.1,
+    "conf": 0.9990819224289486
+   },
+   {
+    "w": "ಇದೆ",
+    "char_start": 39,
+    "char_end": 42,
+    "start": 5.1,
+    "end": 5.8,
+    "conf": 0.9553675750891367
+   },
+   {
+    "w": "ನಿನ್ನೆ",
+    "char_start": 43,
+    "char_end": 49,
+    "start": 5.8,
+    "end": 6.5,
+    "conf": 0.9972505190155723
+   },
+   {
+    "w": "ರಾತ್ರಿ",
+    "char_start": 50,
+    "char_end": 56,
+    "start": 6.5,
+    "end": 7.32,
+    "conf": 0.9984677813269875
+   },
+   {
+    "w": "ಯಾರ",
+    "char_start": 57,
+    "char_end": 60,
+    "start": 7.32,
+    "end": 8.26,
+    "conf": 0.9827513794104258
+   },
+   {
+    "w": "ಸೀತಮಾನ್",
+    "char_start": 61,
+    "char_end": 68,
+    "start": 8.26,
+    "end": 8.8,
+    "conf": 0.8893811290080731
+   },
+   {
+    "w": "ತಿಲಪ್",
+    "char_start": 69,
+    "char_end": 74,
+    "start": 8.8,
+    "end": 9.22,
+    "conf": 0.8298762639363607
+   },
+   {
+    "w": "ಕೊಟ್ಟೆ",
+    "char_start": 75,
+    "char_end": 81,
+    "start": 9.22,
+    "end": 10.0,
+    "conf": 0.9553047147664157
+   },
+   {
+    "w": "ಕೆನ್ನು",
+    "char_start": 82,
+    "char_end": 88,
+    "start": 10.0,
+    "end": 11.2,
+    "conf": 0.9743098183111711
+   },
+   {
+    "w": "ಇದೆಯಾ",
+    "char_start": 89,
+    "char_end": 94,
+    "start": 11.2,
+    "end": 12.38,
+    "conf": 0.997259771823883
+   },
+   {
+    "w": "ಈಲಾ",
+    "char_start": 95,
+    "char_end": 98,
+    "start": 12.38,
+    "end": 13.5,
+    "conf": 0.8287714123725891
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 99,
+    "char_end": 102,
+    "start": 13.5,
+    "end": 13.7,
+    "conf": 0.8583929042021433
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 103,
+    "char_end": 106,
+    "start": 13.7,
+    "end": 13.76,
+    "conf": 0.8583266933759054
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 107,
+    "char_end": 110,
+    "start": 13.76,
+    "end": 13.76,
+    "conf": 0.902914841969808
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 111,
+    "char_end": 114,
+    "start": 13.76,
+    "end": 13.8,
+    "conf": 0.9057432611783346
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 115,
+    "char_end": 118,
+    "start": 13.8,
+    "end": 13.8,
+    "conf": 0.9137819906075796
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 119,
+    "char_end": 122,
+    "start": 13.8,
+    "end": 13.8,
+    "conf": 0.9235763748486837
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 123,
+    "char_end": 126,
+    "start": 13.8,
+    "end": 13.8,
+    "conf": 0.9444975356260935
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 127,
+    "char_end": 130,
+    "start": 13.8,
+    "end": 13.8,
+    "conf": 0.930836429198583
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 131,
+    "char_end": 134,
+    "start": 13.8,
+    "end": 13.8,
+    "conf": 0.9527412056922913
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 135,
+    "char_end": 138,
+    "start": 13.8,
+    "end": 13.8,
+    "conf": 0.9586473604043325
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 139,
+    "char_end": 142,
+    "start": 13.8,
+    "end": 13.8,
+    "conf": 0.9518111844857534
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 143,
+    "char_end": 146,
+    "start": 13.8,
+    "end": 13.82,
+    "conf": 0.8599203725655874
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 147,
+    "char_end": 150,
+    "start": 13.82,
+    "end": 13.84,
+    "conf": 0.8728010157744089
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 151,
+    "char_end": 154,
+    "start": 13.84,
+    "end": 13.84,
+    "conf": 0.9041632612546285
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 155,
+    "char_end": 158,
+    "start": 13.84,
+    "end": 13.84,
+    "conf": 0.9222297271092733
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 159,
+    "char_end": 162,
+    "start": 13.84,
+    "end": 13.84,
+    "conf": 0.9191977679729462
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 163,
+    "char_end": 166,
+    "start": 13.84,
+    "end": 13.84,
+    "conf": 0.9183407028516134
+   }
+  ],
+  "latency_ms": 11654.6,
+  "audio_duration_s": 13.868,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:03:58Z"
+ },
+ "reference_text": "ಜ್ವರ ಎಷ್ಟು ದಿನದಿಂದ ಇದೆ?\nಜ್ವರ ಎರಡು ದಿನದಿಂದ ಇದೆ. ನಿನ್ನೆ ರಾತ್ರಿ Paracetamol ಸಿರಪ್ ಕೊಟ್ಟೆ.\nಕೆಮ್ಮು ಇದೆಯಾ?\nಇಲ್ಲಾ.",
+ "metrics": {
+  "ref_chars": 107,
+  "char_edits": 92,
+  "cer": 0.8598130841121495,
+  "ref_graphemes": 76,
+  "grapheme_edits": 57,
+  "gcer": 0.75,
+  "ref_words": 16,
+  "word_edits": 28,
+  "wer": 1.75,
+  "ref_chars_nopunct": 102,
+  "cer_nopunct": 0.8627450980392157,
+  "word_edits_nopunct": 24,
+  "ref_words_nopunct": 16,
+  "wer_nopunct": 1.5
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-a3-007__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-a3-007__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-a3-007__v7audio__white_snr10",
+  "source_transcript_id": "m1-a3-007__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "medication entry: paracetamol",
+   "reference": "entry exists",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.negated",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "paracetamol.status",
+   "reference": "already_taken",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cough",
+   "reference": false,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: fever",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

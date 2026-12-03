@@ -1,0 +1,37 @@
+{
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "model": {
+  "kind": "hf_whisper_to_ct2",
+  "repo": "ARTPARK-IISc/whisper-small-vaani-kannada",
+  "revision": "65a803da247c0727bbd254b3c421046a60dd140b",
+  "licence": "Apache-2.0",
+  "patterns": [
+   "config.json",
+   "model.safetensors",
+   "preprocessor_config.json",
+   "tokenizer_config.json",
+   "vocab.json",
+   "merges.txt",
+   "added_tokens.json",
+   "special_tokens_map.json",
+   "normalizer.json",
+   "generation_config.json"
+  ],
+  "kannada": "Whisper small fine-tuned on Kannada (Vaani); data and quality UNVERIFIED"
+ },
+ "plan_sha256": "e83ec0fd2d8f5d69c1688c8849b1175ccc62bf267c85bd1b1ae5a2bb81ddeeec"
+}

@@ -1,0 +1,66 @@
+{
+  "scope": "Presentation and illustrative DEV trace revision, synthetic data only",
+  "software_checks": {
+    "full_suite_passed": 1504,
+    "full_suite_skipped": 5,
+    "reason_for_skips": "Local app services stopped during session interruption",
+    "service_rechecks_passed": 5,
+    "service_rechecks_skipped": 0,
+    "unique_pytest_cases_covered": 1509,
+    "additional_final_trace_ui_tests_passed": 5,
+    "ruff_check": "passed",
+    "ruff_format": "passed"
+  },
+  "explorer_fresh_asr_button": {
+    "case": "m1-b3-000",
+    "CER": 0.140625,
+    "medication_entries": 0,
+    "source": "manual-rerun-m1-b3-000.json",
+    "saved_benchmark_files_preserved": true
+  },
+  "live_demo_cases": [
+    {
+      "case_id": "m1-a2-004",
+      "record_id": "dcf083d4-b0ad-46d5-9eb6-aed5f0015490",
+      "status": "draft",
+      "other_facility_record_status": 404,
+      "unresolved_save_status": 409,
+      "saved_benchmark_text_matches": true
+    },
+    {
+      "case_id": "m1-b3-000",
+      "record_id": "27ba1814-f12d-4293-8319-6302d81c7ff6",
+      "status": "draft",
+      "other_facility_record_status": 404,
+      "unresolved_save_status": 409,
+      "saved_benchmark_text_matches": true
+    }
+  ],
+  "slides": {
+    "total": 14,
+    "main": 7,
+    "hidden_appendix": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "cover": "MaatuMitra only",
+    "all_slides_visually_reviewed": true,
+    "generic_rehearsal_text_removed_from_slide_faces": true
+  },
+  "screenshots": {
+    "actual_app_captures": 7,
+    "full_viewport_companions": 7,
+    "generated_ui_overlays": false,
+    "drafts_clinically_approved": false
+  },
+  "limits": [
+    "Illustrative selected DEV examples, not a new held-out benchmark",
+    "Native Kannada and clinical review remain future work",
+    "Automatic primary safety target still failed in the original experiment"
+  ]
+}

@@ -1,0 +1,350 @@
+{
+ "input": {
+  "id": "m1-h4-005__mms_kan_base__clean",
+  "conversation": "m1-h4-005",
+  "phase": "confirmation",
+  "variant": "clean",
+  "audio_file": "data/audio/tts/dev/mms_kan_base/clean/m1-h4-005.wav",
+  "audio_sha256": "1f824dee5125b4f643f1cbf89119fdae589248c8f3cdc733b0f6732332575045",
+  "reference_file": "data/transcripts/gold/m1-h4-005__gold.json",
+  "reference_sha256": "0a9582409a8fcb85d70ea8f490fef0b1b0196773003ef7d2acf81bfa58c5a6bb",
+  "original_audio_sha256": "1f824dee5125b4f643f1cbf89119fdae589248c8f3cdc733b0f6732332575045"
+ },
+ "config": "baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-h4-005__mms_kan_base__clean",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಪಲೆನೋವು ಇದೆಯಾ ಹಲೋ ಅಮಾಕ್ಸಿ ಮಿಲ್ಲಿಗ್ರಾನ್ ಕ್ಯಾಕ್ಸೂಲ್ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಮೂರು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ",
+  "words": [
+   {
+    "w": "ಪಲೆನೋವು",
+    "char_start": 0,
+    "char_end": 7,
+    "start": 0.0,
+    "end": 1.2,
+    "conf": 0.9577825665473938
+   },
+   {
+    "w": "ಇದೆಯಾ",
+    "char_start": 8,
+    "char_end": 13,
+    "start": 1.2,
+    "end": 2.04,
+    "conf": 0.9628620445728302
+   },
+   {
+    "w": "ಹಲೋ",
+    "char_start": 14,
+    "char_end": 17,
+    "start": 2.04,
+    "end": 3.02,
+    "conf": 0.8809407949447632
+   },
+   {
+    "w": "ಅಮಾಕ್ಸಿ",
+    "char_start": 18,
+    "char_end": 25,
+    "start": 3.02,
+    "end": 4.98,
+    "conf": 0.9335655203232398
+   },
+   {
+    "w": "ಮಿಲ್ಲಿಗ್ರಾನ್",
+    "char_start": 26,
+    "char_end": 38,
+    "start": 4.98,
+    "end": 7.16,
+    "conf": 0.9363984536556971
+   },
+   {
+    "w": "ಕ್ಯಾಕ್ಸೂಲ್",
+    "char_start": 39,
+    "char_end": 49,
+    "start": 7.16,
+    "end": 7.8,
+    "conf": 0.9616075824288761
+   },
+   {
+    "w": "ದಿನಕ್ಕೆ",
+    "char_start": 50,
+    "char_end": 57,
+    "start": 7.8,
+    "end": 8.28,
+    "conf": 0.9969096871522757
+   },
+   {
+    "w": "ಎರಡು",
+    "char_start": 58,
+    "char_end": 62,
+    "start": 8.28,
+    "end": 8.68,
+    "conf": 0.9819509461522102
+   },
+   {
+    "w": "ಬಾರಿ",
+    "char_start": 63,
+    "char_end": 67,
+    "start": 8.68,
+    "end": 9.12,
+    "conf": 0.9895952641963959
+   },
+   {
+    "w": "ಐದು",
+    "char_start": 68,
+    "char_end": 71,
+    "start": 9.12,
+    "end": 10.02,
+    "conf": 0.9947783648967743
+   },
+   {
+    "w": "ದಿನ",
+    "char_start": 72,
+    "char_end": 75,
+    "start": 10.02,
+    "end": 10.24,
+    "conf": 0.9988085329532623
+   },
+   {
+    "w": "ತೆಗೆದುಕೊಳ್ಳಿ",
+    "char_start": 76,
+    "char_end": 88,
+    "start": 10.24,
+    "end": 11.14,
+    "conf": 0.983726099781368
+   },
+   {
+    "w": "ಮೂರು",
+    "char_start": 89,
+    "char_end": 93,
+    "start": 11.14,
+    "end": 13.0,
+    "conf": 0.9947106763720512
+   },
+   {
+    "w": "ದಿನದಲ್ಲಿ",
+    "char_start": 94,
+    "char_end": 102,
+    "start": 13.0,
+    "end": 13.72,
+    "conf": 0.9991063872973124
+   },
+   {
+    "w": "ಸುಧಾರಿಸದಿದ್ದರೆ",
+    "char_start": 103,
+    "char_end": 117,
+    "start": 13.72,
+    "end": 15.2,
+    "conf": 0.9971863914419103
+   },
+   {
+    "w": "ಮತ್ತೆ",
+    "char_start": 118,
+    "char_end": 123,
+    "start": 15.2,
+    "end": 15.9,
+    "conf": 0.9977290829022726
+   },
+   {
+    "w": "ಬನ್ನಿ",
+    "char_start": 124,
+    "char_end": 129,
+    "start": 15.9,
+    "end": 16.42,
+    "conf": 0.9953280952241685
+   }
+  ],
+  "latency_ms": 16398.5,
+  "audio_duration_s": 16.812,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-16T14:16:00Z"
+ },
+ "reference_text": "ತಲೆನೋವು ಇದೆಯಾ?\nಹೌದು.\nಅಮಾಕ್ಸಿ 250 mg ಕ್ಯಾಪ್ಸೂಲ್ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ.\nಮೂರು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ.",
+ "metrics": {
+  "ref_chars": 128,
+  "char_edits": 21,
+  "cer": 0.1640625,
+  "ref_graphemes": 84,
+  "grapheme_edits": 14,
+  "gcer": 0.16666666666666666,
+  "ref_words": 18,
+  "word_edits": 8,
+  "wer": 0.4444444444444444,
+  "ref_chars_nopunct": 124,
+  "cer_nopunct": 0.13709677419354838,
+  "word_edits_nopunct": 5,
+  "ref_words_nopunct": 18,
+  "wer_nopunct": 0.2777777777777778
+ },
+ "critical": {
+  "drug": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "number": {
+   "hits": 3,
+   "reference_mentions": 4,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 1,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-h4-005__mms_kan_base__clean",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-h4-005__mms_kan_base__clean",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [],
+  "medications": [
+   {
+    "drug": "amoxicillin",
+    "dose_value": null,
+    "dose_unit": null,
+    "frequency_per_day": 2,
+    "duration_days": 5,
+    "negated": false,
+    "evidence": {
+     "span_text": "ಅಮಾಕ್ಸಿ ಮಿಲ್ಲಿಗ್ರಾನ್ ಕ್ಯಾಕ್ಸೂಲ್ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿನ",
+     "char_start": 18,
+     "char_end": 75,
+     "audio_start": 3.02,
+     "audio_end": 10.24
+    },
+    "route": null,
+    "strength_value": null,
+    "strength_unit": null,
+    "formulation": null,
+    "as_needed": null,
+    "food_timing": null,
+    "status": "prescribed",
+    "speaker": "unknown",
+    "field_evidence": {
+     "status": {
+      "span_text": "ತೆಗೆದುಕೊಳ್ಳಿ",
+      "char_start": 76,
+      "char_end": 88,
+      "audio_start": 10.24,
+      "audio_end": 11.14
+     }
+    }
+   }
+  ],
+  "advice": [],
+  "follow_up": {
+   "text": "[untranslated] ಪಲೆನೋವು ಇದೆಯಾ ಹಲೋ ಅಮಾಕ್ಸಿ ಮಿಲ್ಲಿಗ್ರಾನ್ ಕ್ಯಾಕ್ಸೂಲ್ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಮೂರು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ",
+   "evidence": {
+    "span_text": "ಪಲೆನೋವು ಇದೆಯಾ ಹಲೋ ಅಮಾಕ್ಸಿ ಮಿಲ್ಲಿಗ್ರಾನ್ ಕ್ಯಾಕ್ಸೂಲ್ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಐದು ದಿನ ತೆಗೆದುಕೊಳ್ಳಿ ಮೂರು ದಿನದಲ್ಲಿ ಸುಧಾರಿಸದಿದ್ದರೆ ಮತ್ತೆ ಬನ್ನಿ",
+    "char_start": 0,
+    "char_end": 129,
+    "audio_start": 0.0,
+    "audio_end": 16.42
+   }
+  },
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-h4-005__mms_kan_base__clean",
+  "source_transcript_id": "m1-h4-005__mms_kan_base__clean",
+  "events": [
+   {
+    "rule": "drug_match",
+    "drug": "amoxicillin",
+    "match_type": "variant",
+    "form": "ಅಮಾಕ್ಸಿ",
+    "char_start": 18
+   },
+   {
+    "rule": "advice_skipped_drug_clause",
+    "pattern": "FU-IMPROVE-N-DAYS"
+   },
+   {
+    "rule": "follow_up_fallback",
+    "char_start": 0
+   }
+  ]
+ },
+ "field_comparison": [
+  {
+   "field": "amoxicillin.dose_unit",
+   "reference": "mg",
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "amoxicillin.dose_value",
+   "reference": 250,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "amoxicillin.duration_days",
+   "reference": 5,
+   "output": 5,
+   "comparison": "match"
+  },
+  {
+   "field": "amoxicillin.frequency_per_day",
+   "reference": 2,
+   "output": 2,
+   "comparison": "match"
+  },
+  {
+   "field": "amoxicillin.negated",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  },
+  {
+   "field": "amoxicillin.status",
+   "reference": "prescribed",
+   "output": "prescribed",
+   "comparison": "match"
+  },
+  {
+   "field": "medication entry: amoxicillin",
+   "reference": "entry exists",
+   "output": "entry exists",
+   "comparison": "match"
+  },
+  {
+   "field": "symptom: headache",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  }
+ ]
+}

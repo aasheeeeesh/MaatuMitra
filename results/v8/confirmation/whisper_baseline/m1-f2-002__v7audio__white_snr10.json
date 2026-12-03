@@ -1,0 +1,267 @@
+{
+ "input": {
+  "id": "m1-f2-002__v7audio__white_snr10",
+  "conversation": "m1-f2-002",
+  "phase": "confirmation",
+  "variant": "white_snr10",
+  "audio_file": "results/v7/audio/white_snr10/m1-f2-002.wav",
+  "audio_sha256": "00282b35926bd8351cbf097f8e66f8d3bf1eceaf96bfa7cd961d133c3e91342f",
+  "reference_file": "data/transcripts/gold/m1-f2-002__gold.json",
+  "reference_sha256": "57b8d0911abe8d8c86affd9a6a417cd5b348ffe6d16d48e7a053132eb276a869"
+ },
+ "config": "whisper_baseline",
+ "settings": {
+  "language": "kn",
+  "beam_size": 3,
+  "temperature": 0.0,
+  "condition_on_previous_text": false,
+  "vad_filter": false,
+  "task": "transcribe",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "word_timestamps": true,
+  "initial_prompt": null,
+  "non_speech_guard": true,
+  "hotwords": null
+ },
+ "transcript": {
+  "schema_version": "transcript.v1",
+  "audio_id": "m1-f2-002__v7audio__white_snr10",
+  "source": "tts",
+  "model": {
+   "name": "whisper-small-vaani-kannada",
+   "revision": "65a803da247c0727bbd254b3c421046a60dd140b"
+  },
+  "text": "ಏನು ತೊಂದೆ ಯಾವುದೇ ನೆಗಡಿ ಇಲ್ಲ ಮತ್ತು ಚಳಿಗೆ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+  "words": [
+   {
+    "w": "ಏನು",
+    "char_start": 0,
+    "char_end": 3,
+    "start": 0.0,
+    "end": 0.72,
+    "conf": 0.9937488734722137
+   },
+   {
+    "w": "ತೊಂದೆ",
+    "char_start": 4,
+    "char_end": 9,
+    "start": 0.72,
+    "end": 1.14,
+    "conf": 0.9985461592674255
+   },
+   {
+    "w": "ಯಾವುದೇ",
+    "char_start": 10,
+    "char_end": 16,
+    "start": 1.14,
+    "end": 3.28,
+    "conf": 0.9951292425394058
+   },
+   {
+    "w": "ನೆಗಡಿ",
+    "char_start": 17,
+    "char_end": 22,
+    "start": 3.28,
+    "end": 4.0,
+    "conf": 0.9837089598178863
+   },
+   {
+    "w": "ಇಲ್ಲ",
+    "char_start": 23,
+    "char_end": 27,
+    "start": 4.0,
+    "end": 4.5,
+    "conf": 0.9992650577000209
+   },
+   {
+    "w": "ಮತ್ತು",
+    "char_start": 28,
+    "char_end": 33,
+    "start": 4.5,
+    "end": 5.38,
+    "conf": 0.9966262247827318
+   },
+   {
+    "w": "ಚಳಿಗೆ",
+    "char_start": 34,
+    "char_end": 39,
+    "start": 5.38,
+    "end": 6.02,
+    "conf": 0.9715704202651978
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 40,
+    "char_end": 43,
+    "start": 6.02,
+    "end": 6.04,
+    "conf": 0.8323788990577062
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 44,
+    "char_end": 47,
+    "start": 6.04,
+    "end": 6.06,
+    "conf": 0.8522985776265463
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 48,
+    "char_end": 51,
+    "start": 6.06,
+    "end": 6.14,
+    "conf": 0.9178764621416727
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 52,
+    "char_end": 55,
+    "start": 6.14,
+    "end": 6.18,
+    "conf": 0.9158504406611124
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 56,
+    "char_end": 59,
+    "start": 6.18,
+    "end": 6.42,
+    "conf": 0.9284942050774893
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 60,
+    "char_end": 63,
+    "start": 6.42,
+    "end": 6.42,
+    "conf": 0.9472962617874146
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 64,
+    "char_end": 67,
+    "start": 6.42,
+    "end": 6.42,
+    "conf": 0.9589354793230692
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 68,
+    "char_end": 71,
+    "start": 6.42,
+    "end": 6.42,
+    "conf": 0.9573138256867727
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 72,
+    "char_end": 75,
+    "start": 6.42,
+    "end": 6.44,
+    "conf": 0.9518967866897583
+   },
+   {
+    "w": "ಹಾಂ",
+    "char_start": 76,
+    "char_end": 79,
+    "start": 6.44,
+    "end": 6.44,
+    "conf": 0.9658319850762686
+   }
+  ],
+  "latency_ms": 7893.9,
+  "audio_duration_s": 6.468,
+  "hardware": "12th Gen Intel(R) Core(TM) i7-12650H, 16 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+  "created_at": "2026-11-21T02:10:25Z"
+ },
+ "reference_text": "ಏನು ತೊಂದರೆ?\nಯಾವುದೇ ನೆಗಡಿ ಇಲ್ಲ ಮತ್ತು ಚಳಿ ಇದೆ.",
+ "metrics": {
+  "ref_chars": 44,
+  "char_edits": 43,
+  "cer": 0.9772727272727273,
+  "ref_graphemes": 30,
+  "grapheme_edits": 23,
+  "gcer": 0.7666666666666667,
+  "ref_words": 8,
+  "word_edits": 12,
+  "wer": 1.5,
+  "ref_chars_nopunct": 42,
+  "cer_nopunct": 1.0,
+  "word_edits_nopunct": 12,
+  "ref_words_nopunct": 8,
+  "wer_nopunct": 1.5
+ },
+ "critical": {
+  "drug": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "number": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "unit": {
+   "hits": 0,
+   "reference_mentions": 0,
+   "extra": 0
+  },
+  "negation": {
+   "hits": 1,
+   "reference_mentions": 1,
+   "extra": 0
+  }
+ },
+ "record": {
+  "schema_version": "record.v2",
+  "record_id": "rules-m1-f2-002__v7audio__white_snr10",
+  "patient_ref": "synthetic-asr-benchmark",
+  "encounter_type": "physician_consult",
+  "source_transcript_id": "m1-f2-002__v7audio__white_snr10",
+  "extractor": {
+   "name": "m3-rules",
+   "version": "0.2.0+negtable-v2+drugs.csv"
+  },
+  "status": "draft",
+  "symptoms": [
+   {
+    "name": "cold",
+    "present": false,
+    "evidence": {
+     "span_text": "ನೆಗಡಿ ಇಲ್ಲ",
+     "char_start": 17,
+     "char_end": 27,
+     "audio_start": 3.28,
+     "audio_end": 4.5
+    }
+   }
+  ],
+  "medications": [],
+  "advice": [],
+  "follow_up": null,
+  "patient_age_band": null,
+  "weight_kg": null
+ },
+ "extraction_log": {
+  "record_id": "rules-m1-f2-002__v7audio__white_snr10",
+  "source_transcript_id": "m1-f2-002__v7audio__white_snr10",
+  "events": []
+ },
+ "field_comparison": [
+  {
+   "field": "symptom: chills",
+   "reference": true,
+   "output": null,
+   "comparison": "missing"
+  },
+  {
+   "field": "symptom: cold",
+   "reference": false,
+   "output": false,
+   "comparison": "match"
+  }
+ ]
+}

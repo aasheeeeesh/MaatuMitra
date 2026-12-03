@@ -104,6 +104,24 @@ def verify_record(
         from m4_verify.verifier import verify
 
         verdict = verify(record, transcript, encounter_index=_encounter_index())
+        # A record grounded in ASR text is not independently grounded in speech.
+        # This is a required HUMAN control, never counted as automatic detection
+        # in verifier benchmarks (those call m4 directly).
+        if encounter_id is not _LEGACY and transcript.get("model", {}).get("name") not in (
+            "gold",
+            "mock",
+        ):
+            verdict["checks"].append(
+                {
+                    "check_id": "C7",
+                    "name": "human-audio-review",
+                    "status": "flag",
+                    "reason": "manual_audio_review_required: listen to the source audio and check all clinical fields, especially negation, drugs, doses and instructions. Confirm only if correct; otherwise reject/correct the draft. This flag is not automatic error detection.",
+                    "field_path": "/",
+                }
+            )
+            verdict["auto_acceptable"] = False
+            verdict["verifier_version"] += "+live-audio-review-v2"
         if validate_doc("verdict", verdict):
             return _closed(record, "m4 returned an invalid verdict")
         return verdict
