@@ -9,7 +9,10 @@ from integration import experiment1 as exp
 
 @pytest.fixture(scope="module")
 def manifest():
-    return exp.build_manifest()
+    try:
+        return exp.build_manifest()
+    except FileNotFoundError as exc:  # audio is git-ignored; a fresh clone does not have it
+        pytest.skip(f"experiment recording not present: {exc.filename}")
 
 
 def indexed_rows(manifest):

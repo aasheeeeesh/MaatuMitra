@@ -1,6 +1,7 @@
 # MaatuMitra progress — 14 November 2026
 
 Core synthetic-data class prototype: completed. Scientific safety/rarity targets: not met. Native Kannada/clinical validation and a real user study: future work by user decision.
+Unfinished m3 record.v2 migration (unverified): branch wip/m3-record-v2 - verify before merging.
 
 | Work | Status | Verification |
 |---|---|---|
