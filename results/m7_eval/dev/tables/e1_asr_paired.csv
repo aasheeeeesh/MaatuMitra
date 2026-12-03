@@ -1,2 +1,2 @@
-status,detail
-m2 not run yet,no results/m2_asr/<run>/dev/transcripts.jsonl found; E1 and the ASR part of H2 are pending (m2_asr is not built). Code tested on fixtures.
+source,candidate,baseline,n_common_utterances,mean_cer_diff_candidate_minus_baseline,boot_lo,boot_hi,ci_excludes_zero,seed
+tts,whisper-small-vaani-kannada,faster-whisper-small,324,-1.0205,-1.0904,-0.9444,True,20261109

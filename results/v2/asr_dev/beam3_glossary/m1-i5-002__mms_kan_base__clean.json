@@ -1,0 +1,144 @@
+{
+ "schema_version": "transcript.v1",
+ "audio_id": "m1-i5-002__mms_kan_base__clean",
+ "source": "tts",
+ "model": {
+  "name": "whisper-small-vaani-kannada",
+  "revision": "65a803da247c0727bbd254b3c421046a60dd140b+ct2-int8"
+ },
+ "text": "ಮಗುವಿಗೆ ಧ್ವರ ಬಂದಿದೆ ಧ್ವರ ಇದ್ದರೆ ಮಾತ್ರಪ್ತ್ಯಾರ ಸೀಟಮಾಲ್ ಸೀಪ್ ಎರಡೂವರೆ ಎನೆಯ್ಕುಡಿ ಹ್ಞೂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+ "words": [
+  {
+   "w": "ಮಗುವಿಗೆ",
+   "char_start": 0,
+   "char_end": 7,
+   "start": 0.0,
+   "end": 1.0,
+   "conf": 0.9939014954226357
+  },
+  {
+   "w": "ಧ್ವರ",
+   "char_start": 8,
+   "char_end": 12,
+   "start": 1.0,
+   "end": 1.3,
+   "conf": 0.8821703834193093
+  },
+  {
+   "w": "ಬಂದಿದೆ",
+   "char_start": 13,
+   "char_end": 19,
+   "start": 1.3,
+   "end": 2.0,
+   "conf": 0.990544448296229
+  },
+  {
+   "w": "ಧ್ವರ",
+   "char_start": 20,
+   "char_end": 24,
+   "start": 2.0,
+   "end": 3.52,
+   "conf": 0.9844370654651097
+  },
+  {
+   "w": "ಇದ್ದರೆ",
+   "char_start": 25,
+   "char_end": 31,
+   "start": 3.52,
+   "end": 4.02,
+   "conf": 0.9824000867930326
+  },
+  {
+   "w": "ಮಾತ್ರಪ್ತ್ಯಾರ",
+   "char_start": 32,
+   "char_end": 44,
+   "start": 4.02,
+   "end": 4.98,
+   "conf": 0.9024499782494136
+  },
+  {
+   "w": "ಸೀಟಮಾಲ್",
+   "char_start": 45,
+   "char_end": 52,
+   "start": 4.98,
+   "end": 5.74,
+   "conf": 0.7795689117449981
+  },
+  {
+   "w": "ಸೀಪ್",
+   "char_start": 53,
+   "char_end": 57,
+   "start": 5.74,
+   "end": 6.08,
+   "conf": 0.6811054231865066
+  },
+  {
+   "w": "ಎರಡೂವರೆ",
+   "char_start": 58,
+   "char_end": 65,
+   "start": 6.08,
+   "end": 6.98,
+   "conf": 0.91404227912426
+  },
+  {
+   "w": "ಎನೆಯ್ಕುಡಿ",
+   "char_start": 66,
+   "char_end": 75,
+   "start": 6.98,
+   "end": 7.74,
+   "conf": 0.867607164032319
+  },
+  {
+   "w": "ಹ್ಞೂ",
+   "char_start": 76,
+   "char_end": 80,
+   "start": 7.74,
+   "end": 7.9,
+   "conf": 0.8692420635904584
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 81,
+   "char_end": 84,
+   "start": 7.9,
+   "end": 8.06,
+   "conf": 0.6715185940265656
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 85,
+   "char_end": 88,
+   "start": 8.06,
+   "end": 8.06,
+   "conf": 0.9006198545296987
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 89,
+   "char_end": 92,
+   "start": 8.06,
+   "end": 8.06,
+   "conf": 0.9413156906763712
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 93,
+   "char_end": 96,
+   "start": 8.06,
+   "end": 8.06,
+   "conf": 0.9483780264854431
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 97,
+   "char_end": 100,
+   "start": 8.06,
+   "end": 8.08,
+   "conf": 0.9563305974006653
+  }
+ ],
+ "latency_ms": 11322.9,
+ "audio_duration_s": 8.1,
+ "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+ "created_at": "2026-11-15T11:33:33Z"
+}

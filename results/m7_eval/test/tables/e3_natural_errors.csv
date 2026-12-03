@@ -1,0 +1,2 @@
+label,critical_errors,fields_routed_to_review,n_fields,critical_fields_not_routed,escaped_wilson95_per_1000,wilson95,unmapped_errors,note
+post-hoc saved-output analysis; no model/rule/threshold changed,10,3,6105,7,"[0.5555312494531539, 2.365064906362499]","[0.10779126655639398, 0.6032218546540291]",0,"Field-routing counts broad/cannot-verify flags; it does not prove a specific error was detected. Gold-text extraction, not the full ASR pipeline."

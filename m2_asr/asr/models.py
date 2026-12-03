@@ -6,6 +6,7 @@ Only safetensors or CTranslate2 files are downloaded; no pickle, no trust_remote
 
 from __future__ import annotations
 
+import logging
 import os
 import platform
 import shutil
@@ -107,11 +108,11 @@ def hardware_string(compute_type: str, threads: int) -> str:
     return f"{cpu_name()}, {os.cpu_count()} logical CPUs, {threads} threads used, CPU only (GPU NOT used), {compute_type}"
 
 
-def free_gb(path: str = "C:/") -> float:
-    return shutil.disk_usage(path).free / 1e9
+def free_gb(path: str | None = None) -> float:
+    return shutil.disk_usage(path or Path.cwd()).free / 1e9
 
 
-def require_free(extra_gb: float, path: str = "C:/") -> None:
+def require_free(extra_gb: float, path: str | None = None) -> None:
     """Refuse a download that would leave less than MIN_FREE_GB free."""
     f = free_gb(path)
     if f - extra_gb < MIN_FREE_GB:
@@ -132,11 +133,15 @@ def fetch(name: str, size_gb: float) -> str:
 
     m = MODELS[name]
     try:  # already cached (for example after an interrupted run): nothing new to download
-        return snapshot_download(
+        cached = snapshot_download(
             m["repo"], revision=m["revision"], allow_patterns=m["patterns"], local_files_only=True
         )
-    except Exception:
-        require_free(size_gb)
+        weights = "model.bin" if m["kind"] == "ct2" else "model.safetensors"
+        if (Path(cached) / weights).is_file() and (Path(cached) / "config.json").is_file():
+            return cached
+    except Exception as exc:
+        logging.getLogger(__name__).debug("Pinned cache unavailable: %s", type(exc).__name__)
+    require_free(size_gb)
     return snapshot_download(m["repo"], revision=m["revision"], allow_patterns=m["patterns"])
 
 

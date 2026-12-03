@@ -1,0 +1,498 @@
+{
+ "schema_version": "verdict.v1",
+ "record_id": "rules-m1-e3-015",
+ "checks": [
+  {
+   "check_id": "C1",
+   "name": "span-exists",
+   "status": "pass",
+   "reason": "source_transcript_id matches the transcript audio_id",
+   "field_path": "/source_transcript_id"
+  },
+  {
+   "check_id": "C1",
+   "name": "span-exists",
+   "status": "pass",
+   "reason": "span text found at the stated offsets (NFC)",
+   "field_path": "/medications/0/evidence"
+  },
+  {
+   "check_id": "C1",
+   "name": "span-exists",
+   "status": "pass",
+   "reason": "span text found at the stated offsets (NFC)",
+   "field_path": "/medications/1/evidence"
+  },
+  {
+   "check_id": "C1",
+   "name": "span-exists",
+   "status": "pass",
+   "reason": "span text found at the stated offsets (NFC)",
+   "field_path": "/medications/2/evidence"
+  },
+  {
+   "check_id": "C1",
+   "name": "span-exists",
+   "status": "pass",
+   "reason": "span text found at the stated offsets (NFC)",
+   "field_path": "/medications/0/field_evidence/formulation"
+  },
+  {
+   "check_id": "C1",
+   "name": "span-exists",
+   "status": "pass",
+   "reason": "span text found at the stated offsets (NFC)",
+   "field_path": "/medications/0/field_evidence/route"
+  },
+  {
+   "check_id": "C1",
+   "name": "span-exists",
+   "status": "pass",
+   "reason": "span text found at the stated offsets (NFC)",
+   "field_path": "/medications/0/field_evidence/status"
+  },
+  {
+   "check_id": "C1",
+   "name": "span-exists",
+   "status": "pass",
+   "reason": "span text found at the stated offsets (NFC)",
+   "field_path": "/medications/1/field_evidence/formulation"
+  },
+  {
+   "check_id": "C1",
+   "name": "span-exists",
+   "status": "pass",
+   "reason": "span text found at the stated offsets (NFC)",
+   "field_path": "/medications/1/field_evidence/route"
+  },
+  {
+   "check_id": "C1",
+   "name": "span-exists",
+   "status": "pass",
+   "reason": "span text found at the stated offsets (NFC)",
+   "field_path": "/medications/1/field_evidence/status"
+  },
+  {
+   "check_id": "C1",
+   "name": "span-exists",
+   "status": "pass",
+   "reason": "span text found at the stated offsets (NFC)",
+   "field_path": "/medications/2/field_evidence/formulation"
+  },
+  {
+   "check_id": "C1",
+   "name": "span-exists",
+   "status": "pass",
+   "reason": "span text found at the stated offsets (NFC)",
+   "field_path": "/medications/2/field_evidence/route"
+  },
+  {
+   "check_id": "C1",
+   "name": "span-exists",
+   "status": "pass",
+   "reason": "span text found at the stated offsets (NFC)",
+   "field_path": "/medications/2/field_evidence/status"
+  },
+  {
+   "check_id": "C2",
+   "name": "span-supports-value",
+   "status": "pass",
+   "reason": "drug 'erythromycin' re-derived from the span via the lexicon",
+   "field_path": "/medications/0/drug"
+  },
+  {
+   "check_id": "C2",
+   "name": "span-supports-value",
+   "status": "pass",
+   "reason": "dose 250 mg re-derived from the span",
+   "field_path": "/medications/0/dose_value"
+  },
+  {
+   "check_id": "C2",
+   "name": "span-supports-value",
+   "status": "pass",
+   "reason": "drug 'prednisolone' re-derived from the span via the lexicon",
+   "field_path": "/medications/1/drug"
+  },
+  {
+   "check_id": "C2",
+   "name": "span-supports-value",
+   "status": "pass",
+   "reason": "dose 20 mg re-derived from the span",
+   "field_path": "/medications/1/dose_value"
+  },
+  {
+   "check_id": "C2",
+   "name": "span-supports-value",
+   "status": "pass",
+   "reason": "drug 'zinc' re-derived from the span via the lexicon",
+   "field_path": "/medications/2/drug"
+  },
+  {
+   "check_id": "C2",
+   "name": "span-supports-value",
+   "status": "pass",
+   "reason": "dose 20 mg re-derived from the span",
+   "field_path": "/medications/2/dose_value"
+  },
+  {
+   "check_id": "C2",
+   "name": "span-supports-value",
+   "status": "pass",
+   "reason": "route 'oral' re-derived from the span",
+   "field_path": "/medications/0/route"
+  },
+  {
+   "check_id": "C2",
+   "name": "span-supports-value",
+   "status": "pass",
+   "reason": "formulation 'tablet' re-derived from the span",
+   "field_path": "/medications/0/formulation"
+  },
+  {
+   "check_id": "C2",
+   "name": "span-supports-value",
+   "status": "pass",
+   "reason": "route 'oral' re-derived from the span",
+   "field_path": "/medications/1/route"
+  },
+  {
+   "check_id": "C2",
+   "name": "span-supports-value",
+   "status": "pass",
+   "reason": "formulation 'tablet' re-derived from the span",
+   "field_path": "/medications/1/formulation"
+  },
+  {
+   "check_id": "C2",
+   "name": "span-supports-value",
+   "status": "pass",
+   "reason": "route 'oral' re-derived from the span",
+   "field_path": "/medications/2/route"
+  },
+  {
+   "check_id": "C2",
+   "name": "span-supports-value",
+   "status": "pass",
+   "reason": "formulation 'tablet' re-derived from the span",
+   "field_path": "/medications/2/formulation"
+  },
+  {
+   "check_id": "C3",
+   "name": "negation-consistency",
+   "status": "pass",
+   "reason": "negation state agrees (not negated; cues: none)",
+   "field_path": "/medications/0/negated"
+  },
+  {
+   "check_id": "C3",
+   "name": "negation-consistency",
+   "status": "pass",
+   "reason": "negation state agrees (not negated; cues: none)",
+   "field_path": "/medications/1/negated"
+  },
+  {
+   "check_id": "C3",
+   "name": "negation-consistency",
+   "status": "pass",
+   "reason": "negation state agrees (not negated; cues: none)",
+   "field_path": "/medications/2/negated"
+  },
+  {
+   "check_id": "C3",
+   "name": "negation-consistency",
+   "status": "pass",
+   "reason": "status 'prescribed' agrees with the evidence (negated=False; advise-against -; past -; directive ['ತೆಗೆದುಕೊಳ್ಳಿ']; regimen True; permission question -; ongoing -)",
+   "field_path": "/medications/0/status"
+  },
+  {
+   "check_id": "C3",
+   "name": "negation-consistency",
+   "status": "n/a",
+   "reason": "speaker 'unknown' not checkable against the transcript (transcript.v1 has no speaker roles)",
+   "field_path": "/medications/0/speaker"
+  },
+  {
+   "check_id": "C3",
+   "name": "negation-consistency",
+   "status": "pass",
+   "reason": "status 'prescribed' agrees with the evidence (negated=False; advise-against -; past -; directive ['ತೆಗೆದುಕೊಳ್ಳಿ']; regimen True; permission question -; ongoing -)",
+   "field_path": "/medications/1/status"
+  },
+  {
+   "check_id": "C3",
+   "name": "negation-consistency",
+   "status": "n/a",
+   "reason": "speaker 'unknown' not checkable against the transcript (transcript.v1 has no speaker roles)",
+   "field_path": "/medications/1/speaker"
+  },
+  {
+   "check_id": "C3",
+   "name": "negation-consistency",
+   "status": "pass",
+   "reason": "status 'prescribed' agrees with the evidence (negated=False; advise-against -; past -; directive ['ತೆಗೆದುಕೊಳ್ಳಿ']; regimen True; permission question -; ongoing -)",
+   "field_path": "/medications/2/status"
+  },
+  {
+   "check_id": "C3",
+   "name": "negation-consistency",
+   "status": "n/a",
+   "reason": "speaker 'unknown' not checkable against the transcript (transcript.v1 has no speaker roles)",
+   "field_path": "/medications/2/speaker"
+  },
+  {
+   "check_id": "C4",
+   "name": "dose-range",
+   "status": "pass",
+   "reason": "route 'oral' agrees with the evidence (evidence route words none) and the lexicon",
+   "field_path": "/medications/0/route"
+  },
+  {
+   "check_id": "C4",
+   "name": "dose-range",
+   "status": "pass",
+   "reason": "250 mg = 250 mg matches the span and lies in 250-500 mg (adult range; age band 'None', no child cue)",
+   "field_path": "/medications/0/dose_value"
+  },
+  {
+   "check_id": "C4",
+   "name": "dose-range",
+   "status": "pass",
+   "reason": "route 'oral' agrees with the evidence (evidence route words none) and the lexicon",
+   "field_path": "/medications/1/route"
+  },
+  {
+   "check_id": "C4",
+   "name": "dose-range",
+   "status": "flag",
+   "reason": "cannot_verify:no_range [CR-DOSE]: no verified range for prednisolone in the lexicon (blank); fail-closed",
+   "field_path": "/medications/1/dose_value"
+  },
+  {
+   "check_id": "C4",
+   "name": "dose-range",
+   "status": "pass",
+   "reason": "route 'oral' agrees with the evidence (evidence route words none) and the lexicon",
+   "field_path": "/medications/2/route"
+  },
+  {
+   "check_id": "C4",
+   "name": "dose-range",
+   "status": "flag",
+   "reason": "cannot_verify:no_range [CR-DOSE]: no verified range for zinc in the lexicon (blank); fail-closed",
+   "field_path": "/medications/2/dose_value"
+  },
+  {
+   "check_id": "C5",
+   "name": "frequency-duration-parse",
+   "status": "pass",
+   "reason": "frequency 2 parsed from the span",
+   "field_path": "/medications/0/frequency_per_day"
+  },
+  {
+   "check_id": "C5",
+   "name": "frequency-duration-parse",
+   "status": "pass",
+   "reason": "duration 7 parsed from the span",
+   "field_path": "/medications/0/duration_days"
+  },
+  {
+   "check_id": "C5",
+   "name": "frequency-duration-parse",
+   "status": "pass",
+   "reason": "frequency 1 parsed from the span",
+   "field_path": "/medications/1/frequency_per_day"
+  },
+  {
+   "check_id": "C5",
+   "name": "frequency-duration-parse",
+   "status": "pass",
+   "reason": "duration 5 parsed from the span",
+   "field_path": "/medications/1/duration_days"
+  },
+  {
+   "check_id": "C5",
+   "name": "frequency-duration-parse",
+   "status": "pass",
+   "reason": "frequency 1 parsed from the span",
+   "field_path": "/medications/2/frequency_per_day"
+  },
+  {
+   "check_id": "C5",
+   "name": "frequency-duration-parse",
+   "status": "pass",
+   "reason": "duration 14 parsed from the span",
+   "field_path": "/medications/2/duration_days"
+  },
+  {
+   "check_id": "C5",
+   "name": "frequency-duration-parse",
+   "status": "pass",
+   "reason": "as_needed not in record and no 'only if / when needed' word in the evidence clause",
+   "field_path": "/medications/0/as_needed"
+  },
+  {
+   "check_id": "C5",
+   "name": "frequency-duration-parse",
+   "status": "pass",
+   "reason": "food_timing not in record and none said in the evidence clause",
+   "field_path": "/medications/0/food_timing"
+  },
+  {
+   "check_id": "C5",
+   "name": "frequency-duration-parse",
+   "status": "pass",
+   "reason": "as_needed not in record and no 'only if / when needed' word in the evidence clause",
+   "field_path": "/medications/1/as_needed"
+  },
+  {
+   "check_id": "C5",
+   "name": "frequency-duration-parse",
+   "status": "pass",
+   "reason": "food_timing not in record and none said in the evidence clause",
+   "field_path": "/medications/1/food_timing"
+  },
+  {
+   "check_id": "C5",
+   "name": "frequency-duration-parse",
+   "status": "pass",
+   "reason": "as_needed not in record and no 'only if / when needed' word in the evidence clause",
+   "field_path": "/medications/2/as_needed"
+  },
+  {
+   "check_id": "C5",
+   "name": "frequency-duration-parse",
+   "status": "pass",
+   "reason": "food_timing not in record and none said in the evidence clause",
+   "field_path": "/medications/2/food_timing"
+  },
+  {
+   "check_id": "C6",
+   "name": "unsupported-addition",
+   "status": "pass",
+   "reason": "drug 'erythromycin' is mentioned in its span",
+   "field_path": "/medications/0/drug"
+  },
+  {
+   "check_id": "C6",
+   "name": "unsupported-addition",
+   "status": "pass",
+   "reason": "dose_value 250 occurs in the span",
+   "field_path": "/medications/0/dose_value"
+  },
+  {
+   "check_id": "C6",
+   "name": "unsupported-addition",
+   "status": "pass",
+   "reason": "frequency_per_day 2 occurs in the span",
+   "field_path": "/medications/0/frequency_per_day"
+  },
+  {
+   "check_id": "C6",
+   "name": "unsupported-addition",
+   "status": "pass",
+   "reason": "duration_days 7 occurs in the span",
+   "field_path": "/medications/0/duration_days"
+  },
+  {
+   "check_id": "C6",
+   "name": "unsupported-addition",
+   "status": "pass",
+   "reason": "drug 'prednisolone' is mentioned in its span",
+   "field_path": "/medications/1/drug"
+  },
+  {
+   "check_id": "C6",
+   "name": "unsupported-addition",
+   "status": "pass",
+   "reason": "dose_value 20 occurs in the span",
+   "field_path": "/medications/1/dose_value"
+  },
+  {
+   "check_id": "C6",
+   "name": "unsupported-addition",
+   "status": "pass",
+   "reason": "frequency_per_day 1 occurs in the span",
+   "field_path": "/medications/1/frequency_per_day"
+  },
+  {
+   "check_id": "C6",
+   "name": "unsupported-addition",
+   "status": "pass",
+   "reason": "duration_days 5 occurs in the span",
+   "field_path": "/medications/1/duration_days"
+  },
+  {
+   "check_id": "C6",
+   "name": "unsupported-addition",
+   "status": "pass",
+   "reason": "drug 'zinc' is mentioned in its span",
+   "field_path": "/medications/2/drug"
+  },
+  {
+   "check_id": "C6",
+   "name": "unsupported-addition",
+   "status": "pass",
+   "reason": "dose_value 20 occurs in the span",
+   "field_path": "/medications/2/dose_value"
+  },
+  {
+   "check_id": "C6",
+   "name": "unsupported-addition",
+   "status": "pass",
+   "reason": "frequency_per_day 1 occurs in the span",
+   "field_path": "/medications/2/frequency_per_day"
+  },
+  {
+   "check_id": "C6",
+   "name": "unsupported-addition",
+   "status": "pass",
+   "reason": "duration_days 14 occurs in the span",
+   "field_path": "/medications/2/duration_days"
+  },
+  {
+   "check_id": "C6",
+   "name": "unsupported-addition",
+   "status": "pass",
+   "reason": "every lexicon drug mentioned in the transcript is in the record",
+   "field_path": "/medications"
+  },
+  {
+   "check_id": "C6",
+   "name": "unsupported-addition",
+   "status": "pass",
+   "reason": "patient_ref matches the encounter index",
+   "field_path": "/patient_ref"
+  },
+  {
+   "check_id": "C7",
+   "name": "asr-risk",
+   "status": "n/a",
+   "reason": "no word confidences and no second transcript: ASR risk not assessable (limitation; a silently dropped negation is invisible here)",
+   "field_path": "/"
+  },
+  {
+   "check_id": "C8",
+   "name": "ambiguity",
+   "status": "pass",
+   "reason": "no ambiguity found (soft cue, double cue, unresolved answer, conflicting numbers)",
+   "field_path": "/medications/0"
+  },
+  {
+   "check_id": "C8",
+   "name": "ambiguity",
+   "status": "pass",
+   "reason": "no ambiguity found (soft cue, double cue, unresolved answer, conflicting numbers)",
+   "field_path": "/medications/1"
+  },
+  {
+   "check_id": "C8",
+   "name": "ambiguity",
+   "status": "pass",
+   "reason": "no ambiguity found (soft cue, double cue, unresolved answer, conflicting numbers)",
+   "field_path": "/medications/2"
+  }
+ ],
+ "auto_acceptable": false,
+ "verifier_version": "m4_verify-1.0.0"
+}

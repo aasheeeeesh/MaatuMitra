@@ -1,0 +1,104 @@
+{
+ "schema_version": "transcript.v1",
+ "audio_id": "m1-b3-000__mms_kan_base__white_snr10",
+ "source": "tts",
+ "model": {
+  "name": "whisper-small-vaani-kannada",
+  "revision": "65a803da247c0727bbd254b3c421046a60dd140b+ct2-int8"
+ },
+ "text": "ಈ ವಾರ ತ್ಯಾರ ಸೀಟ ಮಾಲು ತೆಗೆದುಕೊಂಡಿದ್ದೀಯಾ ಇಲ್ಲ ತಲೆನೋವು ಇದೆಯಾ ಇಲ್ಲ ಸರ್",
+ "words": [
+  {
+   "w": "ಈ",
+   "char_start": 0,
+   "char_end": 1,
+   "start": 0.0,
+   "end": 0.6,
+   "conf": 0.9814808368682861
+  },
+  {
+   "w": "ವಾರ",
+   "char_start": 2,
+   "char_end": 5,
+   "start": 0.6,
+   "end": 0.98,
+   "conf": 0.9979248642921448
+  },
+  {
+   "w": "ತ್ಯಾರ",
+   "char_start": 6,
+   "char_end": 11,
+   "start": 0.98,
+   "end": 1.64,
+   "conf": 0.9173242019282447
+  },
+  {
+   "w": "ಸೀಟ",
+   "char_start": 12,
+   "char_end": 15,
+   "start": 1.64,
+   "end": 1.98,
+   "conf": 0.8090560088555018
+  },
+  {
+   "w": "ಮಾಲು",
+   "char_start": 16,
+   "char_end": 20,
+   "start": 1.98,
+   "end": 2.52,
+   "conf": 0.897582620382309
+  },
+  {
+   "w": "ತೆಗೆದುಕೊಂಡಿದ್ದೀಯಾ",
+   "char_start": 21,
+   "char_end": 38,
+   "start": 2.52,
+   "end": 4.18,
+   "conf": 0.9553215594002695
+  },
+  {
+   "w": "ಇಲ್ಲ",
+   "char_start": 39,
+   "char_end": 43,
+   "start": 4.18,
+   "end": 5.66,
+   "conf": 0.9988073876925877
+  },
+  {
+   "w": "ತಲೆನೋವು",
+   "char_start": 44,
+   "char_end": 51,
+   "start": 5.66,
+   "end": 7.86,
+   "conf": 0.9626417245183673
+  },
+  {
+   "w": "ಇದೆಯಾ",
+   "char_start": 52,
+   "char_end": 57,
+   "start": 7.86,
+   "end": 9.1,
+   "conf": 0.9980475902557373
+  },
+  {
+   "w": "ಇಲ್ಲ",
+   "char_start": 58,
+   "char_end": 62,
+   "start": 9.1,
+   "end": 9.92,
+   "conf": 0.9996470298085894
+  },
+  {
+   "w": "ಸರ್",
+   "char_start": 63,
+   "char_end": 66,
+   "start": 9.92,
+   "end": 10.22,
+   "conf": 0.9306718826293945
+  }
+ ],
+ "latency_ms": 11676.1,
+ "audio_duration_s": 10.38,
+ "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+ "created_at": "2026-11-15T11:30:13Z"
+}

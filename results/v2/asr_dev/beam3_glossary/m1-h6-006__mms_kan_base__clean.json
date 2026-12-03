@@ -1,0 +1,128 @@
+{
+ "schema_version": "transcript.v1",
+ "audio_id": "m1-h6-006__mms_kan_base__clean",
+ "source": "tts",
+ "model": {
+  "name": "whisper-small-vaani-kannada",
+  "revision": "65a803da247c0727bbd254b3c421046a60dd140b+ct2-int8"
+ },
+ "text": "ಮಾಣ ಟೆಲುಕಾಸ್ಥಡ್ ಮಿಲಿಗ್ರಾನ್ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹದಿನಾಲ್ಕು ದಿನ ತೆರೆದುಕೊಳ್ಳಿ ಲಕ್ಷಣಗಳು ಮುಂದುವರಿದರೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ",
+ "words": [
+  {
+   "w": "ಮಾಣ",
+   "char_start": 0,
+   "char_end": 3,
+   "start": 0.0,
+   "end": 0.72,
+   "conf": 0.874938353896141
+  },
+  {
+   "w": "ಟೆಲುಕಾಸ್ಥಡ್",
+   "char_start": 4,
+   "char_end": 15,
+   "start": 0.72,
+   "end": 1.56,
+   "conf": 0.7902876071631908
+  },
+  {
+   "w": "ಮಿಲಿಗ್ರಾನ್",
+   "char_start": 16,
+   "char_end": 26,
+   "start": 1.56,
+   "end": 2.4,
+   "conf": 0.9880602856477102
+  },
+  {
+   "w": "ಮಾತ್ರೆ",
+   "char_start": 27,
+   "char_end": 33,
+   "start": 2.4,
+   "end": 2.94,
+   "conf": 0.9823238036849282
+  },
+  {
+   "w": "ದಿನಕ್ಕೆ",
+   "char_start": 34,
+   "char_end": 41,
+   "start": 2.94,
+   "end": 4.06,
+   "conf": 0.9912595061155466
+  },
+  {
+   "w": "ಒಂದು",
+   "char_start": 42,
+   "char_end": 46,
+   "start": 4.06,
+   "end": 4.8,
+   "conf": 0.9975666031241417
+  },
+  {
+   "w": "ಬಾರಿ",
+   "char_start": 47,
+   "char_end": 51,
+   "start": 4.8,
+   "end": 5.32,
+   "conf": 0.9887316823005676
+  },
+  {
+   "w": "ಹದಿನಾಲ್ಕು",
+   "char_start": 52,
+   "char_end": 61,
+   "start": 5.32,
+   "end": 6.42,
+   "conf": 0.9890120485249687
+  },
+  {
+   "w": "ದಿನ",
+   "char_start": 62,
+   "char_end": 65,
+   "start": 6.42,
+   "end": 6.62,
+   "conf": 0.9588201145331064
+  },
+  {
+   "w": "ತೆರೆದುಕೊಳ್ಳಿ",
+   "char_start": 66,
+   "char_end": 78,
+   "start": 6.62,
+   "end": 7.54,
+   "conf": 0.9959908594255862
+  },
+  {
+   "w": "ಲಕ್ಷಣಗಳು",
+   "char_start": 79,
+   "char_end": 87,
+   "start": 7.54,
+   "end": 9.7,
+   "conf": 0.9981586376825968
+  },
+  {
+   "w": "ಮುಂದುವರಿದರೆ",
+   "char_start": 88,
+   "char_end": 99,
+   "start": 9.7,
+   "end": 10.7,
+   "conf": 0.9984342780980197
+  },
+  {
+   "w": "ವೈದ್ಯರನ್ನು",
+   "char_start": 100,
+   "char_end": 110,
+   "start": 10.7,
+   "end": 11.7,
+   "conf": 0.9824071592754788
+  },
+  {
+   "w": "ಸಂಪರ್ಕಿಸಿ",
+   "char_start": 111,
+   "char_end": 120,
+   "start": 11.7,
+   "end": 12.7,
+   "conf": 0.9940093931029824
+  }
+ ],
+ "latency_ms": 10317.9,
+ "audio_duration_s": 13.092,
+ "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+ "created_at": "2026-11-15T11:33:04Z"
+}

@@ -1,0 +1,117 @@
+{
+ "schema_version": "record.v2",
+ "record_id": "rules-m1-g2-000",
+ "patient_ref": "pt-m1-g2-000",
+ "encounter_type": "physician_consult",
+ "source_transcript_id": "m1-g2-000",
+ "extractor": {
+  "name": "m3-rules",
+  "version": "0.2.0+negtable-v2+drugs.csv"
+ },
+ "status": "draft",
+ "symptoms": [],
+ "medications": [
+  {
+   "drug": "amoxicillin",
+   "dose_value": 500,
+   "dose_unit": "mg",
+   "frequency_per_day": 3,
+   "duration_days": 5,
+   "negated": false,
+   "evidence": {
+    "span_text": "amoxicillin 500 mg ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಐದು ದಿನ",
+    "char_start": 0,
+    "char_end": 44,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": null,
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": null,
+   "as_needed": null,
+   "food_timing": null,
+   "status": "prescribed",
+   "speaker": "unknown",
+   "field_evidence": {
+    "status": {
+     "span_text": "ತೆಗೆದುಕೊಳ್ಳಿ",
+     "char_start": 100,
+     "char_end": 112,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  },
+  {
+   "drug": "ibuprofen",
+   "dose_value": 1,
+   "dose_unit": "tablet",
+   "frequency_per_day": 3,
+   "duration_days": 3,
+   "negated": false,
+   "evidence": {
+    "span_text": "ibuprofen ಒಂದು ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ ಮೂರು ದಿನ",
+    "char_start": 51,
+    "char_end": 99,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": "oral",
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": "tablet",
+   "as_needed": null,
+   "food_timing": "before_food",
+   "status": "prescribed",
+   "speaker": "unknown",
+   "field_evidence": {
+    "route": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 66,
+     "char_end": 72,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "formulation": {
+     "span_text": "ಮಾತ್ರೆ",
+     "char_start": 66,
+     "char_end": 72,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "food_timing": {
+     "span_text": "ಊಟದ ಮೊದಲು",
+     "char_start": 114,
+     "char_end": 123,
+     "audio_start": null,
+     "audio_end": null
+    },
+    "status": {
+     "span_text": "ತೆಗೆದುಕೊಳ್ಳಿ",
+     "char_start": 100,
+     "char_end": 112,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  }
+ ],
+ "advice": [
+  {
+   "text": "take after food",
+   "negated": false,
+   "evidence": {
+    "span_text": "ಊಟದ ನಂತರ",
+    "char_start": 141,
+    "char_end": 149,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "speaker": "unknown"
+  }
+ ],
+ "follow_up": null,
+ "patient_age_band": null,
+ "weight_kg": null
+}

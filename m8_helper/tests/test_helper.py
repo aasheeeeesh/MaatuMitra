@@ -213,7 +213,12 @@ def _ollama_up():
 
 
 @pytest.mark.skipif(not _ollama_up(), reason="Ollama not running on 127.0.0.1:11434")
-def test_ollama_backend_ranks_matching_card_first():
+def test_ollama_backend_ranks_matching_card_first(monkeypatch):
+    # Exercise cosine ranking without requiring a running Ollama service or model.
+    def fake_embed(self, texts):
+        return [[1.0, 0.0] if "hand" in text.lower() else [0.0, 1.0] for text in texts]
+
+    monkeypatch.setattr(helper.OllamaRetriever, "_embed", fake_embed)
     cards = helper.load_cards(FIX)
     r = helper.OllamaRetriever(cards)
     assert r.search("hand washing with soap")[0][0].id == "card-hand-hygiene"

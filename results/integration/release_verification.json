@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-14",
+  "pytest": {
+    "passed": 1491,
+    "skipped": 0,
+    "command": "INTEGRATION_API_PORT=8002 pytest -q"
+  },
+  "backend_tests_passed": 180,
+  "existing_e2e_tests_passed": 11,
+  "fresh_access_cases": 1757,
+  "expected_denials": 1642,
+  "unauthorized_successes": 0,
+  "unexpected_denials": 0,
+  "integrity_failures": 0,
+  "lint": "passed",
+  "format": "passed",
+  "dependency_audit": "no known vulnerabilities after tornado 6.6.1 update",
+  "secret_scan": "no findings after two exact historical widget-name false positives allowlisted",
+  "fresh_checkout_make_eval": "passed; no test files opened",
+  "test_asr_n_per_model": 8,
+  "heldout_text_records": 264,
+  "native_validated": false,
+  "clinical_validated": false,
+  "safety_target_met": false,
+  "posthoc_natural_critical_errors": 10,
+  "posthoc_fields_routed": 3,
+  "posthoc_fields_not_routed": 7
+}

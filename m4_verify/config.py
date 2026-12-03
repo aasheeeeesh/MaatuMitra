@@ -1,8 +1,8 @@
 """Verifier configuration (YAML). Everything tunable lives here, nothing is hidden in code.
 
 c7_conf_threshold: the C7 ASR-confidence cutoff. It MUST be tuned on the DEV split only
-(m4_verify/tune_c7.py). Until a DEV ASR run exists the value is a documented PLACEHOLDER
-(c7_threshold_status says so) and every report must say "C7 threshold UNTUNED".
+(m4_verify/tune_c7.py). A small DEV proxy study does not establish clinical calibration: the current
+value remains a documented heuristic and every report must say "C7 threshold UNTUNED".
 """
 
 from __future__ import annotations
@@ -18,7 +18,7 @@ FIXTURE_LEXICON = ROOT / "fixtures" / "lexicon" / "drugs_fixture.csv"
 DATA_LEXICON = ROOT / "data" / "lexicon" / "drugs.csv"
 DEFAULT_CONFIG = Path(__file__).resolve().parent / "config" / "default.yaml"
 CHECK_IDS = tuple(f"C{i}" for i in range(1, 9))
-VERIFIER_VERSION = "m4_verify-1.0.0"
+VERIFIER_VERSION = "m4_verify-1.1.0"
 
 # The lexicon has no "allowed units" column (contract gap, see handoff/open_questions.md).
 # Allowed units per drug, first match wins (clinical review M4-M3, fix pass 2026-11-11):

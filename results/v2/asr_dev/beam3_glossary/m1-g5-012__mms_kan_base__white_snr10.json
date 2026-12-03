@@ -1,0 +1,192 @@
+{
+ "schema_version": "transcript.v1",
+ "audio_id": "m1-g5-012__mms_kan_base__white_snr10",
+ "source": "tts",
+ "model": {
+  "name": "whisper-small-vaani-kannada",
+  "revision": "65a803da247c0727bbd254b3c421046a60dd140b+ct2-int8"
+ },
+ "text": "ಈ ಕ್ಯಾಬ್ಲಿಕ್ ದಾಸಿ ಸೈಕ್ಲಿಂದ ಒಂದು ಕ್ಯಾಬ್ ಸುಳ್ದಿನಕ್ಕೆ ಒಂದು ಸಾರಿ ಹೇಳುದ್ವಿ ಯಾರತ್ತಿ ತಮಾಲು ಒಂದು ಮಾತ್ರ ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ ಮಾತ್ರ ಆಕ್ಟಿವರ್ ಇದ್ದರೆ ಮಾತ್ರ ಬೇರೆ",
+ "words": [
+  {
+   "w": "ಈ",
+   "char_start": 0,
+   "char_end": 1,
+   "start": 0.0,
+   "end": 0.4,
+   "conf": 0.5056396331638098
+  },
+  {
+   "w": "ಕ್ಯಾಬ್ಲಿಕ್",
+   "char_start": 2,
+   "char_end": 12,
+   "start": 0.4,
+   "end": 1.02,
+   "conf": 0.8757872599012712
+  },
+  {
+   "w": "ದಾಸಿ",
+   "char_start": 13,
+   "char_end": 17,
+   "start": 1.02,
+   "end": 1.66,
+   "conf": 0.8709306381642818
+  },
+  {
+   "w": "ಸೈಕ್ಲಿಂದ",
+   "char_start": 18,
+   "char_end": 26,
+   "start": 1.66,
+   "end": 2.14,
+   "conf": 0.9138466676076253
+  },
+  {
+   "w": "ಒಂದು",
+   "char_start": 27,
+   "char_end": 31,
+   "start": 2.14,
+   "end": 2.48,
+   "conf": 0.9030365142971277
+  },
+  {
+   "w": "ಕ್ಯಾಬ್",
+   "char_start": 32,
+   "char_end": 38,
+   "start": 2.48,
+   "end": 3.0,
+   "conf": 0.9972767233848572
+  },
+  {
+   "w": "ಸುಳ್ದಿನಕ್ಕೆ",
+   "char_start": 39,
+   "char_end": 50,
+   "start": 3.0,
+   "end": 3.74,
+   "conf": 0.936933682858944
+  },
+  {
+   "w": "ಒಂದು",
+   "char_start": 51,
+   "char_end": 55,
+   "start": 3.74,
+   "end": 4.1,
+   "conf": 0.9992199093103409
+  },
+  {
+   "w": "ಸಾರಿ",
+   "char_start": 56,
+   "char_end": 60,
+   "start": 4.1,
+   "end": 4.86,
+   "conf": 0.9977966248989105
+  },
+  {
+   "w": "ಹೇಳುದ್ವಿ",
+   "char_start": 61,
+   "char_end": 69,
+   "start": 4.86,
+   "end": 6.76,
+   "conf": 0.9283915400505066
+  },
+  {
+   "w": "ಯಾರತ್ತಿ",
+   "char_start": 70,
+   "char_end": 77,
+   "start": 6.76,
+   "end": 7.58,
+   "conf": 0.8804236489992875
+  },
+  {
+   "w": "ತಮಾಲು",
+   "char_start": 78,
+   "char_end": 83,
+   "start": 7.58,
+   "end": 8.1,
+   "conf": 0.8573234766721726
+  },
+  {
+   "w": "ಒಂದು",
+   "char_start": 84,
+   "char_end": 88,
+   "start": 8.1,
+   "end": 8.46,
+   "conf": 0.9984221681952477
+  },
+  {
+   "w": "ಮಾತ್ರ",
+   "char_start": 89,
+   "char_end": 94,
+   "start": 8.46,
+   "end": 8.84,
+   "conf": 0.9994658099280463
+  },
+  {
+   "w": "ದಿನಕ್ಕೆ",
+   "char_start": 95,
+   "char_end": 102,
+   "start": 8.84,
+   "end": 9.82,
+   "conf": 0.9363750494443454
+  },
+  {
+   "w": "ಮೂರು",
+   "char_start": 103,
+   "char_end": 107,
+   "start": 9.82,
+   "end": 10.3,
+   "conf": 0.9943778589367867
+  },
+  {
+   "w": "ಸಾರಿ",
+   "char_start": 108,
+   "char_end": 112,
+   "start": 10.3,
+   "end": 10.64,
+   "conf": 0.9973504617810249
+  },
+  {
+   "w": "ಮಾತ್ರ",
+   "char_start": 113,
+   "char_end": 118,
+   "start": 10.64,
+   "end": 10.98,
+   "conf": 0.9781599773301018
+  },
+  {
+   "w": "ಆಕ್ಟಿವರ್",
+   "char_start": 119,
+   "char_end": 127,
+   "start": 10.98,
+   "end": 11.7,
+   "conf": 0.7770760666046824
+  },
+  {
+   "w": "ಇದ್ದರೆ",
+   "char_start": 128,
+   "char_end": 134,
+   "start": 11.7,
+   "end": 12.14,
+   "conf": 0.9873854301192544
+  },
+  {
+   "w": "ಮಾತ್ರ",
+   "char_start": 135,
+   "char_end": 140,
+   "start": 12.14,
+   "end": 12.76,
+   "conf": 0.9581764936447144
+  },
+  {
+   "w": "ಬೇರೆ",
+   "char_start": 141,
+   "char_end": 145,
+   "start": 12.76,
+   "end": 14.18,
+   "conf": 0.863689050078392
+  }
+ ],
+ "latency_ms": 12052.9,
+ "audio_duration_s": 14.408,
+ "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+ "created_at": "2026-11-15T11:32:53Z"
+}

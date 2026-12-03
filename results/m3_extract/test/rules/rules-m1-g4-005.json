@@ -1,0 +1,106 @@
+{
+ "schema_version": "record.v2",
+ "record_id": "rules-m1-g4-005",
+ "patient_ref": "pt-m1-g4-005",
+ "encounter_type": "physician_consult",
+ "source_transcript_id": "m1-g4-005",
+ "extractor": {
+  "name": "m3-rules",
+  "version": "0.2.0+negtable-v2+drugs.csv"
+ },
+ "status": "draft",
+ "symptoms": [
+  {
+   "name": "headache",
+   "present": true,
+   "evidence": {
+    "span_text": "ತಲೆನೋವು",
+    "char_start": 9,
+    "char_end": 16,
+    "audio_start": null,
+    "audio_end": null
+   }
+  },
+  {
+   "name": "chills",
+   "present": true,
+   "evidence": {
+    "span_text": "ಚಳಿ ಇದೆ",
+    "char_start": 23,
+    "char_end": 30,
+    "audio_start": null,
+    "audio_end": null
+   }
+  }
+ ],
+ "medications": [
+  {
+   "drug": "metronidazole",
+   "dose_value": 400,
+   "dose_unit": "mg",
+   "frequency_per_day": 3,
+   "duration_days": 7,
+   "negated": false,
+   "evidence": {
+    "span_text": "metro 400 ಎಂ.ಜಿ ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಏಳು ದಿನ",
+    "char_start": 32,
+    "char_end": 73,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": null,
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": null,
+   "as_needed": null,
+   "food_timing": null,
+   "status": "prescribed",
+   "speaker": "unknown",
+   "field_evidence": {
+    "status": {
+     "span_text": "ತೆಗೆದುಕೊಳ್ಳಿ",
+     "char_start": 74,
+     "char_end": 86,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  },
+  {
+   "drug": "diclofenac",
+   "dose_value": 50,
+   "dose_unit": "mg",
+   "frequency_per_day": 2,
+   "duration_days": null,
+   "negated": false,
+   "evidence": {
+    "span_text": "diclofenac 50 mg ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ",
+    "char_start": 88,
+    "char_end": 122,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": null,
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": null,
+   "as_needed": null,
+   "food_timing": null,
+   "status": "prescribed",
+   "speaker": "unknown",
+   "field_evidence": {
+    "status": {
+     "span_text": "ತೆಗೆದುಕೊಳ್ಳಿ",
+     "char_start": 74,
+     "char_end": 86,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  }
+ ],
+ "advice": [],
+ "follow_up": null,
+ "patient_age_band": null,
+ "weight_kg": null
+}

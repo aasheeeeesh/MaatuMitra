@@ -10,6 +10,35 @@ permissions:
   contents: read
 
 jobs:
+  database:
+    runs-on: ubuntu-24.04
+    services:
+      postgres:
+        image: postgres:16.15@sha256:f9a7b9ebf6f56201f949db745e47bc423c0f0f8294bafe991cc10bf74b029657
+        env:
+          POSTGRES_USER: mm_bootstrap
+          POSTGRES_PASSWORD: ci-bootstrap-throwaway
+          POSTGRES_DB: postgres
+        ports:
+          - 54329:5432
+        options: >-
+          --health-cmd "pg_isready -U mm_bootstrap -d postgres"
+          --health-interval 5s --health-timeout 5s --health-retries 20
+    env:
+      POSTGRES_HOST: 127.0.0.1
+      POSTGRES_PORT: "54329"
+      PG_BOOTSTRAP_USER: mm_bootstrap
+      PG_BOOTSTRAP_PASSWORD: ci-bootstrap-throwaway
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2
+      - name: Ephemeral application credentials
+        run: |
+          for k in OWNER_DB_PASSWORD API_DB_PASSWORD JWT_SIGNING_KEY RESEARCH_PSEUDONYM_HMAC_KEY MOCK_LOGIN_PASSWORD; do
+            echo "$k=$(openssl rand -hex 32)" >> "$GITHUB_ENV"
+          done
+      - run: uv python install && uv sync --locked
+      - run: uv run pytest m5_backend/tests -q
   checks:
     runs-on: ubuntu-24.04
     steps:

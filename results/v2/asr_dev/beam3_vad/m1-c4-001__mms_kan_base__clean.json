@@ -1,0 +1,184 @@
+{
+ "schema_version": "transcript.v1",
+ "audio_id": "m1-c4-001__mms_kan_base__clean",
+ "source": "tts",
+ "model": {
+  "name": "whisper-small-vaani-kannada",
+  "revision": "65a803da247c0727bbd254b3c421046a60dd140b+ct2-int8"
+ },
+ "text": "ಜ್ವರ ಕಡಿನೆ ಆದ ಮೇಲೆ ಏನು ಮಾಡಿದೆಯೇ ಸತ್ಯುರಾಕ್ಸಿನ್ ತರ ಮೇಲಿಗಾನ್ ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳದೆ ಬಿಟ್ಟೆ ಉಳಿದ ಮಾತ್ರೆ ಹಂಚಿಕೊಳ್ಳ ಕೂಡಲು ಹಾಗಾಗಿ ಹಾಗಾಗಿ ಹಾಗಾಗಿ ಹಾಗಾಗಿ ಹಾಗಾಗಿ",
+ "words": [
+  {
+   "w": "ಜ್ವರ",
+   "char_start": 0,
+   "char_end": 4,
+   "start": 0.21,
+   "end": 0.91,
+   "conf": 0.9954187784876142
+  },
+  {
+   "w": "ಕಡಿನೆ",
+   "char_start": 5,
+   "char_end": 10,
+   "start": 0.91,
+   "end": 1.51,
+   "conf": 0.9595299124717712
+  },
+  {
+   "w": "ಆದ",
+   "char_start": 11,
+   "char_end": 13,
+   "start": 1.51,
+   "end": 1.85,
+   "conf": 0.9767597019672394
+  },
+  {
+   "w": "ಮೇಲೆ",
+   "char_start": 14,
+   "char_end": 18,
+   "start": 1.85,
+   "end": 2.41,
+   "conf": 0.9268158413469791
+  },
+  {
+   "w": "ಏನು",
+   "char_start": 19,
+   "char_end": 22,
+   "start": 2.41,
+   "end": 2.85,
+   "conf": 0.9861878256003062
+  },
+  {
+   "w": "ಮಾಡಿದೆಯೇ",
+   "char_start": 23,
+   "char_end": 31,
+   "start": 2.85,
+   "end": 4.07,
+   "conf": 0.8924156650900841
+  },
+  {
+   "w": "ಸತ್ಯುರಾಕ್ಸಿನ್",
+   "char_start": 32,
+   "char_end": 45,
+   "start": 4.07,
+   "end": 6.25,
+   "conf": 0.9188447646472765
+  },
+  {
+   "w": "ತರ",
+   "char_start": 46,
+   "char_end": 48,
+   "start": 6.25,
+   "end": 6.73,
+   "conf": 0.8027185574173927
+  },
+  {
+   "w": "ಮೇಲಿಗಾನ್",
+   "char_start": 49,
+   "char_end": 57,
+   "start": 6.73,
+   "end": 7.83,
+   "conf": 0.9173099319140117
+  },
+  {
+   "w": "ಮಾತ್ರೆ",
+   "char_start": 58,
+   "char_end": 64,
+   "start": 7.83,
+   "end": 8.29,
+   "conf": 0.9488479603420604
+  },
+  {
+   "w": "ತೆಗೆದುಕೊಳ್ಳದೆ",
+   "char_start": 65,
+   "char_end": 78,
+   "start": 8.29,
+   "end": 9.29,
+   "conf": 0.9753551316261292
+  },
+  {
+   "w": "ಬಿಟ್ಟೆ",
+   "char_start": 79,
+   "char_end": 85,
+   "start": 9.29,
+   "end": 9.73,
+   "conf": 0.91563419862227
+  },
+  {
+   "w": "ಉಳಿದ",
+   "char_start": 86,
+   "char_end": 90,
+   "start": 9.73,
+   "end": 11.45,
+   "conf": 0.9939330294728279
+  },
+  {
+   "w": "ಮಾತ್ರೆ",
+   "char_start": 91,
+   "char_end": 97,
+   "start": 11.45,
+   "end": 12.23,
+   "conf": 0.9951849417252974
+  },
+  {
+   "w": "ಹಂಚಿಕೊಳ್ಳ",
+   "char_start": 98,
+   "char_end": 107,
+   "start": 12.23,
+   "end": 13.11,
+   "conf": 0.9890753065838533
+  },
+  {
+   "w": "ಕೂಡಲು",
+   "char_start": 108,
+   "char_end": 113,
+   "start": 13.11,
+   "end": 13.69,
+   "conf": 0.9817995607852936
+  },
+  {
+   "w": "ಹಾಗಾಗಿ",
+   "char_start": 114,
+   "char_end": 120,
+   "start": 13.69,
+   "end": 13.71,
+   "conf": 0.7875889545927445
+  },
+  {
+   "w": "ಹಾಗಾಗಿ",
+   "char_start": 121,
+   "char_end": 127,
+   "start": 13.71,
+   "end": 13.71,
+   "conf": 0.8369034516314665
+  },
+  {
+   "w": "ಹಾಗಾಗಿ",
+   "char_start": 128,
+   "char_end": 134,
+   "start": 13.71,
+   "end": 13.81,
+   "conf": 0.9159276882807413
+  },
+  {
+   "w": "ಹಾಗಾಗಿ",
+   "char_start": 135,
+   "char_end": 141,
+   "start": 13.81,
+   "end": 13.81,
+   "conf": 0.9314871480067571
+  },
+  {
+   "w": "ಹಾಗಾಗಿ",
+   "char_start": 142,
+   "char_end": 148,
+   "start": 13.81,
+   "end": 14.03,
+   "conf": 0.9585561454296112
+  }
+ ],
+ "latency_ms": 19898.8,
+ "audio_duration_s": 14.056,
+ "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+ "created_at": "2026-11-15T11:38:56Z"
+}

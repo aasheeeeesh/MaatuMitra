@@ -33,6 +33,7 @@ m7-e2-llm-refresh:
 	else echo "m7-e2-llm-refresh: Ollama with qwen3:4b-instruct not reachable on 127.0.0.1:11434; E2 LLM stays STALE"; fi
 
 m7-eval-test:
+	$(UV) run python -m integration.heldout
 	$(UV) run python -m m7_eval eval-test
 
 m7-clean:

@@ -1,0 +1,5 @@
+system,subset,item_kind,tp,fp,fn,precision,precision_cluster_lo,precision_cluster_hi,precision_wilson_lo,precision_wilson_hi,recall,recall_cluster_lo,recall_cluster_hi,recall_wilson_lo,recall_wilson_hi,f1,label
+rules,full_test,medication,352,0,0,1.0,1.0,1.0,0.9892,1.0,1.0,1.0,1.0,0.9892,1.0,1.0,TEST (out-of-sample)
+rules,full_test,symptom,184,1,8,0.9946,0.9697,1.0,0.97,0.999,0.9583,0.88,1.0,0.9199,0.9787,0.9761,TEST (out-of-sample)
+rules,full_test,advice,64,0,112,1.0,0.0,1.0,0.9434,1.0,0.3636,0.0,0.7,0.2962,0.4369,0.5333,TEST (out-of-sample)
+rules,full_test,follow_up,32,0,0,1.0,0.0,1.0,0.8928,1.0,1.0,0.0,1.0,0.8928,1.0,1.0,TEST (out-of-sample)

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import contextlib
 import os
+import socket
 import subprocess
 import sys
 import time
@@ -40,6 +41,14 @@ def db_up() -> tuple[bool, str]:
 
 @contextlib.contextmanager
 def api(port: int, transcript_dirs: list[Path], m5_transcript_dir: Path, log: Path):
+    # Never mistake the running demo API for this test subprocess's readiness.
+    with socket.socket() as reservation:
+        try:
+            reservation.bind((HOST, port))
+        except OSError as exc:
+            raise RuntimeError(
+                f"Integration API port {port} is unavailable; choose a free port"
+            ) from exc
     env = {
         **os.environ,
         "PYTHONPATH": str(REPO),

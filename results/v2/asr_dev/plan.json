@@ -1,0 +1,47 @@
+{
+ "seed": 20261115,
+ "scope": "DEV only; synthetic script-intent references, unvalidated Kannada",
+ "audio_ids": [
+  "m1-a2-004__mms_kan_base__clean",
+  "m1-a2-004__mms_kan_base__white_snr10",
+  "m1-b3-000__mms_kan_base__clean",
+  "m1-b3-000__mms_kan_base__white_snr10",
+  "m1-c4-001__mms_kan_base__clean",
+  "m1-c4-001__mms_kan_base__white_snr10",
+  "m1-d2-004__mms_kan_base__clean",
+  "m1-d2-004__mms_kan_base__white_snr10",
+  "m1-e5-008__mms_kan_base__clean",
+  "m1-e5-008__mms_kan_base__white_snr10",
+  "m1-f3-002__mms_kan_base__clean",
+  "m1-f3-002__mms_kan_base__white_snr10",
+  "m1-g5-012__mms_kan_base__clean",
+  "m1-g5-012__mms_kan_base__white_snr10",
+  "m1-h6-006__mms_kan_base__clean",
+  "m1-h6-006__mms_kan_base__white_snr10",
+  "m1-i5-002__mms_kan_base__clean",
+  "m1-i5-002__mms_kan_base__white_snr10"
+ ],
+ "configs": {
+  "greedy": [
+   1,
+   false,
+   false
+  ],
+  "beam3": [
+   3,
+   false,
+   false
+  ],
+  "beam3_glossary": [
+   3,
+   true,
+   false
+  ],
+  "beam3_vad": [
+   3,
+   false,
+   true
+  ]
+ },
+ "glossary": "Kannada health conversation. Medicine vocabulary: amoxicillin, amoxicillin-clavulanate, azithromycin, cefixime, ciprofloxacin, doxycycline, metronidazole, cotrimoxazole, cephalexin, ceftriaxone, nitrofurantoin, clarithromycin, cefuroxime, cefadroxil, levofloxacin, erythromycin."
+}

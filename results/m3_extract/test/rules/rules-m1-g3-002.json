@@ -1,0 +1,107 @@
+{
+ "schema_version": "record.v2",
+ "record_id": "rules-m1-g3-002",
+ "patient_ref": "pt-m1-g3-002",
+ "encounter_type": "physician_consult",
+ "source_transcript_id": "m1-g3-002",
+ "extractor": {
+  "name": "m3-rules",
+  "version": "0.2.0+negtable-v2+drugs.csv"
+ },
+ "status": "draft",
+ "symptoms": [],
+ "medications": [
+  {
+   "drug": "amoxicillin",
+   "dose_value": 500,
+   "dose_unit": "mg",
+   "frequency_per_day": 3,
+   "duration_days": 7,
+   "negated": false,
+   "evidence": {
+    "span_text": "Amoxicillin 500 mg ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ ಒಂದು ವಾರ",
+    "char_start": 0,
+    "char_end": 45,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": null,
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": null,
+   "as_needed": null,
+   "food_timing": null,
+   "status": "prescribed",
+   "speaker": "unknown",
+   "field_evidence": {
+    "status": {
+     "span_text": "ತೆಗೆದುಕೊಳ್ಳಿ",
+     "char_start": 46,
+     "char_end": 58,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  },
+  {
+   "drug": "ibuprofen",
+   "dose_value": null,
+   "dose_unit": null,
+   "frequency_per_day": null,
+   "duration_days": null,
+   "negated": true,
+   "evidence": {
+    "span_text": "ibuprofen ಬೇಡ",
+    "char_start": 60,
+    "char_end": 73,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": null,
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": null,
+   "as_needed": null,
+   "food_timing": null,
+   "status": "advised_against",
+   "speaker": "unknown",
+   "field_evidence": {
+    "status": {
+     "span_text": "ಬೇಡ",
+     "char_start": 70,
+     "char_end": 73,
+     "audio_start": null,
+     "audio_end": null
+    }
+   }
+  },
+  {
+   "drug": "paracetamol",
+   "dose_value": 650,
+   "dose_unit": "mg",
+   "frequency_per_day": 3,
+   "duration_days": null,
+   "negated": false,
+   "evidence": {
+    "span_text": "paracetamol 650 ಎಂ.ಜಿ ದಿನಕ್ಕೆ ಮೂರು ಸಾರಿ",
+    "char_start": 75,
+    "char_end": 114,
+    "audio_start": null,
+    "audio_end": null
+   },
+   "route": null,
+   "strength_value": null,
+   "strength_unit": null,
+   "formulation": null,
+   "as_needed": null,
+   "food_timing": null,
+   "status": "unknown",
+   "speaker": "unknown",
+   "field_evidence": {}
+  }
+ ],
+ "advice": [],
+ "follow_up": null,
+ "patient_age_band": null,
+ "weight_kg": null
+}

@@ -6,6 +6,7 @@ n_resamples: 1000
 hardware: "i7-12650H, 16 GB RAM, RTX 3050 Ti 4 GB VRAM, Windows 11 (infra/builder_rules.md)"
 cluster_unit: template_family_id      # PRIMARY CI for extraction rates (D-121)
 asr_baseline: faster-whisper-small    # H2 baseline (substring of the m2 run name)
+asr_allowed_sources: [tts]            # project scope: synthetic conversations only
 held_out_voices: [mms_kan_pitch084]   # D-132: test only
 required_test_slices: [a_fever_cough__f3, c_stopped_early__f1, i_traps__f2]   # D-90
 in_sample_label: >-
@@ -33,20 +34,21 @@ inputs:
       tfidf: results/m8_helper/predictions_tfidf.jsonl
       ollama: results/m8_helper/predictions_ollama.jsonl
   dev:
-    gold_dir: data/gold
+    gold_dir: data/gold_v2
     gold_transcripts_dir: data/transcripts/gold
     # m2 contract defined by m7 (m2 not built yet): results/m2_asr/<run>/<split>/transcripts.jsonl
     # (one transcript.v1 per line; audio_id = <conv>__<voice>__<variant> for TTS, or the FLEURS
     # file stem for public_real) + optional results/m2_asr/<run>/run.json.
     m2_dir: results/m2_asr
     fleurs_subset: data/public_real/fleurs_kn_in_test_subset.jsonl
-    m3_rules_dir: results/m3_extract/rules
+    m3_rules_dir: results/m3_extract/rules_v2
     m3_llm_dir: results/m3_extract/llm
     m3_llm_stale_dir: results/m3_extract/llm_STALE_pre_refreeze
     m3_llm_subset: results/m3_extract/llm_subset.txt
     m4_e4_dir: results/m4_verify/dev/e4
   test:   # read ONLY by the guarded eval-test path; modules must write their test runs here
-    gold_dir: data/gold
+    natural_verifier_summary: results/integration/test_natural_review.json
+    gold_dir: data/gold_v2
     gold_transcripts_dir: data/transcripts/gold
     m2_dir: results/m2_asr
     fleurs_subset: data/public_real/fleurs_kn_in_test_subset.jsonl

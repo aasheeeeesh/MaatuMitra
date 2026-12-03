@@ -2772,3 +2772,35 @@ human validation.
 ## BEST NEXT 5 ACTIONS FOR THE HUMAN
 
 (placeholder: filled at the end)
+
+### 2026-11-14 — Resume integration on macOS (Codex)
+
+- The user deferred native Kannada review to future work; all language and counselling content remains unvalidated and draft.
+- Restricted the refreshed ASR development evaluation to synthetic TTS. Historical public-speech assets/results were preserved as provenance, not included in the refreshed ASR metrics.
+- Validated the existing unfinished m3 record.v2 outputs, fixed an m7 v2 aggregation crash, updated mock and boundary checks for the new format, and regenerated the development evaluation. The existing pretrained ASR outputs were reused; inference was not rerun.
+- Development metrics reveal substantial missed transcript errors. UI mock mode does not transcribe audio. Database, live integration, test evaluation, native language and clinical reviews remain unverified.
+- Test lock integrity check completed with warnings about missing generated audio variants; those variants must be regenerated and match their locked hashes before evaluation.
+
+### 2026-11-14 — Continue runtime and live audio integration (Codex)
+
+- Built official PostgreSQL 16.16 from source after checking its published SHA-256. This local installation needs no Docker. macOS Codex sandbox rejects `shmget` when initdb starts; prepared a Terminal launcher for the user. No working database or fresh security result is claimed.
+- Installed locked ASR/TTS dependencies and downloaded pinned Kannada safetensors; converted to CTranslate2 CPU int8. Actual inference on a synthetic DEV WAV completed in about 19 seconds (single smoke run, not a benchmark).
+- Added authenticated audio upload orchestration in integration/live_app.py, wired live UI upload and actual transcript/audio retrieval, and added integration/launch.py. The existing forced-RLS API performs all database operations as the caller. No automatic approval was added. Full database flow is pending.
+- Rebuilt and hash-verified 2,112 held-out clean/noise audio files without model evaluation or reading their gold labels. An FFmpeg speed variant hash differs on this platform (8.1.2 vs original N-124279-g0f6ba39122). Kept original test lock unchanged and failed rather than accepting different audio. Held-out scoring remains pending.
+- Tests: upload/UI selection 178 passed, 3 live-service skips; audio/ASR/upload selection 30 passed; lint passed. These are not PostgreSQL RLS or clinical validation.
+
+### 2026-11-14 — Database verification and submission test protocol
+
+PostgreSQL is now running after the user launched it in Terminal. Fixed test-database settings so live transcript paths/verifier configuration cannot leak into fixtures. Backend tests: 180 passed. Existing integration: 11 passed. Actual uploaded synthetic audio passed the local-model-to-PostgreSQL test, including draft state, explicit simulated confirmations, saved approver, role restrictions and protected transcript/audio. Fresh E5: 1,757 cases, 0 unauthorized successes / 1,642 denied cases, 0 unexpected denials, 0 integrity failures. Automated confirmations are software tests, not clinical reviews.
+
+Full pre-release suite: 1,486 passed, 4 skipped before installing the optional transliteration dependency and starting the live UI. Audit found Tornado CVE-2026-126347; upgraded lockfile from 6.6 to 6.6.1. Gitleaks history scan initially flagged two Streamlit widget identifiers in old tests; documented their two exact fingerprints in .gitleaksignore; the repeated full-history scan reported no leaks. Frozen test protocol is in docs/HELDOUT_PROTOCOL.md; preregistered hypothesis thresholds are unchanged. Helper test contamination is explicitly disclosed. Kannada and clinician review remain future work at the user's request.
+
+### 2026-11-14 — Infrastructure continuation of the single held-out run
+
+The run at bfeedef completed 264 text extractions and the verifier experiments, then failed before ASR because Hugging Face's local-only snapshot call returned a tokenizer-only directory as if the full baseline were cached. Fixed the cache check to require weights/config and added a regression test. No model decoding, extraction rule, threshold, hypothesis or sample changed. Downloaded the missing pinned baseline weights. HELDOUT_RESUME_ASR=1 preserves the completed text/verifier outputs and continues only the unfinished speech stage; the guard logs this continuation separately. No new independent test trial is claimed. Added a role-filtered record picker to the live UI (unrelated to evaluation decisions).
+
+### 2026-11-14 — Frozen results, report correction and login usability
+
+Completed the original frozen text/verifier run plus its logged infrastructure continuation: 264 valid v2 extraction outputs and both speech models on the same eight clean held-out-voice files. H1 failed (510/1545 caught, review burden 212/1016); H2 met only on the small synthetic sample (paired CER difference -0.6866, CI [-0.8538,-0.4944]); H3 met on the tested access matrix. The report and gallery had hard-coded DEV labels; corrected presentation labels only and recomputed reports from unchanged saved raw outputs. No inference or hypothesis was changed. Post-hoc natural-output analysis found 10 critical fields, 3 routed to review and 7 not, among 6105 fields; it is labelled post-hoc and not pooled with planted errors. Helper-question contamination is labelled exploratory.
+
+The login UI required an internal UUID and an undisclosed generated password. Added a synthetic-account selector which fills the UUID, retained password authentication, and verified P1 through the actual Streamlit screen. A private credential aid was written outside the repository and is excluded from submission packaging. Login/security selection: 36 tests passed. The Docker Hub API confirmed the existing pinned PostgreSQL 16.15 digest used by CI; hosted CI execution remains unverified. Native/clinical review remains future work. Final report and five-minute demo script are ready.

@@ -22,7 +22,18 @@ if str(ROOT) not in sys.path:
 import streamlit as st  # noqa: E402
 
 from contracts.validate import validate_doc  # noqa: E402
-from m6_ui import audio, data, failures, gate, highlight, i18n, review, theme, verifier  # noqa: E402
+from m6_ui import (  # noqa: E402
+    audio,
+    data,
+    failures,
+    gate,
+    highlight,
+    i18n,
+    review,
+    theme,
+    transcription_compare,
+    verifier,
+)
 from m6_ui.highlight import esc  # noqa: E402
 
 MODE = os.environ.get("MODE", "mock")
@@ -142,10 +153,20 @@ def _work(record_id: str) -> dict | None:
             return None
         d = got.data
         case = _catalogue().case_for(d["record"], d["verdict"])
+        transcript = ss.gate.transcript(record_id)
+        if transcript.ok:
+            case.transcript = transcript.data
+            case.errors = [e for e in case.errors if e != "no_transcript"]
+            if any(
+                transcript.data["text"][e["char_start"] : e["char_end"]] != e["span_text"]
+                for e in data.evidence_items(d["record"])
+            ):
+                case.errors.append("span_mismatch")
         if d.get("read_only"):
             w = _saved_work(d, case)
         else:
             w = _new_work(d["record"], d["verdict"], d["verdict_id"], case)
+        w["audio_bytes"] = ss.gate.record_audio(record_id)
     else:
         case = _catalogue().case(record_id)
         if _is_saved(record_id):  # saved is final: show what the "server" stored, never verify
@@ -176,7 +197,7 @@ def _row(record_id: str, path: str) -> review.Row | None:
 
 def _go_review() -> None:
     if ss.gate.live:
-        ss.record_id = (ss.get("live_record_id") or "").strip()
+        ss.record_id = (ss.get("live_record_id") or ss.get("visible_record") or "").strip()
     else:
         ss.record_id = ss.get("fixture_pick", ss.record_id)
     ss.load_failure = None
@@ -188,18 +209,29 @@ def _do_login() -> None:
     ss.login_result = None if res.ok else res
     ss.login_password = ""
     if res.ok:
+        transcription_compare.clear_widgets()
         ss.work, ss.record_id, ss.page = {}, "", "record"  # a new person starts clean
+        ss.pharm_active_patient = None
 
 
 def _do_logout() -> None:
     ss.gate.logout()
+    transcription_compare.clear_widgets()
     ss.work, ss.record_id, ss.page, ss.login_result = {}, "", "record", None
+    ss.pharm_active_patient = None
 
 
 def _answer(path: str, how: str) -> None:
     if _is_saved(ss.record_id):
         return  # F4: a saved record is read-only
     row = _row(ss.record_id, path)
+    if (
+        row is not None
+        and how == "confirmed"
+        and any("manual_audio_review_required" in f.reason for f in row.flags)
+        and not ss.get(f"listened_{ss.record_id}")
+    ):
+        return
     if row is not None:
         review.mark_row(_work(ss.record_id)["resolved"], row, how)
     _work(ss.record_id)["result"] = None
@@ -353,6 +385,33 @@ def _login_page() -> None:
     html(
         f'<p class="mm-h2">{esc(t("login.title"))}</p><p class="mm-sub">{esc(t("login.hint"))}</p>'
     )
+    directory_path = ROOT / "m5_backend/seed/synthetic_users.json"
+    if directory_path.is_file():
+        import json
+
+        users = json.loads(directory_path.read_text(encoding="utf-8"))["users"]
+        accounts = {u["key"]: u for u in users}
+
+        def select_account():
+            chosen = accounts.get(ss.get("demo_account"))
+            if chosen:
+                ss.login_user = chosen["id"]
+                ss.login_result = None
+
+        st.selectbox(
+            "Class-demo account",
+            ["", *accounts],
+            key="demo_account",
+            format_func=lambda key: (
+                f"{key} — {accounts[key]['role']} ({accounts[key]['facility']})"
+                if key
+                else "Choose an account"
+            ),
+            on_change=select_account,
+        )
+        st.caption(
+            "Choose P1 (physician) to review and save. Enter your supplied local demo password below."
+        )
     with st.form("login_form", border=True):
         st.text_input(t("login.user"), key="login_user")
         st.text_input(t("login.password"), type="password", key="login_password")
@@ -369,12 +428,22 @@ def _login_page() -> None:
 
 def _nav() -> None:
     role_name = i18n.t(f"role.{_role()}", ss.lang)
+    directory_path = ROOT / "m5_backend/seed/synthetic_users.json"
+    if ss.gate.live and directory_path.is_file():
+        import json
+
+        users = json.loads(directory_path.read_text(encoding="utf-8"))["users"]
+        account = next((u for u in users if u["id"] == ss.gate.user_id), None)
+        if account:
+            role_name += f" ({account['key']}, {account['facility']})"
     with st.container(horizontal=True, key="rolebar", vertical_alignment="center"):
         html(f'<p class="mm-sub">{esc(t("role.current", role=role_name))}</p>')
         if ss.gate.live:
             st.button(t("login.logout"), key="logout", on_click=_do_logout)
         else:
             st.button(t("role.change"), key="role_change", on_click=_set, kwargs={"role": None})
+    if ss.gate.live and _role() in ("pharmacist", "researcher"):
+        return
     with st.container(horizontal=True, key="navbar"):
         for page, icon, key in NAV:
             st.button(
@@ -388,6 +457,40 @@ def _nav() -> None:
 
 
 # --------------------------------------------------------------------------- screen 2
+
+
+def _restricted_workspace() -> None:
+    """Server-returned minimum-role views; no local filtering of full clinical records."""
+    if _role() == "researcher":
+        st.subheader(t("workspace.research.title"))
+        st.caption(t("workspace.research.note"))
+        result = ss.gate.research_export()
+        if not result.ok:
+            _refusal_box(result.result)
+        elif result.data:
+            st.dataframe(result.data, width="stretch", hide_index=True)
+        else:
+            st.info(t("workspace.research.empty"))
+        return
+    st.subheader(t("workspace.pharm.title"))
+    st.caption(t("workspace.pharm.note"))
+    patient_id = st.text_input(t("workspace.pharm.patient"), key="pharm_patient_input").strip()
+    if st.button(t("workspace.pharm.activate"), key="pharm_activate", disabled=not patient_id):
+        ss.pharm_active_patient = None
+        result = ss.gate.activate_patient(patient_id)
+        if result.ok:
+            ss.pharm_active_patient = patient_id
+        else:
+            _refusal_box(result.result)
+    if ss.get("pharm_active_patient"):
+        result = ss.gate.medication_orders()
+        if result.ok and result.data:
+            st.dataframe(result.data, width="stretch", hide_index=True)
+        elif not result.ok:
+            ss.pharm_active_patient = None
+            _refusal_box(result.result)
+        else:
+            st.info(t("workspace.pharm.empty"))
 
 
 def _wav_seconds(raw: bytes) -> float | None:
@@ -407,8 +510,25 @@ def _live_record_picker() -> None:
     elif not got.data:
         _banner("mock", t("record.live_no_patients"))
     else:
-        for p in got.data:
-            html(f'<p class="mm-card">{esc(p.get("name_synthetic", ""))}</p>')
+        names = {p["id"]: p.get("name_synthetic", p["id"]) for p in got.data}
+        st.selectbox(
+            "Synthetic patient for this recording",
+            list(names),
+            format_func=lambda pid: names[pid],
+            key="upload_patient",
+        )
+        html(f'<p class="mm-card">{esc(names.get(ss.get("upload_patient"), ""))}</p>')
+    available = ss.gate.records()
+    if available.ok and available.data:
+        labels = {
+            r["id"]: f"{r['status']} · {r.get('record_id') or r['id']}" for r in available.data
+        }
+        st.selectbox(
+            "Open a record you can access",
+            ["", *list(labels)],
+            format_func=lambda rid: labels.get(rid, "Choose a record"),
+            key="visible_record",
+        )
     st.text_input(t("record.live_id_label"), key="live_record_id")
 
 
@@ -416,7 +536,9 @@ def _page_record() -> None:
     html(f'<p class="mm-h2">{esc(t("record.title"))}</p>')
     rec = st.audio_input(t("record.mic_label"), key="audio_rec")
     up = st.file_uploader(
-        t("record.upload_label"), type=["wav", "mp3", "m4a", "ogg", "webm"], key="audio_upload"
+        t("record.upload_label"),
+        type=["wav"] if ss.gate.live else ["wav", "mp3", "m4a", "ogg", "webm"],
+        key="audio_upload",
     )
     got = rec or up
     if got is None:
@@ -434,6 +556,27 @@ def _page_record() -> None:
         st.audio(raw)
     if ss.gate.live:
         _live_record_picker()
+        synthetic = st.checkbox(
+            "I confirm this is synthetic audio with no real patient information.",
+            key="confirm_synthetic_audio",
+        )
+        if st.button(
+            "Transcribe audio and create draft",
+            key="transcribe_audio",
+            disabled=got is None
+            or not synthetic
+            or not ss.get("upload_patient")
+            or _role() not in ("asha", "nurse", "physician"),
+        ):
+            with st.spinner("Transcribing Kannada and checking the draft…"):
+                uploaded = ss.gate.transcribe_audio(got.getvalue(), ss.upload_patient)
+            if uploaded.ok:
+                ss.record_id = uploaded.data["record_id"]
+                ss.page = "review"
+                st.rerun()
+            else:
+                _refusal_box(uploaded.result)
+        st.caption("Live transcription accepts PCM WAV, 8–48 kHz, at most two minutes.")
     else:
         _banner("mock", t("record.mock_note"))
         ids = _catalogue().record_ids(_role())
@@ -645,7 +788,8 @@ def _edit_form(rec: dict, row: review.Row) -> None:
 
 def _player(row: review.Row) -> None:
     ev = row.evidence or {}
-    src = audio.fixture_bytes() if MODE != "live" else ss.get("audio_bytes")
+    w = _work(ss.record_id) or {}
+    src = audio.fixture_bytes() if MODE != "live" else w.get("audio_bytes")
     clip = audio.cut_wav(src, ev.get("audio_start"), ev.get("audio_end")) if src else None
     if clip is None:
         _banner("mock", t("play.no_timing"))
@@ -660,6 +804,9 @@ def _render_row(rec: dict, row: review.Row, w: dict) -> None:
     locked = _is_saved(ss.record_id)  # F4: nothing can be answered or edited after a save
     with st.container(key=f"row_{row.slug}"):
         html(_row_head(rec, row, state))
+        audio_review = any("manual_audio_review_required" in f.reason for f in row.flags)
+        if audio_review and not locked:
+            st.checkbox(t("review.listen_attestation"), key=f"listened_{ss.record_id}")
         with st.container(horizontal=True):
             if row.flags and state is None and not locked:
                 st.button(
@@ -669,6 +816,7 @@ def _render_row(rec: dict, row: review.Row, w: dict) -> None:
                     icon=":material/check:",
                     on_click=_answer,
                     args=(row.path, "confirmed"),
+                    disabled=audio_review and not ss.get(f"listened_{ss.record_id}"),
                 )
             if row.flags and state is not None and not locked:
                 st.button(
@@ -771,9 +919,13 @@ def _page_review() -> None:
     html(
         f'<p class="mm-h2">{esc(t("review.transcript"))}</p><p class="mm-sub">{esc(t("review.legend"))}</p>'
     )
+    if MODE == "live" and w.get("audio_bytes"):
+        st.audio(w["audio_bytes"], format="audio/wav")
     if case.transcript is not None:
         spans = highlight.spans_for_record(rec, w["verdict"])
         html(highlight.render_transcript(case.transcript["text"], spans))
+        if ss.gate.live:
+            transcription_compare.render(rid, case.transcript["text"], w, ss.gate, ss.lang)
     else:
         _banner("flags", t("error.load_transcript"), ICON_FLAG)
 
@@ -819,6 +971,29 @@ def _page_review() -> None:
 
 def _page_help() -> None:
     html(f'<p class="mm-h2">{esc(t("help.title"))}</p>')
+    if ss.gate.live:
+        st.caption(
+            "Kannada and clinical review are future work. Normal mode serves only reviewed cards."
+        )
+        question = st.text_input("Question in Kannada or English", key="live_helper_question")
+        demo = st.checkbox(
+            "Class demo: allow clearly labelled unreviewed draft cards", key="helper_demo"
+        )
+        if st.button("Find a counselling card", key="helper_ask", disabled=not question.strip()):
+            answer = ss.gate.ask_helper(question, demo)
+            if not answer.ok:
+                _refusal_box(answer.result)
+            else:
+                result = answer.data
+                if result["abstain"]:
+                    st.warning(result["kn_text"] + " / " + result["en_text"])
+                else:
+                    st.warning(result["label"])
+                    st.write(result["kn_text"])
+                    st.write(result["en_text"])
+                    st.caption("Card: " + result["card_id"])
+                    st.link_button("Card source", result["source_url"])
+        return
     _banner("mock", t("help.placeholder"))
     with st.container(horizontal=True):
         st.audio_input(t("help.voice_label"), key="help_voice")
@@ -927,7 +1102,7 @@ def main() -> None:
         if not ss.gate.logged_in:
             _login_page()
             return
-        if _role() not in i18n.ROLES:
+        if _role() not in (*i18n.ROLES, "researcher"):
             _banner("flags", t("login.role_unsupported"), ICON_FLAG)
             st.button(t("login.logout"), key="logout", on_click=_do_logout)
             return
@@ -935,6 +1110,9 @@ def main() -> None:
         _role_picker()
         return
     _nav()
+    if ss.gate.live and _role() in ("pharmacist", "researcher"):
+        _restricted_workspace()
+        return
     {
         "record": _page_record,
         "review": _page_review,

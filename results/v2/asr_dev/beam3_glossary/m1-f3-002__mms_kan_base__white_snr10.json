@@ -1,0 +1,144 @@
+{
+ "schema_version": "transcript.v1",
+ "audio_id": "m1-f3-002__mms_kan_base__white_snr10",
+ "source": "tts",
+ "model": {
+  "name": "whisper-small-vaani-kannada",
+  "revision": "65a803da247c0727bbd254b3c421046a60dd140b+ct2-int8"
+ },
+ "text": "ಈಗ ಈಗಿದೆ ದ್ವರ ಇದೆ ಹಾಗೂ ನೆಗಡಿ ಇದೆ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ ಹಾಂ",
+ "words": [
+  {
+   "w": "ಈಗ",
+   "char_start": 0,
+   "char_end": 2,
+   "start": 0.0,
+   "end": 0.64,
+   "conf": 0.9944877326488495
+  },
+  {
+   "w": "ಈಗಿದೆ",
+   "char_start": 3,
+   "char_end": 8,
+   "start": 0.64,
+   "end": 2.08,
+   "conf": 0.7931750902646606
+  },
+  {
+   "w": "ದ್ವರ",
+   "char_start": 9,
+   "char_end": 13,
+   "start": 2.08,
+   "end": 2.8,
+   "conf": 0.9287099753107343
+  },
+  {
+   "w": "ಇದೆ",
+   "char_start": 14,
+   "char_end": 17,
+   "start": 2.8,
+   "end": 3.38,
+   "conf": 0.9890958468119303
+  },
+  {
+   "w": "ಹಾಗೂ",
+   "char_start": 18,
+   "char_end": 22,
+   "start": 3.38,
+   "end": 4.0,
+   "conf": 0.9652102366089821
+  },
+  {
+   "w": "ನೆಗಡಿ",
+   "char_start": 23,
+   "char_end": 28,
+   "start": 4.0,
+   "end": 4.42,
+   "conf": 0.9949642360210419
+  },
+  {
+   "w": "ಇದೆ",
+   "char_start": 29,
+   "char_end": 32,
+   "start": 4.42,
+   "end": 4.76,
+   "conf": 0.9772579967975616
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 33,
+   "char_end": 36,
+   "start": 4.76,
+   "end": 5.0,
+   "conf": 0.820790300766627
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 37,
+   "char_end": 40,
+   "start": 5.0,
+   "end": 5.02,
+   "conf": 0.86220450202624
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 41,
+   "char_end": 44,
+   "start": 5.02,
+   "end": 5.1,
+   "conf": 0.9055904348691305
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 45,
+   "char_end": 48,
+   "start": 5.1,
+   "end": 5.1,
+   "conf": 0.9146179656187693
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 49,
+   "char_end": 52,
+   "start": 5.1,
+   "end": 5.1,
+   "conf": 0.9169383645057678
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 53,
+   "char_end": 56,
+   "start": 5.1,
+   "end": 5.1,
+   "conf": 0.9139985839525858
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 57,
+   "char_end": 60,
+   "start": 5.1,
+   "end": 5.1,
+   "conf": 0.944059282541275
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 61,
+   "char_end": 64,
+   "start": 5.1,
+   "end": 5.1,
+   "conf": 0.9523977438608805
+  },
+  {
+   "w": "ಹಾಂ",
+   "char_start": 65,
+   "char_end": 68,
+   "start": 5.1,
+   "end": 5.1,
+   "conf": 0.958745946486791
+  }
+ ],
+ "latency_ms": 9552.8,
+ "audio_duration_s": 5.124,
+ "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+ "created_at": "2026-11-15T11:32:25Z"
+}

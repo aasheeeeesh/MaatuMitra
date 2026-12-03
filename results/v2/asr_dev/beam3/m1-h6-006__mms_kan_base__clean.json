@@ -1,0 +1,128 @@
+{
+ "schema_version": "transcript.v1",
+ "audio_id": "m1-h6-006__mms_kan_base__clean",
+ "source": "tts",
+ "model": {
+  "name": "whisper-small-vaani-kannada",
+  "revision": "65a803da247c0727bbd254b3c421046a60dd140b+ct2-int8"
+ },
+ "text": "ಮಾನ್ ಟೆಲುಕಾಸ್ತ್ ಮಿಲಿಗ್ರಾನ್ ಮಾತ್ರೆ ದಿನಕ್ಕೆ ಒಂದು ಬಾರಿ ಹದಿನಾಲ್ಕು ದಿನ ತೆರೆದುಕೊಳ್ಳಿ ಲಕ್ಷಣಗಳು ಮುಂದುವರಿದರೆ ವಾಯ್ದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ",
+ "words": [
+  {
+   "w": "ಮಾನ್",
+   "char_start": 0,
+   "char_end": 4,
+   "start": 0.0,
+   "end": 0.78,
+   "conf": 0.93925028187888
+  },
+  {
+   "w": "ಟೆಲುಕಾಸ್ತ್",
+   "char_start": 5,
+   "char_end": 15,
+   "start": 0.78,
+   "end": 1.54,
+   "conf": 0.8769703060388565
+  },
+  {
+   "w": "ಮಿಲಿಗ್ರಾನ್",
+   "char_start": 16,
+   "char_end": 26,
+   "start": 1.54,
+   "end": 2.4,
+   "conf": 0.9860795338948568
+  },
+  {
+   "w": "ಮಾತ್ರೆ",
+   "char_start": 27,
+   "char_end": 33,
+   "start": 2.4,
+   "end": 2.94,
+   "conf": 0.9689772399989042
+  },
+  {
+   "w": "ದಿನಕ್ಕೆ",
+   "char_start": 34,
+   "char_end": 41,
+   "start": 2.94,
+   "end": 4.12,
+   "conf": 0.9916553589013907
+  },
+  {
+   "w": "ಒಂದು",
+   "char_start": 42,
+   "char_end": 46,
+   "start": 4.12,
+   "end": 4.8,
+   "conf": 0.9971912950277328
+  },
+  {
+   "w": "ಬಾರಿ",
+   "char_start": 47,
+   "char_end": 51,
+   "start": 4.8,
+   "end": 5.32,
+   "conf": 0.9836883544921875
+  },
+  {
+   "w": "ಹದಿನಾಲ್ಕು",
+   "char_start": 52,
+   "char_end": 61,
+   "start": 5.32,
+   "end": 6.42,
+   "conf": 0.990282325183644
+  },
+  {
+   "w": "ದಿನ",
+   "char_start": 62,
+   "char_end": 65,
+   "start": 6.42,
+   "end": 6.62,
+   "conf": 0.9587681790192922
+  },
+  {
+   "w": "ತೆರೆದುಕೊಳ್ಳಿ",
+   "char_start": 66,
+   "char_end": 78,
+   "start": null,
+   "end": null,
+   "conf": null
+  },
+  {
+   "w": "ಲಕ್ಷಣಗಳು",
+   "char_start": 79,
+   "char_end": 87,
+   "start": null,
+   "end": null,
+   "conf": null
+  },
+  {
+   "w": "ಮುಂದುವರಿದರೆ",
+   "char_start": 88,
+   "char_end": 99,
+   "start": 9.7,
+   "end": 10.66,
+   "conf": 0.9820467992262407
+  },
+  {
+   "w": "ವಾಯ್ದ್ಯರನ್ನು",
+   "char_start": 100,
+   "char_end": 112,
+   "start": 10.66,
+   "end": 11.7,
+   "conf": 0.9384352706727528
+  },
+  {
+   "w": "ಸಂಪರ್ಕಿಸಿ",
+   "char_start": 113,
+   "char_end": 122,
+   "start": 11.7,
+   "end": 12.7,
+   "conf": 0.9861318118431989
+  }
+ ],
+ "latency_ms": 15266.6,
+ "audio_duration_s": 13.092,
+ "hardware": "arm, 8 logical CPUs, 2 threads used, CPU only (GPU NOT used), int8",
+ "created_at": "2026-11-15T11:27:19Z"
+}
