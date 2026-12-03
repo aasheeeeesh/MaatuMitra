@@ -13,10 +13,12 @@ def test_frozen_plan_still_reproduces_from_local_inputs():
     if not plan_file.is_file():
         pytest.skip("no frozen v4 plan in this checkout")
     saved = json.loads(plan_file.read_text(encoding="utf-8"))
-    try:
-        current = json.loads(json.dumps(ar.make_plan()))
-    except FileNotFoundError as exc:  # audio is git-ignored; a fresh clone may not have it
-        pytest.skip(f"selected experiment audio not present: {exc.filename}")
+    missing = [
+        e["audio_file"] for e in saved["entries"] if not (ar.ROOT / e["audio_file"]).is_file()
+    ]
+    if missing:  # audio is git-ignored; a fresh clone does not have it
+        pytest.skip(f"{len(missing)} experiment recordings not present, e.g. {missing[0]}")
+    current = json.loads(json.dumps(ar.make_plan()))
     for key in ("seed", "entries", "fixed_hotwords"):
         assert saved[key] == current[key], key
 
