@@ -131,7 +131,10 @@ def audio_path(cid: str, variant: str) -> Path:
         ROOT / f"data/audio/tts/dev/mms_kan_base/{variant}/{cid}.wav",
         OUT / "audio" / variant / f"{cid}.wav",
     ]
-    return next(p for p in paths if p.is_file())
+    for p in paths:
+        if p.is_file():
+            return p
+    raise FileNotFoundError(f"{paths[0]} (audio is git-ignored; rebuild it with `make data`)")
 
 
 def export(destination: Path):

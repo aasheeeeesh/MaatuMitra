@@ -48,7 +48,12 @@ st.sidebar.caption(
 )
 result = trace(cid, config, variant)
 st.subheader(CASES[cid])
-st.audio(str(audio_path(cid, variant)))
+try:
+    recording = audio_path(cid, variant)
+    st.audio(str(recording))
+except FileNotFoundError:
+    recording = None
+    st.info("This recording is not on this machine. Run `make data` to rebuild the audio.")
 metric = result["metrics"]
 cols = st.columns(4)
 cols[0].metric("Character error rate", f"{metric['cer']:.1%}")
@@ -178,7 +183,9 @@ with rerun_tab:
     st.caption(
         "Runs only on this synthetic DEV audio, using the selected decoder. It can take about 10–30 seconds on this Mac. Saved benchmark files are preserved."
     )
-    if st.button("Run local ASR on this example", key="rerun_trace_asr"):
+    if st.button(
+        "Run local ASR on this example", key="rerun_trace_asr", disabled=recording is None
+    ):
         from m2_asr.asr.models import MODELS
         from m2_asr.asr.whisper_ct2 import FasterWhisperAdapter
         from m5_backend.app.config import read_env_file
@@ -198,7 +205,7 @@ with rerun_tab:
             )
 
         with st.spinner("Running local recognition, extraction and checks"):
-            fresh = model(config).transcribe(audio_path(cid, variant), cid + "-manual-rerun", "tts")
+            fresh = model(config).transcribe(recording, cid + "-manual-rerun", "tts")
             rec, log = extract(
                 fresh,
                 {key: result["gold_record"][key] for key in ("patient_ref", "encounter_type")},
