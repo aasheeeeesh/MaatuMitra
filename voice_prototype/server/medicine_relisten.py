@@ -38,6 +38,8 @@ def load_model(directory, threads=2):
 
 def eligible(c, words, candidates, pack):
     a, b = c.get("audio_start"), c.get("audio_end")
+    if c.get("alternatives"):  # two names on the same words: a person chooses
+        return False
     if a is None or b is None or not 0 < b - a <= 3:
         return False
     if any(

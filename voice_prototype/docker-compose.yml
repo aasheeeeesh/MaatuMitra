@@ -9,7 +9,7 @@ services:
       - "3000:3000"
     environment:
       MAATUMITRA_SPEECH: ${MAATUMITRA_SPEECH:-on}
-      MAATUMITRA_THREADS: ${MAATUMITRA_THREADS:-2}
+      MAATUMITRA_THREADS: ${MAATUMITRA_THREADS:-4}
     volumes:
       - maatumitra-data:/data
     restart: unless-stopped

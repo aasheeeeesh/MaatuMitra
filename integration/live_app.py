@@ -256,7 +256,9 @@ def attach_audio_pipeline(app, settings, adapter_factory=speech_adapter):
                 write_json(transcript, transcript_root / f"{eid}.json")
                 # Suggestions are stored apart from the transcript and never enter the record.
                 if hasattr(adapter, "review_medicine_candidates"):
-                    suggestions = adapter.review_medicine_candidates(transcript, record, suggestions)
+                    suggestions = adapter.review_medicine_candidates(
+                        transcript, record, suggestions
+                    )
                 write_json(
                     {
                         "audio_id": eid,

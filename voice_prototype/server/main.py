@@ -15,10 +15,17 @@ from functools import lru_cache
 from pathlib import Path
 
 import extract as ex
+import study
 from fastapi import FastAPI, Header, HTTPException, Request
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
-from medicine_agreement import confirmed_by_both, normalized_reading, prefill_names
+from medicine_agreement import (
+    attach_conflicts,
+    compound_conflicts,
+    confirmed_by_both,
+    normalized_reading,
+    prefill_names,
+)
 from medicine_context import combine
 from medicine_relisten import check_audio, load_model
 from pydantic import BaseModel
@@ -30,12 +37,16 @@ DATA_DIR = Path(os.environ.get("MAATUMITRA_DATA_DIR", HERE / "data"))
 MODEL_DIR = Path(os.environ.get("MAATUMITRA_MODEL_DIR", DATA_DIR / "model"))
 SECOND_MODEL_DIR = os.environ.get("MAATUMITRA_SECOND_MODEL_DIR")
 PREFILL_ORIGINS = {"matched_audio_and_spelling", "confirmed_on_audio_excerpt"}
+WORKER_ORIGINS = {"worker_kept", "worker_added"}  # the doctor may also remove these
+# Shared by both recognizers. 4 threads cut median latency 3.44 s -> 2.48 s on 160 DEV WAVs
+# (16-core Windows PC, identical transcripts); see EVIDENCE-2026-12-10.md.
+THREADS = int(os.environ.get("MAATUMITRA_THREADS", str(min(4, os.cpu_count() or 2))))
 
 
 @lru_cache(maxsize=1)
 def second_model(directory):
     try:
-        return load_model(directory), None
+        return load_model(directory, threads=THREADS), None
     except Exception as exc:
         return None, f"{type(exc).__name__}: {exc}"
 
@@ -46,7 +57,7 @@ app = FastAPI(title="MaatuMitra Voice")
 store = Store(DATA_DIR)
 recognizer = KannadaRecognizer(
     MODEL_DIR,
-    threads=int(os.environ.get("MAATUMITRA_THREADS", "2")),
+    threads=THREADS,
     medicine_mode=os.environ.get("MAATUMITRA_MEDICINE_MODE", "combined"),
 )
 if os.environ.get("MAATUMITRA_SPEECH", "on") != "off":
@@ -116,6 +127,7 @@ class VisitIn(BaseModel):
     suggestions: list[dict] = []
     noisy: bool = False
     engine: str = ""
+    worker_changes: list[dict] = []
 
 
 class ApproveIn(BaseModel):
@@ -156,6 +168,14 @@ def status():
 def pack_text(lang: str):
     p = ex.pack(_lang(lang))
     return {
+        "drugs": [
+            {
+                "id": d["id"],
+                "antibiotic": d["antibiotic"],
+                "local": ex.local_name({"name": d["id"], "type": "medicine"}, lang),
+            }
+            for d in p["drugs"]
+        ],
         "prompts": p["prompts"],
         "words": p["words"],
         "bcp47": p["bcp47"],
@@ -228,15 +248,19 @@ def extract(body: TextIn):
             and all(type(c.get(k)) in (int, float) for k in ("audio_start", "audio_end"))
             and 0 <= c["audio_start"] < c["audio_end"] <= 300
         ]
+        conflicts = compound_conflicts(out, valid, body.words, ex.pack("kn"))
         if body.words and body.text.split() == [w.get("text") for w in body.words]:
             prefill_names(out, body.words, valid, ex.pack("kn"), ex.norm, ex._is_negation)
         agreed = confirmed_by_both(valid)
-        out["suggestions"] = combine(out, [*agreed, *valid])
+        out["suggestions"] = attach_conflicts(combine(out, [*agreed, *valid]), conflicts)
         out["medicine_reading"] = (
             normalized_reading(body.words or [], valid, ex.pack("kn"), ex.norm, ex._is_negation)
             if body.words
             else body.text
         )
+    elif lang == "kn" and body.words:  # no acoustic candidates: still check shortened names
+        conflicts = compound_conflicts(out, [], body.words, ex.pack("kn"))
+        out["suggestions"] = attach_conflicts(out["suggestions"], conflicts)
     for f in out["fields"]:
         f["sentence"] = ex.item_sentence(f, lang)
         f["sentence_en"] = ex.item_sentence(f, "en")
@@ -310,7 +334,7 @@ def approve(vid: str, body: ApproveIn, x_demo_role: str | None = Header(None)):
     old = {f["id"]: f for f in v["fields"]}
     ids = {f["id"] for f in body.fields}
     rejected = set(body.rejected_prefills)
-    removable = {k for k, f in old.items() if f.get("origin") in PREFILL_ORIGINS}
+    removable = {k for k, f in old.items() if f.get("origin") in PREFILL_ORIGINS | WORKER_ORIGINS}
     if (
         rejected - removable
         or rejected & ids
@@ -353,6 +377,9 @@ def approve(vid: str, body: ApproveIn, x_demo_role: str | None = Header(None)):
                 "second_audio_start",
                 "second_audio_end",
                 "flagged_by_worker",
+                "model_proposal",
+                "alternatives",
+                "context",
             ):
                 if k in before:
                     f[k] = before[k]
@@ -371,7 +398,7 @@ def approve(vid: str, body: ApproveIn, x_demo_role: str | None = Header(None)):
             raise HTTPException(422, "New medicines must come from a distinct reviewed suggestion")
         candidate = choices[index]
         if (
-            f.get("name") != candidate["drug"]
+            f.get("name") not in candidate.get("alternatives", [candidate["drug"]])
             or f.get("type") != "medicine"
             or f.get("status") not in {"mentioned", "taken", "not_taken"}
         ):
@@ -425,6 +452,14 @@ def home():
 @app.get("/app")
 def voice_app():
     return FileResponse(HERE / "static" / "index.html", headers=NO_CACHE)
+
+
+@app.get("/study")
+def study_page():
+    return FileResponse(HERE / "static" / "study.html", headers=NO_CACHE)
+
+
+app.include_router(study.router(DATA_DIR))
 
 
 app.mount("/static", StaticFiles(directory=HERE / "static"), name="static")

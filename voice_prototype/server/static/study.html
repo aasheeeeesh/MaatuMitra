@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MaatuMitra study: manual entry vs voice-assisted review</title>
+  <link rel="stylesheet" href="/static/style.css?v=7">
+  <style>
+    main { max-width: 760px; margin: 0 auto; padding: 12px; }
+    .med-row { display: grid; gap: 8px; padding: 10px; margin: 8px 0; border: 1px solid var(--line); border-radius: 12px; }
+    .med-row label, #setup label { display: grid; gap: 4px; }
+    .med-row select, .med-row input, #setup select, #setup input, textarea { min-height: 44px; font-size: 1rem; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--line); }
+    .med-row .inline { display: flex; gap: 8px; flex-wrap: wrap; align-items: end; }
+    .med-row label.check-line { display: flex; grid-template-columns: none; }
+    .check-line { display: flex; gap: 8px; align-items: center; min-height: 44px; }
+    .check-line input { width: 24px; height: 24px; }
+    button { min-height: 44px; }
+    .timer { font-variant-numeric: tabular-nums; font-weight: 700; }
+    .origin { font-size: .85rem; opacity: .8; }
+    textarea { width: 100%; min-height: 70px; }
+  </style>
+</head>
+<body>
+<header class="top"><b>MaatuMitra study</b> · manual entry vs voice-assisted review · synthetic visits only</header>
+<main>
+  <section id="setup" class="card">
+    <h2>Facilitator setup</h2>
+    <p class="note">Use an anonymous ID (P01, P02 …). Never type a name. Pick the participant's actual role: claims about ASHA usability need ASHA workers.</p>
+    <label>Participant ID <input id="pid" placeholder="P01" autocomplete="off"></label>
+    <label>Participant role <select id="role"></select></label>
+    <div class="row"><button id="begin" class="primary">Show this participant's plan</button></div>
+    <div id="plan-box"></div>
+  </section>
+
+  <section id="task" class="card hidden">
+    <div class="row" style="justify-content:space-between"><h2 id="task-title"></h2><span class="timer" id="timer">0.0 s</span></div>
+    <p id="task-help" class="note"></p>
+    <audio id="visit-audio" controls preload="auto"></audio>
+    <div class="row" style="justify-content:flex-start"><button id="start" class="primary">Start task (timer starts)</button></div>
+    <div id="work" class="hidden">
+      <div id="assist-status" class="note"></div>
+      <div id="suggestions"></div>
+      <div id="rows"></div>
+      <div class="row" style="justify-content:flex-start"><button id="add-row" class="secondary">＋ Add a medicine</button></div>
+      <div class="row">
+        <span id="check-result" class="note"></span>
+        <button id="give-up" class="small">Stop: leave incomplete</button>
+        <button id="check" class="primary">Check draft</button>
+      </div>
+    </div>
+    <div id="finish" class="hidden">
+      <p id="finish-line"></p>
+      <label>Facilitator note (what you observed; no names)<textarea id="fnote"></textarea></label>
+      <div class="row"><button id="next" class="primary">Save and go to the next task</button></div>
+    </div>
+  </section>
+
+  <section id="done" class="card hidden">
+    <h2>All tasks saved</h2>
+    <p>Download the raw observations: <a href="/api/study/observations.csv">CSV</a> · <a href="/api/study/observations.jsonl">JSON lines (with every event)</a></p>
+    <div class="row" style="justify-content:flex-start"><button onclick="location.reload()" class="secondary">Next participant</button></div>
+  </section>
+</main>
+<script src="/static/study.js?v=1"></script>
+</body>
+</html>

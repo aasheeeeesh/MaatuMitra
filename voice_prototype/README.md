@@ -133,10 +133,31 @@ API roles and the doctor approval gate.
 - Sample recordings are synthetic speech from facebook/mms-tts-kan (CC BY-NC 4.0).
 
 
+## End-semester study and evidence (10 December 2026)
+
+- Run the demo natively (Python 3.11, from the repository root, models already downloaded):
+
+  ```bash
+  MAATUMITRA_MODEL_DIR=<indicconformer dir> MAATUMITRA_SECOND_MODEL_DIR=<fastconformer dir>     uvicorn main:app --app-dir voice_prototype/server --port 8331
+  ```
+
+  Without local models, `python run_demo.py` from the team's 10 December handoff downloads them once.
+- **http://127.0.0.1:8331/app** is the worker and doctor demo. **http://127.0.0.1:8331/study** is the manual-entry vs voice-assisted comparison. Read `study_kit/README.md` first.
+- `EVIDENCE-2026-12-10.md` covers the medicine-matching change, the thread-count speed-up, and what is still unmeasured.
+- `MAATUMITRA_THREADS` now defaults to 4, or the CPU count if lower.
+
 ## Review a medicine from an uploaded visit
 
 Open `/app`, select the Kannada patient-name sample and confirm the patient. Choose **Medicine-name review (clean)** or upload a synthetic 16-bit PCM WAV. The new sample is the clean DEV recording m1-g6-012. Its script mentions cefixime and paracetamol. The current build prefills cefixime in the draft and misses paracetamol.
 
-In **Doctor → Review**, replay the highlighted span. Check the prefilled name or choose **Remove prefilled name**. For a weaker suggestion, choose **I heard this medicine** or **Dismiss**. Names start as **mentioned** with an empty dose. Check each field to approve the record. The original speech transcript and the doctor's edits remain available. The standalone prototype stores these synthetic visits in local SQLite. The PostgreSQL research app has a separate review workflow.
+Since 10 December the **worker** can act on every medicine before sending:
+- **Keep** a possible name, or **choose** between two names heard on the same words.
+- Pick a **different name** from the 34-name formulary.
+- Set the **status** (only mentioned, taken, NOT taken), the **dose**, and **whose medicine** it is (this patient, or a family member's medicine that is not a prescription).
+- Mark a name **unclear** for the doctor, **remove** a name that was not said, or **add a missed medicine**.
+
+Every action is logged and sent with the draft. The **Two names, same words: amoxiclav** sample (DEV recording m1-c3-007) shows the app holding back "amoxicillin" because the same words also sound like amoxicillin-clavulanate.
+
+In **Doctor → Review**, the doctor first sees what was heard and **what the health worker changed**. Then they replay the highlighted span and check each name, or choose **Remove this name** for a prefilled or worker-added name. For a weaker suggestion, choose **I heard this medicine** or **Dismiss**. Names start as **mentioned** with an empty dose. Check each field to approve the record. The original speech transcript and the doctor's edits remain available. The standalone prototype stores these synthetic visits in local SQLite. The PostgreSQL research app has a separate review workflow.
 
 The default combined mode shares one IndicConformer encoder pass between plain decoding and a second beam biased toward 34 fixed Kannada drug names. A spelling matcher also checks adjacent words. Matching evidence on the same words can prefill the medicine name. Competing or unsupported names stay in suggestions. The worker may flag a prefill and send the draft without confirming each such name aloud. The alternative transcript reading requires both methods to agree on the same name at overlapping times. Set `MAATUMITRA_MEDICINE_MODE=span` to use only the spelling matcher for additional candidates. Set `MAATUMITRA_SECOND_MODEL_DIR` to the local pinned Vaani FastConformer TDT INT8 directory to check unresolved candidate audio excerpts. Checks use 250 ms of surrounding speech and the same fixed dictionary. No further download occurs. On systems without the native beam decoder the app falls back to greedy recognition and spelling suggestions.

@@ -27,6 +27,7 @@ const SAMPLES = {
   yesno: [["“ಹೌದು ಸರಿ” (yes)", "answer-yes.wav"], ["“ಇಲ್ಲ ತಪ್ಪು” (no)", "answer-no.wav"]],
   record: [
     ["Medicine-name review (clean)", "visit-medicine-review.wav"],
+    ["Two names, same words: amoxiclav (clean)", "visit-amoxiclav-choice.wav"],
     ["Visit: cefazolin (clean)", "visit-cefazolin-clean.wav"],
     ["Same visit, noisy", "visit-cefazolin-noisy.wav"],
     ["Cold, no antibiotic", "visit-cold-no-antibiotic.wav"],
@@ -37,7 +38,7 @@ const S = {
   patients: [],
   role: "worker", lang: "kn", pack: null, status: null, step: "patient",
   patient: null, transcript: "", fields: [], suggestions: [], noisy: false, engine: "",
-  queue: [], current: -1, tries: {}, audio: null, keypadField: null,
+  queue: [], current: -1, tries: {}, audio: null, keypadField: null, changes: [], adding: false,
 };
 
 // ------------------------------------------------------------------ helpers
@@ -321,8 +322,29 @@ $("keypad-save").onclick = () => {
 
 // ------------------------------------------------------------------ cards
 function isPrefill(f) { return f.origin === "matched_audio_and_spelling" || f.origin === "confirmed_on_audio_excerpt"; }
+function isRemovable(f) { return isPrefill(f) || f.origin === "worker_kept" || f.origin === "worker_added"; }
+const WHOSE = { patient: "For this patient", household: "Family member's medicine – not a prescription", unsure: "Whose medicine: not sure" };
+function changeText(c) {
+  const from = c.alternatives ? `the app could not decide between ${c.alternatives.join(" and ")}; ` : "";
+  const t = { kept_suggestion: `${from}kept ${c.chosen} (heard “${c.heard}”)`,
+    corrected_suggestion: `${from}chose ${c.chosen} instead of suggested ${c.proposed} (heard “${c.heard}”)`,
+    renamed: `changed ${c.from} → ${c.to} (heard “${c.heard}”)`, status: `${c.name}: status ${c.from} → ${c.to}`,
+    dose: `${c.name}: dose ${c.from || "–"} → ${c.to || "–"}`, whose: `${c.name}: whose → ${WHOSE[c.to] || "not set"}`,
+    marked_unclear: `marked ${c.name} unclear`, unmarked_unclear: `took back “unclear” on ${c.name}`,
+    removed_field: `removed ${c.name} (heard “${c.heard}”)`, suggestion_unclear: `marked suggestion ${c.proposed} unclear (heard “${c.heard}”)`,
+    suggestion_unclear_undone: `took back “unclear” on ${c.proposed}`, dismissed_suggestion: `said ${c.proposed} was not a medicine (heard “${c.heard}”)`,
+    added_missed: `added missed medicine ${c.name} (${c.status})` }[c.what];
+  return esc(t || c.what);
+}
+function workerLog(v) {
+  const list = v.worker_changes || [];
+  return `<details class="worker-log" ${list.length ? "open" : ""}><summary>What the health worker changed (${list.length})</summary>
+    ${list.length ? "<ol>" + list.map((c) => `<li>${changeText(c)}</li>`).join("") + "</ol>" : '<p class="note">No changes: the worker sent the app\'s draft as it was.</p>'}</details>`;
+}
 function chip(f) {
   if (isPrefill(f) && f.check !== "confirmed") return '<span class="chip check">Prefilled name · needs doctor check</span>';
+  if (f.origin === "worker_kept" && f.check !== "confirmed") return '<span class="chip check">Kept by worker · needs doctor check</span>';
+  if (f.origin === "worker_added" && f.check !== "confirmed") return '<span class="chip check">Added by worker · no audio</span>';
   if (f.check === "needs_check") return '<span class="chip check">⚠ Needs check</span>';
   if (f.check === "worker_ok") return '<span class="chip ok">✓ Confirmed by voice</span>';
   if (f.check === "worker_typed") return '<span class="chip ok">✎ Typed by worker</span>';
@@ -332,6 +354,7 @@ function chip(f) {
 function statusChip(f) {
   const neg = f.status === "not_taken" || f.status === "absent";
   if (isPrefill(f) && f.status === "mentioned" && f.check !== "confirmed") return '<span class="chip">Name only</span>';
+  if (f.status === "mentioned" && f.origin === "worker_added") return '<span class="chip check">Status not set</span>';
   if (f.status === "mentioned") return '<span class="chip check">Mentioned in audio</span>';
   const words = { taken: "given / taken", not_taken: "NOT taken", present: "present", absent: "NOT present" };
   return `<span class="chip ${neg ? "no" : "ok"}">${neg ? "✗ " : "✓ "}${words[f.status]}</span>`;
@@ -357,7 +380,8 @@ function playButton(f, src) {
 function cardHtml(f, current, src = null) {
   return `<div class="field ${current ? "current" : ""}">
     <h3>${f.type === "medicine" ? "💊" : "🩺"} ${esc(f.name)} ${f.antibiotic ? '<span class="chip check">antibiotic</span>' : ""}</h3>
-    <div>${statusChip(f)}${f.dose ? `<span class="chip ok">${esc(f.dose)}</span>` : ""}${f.days ? `<span class="chip ok">${esc(f.days)} days</span>` : ""}${chip(f)}${f.flagged_by_worker ? '<span class="chip check">Worker requested a recheck</span>' : ""}${f.conflict ? '<span class="chip check">said both ways</span>' : ""}</div>
+    <div>${statusChip(f)}${f.dose ? `<span class="chip ok">${esc(f.dose)}</span>` : ""}${f.days ? `<span class="chip ok">${esc(f.days)} days</span>` : ""}${chip(f)}${f.flagged_by_worker ? '<span class="chip check">Worker requested a recheck</span>' : ""}${f.conflict ? '<span class="chip check">said both ways</span>' : ""}${f.context ? `<span class="chip ${f.context === "household" ? "no" : ""}">${esc(WHOSE[f.context])}</span>` : ""}</div>
+    ${f.model_proposal && f.model_proposal !== f.name ? `<div class="note">App proposed: <b>${esc(f.model_proposal)}</b> → worker chose <b>${esc(f.name)}</b></div>` : ""}
     ${f.dose_warning ? `<div><span class="chip no">⚠ Check dose: ${esc(f.dose_warning)}</span></div>` : ""}
     <div class="ev">Heard: “${esc(f.evidence)}” ${playButton(f, src)}</div></div>`;
 }
@@ -366,27 +390,101 @@ function render() {
   const p = S.patient;
   $("patient-line").textContent = p ? `Visit draft – ${p.names.en}, ${p.age}, ${p.village}` : "Visit draft";
   if (S.audio && !S.audioUrl) S.audioUrl = URL.createObjectURL(S.audio);
-  $("cards").innerHTML = S.fields.map((f,i) => cardHtml(f, S.step === "confirm" && f.id === S.queue[S.current], S.audioUrl)
-    + (isPrefill(f) && S.step !== "sent" ? `<button class="small" data-flag-name="${i}">${f.flagged_by_worker ? "Undo flag" : "Flag this name for the doctor"}</button>` : "")).join("");
-  $("cards").querySelectorAll("[data-flag-name]").forEach(button => button.onclick = () => {
-    const f=S.fields[Number(button.dataset.flagName)]; f.flagged_by_worker=!f.flagged_by_worker; render();
-  });
+  $("cards").innerHTML = S.fields.map((f, i) => cardHtml(f, S.step === "confirm" && f.id === S.queue[S.current], S.audioUrl) + workerTools(f, i)).join("")
+    + (S.step === "done" ? addMissedHtml() : "");
   $("suggest").classList.toggle("hidden", !S.suggestions.length);
-  $("suggest").innerHTML = "<strong>Possible drug names (unconfirmed)</strong><br>" + S.suggestions.map((s) =>
-    `Heard “${esc(s.heard)}” – maybe <b>${esc(s.drug)}</b>? ${s.source === "acoustic_and_spoken_form" ? "Both recognition paths matched this name." : ""} Awaiting doctor review. ${playButton(s, S.audioUrl)}`).join("<br>");
+  $("suggest").innerHTML = "<strong>Check these possible medicines</strong>" + S.suggestions.map(suggestionHtml).join("");
+  bindWorkerTools();
   $("tap-answers").classList.toggle("hidden", !["confirm", "confirm_patient"].includes(S.step));
+}
+
+// ------------------------------------------------------------------ worker review of medicine names
+const CONTEXTS = [["", "Whose medicine? (choose)"], ["patient", "For this patient (given or prescribed)"],
+  ["household", "Family member's medicine – not a prescription"], ["unsure", "Not sure"]];
+const MED_STATUS = [["mentioned", "Only mentioned"], ["taken", "Taken / given"], ["not_taken", "NOT taken"]];
+function logChange(what, detail) { S.changes.push({ what, at: new Date().toISOString(), ...detail }); }
+function drugLabel(id) { const d = (S.pack.drugs || []).find((x) => x.id === id); return d ? `${d.id} · ${d.local}` : id; }
+function drugOptions(selected, blank = "") {
+  return (blank ? `<option value="">${blank}</option>` : "") + (S.pack.drugs || []).map((d) =>
+    `<option value="${esc(d.id)}" ${d.id === selected ? "selected" : ""}>${esc(d.id)} · ${esc(d.local)}</option>`).join("");
+}
+const options = (list, value) => list.map(([v, l]) => `<option value="${v}" ${v === (value || "") ? "selected" : ""}>${l}</option>`).join("");
+function workerTools(f, i) {
+  if (f.type !== "medicine" || S.step !== "done") return "";
+  return `<div class="tools">
+    ${f.model_proposal && f.model_proposal !== f.name ? `<div class="note">App proposed <b>${esc(f.model_proposal)}</b>; you changed it.</div>` : ""}
+    <label>Name <select data-rename="${i}">${drugOptions(f.name)}</select></label>
+    <label>Status <select data-wstatus="${i}">${options(MED_STATUS, f.status)}</select></label>
+    <label>Dose <input data-wdose="${i}" value="${esc(f.dose || "")}" placeholder="e.g. 500 mg"></label>
+    <label>Whose <select data-context="${i}">${options(CONTEXTS, f.context)}</select></label>
+    <div class="row wrap"><button class="small" data-unclear="${i}">${f.flagged_by_worker ? "↩ Undo unclear" : "❓ Unclear – ask doctor"}</button>
+    <button class="small" data-drop="${i}">✗ Not said – remove</button></div></div>`;
+}
+function suggestionHtml(s, i) {
+  const names = s.alternatives || [s.drug];
+  const act = S.step === "done";
+  return `<div class="suggest-card">
+    <div>Heard “${esc(s.heard)}” ${playButton(s, S.audioUrl)}</div>
+    <div class="note">${s.alternatives ? "Two medicine names fit these words. Listen, then choose one." : `Maybe <b>${esc(drugLabel(s.drug))}</b>. It is not in the draft until you keep it.`}</div>
+    ${s.worker_unclear ? '<span class="chip check">You marked this unclear – the doctor will decide</span>' : ""}
+    ${act ? `<div class="row wrap">${names.map((n) => `<button class="secondary" data-keep="${i}" data-name="${esc(n)}">✓ Keep ${esc(n)}</button>`).join("")}</div>
+    <div class="row wrap"><label>Other name <select data-other="${i}">${drugOptions("", "choose…")}</select></label>
+    <button class="small" data-sunclear="${i}">${s.worker_unclear ? "↩ Undo unclear" : "❓ Unclear – ask doctor"}</button>
+    <button class="small" data-sdrop="${i}">✗ Not a medicine</button></div>` : '<div class="note">You can act on this after the voice check.</div>'}</div>`;
+}
+function addMissedHtml() {
+  return S.adding ? `<div class="tools add-missed"><label>Missed medicine <select id="add-name">${drugOptions("", "choose…")}</select></label>
+      <label>Status <select id="add-status">${options(MED_STATUS, "mentioned")}</select></label>
+      <div class="row wrap"><button class="secondary" id="add-save">Add to draft</button><button class="small" id="add-cancel">Cancel</button></div></div>`
+    : '<button class="secondary add-btn" id="add-open">＋ Add a medicine the app missed</button>';
+}
+function keepSuggestion(i, name) {
+  const [s] = S.suggestions.splice(i, 1);
+  S.fields.push({ id: "worker-keep-" + S.changes.length, type: "medicine", name, antibiotic: !!(S.pack.drugs.find((d) => d.id === name) || {}).antibiotic,
+    status: "mentioned", dose: null, days: null, evidence: s.heard, audio_start: s.audio_start ?? null, audio_end: s.audio_end ?? null,
+    critical: true, check: "worker_kept", origin: "worker_kept", model_proposal: s.drug, alternatives: s.alternatives || null });
+  logChange(name === s.drug ? "kept_suggestion" : "corrected_suggestion", { heard: s.heard, proposed: s.drug, chosen: name, alternatives: s.alternatives || null });
+}
+function bindWorkerTools() {
+  const box = $("cards-box"), on = (sel, ev, fn) => box.querySelectorAll(sel).forEach((el) => (el[ev] = () => { fn(el); render(); }));
+  on("[data-rename]", "onchange", (el) => { const f = S.fields[el.dataset.rename];
+    if (!f.model_proposal) f.model_proposal = f.name;
+    logChange("renamed", { field: f.id, heard: f.evidence, from: f.name, to: el.value }); f.name = el.value; f.check = "worker_typed"; });
+  on("[data-wstatus]", "onchange", (el) => { const f = S.fields[el.dataset.wstatus];
+    logChange("status", { field: f.id, name: f.name, from: f.status, to: el.value }); f.status = el.value; });
+  on("[data-wdose]", "onchange", (el) => { const f = S.fields[el.dataset.wdose];
+    logChange("dose", { field: f.id, name: f.name, from: f.dose, to: el.value.trim() || null }); f.dose = el.value.trim() || null; });
+  on("[data-context]", "onchange", (el) => { const f = S.fields[el.dataset.context];
+    logChange("whose", { field: f.id, name: f.name, from: f.context || null, to: el.value || null }); f.context = el.value || null; });
+  on("[data-unclear]", "onclick", (el) => { const f = S.fields[el.dataset.unclear]; f.flagged_by_worker = !f.flagged_by_worker;
+    logChange(f.flagged_by_worker ? "marked_unclear" : "unmarked_unclear", { field: f.id, name: f.name }); });
+  on("[data-drop]", "onclick", (el) => { const [f] = S.fields.splice(Number(el.dataset.drop), 1);
+    logChange("removed_field", { field: f.id, name: f.name, heard: f.evidence, origin: f.origin || "rules" }); });
+  on("[data-keep]", "onclick", (el) => keepSuggestion(Number(el.dataset.keep), el.dataset.name));
+  on("[data-other]", "onchange", (el) => { if (el.value) keepSuggestion(Number(el.dataset.other), el.value); });
+  on("[data-sunclear]", "onclick", (el) => { const s = S.suggestions[el.dataset.sunclear]; s.worker_unclear = !s.worker_unclear;
+    logChange(s.worker_unclear ? "suggestion_unclear" : "suggestion_unclear_undone", { heard: s.heard, proposed: s.drug }); });
+  on("[data-sdrop]", "onclick", (el) => { const [s] = S.suggestions.splice(Number(el.dataset.sdrop), 1);
+    logChange("dismissed_suggestion", { heard: s.heard, proposed: s.drug }); });
+  on("#add-open", "onclick", () => { S.adding = true; });
+  on("#add-cancel", "onclick", () => { S.adding = false; });
+  on("#add-save", "onclick", () => { const name = $("add-name").value; if (!name) return;
+    S.fields.push({ id: "worker-add-" + S.changes.length, type: "medicine", name, antibiotic: !!(S.pack.drugs.find((d) => d.id === name) || {}).antibiotic,
+      status: $("add-status").value, dose: null, days: null, evidence: "(added by the worker)", audio_start: null, audio_end: null,
+      critical: true, check: "worker_typed", origin: "worker_added" });
+    logChange("added_missed", { name, status: $("add-status").value }); S.adding = false; });
 }
 
 $("send").onclick = async () => {
   const v = await api("/api/visits", { method: "POST", json: { patient_id: S.patient.id, lang: S.lang, transcript: S.transcript,
-    fields: S.fields, suggestions: S.suggestions, noisy: S.noisy, engine: S.engine } });
+    fields: S.fields, suggestions: S.suggestions, noisy: S.noisy, engine: S.engine, worker_changes: S.changes } });
   if (S.audio) await api(`/api/visits/${v.id}/audio`, { method: "POST", body: S.audio, headers: { "Content-Type": "audio/wav" } });
   say("sent"); $("send").disabled = true; S.step = "sent"; setSamples();
 };
 $("restart").onclick = () => reset();
 function reset() {
   $("comparison").classList.add("hidden"); $("reference-text").value = ""; S.visitRaw = S.visitReading = S.sampleFile = null;
-  Object.assign(S, { step: "patient", patient: null, transcript: "", fields: [], suggestions: [], queue: [], current: -1, audio: null, audioUrl: null });
+  Object.assign(S, { step: "patient", patient: null, transcript: "", fields: [], suggestions: [], queue: [], current: -1, audio: null, audioUrl: null, changes: [], adding: false });
   $("medicine-reading").textContent = ""; $("heard-box").classList.add("hidden"); $("keypad").classList.add("hidden"); $("send").disabled = true;
   banner(""); render(); setSamples(); say("which_patient");
 }
@@ -433,7 +531,7 @@ async function review(id) {
   if (v.status === "approved") {
     const src = v.has_audio ? `/api/visits/${id}/audio?role=doctor` : null;
     box.innerHTML = `<h3>Approved record</h3><p><span class="chip ok">Saved by ${esc(v.approved_by)} at ${new Date(v.approved_at * 1000).toLocaleString()}</span></p>
-      ${src ? `<audio controls src="${src}"></audio>` : ""}<p><b>Transcript:</b> ${esc(v.transcript)}</p>
+      ${src ? `<audio controls src="${src}"></audio>` : ""}<p><b>Heard (transcript):</b> ${esc(v.transcript)}</p>${workerLog(v)}
       <div class="cards">${v.fields.map((f) => cardHtml(f, false, src)).join("")}</div>
       <p class="note">${v.audit.length} change(s) logged by the doctor.</p>`;
     box.scrollIntoView({ behavior: "smooth" }); return;
@@ -445,18 +543,19 @@ async function review(id) {
   const draw = () => {
     const ready = (v.fields.length > 0 || declined.size > 0) && accepted.size + declined.size === v.suggestions.length && v.fields.every((f) => rejectedPrefills.has(f.id) || f.check === "confirmed");
     box.innerHTML = `<h3>Review draft</h3>${v.has_audio ? `<audio controls src="/api/visits/${id}/audio?role=doctor"></audio>` : '<p class="note">No audio (browser speech).</p>'}
-      <p><b>Transcript:</b> ${esc(v.transcript)}</p>
+      <p><b>Heard (transcript):</b> ${esc(v.transcript)}</p>${workerLog(v)}
       ${v.suggestions.map((item, i) => accepted.has(i) ? "" : `<div class="suggest">
-        <b>${esc(item.drug)}</b> · heard “${esc(item.heard)}” ${playButton(item, audioUrl)}
-        ${declined.has(i) ? ` · Dismissed <button class="small" data-undo="${i}">Undo</button>` : `<div><button class="secondary" data-accept="${i}">I heard this medicine</button>
+        <b>${esc((item.alternatives || [item.drug]).join(" or "))}</b> · heard “${esc(item.heard)}” ${playButton(item, audioUrl)}
+        ${item.worker_unclear ? '<span class="chip check">Worker: unclear</span>' : ""}
+        ${declined.has(i) ? ` · Dismissed <button class="small" data-undo="${i}">Undo</button>` : `<div class="row wrap">${(item.alternatives || [item.drug]).map((n) => `<button class="secondary" data-accept="${i}" data-name="${esc(n)}">I heard ${esc(n)}</button>`).join("")}
         <button class="small" data-dismiss="${i}">Dismiss</button></div>`}</div>`).join("")}
       ${v.fields.map((f, i) => rejectedPrefills.has(f.id)
         ? `<div class="field">Removed ${esc(f.name)} <button class="small" data-restore-prefill="${i}">Undo removal</button></div>`
         : `<div class="field">${cardHtml(f, false, v.has_audio ? `/api/visits/${id}/audio?role=doctor` : null)}
-        <label>Status <select data-i="${i}" data-k="status">${(f.type === "medicine" ? ((isPrefill(f) || f.review_suggestion !== undefined) ? ["mentioned", "taken", "not_taken"] : ["taken", "not_taken"]) : ["present", "absent"]).map((s) => `<option ${s === f.status ? "selected" : ""}>${s}</option>`).join("")}</select></label>
+        <label>Status <select data-i="${i}" data-k="status">${(f.type === "medicine" ? ((isRemovable(f) || f.review_suggestion !== undefined) ? ["mentioned", "taken", "not_taken"] : ["taken", "not_taken"]) : ["present", "absent"]).map((s) => `<option ${s === f.status ? "selected" : ""}>${s}</option>`).join("")}</select></label>
         ${f.type === "medicine" ? `<label>Dose <input data-i="${i}" data-k="dose" value="${esc(f.dose || "")}"></label>` : ""}
         <label>Days <input data-i="${i}" data-k="days" value="${esc(f.days || "")}"></label>
-        ${isPrefill(f) ? `<button class="small" data-reject-prefill="${i}">Remove prefilled name</button>` : ""}
+        ${isRemovable(f) ? `<button class="small" data-reject-prefill="${i}">Remove this name</button>` : ""}
         ${f.review_suggestion !== undefined ? `<button class="small" data-remove="${i}">Undo addition</button>` : ""}
         <button class="secondary" data-ok="${i}">${f.check === "confirmed" ? "✓ Checked" : "Mark checked"}</button></div>`).join("")}
       <div class="row"><span class="note">${ready ? "All items checked." : "Check each field and resolve each medicine suggestion."}</span>
@@ -472,7 +571,7 @@ async function review(id) {
       const i = Number(button.dataset.accept), item = v.suggestions[i];
       if (accepted.has(i)) return;
       accepted.add(i);
-      v.fields.push({id: "review-drug-" + i, type: "medicine", name: item.drug, critical: true,
+      v.fields.push({id: "review-drug-" + i, type: "medicine", name: button.dataset.name || item.drug, critical: true, model_proposal: item.drug,
         review_suggestion: i, status: "mentioned", dose: null, days: null, evidence: item.heard,
         audio_start: item.audio_start ?? null, audio_end: item.audio_end ?? null, check: "needs_check"});
       draw();
