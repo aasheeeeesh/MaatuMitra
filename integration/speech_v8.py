@@ -100,5 +100,12 @@ class ProtectedLmRecognizer:
             )
         return transcript, suggest(text, biased, self.terms)
 
+    def review_medicine_candidates(self, transcript, record, suggestions):
+        from integration.drug_suggestions import extra_suggestions
+
+        return extra_suggestions(
+            transcript["text"], suggestions, [m["drug"] for m in record["medications"]]
+        )
+
     def transcribe(self, path, audio_id=None, source="tts"):
         return self.transcribe_with_suggestions(path, audio_id, source)[0]

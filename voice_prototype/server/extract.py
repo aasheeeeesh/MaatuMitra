@@ -253,6 +253,8 @@ def suggestions(toks: list[Tok], used: set[int], p: dict) -> list[dict]:
             out.append(
                 {
                     "heard": t.text,
+                    "audio_start": t.start,
+                    "audio_end": t.end,
                     "drug": single[close[0]],
                     "status": "unconfirmed suggestion: listen and confirm by hand",
                 }
@@ -279,6 +281,8 @@ def item_sentence(field: dict, lang: str) -> str:
         parts.append(field["dose"])
     if field["days"]:
         parts.append(f"{field['days']} {w['days']}")
+    if field["status"] == "mentioned":
+        return " ".join(parts)  # Names alone carry no taking or prescribing status.
     parts.append(w[field["status"]])
     return " ".join(parts)
 

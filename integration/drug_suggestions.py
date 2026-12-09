@@ -63,3 +63,30 @@ def score(reference: str, plain_text: str, suggestions: list[dict], terms) -> di
         "wrong": sum(suggested.values()) - correct,
         "wrong_drugs": sorted((suggested - missed).elements()),
     }
+
+
+def extra_suggestions(text, existing, recognized):
+    """Add new drug identities with a quote from the untouched source transcript."""
+    import re
+
+    from voice_prototype.server.medicine_context import span_proposals
+
+    matches = list(re.finditer(r"\S+", text))
+    words = [{"text": m.group()} for m in matches]
+    seen = {s["drug"] for s in existing} | set(recognized)
+    extra = []
+    for s in span_proposals(words):
+        if s["drug"] in seen:
+            continue
+        start = matches[s["word_start"]].start()
+        end = matches[s["word_end"] - 1].end()
+        extra.append(
+            {
+                "drug": s["drug"],
+                "status": "unconfirmed suggestion; check the audio",
+                "source": "spoken_form",
+                "plain_span": {"start": start, "end": end, "text": text[start:end]},
+            }
+        )
+        seen.add(s["drug"])
+    return existing + extra

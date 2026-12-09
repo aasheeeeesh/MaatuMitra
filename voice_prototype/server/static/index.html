@@ -14,9 +14,7 @@
         <button id="role-worker" class="role active">Health worker</button>
         <button id="role-doctor" class="role">Doctor</button>
       </div>
-      <label class="lang">Language
-        <select id="lang"></select>
-      </label>
+      <span class="lang" lang="kn">ಕನ್ನಡ · Kannada</span>
     </div>
   </header>
   <div id="speech-status" class="status" role="status">Checking speech…</div>
@@ -33,6 +31,7 @@
       <button id="mic" class="mic" aria-label="Start speaking">🎤</button>
       <div class="meter" aria-hidden="true"><div id="level"></div></div>
       <div id="timer" class="timer">Tap the mic and speak</div>
+      <label id="visit-upload" class="hidden">Upload a synthetic Kannada visit (16-bit PCM WAV) <input id="visit-wav" type="file" accept=".wav,audio/wav"></label>
       <div id="samples" class="samples"></div>
       <p id="patient-list" class="note patient-list hidden"></p>
       <div id="tap-answers" class="tap-answers hidden">
@@ -46,6 +45,12 @@
     <section id="heard-box" class="card hidden">
       <div class="label">What I heard</div>
       <p id="heard" class="heard"></p>
+      <p id="medicine-reading" class="note"></p>
+      <details id="comparison" class="hidden"><summary>Compare with a reference transcript</summary>
+        <label id="sample-reference" class="hidden">Reference for this sample <select id="reference-kind"><option value="">Enter your own</option><option value="original">Original script</option><option value="tts">Text sent to the voice generator</option></select></label>
+        <p><label>Reference transcript<br><textarea id="reference-text" rows="4" cols="48" maxlength="4000"></textarea></label></p>
+        <div id="reference-score" aria-live="polite"></div>
+      </details>
     </section>
 
     <section id="cards-box" class="hidden">
@@ -73,9 +78,8 @@
   </main>
 
   <footer>
-    Prototype with synthetic demo patients only. Kannada speech runs on this computer;
-    Hindi and Tamil use the browser's speech service. Not for clinical use.
+    Synthetic demo visits. Kannada speech is processed on this computer.
   </footer>
-  <script src="/static/app.js?v=6"></script>
+  <script src="/static/app.js?v=7"></script>
 </body>
 </html>

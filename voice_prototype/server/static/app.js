@@ -17,6 +17,7 @@ const EN = {
   say_again: "Please say that item again.",
   keypad: "Please type it instead.",
   nothing_found: "I found no medicine or symptom. Please record again.",
+  ready_for_doctor: "The draft is ready. Tap Send to doctor.",
   all_confirmed: "Everything is confirmed. Tap Send to doctor.",
   dose_warning: "Please check: this dose is unusual ({why}). {item}. Correct? Say yes or no.",
   sent: "Sent to the doctor. Nothing is saved until the doctor approves.",
@@ -25,6 +26,7 @@ const SAMPLES = {
   patient: [["“ರೋಗಿಯ ಹೆಸರು ಲಕ್ಷ್ಮಿ” (name)", "patient-lakshmi.wav"]],
   yesno: [["“ಹೌದು ಸರಿ” (yes)", "answer-yes.wav"], ["“ಇಲ್ಲ ತಪ್ಪು” (no)", "answer-no.wav"]],
   record: [
+    ["Medicine-name review (clean)", "visit-medicine-review.wav"],
     ["Visit: cefazolin (clean)", "visit-cefazolin-clean.wav"],
     ["Same visit, noisy", "visit-cefazolin-noisy.wav"],
     ["Cold, no antibiotic", "visit-cold-no-antibiotic.wav"],
@@ -116,25 +118,9 @@ function wav16k(x, rate) {
   return new Blob([buf], { type: "audio/wav" });
 }
 
-// Browser speech (Hindi, Tamil): text only, recognised by the browser's service.
-function browserListen() {
-  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-  if (!SR) return Promise.reject(new Error("This browser has no speech recognition. Use Chrome, or choose Kannada."));
-  return new Promise((resolve, reject) => {
-    const r = new SR(); r.lang = S.pack.bcp47; r.interimResults = false; r.maxAlternatives = 1;
-    r.onresult = (e) => {
-      const alt = e.results[0][0];
-      resolve({ text: alt.transcript, words: alt.transcript.split(/\s+/).map((t) => ({ text: t, confidence: alt.confidence || 1 })), speech: true, noisy: false, engine: "browser " + r.lang });
-    };
-    r.onerror = (e) => (e.error === "no-speech" ? resolve({ text: "", words: [], speech: false }) : reject(new Error("Browser speech: " + e.error)));
-    r.start(); S.stopBrowser = () => r.stop();
-  });
-}
-
 // ------------------------------------------------------------------ one listening turn
 let rec = null, timerId = null;
 async function micPressed() {
-  if (S.lang !== "kn") return listenBrowser();
   if (rec) return finishRecording();
   if ("speechSynthesis" in window) speechSynthesis.cancel(); // stop talking before listening
   if (S.status.speech.status !== "ready") { banner("The local Kannada speech model is not ready yet (" + S.status.speech.detail + "). Please wait a moment.", true); return; }
@@ -164,26 +150,24 @@ async function finishRecording() {
 async function useSample(file) {
   if (S.status.speech.status !== "ready") { banner("The local Kannada speech model is still loading. Try the sample in a moment.", true); return; }
   const blob = await (await fetch("/static/samples/" + file)).blob();
-  await handleAudio(blob);
+  await handleAudio(blob, file);
 }
-async function handleAudio(blob) {
+$("visit-wav").onchange = async event => {
+  const file = event.target.files[0];
+  event.target.value = "";
+  if (file && S.lang === "kn" && S.step === "record") await handleAudio(file);
+};
+async function handleAudio(blob, sampleFile = null) {
+  if ($("mic").disabled) return;
+  $("visit-wav").disabled = true;
   $("mic").disabled = true; $("timer").textContent = "Understanding…";
   try {
-    const res = await api("/api/transcribe?lang=kn", { method: "POST", body: blob, headers: { "Content-Type": "audio/wav" } });
-    if (S.step === "record") { S.audio = blob; S.audioUrl = null; }
+    const res = await api("/api/transcribe?lang=kn&medicine_context=" + (S.step === "record"), { method: "POST", body: blob, headers: { "Content-Type": "audio/wav" } });
+    if (S.step === "record") { S.audio = blob; S.audioUrl = null; S.sampleFile = sampleFile; }
     await heard(res);
   } catch (e) { banner(e.status === 503 ? "Speech model not ready: " + (e.data.detail || "") : "Could not understand the audio: " + e.message, true); }
-  finally { $("mic").disabled = false; $("timer").textContent = "Tap the mic and speak"; }
+  finally { $("visit-wav").disabled = false; $("mic").disabled = false; $("timer").textContent = "Tap the mic and speak"; }
 }
-async function listenBrowser() {
-  if ("speechSynthesis" in window) speechSynthesis.cancel();
-  $("mic").classList.add("recording"); $("timer").textContent = "Listening (browser speech)…";
-  if (S.step === "record") show("recording");
-  try { await heard(await browserListen()); }
-  catch (e) { banner(e.message, true); }
-  finally { $("mic").classList.remove("recording"); $("timer").textContent = "Tap the mic and speak"; }
-}
-
 // ------------------------------------------------------------------ what was heard
 async function heard(res) {
   banner("");
@@ -222,19 +206,67 @@ function unclearAnswer(text) {
   banner(`I heard “${text}”, which is not a clear yes or no. Say “ಹೌದು ಹೌದು” (yes) or “ಇಲ್ಲ ಇಲ್ಲ” (no), or tap ✓ Yes / ✗ No.`);
   say("yes_or_no");
 }
+function comparisonText(value) {
+  return value.replace(/[\uFEFF\u200B]/g, "").normalize("NFC").replace(/[\u200C\u200D]/g, "")
+    .replace(/[೦-೯]/g, ch => String(ch.codePointAt(0) - 0x0CE6)).toLowerCase().trim().replace(/\s+/gu, " ");
+}
+function editDistance(ref, hyp) {
+  let previous = Array.from({length: hyp.length + 1}, (_, j) => j);
+  for (let i = 1; i <= ref.length; i++) {
+    const row = [i];
+    for (let j = 1; j <= hyp.length; j++) row[j] = Math.min(previous[j] + 1, row[j-1] + 1, previous[j-1] + (ref[i-1] === hyp[j-1] ? 0 : 1));
+    previous = row;
+  }
+  return previous[hyp.length];
+}
+function showComparison() {
+  const ref = comparisonText($("reference-text").value);
+  const output = $("reference-score");
+  output.replaceChildren();
+  if (!ref) return;
+  for (const [label, text] of [["Raw transcript", S.visitRaw], ["Proposed reading", S.visitReading]]) {
+    if (!text || (label === "Proposed reading" && text === S.visitRaw)) continue;
+    const hyp = comparisonText(text);
+    const words = ref.split(" "), chars = Array.from(ref);
+    const w = editDistance(words, hyp ? hyp.split(" ") : []);
+    const c = editDistance(chars, Array.from(hyp));
+    const line = document.createElement("p");
+    line.textContent = label + " · WER " + (100*w/words.length).toFixed(1) + "% (" + w + "/" + words.length + ") · CER " + (100*c/chars.length).toFixed(1) + "% (" + c + "/" + chars.length + ")";
+    output.append(line);
+  }
+}
+$("reference-text").oninput = showComparison;
+$("reference-kind").onchange = async e => {
+  const kind = e.target.value;
+  if (!kind) { $("reference-text").value = ""; showComparison(); return; }
+  const refs = await (await fetch("/static/samples/visit-medicine-review.references.json")).json();
+  if (S.sampleFile === "visit-medicine-review.wav" && $("reference-kind").value === kind) {
+    $("reference-text").value = refs[kind]; showComparison();
+  }
+};
 async function onVisit(res) {
-  const out = await api("/api/extract", { method: "POST", json: { text: res.text, lang: S.lang, words: res.words } });
-  if (!out.fields.length) { say("nothing_found"); return; }
-  S.transcript = out.text; S.fields = out.fields; S.suggestions = out.suggestions;
-  const low = new Set(out.low_confidence_words);
-  showHeard(out.text.split(" ").map((t) => ({ text: t, low: low.has(t) })));
+  const out = res.visit_draft || await api("/api/extract", { method: "POST", json: { text: res.text, lang: S.lang, words: res.words, medicine_candidates: res.medicine_candidates || [] } });
+  S.visitRaw = res.text; S.visitReading = out.medicine_reading || res.text;
+  $("comparison").classList.remove("hidden"); $("comparison").open = false;
+  $("sample-reference").classList.toggle("hidden", S.sampleFile !== "visit-medicine-review.wav");
+  $("reference-text").value = ""; $("reference-kind").value = ""; showComparison();
+  $("medicine-reading").textContent = "";
+  if (!out.fields.length && !out.suggestions.length) { say("nothing_found"); return; }
+  S.transcript = res.text; S.fields = out.fields; S.suggestions = out.suggestions;
+  showHeard(res.words);
+  $("medicine-reading").textContent = out.medicine_reading && out.medicine_reading !== res.text
+    ? "Proposed medicine spelling for review: " + out.medicine_reading : "";
   S.noisy = !!res.noisy; S.engine = res.engine || "";
   if (res.noisy) say("noisy");
-  S.queue = S.fields.filter((f) => f.critical).map((f) => f.id); S.current = 0; S.tries = {};
+  S.queue = S.fields.filter((f) => f.critical && !isPrefill(f)).map((f) => f.id); S.current = 0; S.tries = {};
   render(); nextItem(res.noisy ? 3500 : 0);
 }
 function nextItem(delay = 0) {
-  if (S.current >= S.queue.length) { S.step = "done"; setSamples(); $("send").disabled = false; render(); say("all_confirmed"); return; }
+  if (S.current >= S.queue.length) {
+    S.step = "done"; setSamples(); $("send").disabled = false; render();
+    say("ready_for_doctor");
+    return;
+  }
   S.step = "confirm"; setSamples(); render();
   const f = field(S.queue[S.current]);
   const key = f.dose_warning ? "dose_warning" : "confirm_item";
@@ -288,7 +320,9 @@ $("keypad-save").onclick = () => {
 };
 
 // ------------------------------------------------------------------ cards
+function isPrefill(f) { return f.origin === "matched_audio_and_spelling" || f.origin === "confirmed_on_audio_excerpt"; }
 function chip(f) {
+  if (isPrefill(f) && f.check !== "confirmed") return '<span class="chip check">Prefilled name · needs doctor check</span>';
   if (f.check === "needs_check") return '<span class="chip check">⚠ Needs check</span>';
   if (f.check === "worker_ok") return '<span class="chip ok">✓ Confirmed by voice</span>';
   if (f.check === "worker_typed") return '<span class="chip ok">✎ Typed by worker</span>';
@@ -297,6 +331,8 @@ function chip(f) {
 }
 function statusChip(f) {
   const neg = f.status === "not_taken" || f.status === "absent";
+  if (isPrefill(f) && f.status === "mentioned" && f.check !== "confirmed") return '<span class="chip">Name only</span>';
+  if (f.status === "mentioned") return '<span class="chip check">Mentioned in audio</span>';
   const words = { taken: "given / taken", not_taken: "NOT taken", present: "present", absent: "NOT present" };
   return `<span class="chip ${neg ? "no" : "ok"}">${neg ? "✗ " : "✓ "}${words[f.status]}</span>`;
 }
@@ -314,26 +350,30 @@ document.addEventListener("click", (e) => {
   if (b) playPart(b.dataset.src, Number(b.dataset.start), Number(b.dataset.end));
 });
 function playButton(f, src) {
-  if (!src || f.audio_start === null || f.audio_start === undefined) return "";
+  if (!src || !Number.isFinite(f.audio_start) || !Number.isFinite(f.audio_end) || f.audio_end <= f.audio_start) return "";
   return `<button class="small play-part" data-src="${esc(src)}" data-start="${f.audio_start}" data-end="${f.audio_end}">▶ Play this part</button>`;
 }
 
 function cardHtml(f, current, src = null) {
   return `<div class="field ${current ? "current" : ""}">
     <h3>${f.type === "medicine" ? "💊" : "🩺"} ${esc(f.name)} ${f.antibiotic ? '<span class="chip check">antibiotic</span>' : ""}</h3>
-    <div>${statusChip(f)}${f.dose ? `<span class="chip ok">${esc(f.dose)}</span>` : ""}${f.days ? `<span class="chip ok">${esc(f.days)} days</span>` : ""}${chip(f)}${f.conflict ? '<span class="chip check">said both ways</span>' : ""}</div>
+    <div>${statusChip(f)}${f.dose ? `<span class="chip ok">${esc(f.dose)}</span>` : ""}${f.days ? `<span class="chip ok">${esc(f.days)} days</span>` : ""}${chip(f)}${f.flagged_by_worker ? '<span class="chip check">Worker requested a recheck</span>' : ""}${f.conflict ? '<span class="chip check">said both ways</span>' : ""}</div>
     ${f.dose_warning ? `<div><span class="chip no">⚠ Check dose: ${esc(f.dose_warning)}</span></div>` : ""}
     <div class="ev">Heard: “${esc(f.evidence)}” ${playButton(f, src)}</div></div>`;
 }
 function render() {
-  $("cards-box").classList.toggle("hidden", !S.fields.length);
+  $("cards-box").classList.toggle("hidden", !S.fields.length && !S.suggestions.length);
   const p = S.patient;
   $("patient-line").textContent = p ? `Visit draft – ${p.names.en}, ${p.age}, ${p.village}` : "Visit draft";
   if (S.audio && !S.audioUrl) S.audioUrl = URL.createObjectURL(S.audio);
-  $("cards").innerHTML = S.fields.map((f) => cardHtml(f, S.step === "confirm" && f.id === S.queue[S.current], S.audioUrl)).join("");
+  $("cards").innerHTML = S.fields.map((f,i) => cardHtml(f, S.step === "confirm" && f.id === S.queue[S.current], S.audioUrl)
+    + (isPrefill(f) && S.step !== "sent" ? `<button class="small" data-flag-name="${i}">${f.flagged_by_worker ? "Undo flag" : "Flag this name for the doctor"}</button>` : "")).join("");
+  $("cards").querySelectorAll("[data-flag-name]").forEach(button => button.onclick = () => {
+    const f=S.fields[Number(button.dataset.flagName)]; f.flagged_by_worker=!f.flagged_by_worker; render();
+  });
   $("suggest").classList.toggle("hidden", !S.suggestions.length);
   $("suggest").innerHTML = "<strong>Possible drug names (unconfirmed)</strong><br>" + S.suggestions.map((s) =>
-    `Heard “${esc(s.heard)}” – maybe <b>${esc(s.drug)}</b>? Not added to the record. Listen and add it by hand if correct.`).join("<br>");
+    `Heard “${esc(s.heard)}” – maybe <b>${esc(s.drug)}</b>? ${s.source === "acoustic_and_spoken_form" ? "Both recognition paths matched this name." : ""} Awaiting doctor review. ${playButton(s, S.audioUrl)}`).join("<br>");
   $("tap-answers").classList.toggle("hidden", !["confirm", "confirm_patient"].includes(S.step));
 }
 
@@ -345,8 +385,9 @@ $("send").onclick = async () => {
 };
 $("restart").onclick = () => reset();
 function reset() {
+  $("comparison").classList.add("hidden"); $("reference-text").value = ""; S.visitRaw = S.visitReading = S.sampleFile = null;
   Object.assign(S, { step: "patient", patient: null, transcript: "", fields: [], suggestions: [], queue: [], current: -1, audio: null, audioUrl: null });
-  $("heard-box").classList.add("hidden"); $("keypad").classList.add("hidden"); $("send").disabled = true;
+  $("medicine-reading").textContent = ""; $("heard-box").classList.add("hidden"); $("keypad").classList.add("hidden"); $("send").disabled = true;
   banner(""); render(); setSamples(); say("which_patient");
 }
 function showPatientList() {
@@ -360,6 +401,7 @@ function patientName(id) {
   return p ? `${p.names.en}, ${p.age}, ${p.village}` : id;
 }
 function setSamples() {
+  $("visit-upload").classList.toggle("hidden", S.lang !== "kn" || S.step !== "record");
   showPatientList();
   const key = S.step === "patient" ? "patient" : ["confirm", "confirm_patient"].includes(S.step) ? "yesno" : ["record", "repeat"].includes(S.step) ? "record" : null;
   const list = S.lang === "kn" && key ? SAMPLES[key] : [];
@@ -396,23 +438,60 @@ async function review(id) {
       <p class="note">${v.audit.length} change(s) logged by the doctor.</p>`;
     box.scrollIntoView({ behavior: "smooth" }); return;
   }
+  const audioUrl = v.has_audio ? `/api/visits/${id}/audio?role=doctor` : null;
+  const rejectedPrefills = new Set();
+  const accepted = new Set();
+  const declined = new Set();
   const draw = () => {
-    const ready = v.fields.every((f) => f.check === "confirmed");
+    const ready = (v.fields.length > 0 || declined.size > 0) && accepted.size + declined.size === v.suggestions.length && v.fields.every((f) => rejectedPrefills.has(f.id) || f.check === "confirmed");
     box.innerHTML = `<h3>Review draft</h3>${v.has_audio ? `<audio controls src="/api/visits/${id}/audio?role=doctor"></audio>` : '<p class="note">No audio (browser speech).</p>'}
       <p><b>Transcript:</b> ${esc(v.transcript)}</p>
-      ${v.suggestions.length ? `<div class="suggest"><b>Unconfirmed drug suggestions:</b> ${v.suggestions.map((s) => esc(s.drug)).join(", ")} – not in the record.</div>` : ""}
-      ${v.fields.map((f, i) => `<div class="field">${cardHtml(f, false, v.has_audio ? `/api/visits/${id}/audio?role=doctor` : null)}
-        <label>Status <select data-i="${i}" data-k="status">${(f.type === "medicine" ? ["taken", "not_taken"] : ["present", "absent"]).map((s) => `<option ${s === f.status ? "selected" : ""}>${s}</option>`).join("")}</select></label>
+      ${v.suggestions.map((item, i) => accepted.has(i) ? "" : `<div class="suggest">
+        <b>${esc(item.drug)}</b> · heard “${esc(item.heard)}” ${playButton(item, audioUrl)}
+        ${declined.has(i) ? ` · Dismissed <button class="small" data-undo="${i}">Undo</button>` : `<div><button class="secondary" data-accept="${i}">I heard this medicine</button>
+        <button class="small" data-dismiss="${i}">Dismiss</button></div>`}</div>`).join("")}
+      ${v.fields.map((f, i) => rejectedPrefills.has(f.id)
+        ? `<div class="field">Removed ${esc(f.name)} <button class="small" data-restore-prefill="${i}">Undo removal</button></div>`
+        : `<div class="field">${cardHtml(f, false, v.has_audio ? `/api/visits/${id}/audio?role=doctor` : null)}
+        <label>Status <select data-i="${i}" data-k="status">${(f.type === "medicine" ? ((isPrefill(f) || f.review_suggestion !== undefined) ? ["mentioned", "taken", "not_taken"] : ["taken", "not_taken"]) : ["present", "absent"]).map((s) => `<option ${s === f.status ? "selected" : ""}>${s}</option>`).join("")}</select></label>
         ${f.type === "medicine" ? `<label>Dose <input data-i="${i}" data-k="dose" value="${esc(f.dose || "")}"></label>` : ""}
         <label>Days <input data-i="${i}" data-k="days" value="${esc(f.days || "")}"></label>
+        ${isPrefill(f) ? `<button class="small" data-reject-prefill="${i}">Remove prefilled name</button>` : ""}
+        ${f.review_suggestion !== undefined ? `<button class="small" data-remove="${i}">Undo addition</button>` : ""}
         <button class="secondary" data-ok="${i}">${f.check === "confirmed" ? "✓ Checked" : "Mark checked"}</button></div>`).join("")}
-      <div class="row"><span class="note">${ready ? "All items checked." : "Approve unlocks when every item is checked."}</span>
+      <div class="row"><span class="note">${ready ? "All items checked." : "Check each field and resolve each medicine suggestion."}</span>
       <button id="approve" class="primary" ${ready ? "" : "disabled"}>Approve and save</button></div>`;
+    box.querySelectorAll("[data-reject-prefill]").forEach(button => button.onclick = () => {
+      const f = v.fields[Number(button.dataset.rejectPrefill)];
+      rejectedPrefills.add(f.id); f.check = "needs_check"; draw();
+    });
+    box.querySelectorAll("[data-restore-prefill]").forEach(button => button.onclick = () => {
+      rejectedPrefills.delete(v.fields[Number(button.dataset.restorePrefill)].id); draw();
+    });
+    box.querySelectorAll("[data-accept]").forEach(button => button.onclick = () => {
+      const i = Number(button.dataset.accept), item = v.suggestions[i];
+      if (accepted.has(i)) return;
+      accepted.add(i);
+      v.fields.push({id: "review-drug-" + i, type: "medicine", name: item.drug, critical: true,
+        review_suggestion: i, status: "mentioned", dose: null, days: null, evidence: item.heard,
+        audio_start: item.audio_start ?? null, audio_end: item.audio_end ?? null, check: "needs_check"});
+      draw();
+    });
+    box.querySelectorAll("[data-remove]").forEach(button => button.onclick = () => {
+      const [f] = v.fields.splice(Number(button.dataset.remove), 1);
+      accepted.delete(f.review_suggestion); draw();
+    });
+    box.querySelectorAll("[data-undo]").forEach(button => button.onclick = () => {
+      declined.delete(Number(button.dataset.undo)); draw();
+    });
+    box.querySelectorAll("[data-dismiss]").forEach(button => button.onclick = () => {
+      declined.add(Number(button.dataset.dismiss)); draw();
+    });
     box.querySelectorAll("[data-k]").forEach((el) => (el.onchange = () => { v.fields[el.dataset.i][el.dataset.k] = el.value || null; v.fields[el.dataset.i].check = "edited"; draw(); }));
     box.querySelectorAll("[data-ok]").forEach((el) => (el.onclick = () => { v.fields[el.dataset.ok].check = "confirmed"; draw(); }));
     const ap = $("approve");
     if (ap) ap.onclick = async () => {
-      try { const saved = await api(`/api/visits/${id}/approve`, { method: "POST", json: { doctor: "Dr. Rao (demo)", fields: v.fields } });
+      try { const saved = await api(`/api/visits/${id}/approve`, { method: "POST", json: { doctor: "Dr. Rao (demo)", fields: v.fields.filter(f => !rejectedPrefills.has(f.id)), rejected_prefills: [...rejectedPrefills], dismissed_suggestions: [...declined] } });
         box.innerHTML = `<p class="chip ok">Saved by ${esc(saved.approved_by)} at ${new Date(saved.approved_at * 1000).toLocaleTimeString()}. ${saved.audit.length} change(s) logged.</p>`; loadQueue(); }
       catch (e) { alert(e.message); }
     };
@@ -435,19 +514,13 @@ async function setLang(lang) {
 async function pollStatus() {
   S.status = await api("/api/status");
   const sp = S.status.speech, el = $("speech-status");
-  const local = S.lang === "kn";
-  el.className = "status" + (local && sp.status !== "ready" ? (sp.status === "error" ? " bad" : " warn") : "");
-  el.textContent = local
-    ? (sp.status === "ready" ? "✓ Kannada speech runs on this computer (offline). " + sp.detail
-      : sp.status === "error" ? "✗ Local speech unavailable: " + sp.detail + ". Hindi/Tamil browser speech still works."
-      : "⏳ Preparing local Kannada speech: " + sp.detail + " (first start downloads ~660 MB).")
-    : "Browser speech service (" + S.pack.bcp47 + "): audio is sent to the browser maker's servers. Kannada runs offline.";
+  el.className = "status" + (sp.status !== "ready" ? (sp.status === "error" ? " bad" : " warn") : "");
+  el.textContent = sp.status === "ready" ? "✓ Kannada speech runs on this computer (offline). " + sp.detail
+    : sp.status === "error" ? "Local Kannada speech unavailable: " + sp.detail
+    : "Preparing local Kannada speech: " + sp.detail;
   if (sp.status === "loading") setTimeout(pollStatus, 3000);
 }
 (async function init() {
-  const st = await api("/api/status");
-  $("lang").innerHTML = st.languages.map((l) => `<option value="${l.lang}">${esc(l.name)}${l.speech === "browser" ? " (browser speech)" : ""}</option>`).join("");
-  $("lang").onchange = async (e) => { await setLang(e.target.value); pollStatus(); };
   S.patients = await api("/api/patients");
   await setLang("kn"); pollStatus();
   if (location.hash === "#doctor") setRole("doctor");

@@ -116,7 +116,9 @@ def test_main_screen_and_status_without_keys(client):
     assert "Start recording a visit" in client.get("/").text  # homepage
     assert 'id="mic"' in client.get("/app").text  # the voice app
     st = client.get("/api/status").json()
-    assert st["speech"]["status"] == "error" and len(st["languages"]) == 3
+    assert st["speech"]["status"] == "error" and [lang["lang"] for lang in st["languages"]] == [
+        "kn"
+    ]
 
 
 def test_transcribe_says_when_model_not_ready(client):
@@ -238,3 +240,182 @@ def test_demo_patients_are_found_by_name(heard, name):
 
     assert len(PATIENTS) == 12
     assert ex.match_patient(heard, PATIENTS, "kn")["names"]["en"] == name
+
+
+def test_medicine_candidate_requires_explicit_review_and_preserves_audio(client):
+    headers = {"X-Demo-Role": "doctor"}
+    candidate = {
+        "drug": "paracetamol",
+        "heard": "ಯಾರಸಿಟಮಾ",
+        "source": "acoustic_vocabulary",
+        "audio_start": 1.3,
+        "audio_end": 2.4,
+    }
+    result = client.post(
+        "/api/extract", json={"lang": "kn", "text": "ಯಾರಸಿಟಮಾ", "medicine_candidates": [candidate]}
+    ).json()
+    assert result["fields"] == []
+    assert result["suggestions"] == [candidate]
+    draft = client.post(
+        "/api/visits",
+        headers={"X-Demo-Role": "worker"},
+        json={
+            "patient_id": "p1",
+            "lang": "kn",
+            "transcript": "ಯಾರಸಿಟಮಾ",
+            "fields": [],
+            "suggestions": result["suggestions"],
+        },
+    ).json()
+    endpoint = f"/api/visits/{draft['id']}/approve"
+    base = {"doctor": "Synthetic test", "fields": []}
+    assert client.post(endpoint, headers=headers, json=base).status_code == 422
+    field = {
+        "id": "review-drug-0",
+        "name": "paracetamol",
+        "type": "medicine",
+        "status": "mentioned",
+        "review_suggestion": 0,
+        "check": "confirmed",
+        "dose": None,
+    }
+    assert (
+        client.post(
+            endpoint, headers=headers, json={**base, "fields": [{**field, "name": "zinc"}]}
+        ).status_code
+        == 422
+    )
+    saved = client.post(endpoint, headers=headers, json={**base, "fields": [field]}).json()
+    assert saved["fields"][0]["evidence"] == candidate["heard"]
+    assert saved["fields"][0]["audio_start"] == 1.3
+    assert saved["fields"][0]["dose"] is None
+    assert saved["transcript"] == "ಯಾರಸಿಟಮಾ"
+    assert saved["status"] == "approved"
+    assert (
+        client.post(
+            f"/api/visits/{draft['id']}/audio",
+            headers={"X-Demo-Role": "worker"},
+            content=b"RIFFtest",
+        ).status_code
+        == 409
+    )
+    assert (
+        client.post(endpoint, headers=headers, json={**base, "fields": [field]}).status_code == 409
+    )
+
+
+def test_medicine_context_requires_a_time_anchored_word():
+    from medicine_context import aligned_proposals, span_proposals
+
+    word = speech.Word("ಪ್ಯಾರಸಿಟಮಾಲ್", 0.5, 1, 5)
+    other = speech.Word("ಪ್ಯಾರಸಿಟಮಾಲ್", 0.5, 20, 25)
+    assert aligned_proposals([word], [other], 0.08) == []
+    assert span_proposals([]) == []
+
+
+def test_proposed_reading_preserves_critical_words_and_raw_speech():
+    from medicine_agreement import normalized_reading
+
+    def normalized(span):
+        words = [{"text": span, "start": 0.8, "end": 1.65}]
+        source = {"drug": "paracetamol", "heard": span, "audio_start": 0.8, "audio_end": 1.65}
+        candidates = [
+            {**source, "source": method} for method in ("acoustic_vocabulary", "spoken_form")
+        ]
+        reading = normalized_reading(words, candidates, ex.pack("kn"), ex.norm, ex._is_negation)
+        assert words[0]["text"] == span
+        return reading
+
+    drug = next(d for d in ex.pack("kn")["drugs"] if d["id"] == "paracetamol")
+    assert normalized("ಯಾರಸಿಟಮಾ") == drug["names"][1]
+    for critical in ("ಇಲ್ಲ", "100", "ಎರಡು", "mg"):
+        assert normalized(critical) == critical
+
+
+def test_prefill_and_explicit_rejection(client):
+    word = "ಯಾರಸಿಟಮಾ"
+    candidate = dict(drug="paracetamol", heard=word, audio_start=1.0, audio_end=1.8)
+    body = dict(
+        lang="kn",
+        text=word,
+        words=[dict(text=word, start=1.0, end=1.8)],
+        medicine_candidates=[
+            dict(candidate, source=s) for s in ("spoken_form", "acoustic_vocabulary")
+        ],
+    )
+    result = client.post("/api/extract", json=body).json()
+    (field,) = result["fields"]
+    assert not result["suggestions"]
+    assert (field["name"], field["status"], field["dose"], field["days"], field["check"]) == (
+        "paracetamol",
+        "mentioned",
+        None,
+        None,
+        "needs_check",
+    )
+    doctor = {"X-Demo-Role": "doctor"}
+    v = client.post(
+        "/api/visits",
+        headers={"X-Demo-Role": "worker"},
+        json=dict(patient_id="p1", lang="kn", transcript=word, fields=[field]),
+    ).json()
+    url = f"/api/visits/{v['id']}/approve"
+    empty = dict(doctor="Reviewer", fields=[])
+    assert client.post(url, headers=doctor, json=empty).status_code == 422
+    assert client.post(url, headers=doctor, json=dict(empty, fields=[field])).status_code == 422
+    assert (
+        client.post(
+            url,
+            headers=doctor,
+            json=dict(
+                empty, fields=[dict(field, check="confirmed")], rejected_prefills=[field["id"]]
+            ),
+        ).status_code
+        == 422
+    )
+    removed = client.post(
+        url, headers=doctor, json=dict(empty, rejected_prefills=[field["id"]])
+    ).json()
+    assert removed["fields"] == [] and removed["audit"][0]["what"] == "rejected_prefill"
+    assert removed["audit"][0]["evidence"] == word
+    for invalid in (
+        dict(body, words=[]),
+        dict(body, text="other"),
+        dict(
+            body,
+            medicine_candidates=body["medicine_candidates"]
+            + [dict(candidate, drug="zinc", source="spoken_form")],
+        ),
+    ):
+        assert not client.post("/api/extract", json=invalid).json()["fields"]
+
+
+def test_excerpt_requires_one_matching_drug_and_preserves_uncertainty():
+    from medicine_relisten import check_audio
+
+    class Decoder:
+        def __init__(self, text):
+            self.text = text
+
+        def recognize(self, samples, sample_rate):
+            assert sample_rate == 16000 and len(samples) == 20800
+            return self.text
+
+    candidate = dict(drug="paracetamol", heard="ಯಾರಸಿಟಮಾ", audio_start=1.0, audio_end=1.8)
+    raw = dict(words=[dict(text=candidate["heard"], start=1.0, end=1.8)], medicine_candidates=[])
+    names = {d["id"]: d["names"][1] for d in ex.pack("kn")["drugs"]}
+    for transcript, expected in [
+        (names["paracetamol"], True),
+        (names["zinc"], False),
+        ("", False),
+        (names["paracetamol"] + " " + names["zinc"], False),
+    ]:
+        out = dict(fields=[], suggestions=[candidate])
+        trace = check_audio(out, raw, np.zeros(48000, dtype=np.float32), Decoder(transcript))
+        assert trace[0]["promoted"] is expected
+        assert bool(out["fields"]) is expected
+        if expected:
+            assert out["fields"][0]["second_transcript"] == transcript
+            assert out["fields"][0]["status"] == "mentioned" and out["fields"][0]["dose"] is None
+        else:
+            assert out["suggestions"] == [candidate]

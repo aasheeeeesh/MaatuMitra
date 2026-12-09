@@ -25,6 +25,7 @@ from pathlib import Path
 
 import numpy as np
 import regex
+from medicine_context import aligned_proposals, span_proposals, vocabulary
 
 REPO = "Docglasses-AI/indic-conformer-600m-sherpa-onnx-int8"
 REVISION = "9fa6d9a76a863c4449935086f56155d3bc3994c1"
@@ -80,6 +81,7 @@ class Result:
     snr_db: float = 0.0
     level_dbfs: float = -120.0
     engine: str = ""
+    medicine_candidates: list[dict] = field(default_factory=list)
 
     def as_dict(self) -> dict:
         return {
@@ -99,6 +101,7 @@ class Result:
             "snr_db": round(self.snr_db, 1),
             "level_dbfs": round(self.level_dbfs, 1),
             "engine": self.engine,
+            "medicine_candidates": self.medicine_candidates,
         }
 
 
@@ -157,7 +160,12 @@ def loudness(x: np.ndarray) -> tuple[float, float]:
 class KannadaRecognizer:
     """Downloads (once), verifies and runs the model. `status` is loading | ready | error."""
 
-    def __init__(self, model_dir: str | os.PathLike, threads: int = 2):
+    def __init__(
+        self, model_dir: str | os.PathLike, threads: int = 2, medicine_mode: str = "combined"
+    ):
+        if medicine_mode not in {"combined", "span"}:
+            raise ValueError("medicine_mode must be combined or span")
+        self.medicine_mode = medicine_mode
         self.model_dir = Path(model_dir)
         self.threads = threads
         self.status, self.detail = "loading", "starting"
@@ -173,7 +181,7 @@ class KannadaRecognizer:
             self._download()
             self._load()
             self.status, self.detail = "ready", "IndicConformer Kannada (local, offline)"
-        except Exception as exc:  # shown in the app; browser speech still works
+        except Exception as exc:  # surfaced by the local status endpoint
             self.status, self.detail = "error", f"{type(exc).__name__}: {exc}"
 
     @staticmethod
@@ -266,8 +274,8 @@ class KannadaRecognizer:
             words.append(Word(cur, float(np.mean(conf)), first, last + 1))
         return [w for w in words if w.text]
 
-    def _beam_words(self, lp: np.ndarray) -> list[Word]:
-        text, _, frames, _, _ = self.decoder.decode_beams(lp, **BEAM)[0]
+    def _beam_words(self, lp: np.ndarray, **options) -> list[Word]:
+        text, _, frames, _, _ = self.decoder.decode_beams(lp, **{**BEAM, **options})[0]
         prob = np.exp(lp.max(axis=1))
         words = []
         for word, (start, end) in frames:
@@ -279,7 +287,7 @@ class KannadaRecognizer:
             words = [Word(w, 1.0) for w in text.split()]  # keep the decoder's text exactly
         return words
 
-    def transcribe(self, wav_bytes: bytes) -> Result:
+    def transcribe(self, wav_bytes: bytes, medicine_context: bool = False) -> Result:
         if self.status != "ready":
             raise RuntimeError(f"Speech model not ready ({self.detail})")
         samples = read_wav(wav_bytes)
@@ -287,13 +295,23 @@ class KannadaRecognizer:
         engine = "indicconformer-kn beam" if self.decoder else "indicconformer-kn greedy"
         if level < SPEECH_MIN_DBFS or snr < SPEECH_MIN_SNR_DB:
             return Result("", [], False, False, snr, level, engine)
+        candidates = []
         with self._lock:
             lp = self._log_probs(samples)
             raw = self._beam_words(lp) if self.decoder else self._greedy_words(lp)
-        seconds_per_frame = len(samples) / SAMPLE_RATE / max(len(lp), 1)
+            seconds_per_frame = len(samples) / SAMPLE_RATE / max(len(lp), 1)
+            if medicine_context and self.decoder and self.medicine_mode == "combined":
+                biased = self._beam_words(
+                    lp, hotwords=list(vocabulary()), hotword_weight=20.0, beam_width=64
+                )
+                candidates = aligned_proposals(raw, biased, seconds_per_frame)
         for w in raw:  # model frames -> seconds, so the app can play the words back
             if w.start is not None:
                 w.start, w.end = w.start * seconds_per_frame, w.end * seconds_per_frame
         words = clean_words(raw)
         text = " ".join(w.text for w in words)
-        return Result(text, words, bool(words), snr < NOISY_SNR_DB, snr, level, engine)
+        if medicine_context:
+            candidates.extend(
+                span_proposals([{"text": w.text, "start": w.start, "end": w.end} for w in words])
+            )
+        return Result(text, words, bool(words), snr < NOISY_SNR_DB, snr, level, engine, candidates)

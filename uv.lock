@@ -976,6 +976,7 @@ asr = [
     { name = "jiwer" },
     { name = "librosa" },
     { name = "papermill" },
+    { name = "rapidfuzz" },
     { name = "soundfile" },
 ]
 data = [
@@ -1017,6 +1018,7 @@ requires-dist = [
     { name = "pyjwt", specifier = ">=2.9" },
     { name = "pytest", specifier = ">=8" },
     { name = "pyyaml", specifier = ">=6" },
+    { name = "rapidfuzz", marker = "extra == 'asr'", specifier = ">=3.0" },
     { name = "regex", specifier = ">=2024.9" },
     { name = "ruff", specifier = ">=0.15" },
     { name = "sentence-transformers", marker = "extra == 'helper'", specifier = ">=3.0" },

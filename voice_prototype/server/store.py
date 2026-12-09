@@ -82,6 +82,31 @@ class Store:
             )
             self.db.commit()
 
+    def attach_draft_audio(self, vid: str, audio: bytes) -> bool:
+        with self.lock, self.db:
+            row = self.db.execute(
+                "UPDATE visits SET body=json_set(body, '$.has_audio', json('true')) "
+                "WHERE id=? AND json_extract(body, '$.status')='draft'",
+                (vid,),
+            )
+            if row.rowcount != 1:
+                return False
+            path = self.audio_path(vid)
+            staging = path.with_suffix(".wav.part")
+            staging.write_bytes(audio)
+            staging.replace(path)
+            return True
+
+    def approve_draft(self, visit: dict) -> bool:
+        """Only the first doctor review may finalize a draft."""
+        with self.lock:
+            updated = self.db.execute(
+                "UPDATE visits SET body = json_set(?, '$.has_audio', json(CASE WHEN json_extract(body, '$.has_audio') THEN 'true' ELSE 'false' END)) WHERE id = ? AND json_extract(body, '$.status') = 'draft' ",
+                (json.dumps(visit, ensure_ascii=False), visit["id"]),
+            )
+            self.db.commit()
+            return updated.rowcount == 1
+
     def visit(self, vid: str) -> dict | None:
         row = self.db.execute("SELECT body FROM visits WHERE id = ?", (vid,)).fetchone()
         return json.loads(row[0]) if row else None

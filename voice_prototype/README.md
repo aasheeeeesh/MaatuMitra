@@ -72,8 +72,7 @@ Without Docker: `pip install -r server/requirements.txt`, then from `server/`:
    made from the bundled sample recordings and the recognizer's real output on them, so you can
    see a review before recording anything. Turn this off with `MAATUMITRA_DEMO_VISITS=off`.
 
-Hindi and Tamil work through the browser's own speech recognition (Chrome), which sends audio
-to the browser maker's servers; the page says so. Kannada runs fully offline in the container.
+The live demo records and transcribes Kannada locally. The existing Hindi and Tamil text packs are retained for earlier prototype records.
 
 ## When things go wrong
 
@@ -85,10 +84,10 @@ to the browser maker's servers; the page says so. Kannada runs fully offline in 
 | Drug name not on the list | Shown only as "Possible drug: paracetamol? (unconfirmed)" – never added to the record |
 | Same item said two ways ("no cough… yes, cough") | Later answer kept, card marked **Needs check / said both ways** |
 | Dose outside the usual range (misheard or mistaken number) | Spoken warning and **Needs check**, e.g. "much higher than the usual 1000 mg strength"; checked against each drug's usual adult dose and daily maximum |
-| Mixed languages | English words inside Kannada/Hindi/Tamil are expected; doses are written as digits ("1000 mg") |
+| Mixed languages | English words inside Kannada speech are expected; doses are written as digits ("1000 mg") |
 | Spelling or accent variants | Language packs list variants (e.g. ಇಲ್ಲ / ಇಲ್ಲಾ); dialect words are never "corrected" |
 | Yes/no not clear | Shows what it heard ("I heard “ಹ”…"), asks again, big ✓ / ✗ buttons as a fallback |
-| Speech model still downloading or unavailable | Clear status bar; samples wait; Hindi/Tamil still work |
+| Speech model still downloading or unavailable | Clear status bar; samples wait until the local model is ready |
 
 ## How it works
 
@@ -132,3 +131,12 @@ API roles and the doctor approval gate.
 - Dose reference values come from a 34-drug list that has not had clinical review; the check
   only asks for a second look and never changes or blocks a dose.
 - Sample recordings are synthetic speech from facebook/mms-tts-kan (CC BY-NC 4.0).
+
+
+## Review a medicine from an uploaded visit
+
+Open `/app`, select the Kannada patient-name sample and confirm the patient. Choose **Medicine-name review (clean)** or upload a synthetic 16-bit PCM WAV. The new sample is the clean DEV recording m1-g6-012. Its script mentions cefixime and paracetamol. The current build prefills cefixime in the draft and misses paracetamol.
+
+In **Doctor → Review**, replay the highlighted span. Check the prefilled name or choose **Remove prefilled name**. For a weaker suggestion, choose **I heard this medicine** or **Dismiss**. Names start as **mentioned** with an empty dose. Check each field to approve the record. The original speech transcript and the doctor's edits remain available. The standalone prototype stores these synthetic visits in local SQLite. The PostgreSQL research app has a separate review workflow.
+
+The default combined mode shares one IndicConformer encoder pass between plain decoding and a second beam biased toward 34 fixed Kannada drug names. A spelling matcher also checks adjacent words. Matching evidence on the same words can prefill the medicine name. Competing or unsupported names stay in suggestions. The worker may flag a prefill and send the draft without confirming each such name aloud. The alternative transcript reading requires both methods to agree on the same name at overlapping times. Set `MAATUMITRA_MEDICINE_MODE=span` to use only the spelling matcher for additional candidates. Set `MAATUMITRA_SECOND_MODEL_DIR` to the local pinned Vaani FastConformer TDT INT8 directory to check unresolved candidate audio excerpts. Checks use 250 ms of surrounding speech and the same fixed dictionary. No further download occurs. On systems without the native beam decoder the app falls back to greedy recognition and spelling suggestions.
