@@ -158,6 +158,7 @@ def extract(text: str, lang: str, words: list[dict] | None = None) -> dict:
         conf = min((t.confidence for t in evidence), default=1.0)
         warning = dose_warning(dose, doses.get(key)) if kind == "medicine" else None
         audio_start, audio_end = _span(evidence)
+        name_start, name_end = _span(toks[start:end])
         status = (
             ("not_taken" if negated else "taken")
             if kind == "medicine"
@@ -179,6 +180,9 @@ def extract(text: str, lang: str, words: list[dict] | None = None) -> dict:
                 "dose_warning": warning,
                 "audio_start": audio_start,
                 "audio_end": audio_end,
+                "name_start": name_start,
+                "name_end": name_end,
+                "name_heard": " ".join(texts[start:end]),
             }
         )
     return {
@@ -253,6 +257,8 @@ def suggestions(toks: list[Tok], used: set[int], p: dict) -> list[dict]:
             out.append(
                 {
                     "heard": t.text,
+                    "audio_start": t.start,
+                    "audio_end": t.end,
                     "drug": single[close[0]],
                     "status": "unconfirmed suggestion: listen and confirm by hand",
                 }
@@ -279,6 +285,8 @@ def item_sentence(field: dict, lang: str) -> str:
         parts.append(field["dose"])
     if field["days"]:
         parts.append(f"{field['days']} {w['days']}")
+    if field["status"] == "mentioned":
+        return " ".join(parts)  # Names alone carry no taking or prescribing status.
     parts.append(w[field["status"]])
     return " ".join(parts)
 

@@ -116,7 +116,9 @@ def test_main_screen_and_status_without_keys(client):
     assert "Start recording a visit" in client.get("/").text  # homepage
     assert 'id="mic"' in client.get("/app").text  # the voice app
     st = client.get("/api/status").json()
-    assert st["speech"]["status"] == "error" and len(st["languages"]) == 3
+    assert st["speech"]["status"] == "error" and [lang["lang"] for lang in st["languages"]] == [
+        "kn"
+    ]
 
 
 def test_transcribe_says_when_model_not_ready(client):
@@ -238,3 +240,390 @@ def test_demo_patients_are_found_by_name(heard, name):
 
     assert len(PATIENTS) == 12
     assert ex.match_patient(heard, PATIENTS, "kn")["names"]["en"] == name
+
+
+def test_medicine_candidate_requires_explicit_review_and_preserves_audio(client):
+    headers = {"X-Demo-Role": "doctor"}
+    candidate = {
+        "drug": "paracetamol",
+        "heard": "ಯಾರಸಿಟಮಾ",
+        "source": "acoustic_vocabulary",
+        "audio_start": 1.3,
+        "audio_end": 2.4,
+    }
+    result = client.post(
+        "/api/extract", json={"lang": "kn", "text": "ಯಾರಸಿಟಮಾ", "medicine_candidates": [candidate]}
+    ).json()
+    assert result["fields"] == []
+    assert result["suggestions"] == [candidate]
+    draft = client.post(
+        "/api/visits",
+        headers={"X-Demo-Role": "worker"},
+        json={
+            "patient_id": "p1",
+            "lang": "kn",
+            "transcript": "ಯಾರಸಿಟಮಾ",
+            "fields": [],
+            "suggestions": result["suggestions"],
+        },
+    ).json()
+    endpoint = f"/api/visits/{draft['id']}/approve"
+    base = {"doctor": "Synthetic test", "fields": []}
+    assert client.post(endpoint, headers=headers, json=base).status_code == 422
+    field = {
+        "id": "review-drug-0",
+        "name": "paracetamol",
+        "type": "medicine",
+        "status": "mentioned",
+        "review_suggestion": 0,
+        "check": "confirmed",
+        "dose": None,
+    }
+    assert (
+        client.post(
+            endpoint, headers=headers, json={**base, "fields": [{**field, "name": "zinc"}]}
+        ).status_code
+        == 422
+    )
+    saved = client.post(endpoint, headers=headers, json={**base, "fields": [field]}).json()
+    assert saved["fields"][0]["evidence"] == candidate["heard"]
+    assert saved["fields"][0]["audio_start"] == 1.3
+    assert saved["fields"][0]["dose"] is None
+    assert saved["transcript"] == "ಯಾರಸಿಟಮಾ"
+    assert saved["status"] == "approved"
+    assert (
+        client.post(
+            f"/api/visits/{draft['id']}/audio",
+            headers={"X-Demo-Role": "worker"},
+            content=b"RIFFtest",
+        ).status_code
+        == 409
+    )
+    assert (
+        client.post(endpoint, headers=headers, json={**base, "fields": [field]}).status_code == 409
+    )
+
+
+def test_medicine_context_requires_a_time_anchored_word():
+    from medicine_context import aligned_proposals, span_proposals
+
+    word = speech.Word("ಪ್ಯಾರಸಿಟಮಾಲ್", 0.5, 1, 5)
+    other = speech.Word("ಪ್ಯಾರಸಿಟಮಾಲ್", 0.5, 20, 25)
+    assert aligned_proposals([word], [other], 0.08) == []
+    assert span_proposals([]) == []
+
+
+def test_proposed_reading_preserves_critical_words_and_raw_speech():
+    from medicine_agreement import normalized_reading
+
+    def normalized(span):
+        words = [{"text": span, "start": 0.8, "end": 1.65}]
+        source = {"drug": "paracetamol", "heard": span, "audio_start": 0.8, "audio_end": 1.65}
+        candidates = [
+            {**source, "source": method} for method in ("acoustic_vocabulary", "spoken_form")
+        ]
+        reading = normalized_reading(words, candidates, ex.pack("kn"), ex.norm, ex._is_negation)
+        assert words[0]["text"] == span
+        return reading
+
+    drug = next(d for d in ex.pack("kn")["drugs"] if d["id"] == "paracetamol")
+    assert normalized("ಯಾರಸಿಟಮಾ") == drug["names"][1]
+    for critical in ("ಇಲ್ಲ", "100", "ಎರಡು", "mg"):
+        assert normalized(critical) == critical
+
+
+def test_prefill_and_explicit_rejection(client):
+    word = "ಯಾರಸಿಟಮಾ"
+    candidate = dict(drug="paracetamol", heard=word, audio_start=1.0, audio_end=1.8)
+    body = dict(
+        lang="kn",
+        text=word,
+        words=[dict(text=word, start=1.0, end=1.8)],
+        medicine_candidates=[
+            dict(candidate, source=s) for s in ("spoken_form", "acoustic_vocabulary")
+        ],
+    )
+    result = client.post("/api/extract", json=body).json()
+    (field,) = result["fields"]
+    assert not result["suggestions"]
+    assert (field["name"], field["status"], field["dose"], field["days"], field["check"]) == (
+        "paracetamol",
+        "mentioned",
+        None,
+        None,
+        "needs_check",
+    )
+    doctor = {"X-Demo-Role": "doctor"}
+    v = client.post(
+        "/api/visits",
+        headers={"X-Demo-Role": "worker"},
+        json=dict(patient_id="p1", lang="kn", transcript=word, fields=[field]),
+    ).json()
+    url = f"/api/visits/{v['id']}/approve"
+    empty = dict(doctor="Reviewer", fields=[])
+    assert client.post(url, headers=doctor, json=empty).status_code == 422
+    assert client.post(url, headers=doctor, json=dict(empty, fields=[field])).status_code == 422
+    assert (
+        client.post(
+            url,
+            headers=doctor,
+            json=dict(
+                empty, fields=[dict(field, check="confirmed")], rejected_prefills=[field["id"]]
+            ),
+        ).status_code
+        == 422
+    )
+    removed = client.post(
+        url, headers=doctor, json=dict(empty, rejected_prefills=[field["id"]])
+    ).json()
+    assert removed["fields"] == [] and removed["audit"][0]["what"] == "rejected_prefill"
+    assert removed["audit"][0]["evidence"] == word
+    for invalid in (
+        dict(body, words=[]),
+        dict(body, text="other"),
+        dict(
+            body,
+            medicine_candidates=body["medicine_candidates"]
+            + [dict(candidate, drug="zinc", source="spoken_form")],
+        ),
+    ):
+        assert not client.post("/api/extract", json=invalid).json()["fields"]
+
+
+def test_excerpt_requires_one_matching_drug_and_preserves_uncertainty():
+    from medicine_relisten import check_audio
+
+    class Decoder:
+        def __init__(self, text):
+            self.text = text
+
+        def recognize(self, samples, sample_rate):
+            assert sample_rate == 16000 and len(samples) == 20800
+            return self.text
+
+    candidate = dict(drug="paracetamol", heard="ಯಾರಸಿಟಮಾ", audio_start=1.0, audio_end=1.8)
+    raw = dict(words=[dict(text=candidate["heard"], start=1.0, end=1.8)], medicine_candidates=[])
+    names = {d["id"]: d["names"][1] for d in ex.pack("kn")["drugs"]}
+    for transcript, expected in [
+        (names["paracetamol"], True),
+        (names["zinc"], False),
+        ("", False),
+        (names["paracetamol"] + " " + names["zinc"], False),
+    ]:
+        out = dict(fields=[], suggestions=[candidate])
+        trace = check_audio(out, raw, np.zeros(48000, dtype=np.float32), Decoder(transcript))
+        assert trace[0]["promoted"] is expected
+        assert bool(out["fields"]) is expected
+        if expected:
+            assert out["fields"][0]["second_transcript"] == transcript
+            assert out["fields"][0]["status"] == "mentioned" and out["fields"][0]["dose"] is None
+        else:
+            assert out["suggestions"] == [candidate]
+
+
+# ------------------------------------------------------------------ compound vs single drug
+AMOXI_WORDS = [
+    dict(text="ಅಮಾಕ್ಸಿ", start=0.24, end=0.9, confidence=0.9),
+    dict(text="ಕ್ಯಾ", start=0.9, end=1.83, confidence=0.7),
+    dict(text="ಎಲ್ಲಾ", start=1.9, end=2.3, confidence=0.9),
+    dict(text="ಮುಗಿಸಿದಯ", start=2.3, end=3.0, confidence=0.9),
+]
+
+
+SINGLE_WORDS = [
+    dict(text="ಅಮಾಕ್ಸಿಸಿಲಿನ್", start=0.24, end=1.2, confidence=0.9),
+    dict(text="ಎಲ್ಲಾ", start=1.3, end=1.7, confidence=0.9),
+    dict(text="ಮುಗಿಸಿದಯ", start=1.7, end=2.4, confidence=0.9),
+]
+
+
+def _amoxi(client, candidates, words=AMOXI_WORDS):
+    text = " ".join(w["text"] for w in words)
+    return client.post(
+        "/api/extract",
+        json={"lang": "kn", "text": text, "words": words, "medicine_candidates": candidates},
+    ).json()
+
+
+def test_combination_heard_on_same_words_is_a_choice_not_a_prefill(client):
+    clav = dict(
+        drug="amoxicillin-clavulanate",
+        heard="ಅಮಾಕ್ಸಿ ಕ್ಯಾ",
+        source="acoustic_vocabulary",
+        audio_start=0.24,
+        audio_end=1.83,
+    )
+    out = _amoxi(client, [clav])
+    assert not [f for f in out["fields"] if f["type"] == "medicine"]
+    (s,) = out["suggestions"]
+    assert s["drug"] == "amoxicillin-clavulanate"
+    assert s["alternatives"] == ["amoxicillin-clavulanate", "amoxicillin"]
+    assert s["rule_reading"]["drug"] == "amoxicillin" and s["rule_reading"]["heard"] == "ಅಮಾಕ್ಸಿ"
+
+
+def test_single_drug_stays_a_field_without_a_competing_combination(client):
+    out = _amoxi(client, [], SINGLE_WORDS)
+    (f,) = [f for f in out["fields"] if f["type"] == "medicine"]
+    assert f["name"] == "amoxicillin" and f["name_heard"] == "ಅಮಾಕ್ಸಿಸಿಲಿನ್"
+    assert not out["suggestions"] or all("alternatives" not in s for s in out["suggestions"])
+
+
+def test_combination_elsewhere_in_the_visit_does_not_remove_the_single_drug(client):
+    words = [*SINGLE_WORDS, dict(text="ಅಮಾಕ್ಸಿಕ್ಲಾವ್", start=6.0, end=7.0, confidence=0.6)]
+    far = dict(
+        drug="amoxicillin-clavulanate",
+        heard="ಅಮಾಕ್ಸಿಕ್ಲಾವ್",
+        source="acoustic_vocabulary",
+        audio_start=6.0,
+        audio_end=7.0,
+    )
+    out = _amoxi(client, [far], words)
+    names = {f["name"] for f in out["fields"] if f["type"] == "medicine"}
+    assert "amoxicillin" in names
+
+
+def test_part_of_only_matches_named_components():
+    from medicine_agreement import part_of
+
+    assert part_of("amoxicillin", "amoxicillin-clavulanate")
+    assert not part_of("amoxicillin", "amoxicillin")
+    assert not part_of("iron", "paracetamol")
+
+
+def _visit(client, fields, suggestions=(), changes=()):
+    return client.post(
+        "/api/visits",
+        headers={"X-Demo-Role": "worker"},
+        json=dict(
+            patient_id="p1",
+            lang="kn",
+            transcript="ಅಮಾಕ್ಸಿ ಕ್ಯಾ",
+            fields=list(fields),
+            suggestions=list(suggestions),
+            worker_changes=list(changes),
+        ),
+    ).json()
+
+
+def test_doctor_can_pick_either_competing_name_and_sees_worker_changes(client):
+    sug = dict(
+        drug="amoxicillin-clavulanate",
+        heard="ಅಮಾಕ್ಸಿ ಕ್ಯಾ",
+        source="acoustic_vocabulary",
+        audio_start=0.2,
+        audio_end=1.8,
+        alternatives=["amoxicillin-clavulanate", "amoxicillin"],
+        worker_unclear=True,
+    )
+    change = dict(what="suggestion_unclear", heard="ಅಮಾಕ್ಸಿ ಕ್ಯಾ", proposed=sug["drug"])
+    v = _visit(client, [], [sug], [change])
+    assert client.get(f"/api/visits/{v['id']}", headers={"X-Demo-Role": "doctor"}).json()[
+        "worker_changes"
+    ] == [change]
+    chosen = dict(
+        id="review-drug-0", type="medicine", name="amoxicillin", status="not_taken",
+        review_suggestion=0, check="confirmed", dose=None, days=None,
+    )  # fmt: skip
+    ok = client.post(
+        f"/api/visits/{v['id']}/approve",
+        headers={"X-Demo-Role": "doctor"},
+        json=dict(doctor="Dr. Test", fields=[chosen]),
+    )
+    assert ok.status_code == 200 and ok.json()["fields"][0]["name"] == "amoxicillin"
+    v2 = _visit(client, [], [sug])
+    bad = client.post(
+        f"/api/visits/{v2['id']}/approve",
+        headers={"X-Demo-Role": "doctor"},
+        json=dict(doctor="Dr. Test", fields=[{**chosen, "name": "azithromycin"}]),
+    )
+    assert bad.status_code == 422
+
+
+def test_doctor_can_reject_a_medicine_the_worker_added(client):
+    added = dict(
+        id="worker-add-0", type="medicine", name="paracetamol", status="taken", dose=None,
+        days=None, evidence="(added by the worker)", audio_start=None, audio_end=None,
+        critical=True, check="worker_typed", origin="worker_added",
+    )  # fmt: skip
+    v = _visit(client, [added])
+    r = client.post(
+        f"/api/visits/{v['id']}/approve",
+        headers={"X-Demo-Role": "doctor"},
+        json=dict(doctor="Dr. Test", fields=[], rejected_prefills=["worker-add-0"]),
+    )
+    assert r.status_code == 200 and r.json()["audit"][0]["what"] == "rejected_prefill"
+
+
+def test_pack_lists_the_formulary_for_corrections(client):
+    drugs = client.get("/api/packs/kn").json()["drugs"]
+    assert len(drugs) == 34 and {"id", "local", "antibiotic"} <= set(drugs[0])
+
+
+# ------------------------------------------------------------------ manual vs assisted study
+def test_study_plan_counterbalances_and_never_repeats_a_conversation(client):
+    import study
+
+    seen = {}
+    for n in range(1, 9):
+        plan = client.get(f"/api/study/plan/P{n:02d}").json()
+        scored = [t for t in plan if not t["practice"]]
+        assert len(scored) == 6 and len({t["visit_id"] for t in scored}) == 6
+        assert plan[0]["mode"] == ("manual" if n % 2 else "assisted")
+        for mode in study.MODES:  # one visit of each matched pair per mode
+            assert len({t["pair"] for t in scored if t["mode"] == mode}) == 3
+        seen[n] = {t["visit_id"]: t["mode"] for t in scored}
+    assert seen[1] != seen[3] and seen[1] == seen[5]  # visit-to-mode assignment flips
+    assert client.get("/api/study/plan/Ramesh").status_code == 422
+
+
+def test_study_check_is_the_same_rule_for_both_modes(client):
+    key = dict(visit_id="m1-c3-007")
+    right = [dict(drug="amoxicillin-clavulanate", not_taken=True)]
+    assert client.post("/api/study/check", json={**key, "meds": right}).json()["correct"]
+    wrong = client.post(
+        "/api/study/check", json={**key, "meds": [dict(drug="amoxicillin", not_taken=True)]}
+    ).json()
+    assert (wrong["correct"], wrong["missed"], wrong["wrong_names"]) == (False, 1, 1)
+    dose = dict(visit_id="m1-h6-001")
+    ok = [dict(drug="erythromycin", dose_value="1", dose_unit="tablet")]
+    assert client.post("/api/study/check", json={**dose, "meds": ok}).json()["correct"]
+    bad = client.post(
+        "/api/study/check", json={**dose, "meds": [{**ok[0], "dose_unit": "mg"}]}
+    ).json()
+    assert bad["dose_errors"] == 1 and "key" not in bad
+
+
+def test_study_observation_is_saved_and_exported(client):
+    plan = client.get("/api/study/plan/P02").json()
+    t = plan[1]
+    rows = [dict(drug="nothing-here")]
+    obs = dict(
+        participant="P02", role="teammate", task=t["task"], mode=t["mode"],
+        visit_id=t["visit_id"], practice=False, outcome="incomplete", seconds_to_correct=None,
+        seconds_total=12.5, checks=3, final_rows=rows,
+    )  # fmt: skip
+    assert client.post("/api/study/observations", json=obs).status_code == 200
+    assert (
+        client.post("/api/study/observations", json={**obs, "outcome": "correct"}).status_code
+        == 422
+    )
+    assert client.post("/api/study/observations", json={**obs, "mode": "x"}).status_code == 422
+    csv_text = client.get("/api/study/observations.csv").text
+    assert "P02" in csv_text and "wrong_medicines_accepted" in csv_text.splitlines()[0]
+
+
+def test_shortened_name_completed_by_the_next_word_is_held_back_without_acoustic_help(client):
+    out = _amoxi(client, [])  # ಅಮಾಕ್ಸಿ ಕ್ಯಾ, and no acoustic candidate at all
+    assert not [f for f in out["fields"] if f["type"] == "medicine"]
+    (s,) = [s for s in out["suggestions"] if s.get("alternatives")]
+    assert s["alternatives"] == ["amoxicillin-clavulanate", "amoxicillin"]
+    assert s["heard"] == "ಅಮಾಕ್ಸಿ ಕ್ಯಾ" and s["source"] == "shortened_name"
+
+
+def test_shortened_single_name_followed_by_an_ordinary_word_stays_a_field(client):
+    words = [
+        dict(text="ಅಮಾಕ್ಸಿ", start=0.2, end=0.9, confidence=0.9),
+        dict(text="ಕೊಡಿ", start=0.9, end=1.4, confidence=0.9),
+    ]
+    out = _amoxi(client, [], words)
+    assert [f["name"] for f in out["fields"] if f["type"] == "medicine"] == ["amoxicillin"]

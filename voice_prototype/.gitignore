@@ -3,3 +3,4 @@ __pycache__/
 server/data/
 .env
 !server/static/samples/*.wav
+!server/static/study/*.wav

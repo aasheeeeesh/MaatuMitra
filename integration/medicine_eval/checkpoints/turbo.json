@@ -1,0 +1,13 @@
+{
+  "repo": "mydubber-org/whisper-large-v3-turbo-ct2-int8",
+  "revision": "f255422cd82f7154f27691cfb8de76bdefab2ea5",
+  "sha256": {
+    "LICENSE": "b5d65a59060e68c4ff940e1eddfa6f94b2d68fdf58ed7f4dd57721c997e35e9d",
+    "README.md": "373e7f131f815ea3c3c89b3fd03c583525dd6154b24258dae508fdee3c00946e",
+    "config.json": "27ec8ecb8ba05f3ac81522a7a035bd5ab19a5b567640bf68ccec90ded4fc1726",
+    "model.bin": "b22022c903ac599f60e03740ed9d57972f449a3f393b55f0518d517a4382871d",
+    "preprocessor_config.json": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711",
+    "tokenizer.json": "297b13372ac43916285644fb9687add3cc62ee2a1adb60da3dc25cc94c1871fd",
+    "vocabulary.json": "697ee5a65726e46b4d294d1a243d98e1878f5d81caba17891b1c5ebab7a912a9"
+  }
+}

@@ -1,0 +1,168 @@
+{
+ "note": "Synthetic DEV visits (TTS, clean). Answer keys come from data/gold_v2. Never shown to participants.",
+ "visits": [
+  {
+   "id": "m1-i5-002",
+   "pair": "practice",
+   "slot": 0,
+   "family": "i_traps__f1",
+   "duration_s": 8.1,
+   "audio": "/static/study/m1-i5-002.wav",
+   "audio_sha256": "bf1439155cc2995aed4e36f6db4eceb36464853c8596026f86a511500dcda793",
+   "source": "data/audio/tts/dev/mms_kan_base/clean/m1-i5-002.wav",
+   "gold_file": "data/gold_v2/m1-i5-002.json",
+   "key": [
+    {
+     "drug": "paracetamol",
+     "negated": false,
+     "dose_value": 2.5,
+     "dose_unit": "ml",
+     "gold_status": "prescribed",
+     "speaker": "asha"
+    }
+   ]
+  },
+  {
+   "id": "m1-c3-007",
+   "pair": "P1 negated",
+   "slot": 0,
+   "family": "c_stopped_early__f2",
+   "duration_s": 9.8,
+   "audio": "/static/study/m1-c3-007.wav",
+   "audio_sha256": "adf8f5b8999b4c4ee8c75991e020fffc6a25a4315b71c5561ee81b72726fb0c6",
+   "source": "data/audio/tts/dev/mms_kan_base/clean/m1-c3-007.wav",
+   "gold_file": "data/gold_v2/m1-c3-007.json",
+   "key": [
+    {
+     "drug": "amoxicillin-clavulanate",
+     "negated": true,
+     "dose_value": null,
+     "dose_unit": null,
+     "gold_status": "stopped_early",
+     "speaker": "asha"
+    }
+   ]
+  },
+  {
+   "id": "m1-c3-006",
+   "pair": "P1 negated",
+   "slot": 1,
+   "family": "c_stopped_early__f2",
+   "duration_s": 9.896,
+   "audio": "/static/study/m1-c3-006.wav",
+   "audio_sha256": "59989bd774396c5888e6b3938ad94fa74c9a232a0a35cb34a9a20fd85e41b93f",
+   "source": "data/audio/tts/dev/mms_kan_base/clean/m1-c3-006.wav",
+   "gold_file": "data/gold_v2/m1-c3-006.json",
+   "key": [
+    {
+     "drug": "cotrimoxazole",
+     "negated": true,
+     "dose_value": null,
+     "dose_unit": null,
+     "gold_status": "stopped_early",
+     "speaker": "asha"
+    }
+   ]
+  },
+  {
+   "id": "m1-h6-001",
+   "pair": "P2 single dose",
+   "slot": 0,
+   "family": "h_followup__f2",
+   "duration_s": 12.34,
+   "audio": "/static/study/m1-h6-001.wav",
+   "audio_sha256": "69b6517c33fbc7183d39addf800ac4a7690d5a9d622c9579a0bfc2f37625eefa",
+   "source": "data/audio/tts/dev/mms_kan_base/clean/m1-h6-001.wav",
+   "gold_file": "data/gold_v2/m1-h6-001.json",
+   "key": [
+    {
+     "drug": "erythromycin",
+     "negated": false,
+     "dose_value": 1,
+     "dose_unit": "tablet",
+     "gold_status": "prescribed",
+     "speaker": "doctor"
+    }
+   ]
+  },
+  {
+   "id": "m1-h6-005",
+   "pair": "P2 single dose",
+   "slot": 1,
+   "family": "h_followup__f2",
+   "duration_s": 11.892,
+   "audio": "/static/study/m1-h6-005.wav",
+   "audio_sha256": "d6d6e0066c8805089e81c33816bba0ca74c0b975dc03bd1a5016d6ab1f2fc79f",
+   "source": "data/audio/tts/dev/mms_kan_base/clean/m1-h6-005.wav",
+   "gold_file": "data/gold_v2/m1-h6-005.json",
+   "key": [
+    {
+     "drug": "metronidazole",
+     "negated": false,
+     "dose_value": 1,
+     "dose_unit": "tablet",
+     "gold_status": "prescribed",
+     "speaker": "doctor"
+    }
+   ]
+  },
+  {
+   "id": "m1-g5-007",
+   "pair": "P3 two medicines",
+   "slot": 0,
+   "family": "g_physician_english__f2",
+   "duration_s": 14.68,
+   "audio": "/static/study/m1-g5-007.wav",
+   "audio_sha256": "89f82e15765fce99577105cf2a455ac3798bb38dda815a9375abdd551b24eb9a",
+   "source": "data/audio/tts/dev/mms_kan_base/clean/m1-g5-007.wav",
+   "gold_file": "data/gold_v2/m1-g5-007.json",
+   "key": [
+    {
+     "drug": "cephalexin",
+     "negated": false,
+     "dose_value": 1,
+     "dose_unit": "capsule",
+     "gold_status": "prescribed",
+     "speaker": "doctor"
+    },
+    {
+     "drug": "ibuprofen",
+     "negated": false,
+     "dose_value": 200,
+     "dose_unit": "mg",
+     "gold_status": "prescribed",
+     "speaker": "doctor"
+    }
+   ]
+  },
+  {
+   "id": "m1-g5-012",
+   "pair": "P3 two medicines",
+   "slot": 1,
+   "family": "g_physician_english__f2",
+   "duration_s": 14.408,
+   "audio": "/static/study/m1-g5-012.wav",
+   "audio_sha256": "38352630245b55cedf5b793df2f61c05399e09a2384cb88a397b46d0e25586d2",
+   "source": "data/audio/tts/dev/mms_kan_base/clean/m1-g5-012.wav",
+   "gold_file": "data/gold_v2/m1-g5-012.json",
+   "key": [
+    {
+     "drug": "doxycycline",
+     "negated": false,
+     "dose_value": 1,
+     "dose_unit": "capsule",
+     "gold_status": "prescribed",
+     "speaker": "doctor"
+    },
+    {
+     "drug": "paracetamol",
+     "negated": false,
+     "dose_value": 1,
+     "dose_unit": "tablet",
+     "gold_status": "prescribed",
+     "speaker": "doctor"
+    }
+   ]
+  }
+ ]
+}

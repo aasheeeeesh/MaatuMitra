@@ -1,3 +1,6 @@
 # False positives: Streamlit widget keys in tests, not credentials.
 e7d9f96af9ce54e073e3ce29df36e7b0dba667f9:m6_ui/tests/test_security.py:generic-api-key:256
 e7d9f96af9ce54e073e3ce29df36e7b0dba667f9:m6_ui/tests/test_security.py:generic-api-key:266
+# SHA-256 checksums of model tokenizer files (pinned downloads), not credentials
+d5fc227ab8c3ab099b93e60cc4c6dc80c89204f0:integration/medicine_eval/checkpoints/qwen.json:generic-api-key:8
+d5fc227ab8c3ab099b93e60cc4c6dc80c89204f0:integration/medicine_eval/checkpoints/turbo.json:generic-api-key:10
