@@ -105,7 +105,8 @@ SQLite (visits, audio) ◄── /api/visits … /approve (doctor only, every it
   negation, conflicts, dose safety check, suggestions, yes/no, patient matching, and the
   time span of the words behind each card.
 - `server/main.py` – API; `server/store.py` – SQLite; `server/static/` – homepage (`home.html`)
-  and the voice UI (`index.html`, `app.js`).
+  and the voice UI (`index.html`, `app.js`, `wave.js` for the marked recording, `style.css`, `icons.svg`).
+  `study.css` keeps the study page as it was when the protocol was frozen.
 - `server/packs/{kn,hi,ta}.json` – language packs (Kannada built from the research project's
   34-drug lexicon and negation table; Hindi and Tamil are small, unverified starter packs).
 
