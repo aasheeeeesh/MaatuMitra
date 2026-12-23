@@ -42,7 +42,7 @@ tts = [
     "soundfile>=0.12",
     "librosa>=0.10",
     "torch>=2.15.0",
-    "transformers>=5.22.2",
+    "transformers>=5.25.0",
 ]
 # m3_extract LLM comparison (E2) through a local Ollama server.
 llm = [
