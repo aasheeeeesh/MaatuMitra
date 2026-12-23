@@ -62,10 +62,12 @@ validate-fixtures:
 split-lock:
 	$(UV) run python infra/scripts/check_split_lock.py --allow-missing
 
+# CVE-2026-137940 (pillow <= 13.0.0, ImageMath crash): no fixed release as of 23 Dec 2026, and our code
+# does not import pillow. Accepted by the project owner. Remove the skip once a fixed pillow is out.
 audit:
 	@mkdir -p .cache
 	$(UV) export --locked --all-extras --format requirements-txt --no-hashes --no-emit-project -o .cache/requirements-audit.txt >/dev/null
-	$(UV) run pip-audit --disable-pip --no-deps -r .cache/requirements-audit.txt
+	$(UV) run pip-audit --disable-pip --no-deps --ignore-vuln CVE-2026-137940 -r .cache/requirements-audit.txt
 
 m1: m1-test m1-mock
 m2: m2-test m2-mock

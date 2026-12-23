@@ -4,82 +4,93 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MaatuMitra Voice</title>
-  <link rel="stylesheet" href="/static/style.css?v=7">
+  <link rel="stylesheet" href="/static/style.css?v=8">
 </head>
 <body>
-  <header>
-    <a class="brand" href="/" style="color:inherit;text-decoration:none"><span class="logo" aria-hidden="true">🗣️</span> MaatuMitra Voice</a>
-    <div class="controls">
-      <div class="roles" role="group" aria-label="Role (demo)">
-        <button id="role-worker" class="role active">Health worker</button>
-        <button id="role-doctor" class="role">Doctor</button>
-      </div>
-      <span class="lang" lang="kn">ಕನ್ನಡ · Kannada</span>
+  <header class="app-head">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span> MaatuMitra Voice</a>
+    <div id="speech-status" class="status" role="status">Checking speech…</div>
+    <div class="roles" role="group" aria-label="Role (demo)">
+      <button id="role-worker" class="role active">Health worker</button>
+      <button id="role-doctor" class="role">Doctor</button>
     </div>
   </header>
-  <div id="speech-status" class="status" role="status">Checking speech…</div>
 
-  <main id="worker">
-    <section class="say" aria-live="polite">
-      <div class="label">MaatuMitra says</div>
-      <p id="prompt" class="prompt">…</p>
-      <p id="prompt-en" class="prompt-en"></p>
-      <button id="replay" class="small">🔊 Say again</button>
-    </section>
+  <main id="worker" data-step="patient">
+    <ol id="steps" class="steps" aria-label="Visit steps"></ol>
+    <div class="talk">
+      <section class="say" aria-live="polite">
+        <p id="prompt" class="prompt" lang="kn">…</p>
+        <p id="prompt-en" class="prompt-en"></p>
+        <button id="replay" class="small"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#speaker"></use></svg> Say again</button>
+      </section>
 
-    <section class="mic-area">
-      <button id="mic" class="mic" aria-label="Start speaking">🎤</button>
-      <div class="meter" aria-hidden="true"><div id="level"></div></div>
-      <div id="timer" class="timer">Tap the mic and speak</div>
-      <label id="visit-upload" class="hidden">Upload a synthetic Kannada visit (16-bit PCM WAV) <input id="visit-wav" type="file" accept=".wav,audio/wav"></label>
-      <div id="samples" class="samples"></div>
-      <p id="patient-list" class="note patient-list hidden"></p>
-      <div id="tap-answers" class="tap-answers hidden">
-        <button id="tap-yes" class="answer yes">✓ Yes</button>
-        <button id="tap-no" class="answer no">✗ No</button>
-      </div>
-    </section>
+      <div id="banner" class="banner hidden" role="alert"></div>
 
-    <div id="banner" class="banner hidden" role="alert"></div>
+      <section class="mic-area">
+        <button id="mic" class="mic" aria-label="Start speaking">
+          <svg class="icon mic-icon" aria-hidden="true"><use href="/static/icons.svg#mic"></use></svg>
+          <svg class="icon stop-icon" aria-hidden="true"><use href="/static/icons.svg#stop"></use></svg>
+        </button>
+        <div id="timer" class="timer">Tap the mic and speak</div>
+        <div id="level" class="meter hidden" aria-hidden="true"></div>
+        <p id="answer-heard" class="note" lang="kn"></p>
+        <div id="tap-answers" class="tap-answers hidden">
+          <button id="tap-yes" class="answer yes"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#check"></use></svg><span><span lang="kn">ಹೌದು</span> <small>Yes</small></span></button>
+          <button id="tap-no" class="answer no"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#x"></use></svg><span><span lang="kn">ಇಲ್ಲ</span> <small>No</small></span></button>
+        </div>
+        <div id="patient-list" class="patient-list hidden"></div>
+        <div id="samples" class="samples"></div>
+        <label id="visit-upload" class="hidden">Or upload a synthetic Kannada visit (16-bit PCM WAV) <input id="visit-wav" type="file" accept=".wav,audio/wav"></label>
+      </section>
 
-    <section id="heard-box" class="card hidden">
-      <div class="label">What I heard</div>
-      <p id="heard" class="heard"></p>
-      <p id="medicine-reading" class="note"></p>
-      <details id="comparison" class="hidden"><summary>Compare with a reference transcript</summary>
-        <label id="sample-reference" class="hidden">Reference for this sample <select id="reference-kind"><option value="">Enter your own</option><option value="original">Original script</option><option value="tts">Text sent to the voice generator</option></select></label>
-        <p><label>Reference transcript<br><textarea id="reference-text" rows="4" cols="48" maxlength="4000"></textarea></label></p>
-        <div id="reference-score" aria-live="polite"></div>
-      </details>
-    </section>
+      <section id="keypad" class="card hidden">
+        <div class="label">Type it instead</div>
+        <div id="keypad-fields" class="form"></div>
+        <button id="keypad-save" class="primary">Save this item</button>
+      </section>
+    </div>
 
-    <section id="cards-box" class="hidden">
-      <div class="label" id="patient-line"></div>
-      <div id="cards" class="cards"></div>
-      <div id="suggest" class="suggest hidden"></div>
-      <div class="row">
-        <button id="restart" class="secondary">Record again</button>
-        <button id="send" class="primary" disabled>Send to doctor</button>
-      </div>
-    </section>
+    <div class="draft">
+      <div id="patient-line" class="patient-line hidden"></div>
+      <section id="heard-box" class="card hidden">
+        <div id="visit-wave" class="hidden"></div>
+        <div class="label">What I heard</div>
+        <p id="heard" class="heard" lang="kn"></p>
+        <p id="medicine-reading" class="note"></p>
+        <details id="comparison" class="hidden"><summary>Compare with a reference transcript</summary>
+          <div class="form">
+            <label id="sample-reference" class="hidden">Reference for this sample <select id="reference-kind"><option value="">Enter your own</option><option value="original">Original script</option><option value="tts">Text sent to the voice generator</option></select></label>
+          </div>
+          <p><label>Reference transcript<br><textarea id="reference-text" rows="4" cols="48" maxlength="4000"></textarea></label></p>
+          <div id="reference-score" aria-live="polite"></div>
+        </details>
+      </section>
 
-    <section id="keypad" class="card hidden">
-      <div class="label">Type it instead</div>
-      <div id="keypad-fields"></div>
-      <button id="keypad-save" class="primary">Save this item</button>
-    </section>
+      <section id="cards-box" class="hidden">
+        <div id="suggest" class="suggest hidden"></div>
+        <div id="cards" class="cards"></div>
+        <div class="bar">
+          <span id="send-note" class="note"></span>
+          <button id="restart" class="small">Record again</button>
+          <button id="send" class="primary" disabled>Send to doctor</button>
+        </div>
+      </section>
+    </div>
   </main>
 
   <main id="doctor" class="hidden">
-    <h2>Drafts waiting for review</h2>
-    <p class="note">Nothing is saved as a record until you check every item and approve.</p>
-    <div id="queue"></div>
+    <div class="doc-list">
+      <h1>Visits to review</h1>
+      <p class="note">Nothing becomes a record until you check every item and approve.</p>
+      <div id="queue"></div>
+    </div>
     <section id="review" class="card hidden"></section>
+    <div class="review-empty"><p>Choose a visit to hear it and check each item.</p></div>
   </main>
 
-  <footer>
-    Synthetic demo visits. Kannada speech is processed on this computer.
-  </footer>
-  <script src="/static/app.js?v=9"></script>
+  <footer>Prototype with synthetic demo visits, not for clinical use. Kannada speech is processed on this computer.</footer>
+  <script src="/static/wave.js?v=1"></script>
+  <script src="/static/app.js?v=10"></script>
 </body>
 </html>
